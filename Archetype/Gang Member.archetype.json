@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "b1ce2381-c282-435d-9292-3bc421dc75c5"
+  },
+  "name": "Gang Member",
+  "genre": "Cyberpunk",
+  "rarity": "Everyday Common",
+  "playsLike": "You grew up on the street with your crew. You hit first and your friends have your back.\n\nStarting feats: Crew Colors and Blindside Swing.\n\nThis archetype uses the Brutal Strike branch.",
+  "description": "Street gangs hold the blocks the corporations do not bother to police. Members wear their colors, guard their turf and settle problems with fists and pipes.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "crew-colors",
+      "referenceId": "01a0dcf4-8db3-70e6-abd3-73c329717293",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "blindside-swing",
+      "referenceId": "01a0dcf4-8db3-70e6-abd3-6e9ca8cd1470",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 1,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Might, +10 Stamina",
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 10,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

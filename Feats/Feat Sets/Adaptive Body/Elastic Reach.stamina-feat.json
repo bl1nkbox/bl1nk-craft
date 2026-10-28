@@ -1,0 +1,47 @@
+{
+  "$craft": {
+    "referenceId": "019f000d-fd71-7084-a4ec-4175f31e8ffc"
+  },
+  "name": "Elastic Reach",
+  "tags": [
+    "combat",
+    "toughness"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/ec48345c-a34d-493d-ac8a-8195e5d1a57a",
+    "generation": {
+      "prompt": "A minimalist vector icon depicting a stylized human arm stretching and elongating in a dynamic arc to seize a target. The composition focuses on the exaggerated, rubbery tension of the limb, capturing the essence of a pull effect. High-contrast silhouette style using only a solid indigo-violet symbol centered on a near-black background. No glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "10 ft",
+  "effect": "Spend 1 Stamina to extend your limbs and make a melee attack against one creature within 10ft. On hit, deal weapon damage and pull the target 5ft toward you.",
+  "xpCost": 6,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "morph-strike",
+      "referenceId": "019f000e-1144-7330-9396-21ca8df2e1db",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Reach and pull effect.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "combat-mutation",
+      "referenceId": "019f000d-ea25-7a4c-b2a8-242f77450595",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Stamina"
+}

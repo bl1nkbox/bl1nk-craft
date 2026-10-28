@@ -1,0 +1,36 @@
+{
+  "name": "Crushing Strike I",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/66ec766b-8f1c-419f-8eb0-84cc57c1a8cd",
+    "generation": {
+      "prompt": "A powerful, stylized silhouette of a heavy warhammer slamming violently downward into a cracked stone surface, capturing the peak moment of impact. Shards of debris and shockwaves erupt outward from the point of contact to convey immense force and the staggering effect of the blow. The composition is a centered, iconic focal point. Flat vector icon, lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "2 Physical damage, melee, attack roll. On hit, Might Save or the target's movement is halved until the end of its next turn.",
+  "xpCost": 2,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "crushing-strike-ii",
+      "referenceId": "019edd27-e147-7a0c-b3bd-61db27cb720b",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "crushing-prone-strike-i",
+      "referenceId": "019edd2a-a0e2-7b38-ad16-2eef2dd6b101",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Crushing Strike I: a Stamina-powered feat. 2 Physical damage, melee, attack roll. On hit, Might Save or the target's movement is halved until the end of its next turn. Costs 2 Stamina per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

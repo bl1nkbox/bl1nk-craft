@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "aeabf7f9-6151-45e9-8cac-33100b2dc6a0"
+  },
+  "name": "Artificer",
+  "genre": "Cyberpunk",
+  "rarity": "Common",
+  "playsLike": "You build gadgets out of scrap and fix anything with a circuit in it. Your pockets are full of parts.\n\nStarting feats: Scrap Gadget and Solder Fix.\n\nThis archetype uses the Repair and Tactical Equipment branches.",
+  "description": "Artificers work out of cramped repair stalls in the market levels. They build tools, weapons and drones from salvage and sell them to anyone who pays in cash.",
+  "lieIncrease": 0,
+  "witIncrease": 1,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "scrap-gadget",
+      "referenceId": "01a0dcf4-8db3-70e6-abd3-0f5eeae2a366",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "solder-fix",
+      "referenceId": "01a0dcf4-8db3-70e6-abd3-1118bea78aed",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Wit, +10 Energy, +1 Exertion, +2 Knowledge",
+  "energyIncrease": 10,
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 1,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 2,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

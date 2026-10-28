@@ -1,0 +1,45 @@
+{
+  "name": "Drone Rigger",
+  "genre": "Cyberpunk",
+  "rarity": "Common",
+  "playsLike": "You fly a small armed drone and see through its camera. You fight from somewhere safe.\n\nStarting feats: Strafing Drone and Drone Eyes.\n\nThis archetype uses the Drone Handler and Tactical Equipment branches.",
+  "description": "Drone riggers run flying and crawling drones for couriers, security firms and gangs. A rigger with a good drone can watch a whole block from a parked car.",
+  "lieIncrease": 0,
+  "witIncrease": 1,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "strafing-drone",
+      "referenceId": "01a0dcf4-8db3-70e6-abd3-5e7911c50572",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "drone-eyes",
+      "referenceId": "01a0dcf4-8db3-70e6-abd3-5872cb0df96c",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Wit, +10 Energy, +1 Precision, +2 Awareness",
+  "energyIncrease": 10,
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 2,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 1,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

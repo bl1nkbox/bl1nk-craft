@@ -1,0 +1,27 @@
+{
+  "name": "Quick Disguise",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/e23c0ad9-9ec8-4b68-b2e7-a2c5369eba6e",
+    "generation": {
+      "prompt": "A striking, symbolic representation of \"Quick Disguise,\" featuring a stylized human mask splitting apart or shimmering into a fragmented illusion. The mask is composed of sharp, geometric shards and abstract lines that suggest a shifting identity. The composition is centered and symmetrical, framed within a bold, distressed red square outline against a solid black background. Below the central symbol, a large, bold Roman numeral \"X\" is centered. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:46:00.091Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Quickly equip a costume and change your posture, voice, and bearing. Pass as someone else, or dress up an object up to 5 ft, for 1 minute.",
+  "xpCost": 15,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "quick-disguise-sustained",
+      "referenceId": "019edd2c-b0de-7c80-a733-0755a3c680d7",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Quick Disguise: a Stamina-powered feat. Quickly equip a costume and change your posture, voice, and bearing. Pass as someone else, or dress up an object up to 5 ft, for 1 minute. Costs 3 Stamina per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

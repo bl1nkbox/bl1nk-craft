@@ -1,0 +1,27 @@
+{
+  "name": "Frost Detonation (30 ft cube)",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/7b2ba82c-5a22-44a6-a350-4b05890d00ac",
+    "generation": {
+      "prompt": "A bold graphic illustration of a \"Frost Detonation\" mana ability. A central, brilliant white-hot core of frozen energy erupts violently outward in jagged, crystalline shards and sharp geometric ice spikes, forming a cubic explosion of frost. The composition is centered and symmetrical, with shards of ice slicing across the frame like shrapnel. High contrast shadows emphasize the sharpness of the ice. Set against a solid black background, the entire scene is framed within a stylized, thick denim-blue square outline. Below the central explosion, a stark white Roman numeral \"X\" is centered. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:57:46.223Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "3 Cold damage, 30 ft cube, 30 ft range, Might Save, half damage on a successful save. Targets that fail are chilled, losing half their movement until the start of your next turn.",
+  "xpCost": 36,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Frost Detonation (30 ft cube): a Mana-powered feat. 3 Cold damage, 30 ft cube, 30 ft range, Might Save, half damage on a successful save. Targets that fail are chilled, losing half their movement until the start of your next turn. Costs 3 Mana per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "frost-burst-20-ft-cube",
+      "referenceId": "019edd4b-be90-7040-8ef7-159d7690d465",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Shadow Jaunt",
+  "tags": [
+    "umbramancy",
+    "shadow",
+    "movement"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/3870601c-ce10-4427-a9b1-2bd1f081f1ac",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized silhouette of a figure stepping forward into a void, leaving behind a trailing, fragmented shadow that stretches horizontally to represent rapid movement. Lineless design with bold, simple geometric shapes. High contrast, two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat colors only, no glow, no gradients, no shading. Minimalist representation of a teleportation jaunt. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Teleport up to 90 ft to a space you can see. Alternatively teleport up to 150 ft from one patch of shadow to another.",
+  "xpCost": 20,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You cross a long distance through darkness.",
+  "resourceCost": 3,
+  "actionEconomy": "Free Action, Once per turn",
+  "prerequisites": [
+    {
+      "slug": "flickering-darkness",
+      "referenceId": "bd974e9a-319f-40f6-a498-26e9bdd55974",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

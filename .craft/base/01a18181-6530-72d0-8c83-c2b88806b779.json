@@ -1,0 +1,26 @@
+{
+  "name": "Swift Leap",
+  "tags": [
+    "enhanced-strength",
+    "strength",
+    "movement"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/df4f12f7-b907-477f-bc3c-42b84626a8a5",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized humanoid silhouette captured mid-leap, soaring horizontally across the frame in a powerful, extended jump. Bold, simple shapes with a dynamic, athletic pose conveying momentum and strength. Lineless design, high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Leap up to 30 ft in a straight line, or jump up to 30 ft straight up and land safely. This movement is in addition to your normal Move.",
+  "xpCost": 7,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You jump much further than a person should.",
+  "resourceCost": 2,
+  "actionEconomy": "Free Action, Once per turn",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

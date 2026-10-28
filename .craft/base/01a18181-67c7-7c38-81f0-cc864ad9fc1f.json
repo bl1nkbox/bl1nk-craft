@@ -1,0 +1,38 @@
+{
+  "name": "Pulse Shot IV",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/fe0ab244-c250-439f-8065-f094e1b640f6",
+    "generation": {
+      "prompt": "A minimalist vector icon representing a high-energy pulse blast. The composition features a stylized, concentric circular shockwave emanating from a central point, with sharp, geometric lightning streaks radiating outwards to signify a ranged energy attack. The design is centered and symmetrical. No text, no labels, no watermarks. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "4 Energy damage, 30 ft range, attack roll.",
+  "xpCost": 23,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "pulse-shot-v",
+      "referenceId": "019edd51-4080-7074-abe7-28f734f06328",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Pulse Shot IV: an Energy-powered feat. 4 Energy damage, 30 ft range, attack roll. Costs 4 Energy per use.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "pulse-shot-iii",
+      "referenceId": "019edd51-30ce-7e7c-b8f7-d60ba982c83c",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

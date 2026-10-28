@@ -1,0 +1,31 @@
+{
+  "name": "Efficient Arcane Blade",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/fc788cfa-fd93-4c61-9a8b-bcd48db396da",
+    "generation": {
+      "prompt": "A minimalist vector icon of a sleek, stylized sword blade humming with magical energy. The composition is a centered, sharp profile of the weapon, emphasizing clean geometric lines and a lethal edge. The imagery is stripped of all detail except for the bold silhouette of the blade, evoking a sense of precision and infinite arcane power. Solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:33:55.824Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "4 Magic damage, melee, attack roll.",
+  "xpCost": 17,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Efficient Arcane Blade: a Mana-powered feat. 4 Magic damage, melee, attack roll. Costs 0 Mana per use.",
+  "resourceCost": 0,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "arcane-blade-iii",
+      "referenceId": "019fd804-9420-7236-afbb-6eadf923532b",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

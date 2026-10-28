@@ -1,0 +1,36 @@
+{
+  "$craft": {
+    "referenceId": "019effdc-1bef-7778-b9ab-027d5aeff2e3"
+  },
+  "name": "Read Intent",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/a969f49e-61ba-44af-b6c6-4fb52508110c",
+    "generation": {
+      "prompt": "A graphic symbol representing \"Read Intent,\" depicting a stylized psychic eye merged with a radiating compass rose and sharp, needle-like shards of intuition. The symbol is centered within a bold, stylized denim blue square outline, set against a solid black background. Below the symbol, a clean Roman numeral \"X\" is positioned. The composition is a flat, centered emblem. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:54:49.838Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 1 Mana and contest your Wit vs one creature's Wit within 30ft. On a win, learn whether it intends to attack, flee, negotiate, lie, or protect someone in the next minute.",
+  "xpCost": 6,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "predictive-guard",
+      "referenceId": "019effdc-2182-7e34-a181-d1ddcf66d21b",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Information tool with a fixed answer set so it is easy to run.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "thought-needle",
+      "referenceId": "019effdc-124f-734c-8323-e3973ce58bde",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

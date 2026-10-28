@@ -1,0 +1,43 @@
+{
+  "name": "Heavy Drive",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/3be6875b-fba2-41ba-a4ee-c62a9d2f9fcf",
+    "generation": {
+      "prompt": "A minimalist vector icon representing \"Heavy Drive.\" The image features a stylized, powerful silhouette of a heavy weapon—such as a massive warhammer or greatsword—striking downward with immense force. Dynamic motion lines trail behind the weapon to indicate a powerful shove and displacement. The composition is centered, focused on a singular, bold symbol of impact. Two-tone palette: a solid indigo-violet symbol on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "Spend 1 Stamina and make a Might melee attack. On hit, deal weapon damage and push the target 10ft.",
+  "xpCost": 2,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "shattering-strike",
+      "referenceId": "019f000e-84dd-7250-818e-4c367da6b087",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "iron-posture",
+      "referenceId": "019f000e-32e2-7dc8-a32b-cc8351e573f8",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Simple heavy attack with displacement.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Stamina"
+}

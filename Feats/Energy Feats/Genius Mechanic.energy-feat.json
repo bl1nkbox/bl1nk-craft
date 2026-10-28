@@ -1,0 +1,34 @@
+{
+  "$craft": {
+    "referenceId": "24fa607a-cc12-42ea-955c-74067e77e92b"
+  },
+  "name": "Genius Mechanic",
+  "tags": [
+    "repair",
+    "engineering"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/3e2a2109-c65e-474a-8d08-d26a08437da2",
+    "generation": {
+      "prompt": "A flat vector icon of a stylized mechanical gear interlaced with a human brain silhouette, symbolizing the synergy of engineering and genius. Lineless design with bold, simple shapes and high contrast. Two-tone palette featuring a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist composition, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:19:57.344Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Rebuild one vehicle, drone, robot or machine you can touch to full working order, restoring all of its Health. For 1 hour it moves 15 ft faster and its attacks deal +1 damage.",
+  "xpCost": 52,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You understand machines the way other people understand language. You see what a thing was meant to be and what it could be instead.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "mechanic",
+      "referenceId": "614c6c77-7e26-46ee-8902-869a73329d47",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

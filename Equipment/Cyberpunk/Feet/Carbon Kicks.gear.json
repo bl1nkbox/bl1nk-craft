@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "c1ed1607-0262-48d5-8579-3127c2f1d318"
+  },
+  "cost": 15,
+  "kind": "Worn",
+  "name": "Carbon Kicks",
+  "slot": "Feet",
+  "stat": "Might",
+  "tags": [
+    "feet",
+    "footwear"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/3bbcd8c2-dd7d-4dd2-855d-e57bd095efe6",
+    "generation": {
+      "prompt": "Anime digital art of \"Carbon Kicks,\" a pair of futuristic high-top sneakers centered on a plain black background. The shoes are crafted from sleek, matte-black carbon fiber with a distinct woven texture. They feature oversized, chunky soles and glowing red circuitry strips running along the sides. Clean dark ink linework, bold cel shading, and high-contrast flat color blocks. Product-shot framing, dimensional form, cyberpunk aesthetic, high-resolution object render.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:49:03.982Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "",
+  "rarity": "Common",
+  "setting": "Cyberpunk",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "High-top carbon-fiber sneakers with chunky soles and red circuitry strips along the sides.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

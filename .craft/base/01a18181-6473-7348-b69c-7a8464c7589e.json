@@ -1,0 +1,37 @@
+{
+  "name": "Water Jet",
+  "tags": [
+    "hydromancy",
+    "water",
+    "ranged"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/8854f561-1fb6-4d95-af55-67fa0d9d1e7e",
+    "generation": {
+      "prompt": "Flat vector icon of a powerful, focused stream of water piercing forward in a straight line. The design uses bold simple shapes and lineless geometry to depict a high-pressure water jet. High contrast composition featuring a solid indigo-violet symbol centered on a near-black background. Flat colors only, no glow, no gradients, no shading. Minimalist graphic style, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Cold damage, 30 ft range, attack roll. On a hit, Might Save or Prone until the end of its next turn.",
+  "xpCost": 7,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "water-orb-volley",
+      "referenceId": "b477ab03-4334-4c81-ac99-e2bf1376f0dd",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "focused-geyser",
+      "referenceId": "267ddedb-9120-4fdd-8f1a-17c250e14d45",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You put a focused stream of water through one target.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

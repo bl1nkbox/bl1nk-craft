@@ -1,0 +1,36 @@
+{
+  "$craft": {
+    "referenceId": "019effd6-59c5-79c8-b4c3-5902bdcab830"
+  },
+  "name": "Quiet Aura",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/d64b0dfc-923d-4834-a368-553cf0814063",
+    "generation": {
+      "prompt": "A bold graphic illustration of a stylized symbol representing \"Quiet Aura,\" depicting a singular, muted ripple emanating from a central void, suggesting the dampening of a magical signature. The symbol is centered within a thick, stylized denim blue square frame, set against a solid, deep black background. Below the symbol, a clean, off-white Roman numeral \"X\" is positioned. The composition is a flat, poster-like layout with high contrast. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:54:49.838Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Spend 1 Mana to hide your magical, life, and tech signature for 1 minute. Creatures using detection feats must win a Wit vs Wit contest to sense you.",
+  "xpCost": 6,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "blank-presence",
+      "referenceId": "019effd6-6a45-7ec8-b645-698635cda65f",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Makes stealth work against supernatural detection without being automatic.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "veil-step",
+      "referenceId": "019effd6-57ef-7ab8-8f2e-4fe8ace656ba",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

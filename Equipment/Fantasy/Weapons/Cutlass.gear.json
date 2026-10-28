@@ -1,0 +1,72 @@
+{
+  "$craft": {
+    "referenceId": "16c6b36d-ecd9-4d2c-b71e-6cf64dc104dd"
+  },
+  "cost": 250,
+  "kind": "Weapon",
+  "name": "Cutlass",
+  "slot": "Held",
+  "stat": "Finesse",
+  "tags": [
+    "held",
+    "melee",
+    "weapon"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/3208f50d-6e91-4ebc-ade7-1483edb641ec",
+    "generation": {
+      "prompt": "Anime digital art of a curved naval cutlass, centered as a product shot on a solid black background. The weapon features a single-edged, slightly curved steel blade with a polished metallic sheen and subtle nicks along the edge. A sturdy, polished brass handguard curves to protect the hand, contrasting with a weathered, dark brown leather-wrapped grip showing signs of wear and salt-air corrosion. Clean dark ink linework, bold cel shading, and high-contrast flat color blocks. Dimensional form, professional object render, no text or watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:47:23.976Z"
+    }
+  },
+  "range": "5 ft",
+  "damage": 1,
+  "effect": "On a hit, the target has -1 Defense until the end of its next turn.",
+  "rarity": "Uncommon",
+  "setting": "Fantasy",
+  "costUnit": {
+    "slug": "gold",
+    "referenceId": "01a022d5-5bc7-72cd-bfe9-23b21c54cf5e",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "Physical",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A curved naval cutlass with a brass handguard and worn leather grip.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

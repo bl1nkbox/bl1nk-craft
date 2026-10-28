@@ -1,0 +1,24 @@
+{
+  "$craft": {
+    "referenceId": "019ee2b1-9614-78e0-b992-df2734b47fb8"
+  },
+  "name": "Claw I",
+  "rank": "F",
+  "effect": "+1 Finesse",
+  "featRank": 0.1,
+  "upgradesTo": [
+    {
+      "slug": "claw-ii",
+      "referenceId": "019ee2b1-ca03-78a4-a8c8-58220bf0daf0",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ],
+  "description": "",
+  "witIncrease": 0,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, 1 target within 5 ft, 2d6+Finesse to hit, 1 Physical damage.",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "finesseIncrease": 1
+}

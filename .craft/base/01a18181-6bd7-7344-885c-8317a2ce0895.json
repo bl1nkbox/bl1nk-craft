@@ -1,0 +1,45 @@
+{
+  "name": "Magically Enhanced",
+  "genre": "Universal",
+  "rarity": "Common",
+  "playsLike": "Mana runs strong in you. You throw raw force at your enemies and you feel other powers at work.\n\nStarting feats: Unshaped Bolt and Inner Attunement.\n\nThis archetype uses the Arcane Bolt, Element Shaper, Mending, Flame Lance, Frost Lance, Storm Lance, Telekinetic and Vanish branches.",
+  "description": "These people carry more Mana than they should, from birth or from something that happened to them. They learn to shape it the way others learn a trade.",
+  "lieIncrease": 0,
+  "witIncrease": 1,
+  "manaIncrease": 10,
+  "starterFeats": [
+    {
+      "slug": "unshaped-bolt",
+      "referenceId": "01a0dcf4-8db3-70e6-abd6-391b3825c39c",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "inner-attunement",
+      "referenceId": "01a0dcf4-8db3-70e6-abd6-36cc83a4d411",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Wit, +10 Mana, +1 Wit Save, +1 Awareness, +1 Knowledge, +1 Resolve",
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 1,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 1,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 1,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 1,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

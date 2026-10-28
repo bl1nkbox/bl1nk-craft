@@ -1,0 +1,38 @@
+{
+  "name": "Plasma Blade V",
+  "tags": [
+    "combat",
+    "melee",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/d2511570-e8f8-46e7-b0b2-217e4045934b",
+    "generation": {
+      "prompt": "A stylized, minimalist icon of a futuristic plasma sword blade, depicted as a sharp, jagged streak of energy cutting diagonally across the frame. The design focuses on clean, geometric silhouettes and a powerful sense of motion. The entire image uses a strict two-tone palette: a solid, vibrant indigo-violet symbol set against a deep, near-black background. No glow, no gradients, and no shading. Anime digital art, lineless, bold flat shapes, high contrast, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "6 Fire damage, melee, attack roll. On hit, Finesse Save or Burning until the end of its next turn.",
+  "xpCost": 47,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "plasma-blade-vi",
+      "referenceId": "019fd804-9420-7236-afbb-30e6f65b88fd",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Plasma Blade V: an Energy-powered feat. 6 Fire damage, melee, attack roll. On hit, Finesse Save or Burning until the end of its next turn. Costs 8 Energy per use.",
+  "resourceCost": 8,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "plasma-blade-iv",
+      "referenceId": "019fd804-9420-7236-afbb-20c908978ded",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

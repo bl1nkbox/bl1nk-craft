@@ -1,0 +1,28 @@
+{
+  "$craft": {
+    "referenceId": "713a4a3d-78fd-4c85-98cd-82cbb1e4bc12"
+  },
+  "name": "Greater Healing",
+  "tags": [
+    "healing",
+    "renown"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/427518c0-5d61-4708-8baf-80734357f8f6",
+    "generation": {
+      "prompt": "A flat vector icon representing \"Greater Healing,\" featuring a bold, stylized sunburst with a central heart radiating outward in concentric expanding rings to symbolize a wide area of restoration. Lineless, simple geometric shapes with high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist composition, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Restore 4 Health to yourself and every ally within 30 ft. The target is no longer Bleeding and Poisoned.",
+  "xpCost": 42,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You restore everyone around you at once.",
+  "resourceCost": 6,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

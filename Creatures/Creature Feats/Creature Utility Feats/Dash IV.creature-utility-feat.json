@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "019ee2cf-4dec-7a10-9086-aefd9f984ced"
+  },
+  "name": "Dash IV",
+  "rank": "B",
+  "effect": "+1 Finesse; its Move covers up to 40 ft instead of 30 ft",
+  "featRank": 0.4,
+  "moveBonus": 10,
+  "immunities": [],
+  "upgradesTo": [
+    {
+      "slug": "dash-v",
+      "referenceId": "019ee2cf-6dbd-7ec8-990a-7652b8dc977a",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "description": "",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "dash-iii",
+      "referenceId": "019ee2ce-dde7-7918-a365-87e799810ab9",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 1,
+  "vulnerabilities": []
+}

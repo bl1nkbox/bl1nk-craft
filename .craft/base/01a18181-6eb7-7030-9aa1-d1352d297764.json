@@ -1,0 +1,21 @@
+{
+  "name": "Starfall",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/52bdc6f2-2d36-4a76-b373-0ca90f3ede9e",
+    "generation": {
+      "prompt": "Below the symbol, a clean Roman numeral \"L\" is rendered in warm off-white.  A stylized graphic symbol representing \"Starfall,\" depicting a celestial explosion or a falling star crashing downward, composed of sharp, jagged shards and concentric circular energy ripples. The symbol is centered within a thin, stylized blue square outline, set against a solid black background. Below the symbol, a clean Roman numeral \"X\" is positioned. The composition is balanced and iconic, evoking a powerful mana-powered ability. No text, no labels, no watermarks. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements.",
+      "status": "success",
+      "finishedAt": "2026-07-14T21:56:08.033Z"
+    }
+  },
+  "range": "60 ft",
+  "effect": "Pull a piece of the night down. 12 Magic damage, 40 ft cube, 60 ft range, Finesse Save, half damage on a successful save. Targets that fail are knocked Prone until the end of their next turn and left Burning for up to 3 turns.",
+  "xpCost": 140,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "To purchase this feat you must have a Character Power of 14. Starfall: a Mana-powered feat. Pull a piece of the night down. 12 Magic damage, 40 ft cube, 60 ft range, Finesse Save, half damage on a successful save. Targets that fail are knocked Prone until the end of their next turn and left Burning for up to 3 turns. Costs 20 Mana per use, usable once per rest.",
+  "resourceCost": 20,
+  "actionEconomy": "1 Action, 1/Rest",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

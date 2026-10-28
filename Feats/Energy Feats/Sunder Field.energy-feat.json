@@ -1,0 +1,24 @@
+{
+  "$craft": {
+    "referenceId": "019edd55-7700-7ec8-9dde-c12906f4bd79"
+  },
+  "name": "Sunder Field",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/ea96f6f2-8753-40be-ab80-07b38d1dd333",
+    "generation": {
+      "prompt": "A graphic representation of \"Sunder Field,\" depicted as a stylized symbol of a shattering energy sphere or a cracking tectonic plate, radiating sharp, explosive shards outward. The symbol is centered within a weathered, olive green square frame. Below the symbol, a bold Roman numeral \"X\" is integrated into the bottom of the frame. The entire composition is set against a solid, deep black background. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T19:11:33.769Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Might Save or Sunder until the end of its next turn, 30 ft range.",
+  "xpCost": 4,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Sunder Field: an Energy-powered feat. Might Save or Sunder until the end of its next turn, 30 ft range. Costs 1 Energy per use.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Energy"
+}

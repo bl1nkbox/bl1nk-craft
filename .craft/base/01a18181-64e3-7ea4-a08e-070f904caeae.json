@@ -1,0 +1,61 @@
+{
+  "name": "Might Training III",
+  "tags": [
+    "combat",
+    "strength"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/74650afd-6971-4648-8b0a-26c79dc04b0c",
+    "generation": {
+      "prompt": "A minimalist vector icon representing peak physical strength and combat prowess, featuring a stylized, powerful clenched fist slamming downward or a heavy armored gauntlet gripping a weapon. The composition is centered and symmetrical, focusing on bold geometry and raw power. Solid indigo-violet symbol set against a near-black background, flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:38:24.815Z"
+    }
+  },
+  "effect": "Passive. Permanent +1 Exertion, +1 Endurance, +1 Might Save and +1 Influence (Intimidate).",
+  "xpCost": 16,
+  "upgradesTo": [
+    {
+      "slug": "might-mastery",
+      "referenceId": "019edd1b-e3a2-7e20-8a6c-c68d6409fdd9",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "description": "Hard conditioning that makes the body stronger for good.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "might-training-ii",
+      "referenceId": "019edd1b-d46e-7a30-ae11-351bde8ae4f4",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 1,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "resourceCategory": "None",
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 1,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 1,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 1,
+  "finesseSaveIncrease": 0
+}

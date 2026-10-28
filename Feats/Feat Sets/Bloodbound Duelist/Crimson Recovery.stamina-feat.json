@@ -1,0 +1,47 @@
+{
+  "$craft": {
+    "referenceId": "019f006d-fec9-78bc-9641-6bee2022c40f"
+  },
+  "name": "Crimson Recovery",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/bdf18e25-b6b0-41d8-8ed5-215697240ca5",
+    "generation": {
+      "prompt": "A minimalist, stylized vector symbol representing \"Crimson Recovery.\" The composition features a sharp, aggressive blade or claw slicing through a stylized heart or life-essence droplet, symbolizing healing through combat. The design uses bold, flat shapes with high contrast, utilizing only a solid indigo-violet for the icon set against a deep, near-black background. No gradients, no glows, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Spend 1 Stamina to heal 2 Health.",
+  "xpCost": 8,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "red-momentum",
+      "referenceId": "019f006e-0fc7-7144-a172-f84d784a3f2d",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Your blood closes your own wounds.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "blood-price",
+      "referenceId": "019f006d-fbe5-7918-8871-6074240d0b1b",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Stamina"
+}

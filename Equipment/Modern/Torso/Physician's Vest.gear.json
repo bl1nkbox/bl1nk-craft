@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "7efd3a3e-a9d3-4ae4-99f7-4492f49f5ff4"
+  },
+  "cost": 40,
+  "kind": "Armor",
+  "name": "Physician's Vest",
+  "slot": "Torso",
+  "stat": "Might",
+  "tags": [
+    "armor",
+    "torso"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/f7dd60bd-2716-41a3-bfed-200d9b3c819e",
+    "generation": {
+      "prompt": "Anime digital art of a modern Physician's Vest, centered object render on a plain black background. The vest is a lightweight, tactical utility garment made of durable slate-grey synthetic fabric with reinforced stitching. It features multiple symmetrically arranged cargo pockets, specialized instrument loops, and small compartments containing visible medical tools like shears and a diagnostic pen. Clean dark ink linework, bold cel shading, and high-contrast flat color blocks. Product-shot framing highlighting the dimensional form and textile texture. No text, logos, or watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:43:14.826Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +1 Defense, Defense uses Finesse.",
+  "rarity": "Common",
+  "setting": "Modern",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A lightweight utility vest with instrument loops and pockets for medical tools.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 1,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": true,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

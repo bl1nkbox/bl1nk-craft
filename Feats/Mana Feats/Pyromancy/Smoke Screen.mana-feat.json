@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "70d24a73-d489-4311-91dd-b7b6a5778214"
+  },
+  "name": "Smoke Screen",
+  "tags": [
+    "pyromancy",
+    "fire",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/1bb66a39-a957-4bfd-8e7f-fea15d444c0f",
+    "generation": {
+      "prompt": "Flat vector icon of a thick, billowing cloud of smoke, composed of bold simple shapes and overlapping curves. A stylized, swirling vortex of smoke symbolizing a pyromantic concealment spell. Lineless design with high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Fill a 20 ft cube within 30 ft with thick smoke for 1 minute. Nothing can see into it, out of it or through it, including creatures that see in the dark.",
+  "xpCost": 10,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "cinder-cloud",
+      "referenceId": "64a1a32c-46dc-441f-aeec-73cc6e8bad13",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You put up a thick cloud of smoke.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

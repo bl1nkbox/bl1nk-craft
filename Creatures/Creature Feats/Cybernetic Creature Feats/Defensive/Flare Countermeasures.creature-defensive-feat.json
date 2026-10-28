@@ -1,0 +1,19 @@
+{
+  "$craft": {
+    "referenceId": "019f5e5f-0039-746e-9410-901ab87287a5"
+  },
+  "name": "Flare Countermeasures",
+  "rank": "A",
+  "effect": "Ranged attacks against it have -2 to hit; +4 HP",
+  "featRank": 0.6,
+  "upgradesTo": [],
+  "description": "Dazzler strobes, chaff bursts, and adaptive camo panels make the frame a nightmare to draw a bead on.",
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 4,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0
+}

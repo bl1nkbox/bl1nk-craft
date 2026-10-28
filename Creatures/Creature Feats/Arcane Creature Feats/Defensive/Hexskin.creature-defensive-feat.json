@@ -1,0 +1,19 @@
+{
+  "$craft": {
+    "referenceId": "019f5e5f-0039-746e-940f-806c9e7e1dfb"
+  },
+  "name": "Hexskin",
+  "rank": "D",
+  "effect": "When a melee attack hits it, the attacker takes 1 Magic damage",
+  "featRank": 0.25,
+  "upgradesTo": [],
+  "description": "Its surface is a written curse. Touching it is signing.",
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0
+}

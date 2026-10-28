@@ -1,0 +1,26 @@
+{
+  "name": "Heat Vision",
+  "tags": [
+    "super-soldier",
+    "peak",
+    "ranged"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/d9b8dc2d-58a5-4e40-8b64-e902c378dffd",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized human silhouette head in profile, featuring two bold, straight beams emanating horizontally from the eyes to represent heat vision. Lineless design using bold, simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat colors only, no glow, no gradients, no shading. Minimalist geometric composition, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Fire damage, 30 ft range, attack roll. On a hit, Finesse Save or Burning until the end of its next turn.",
+  "xpCost": 12,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You put focused heat out through your eyes.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

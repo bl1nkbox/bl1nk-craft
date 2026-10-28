@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "cd63f32b-80fd-46ef-9e8a-fca3ba2ebd5a"
+  },
+  "cost": 4000,
+  "kind": "Worn",
+  "name": "Chrome Dermal Optic",
+  "slot": "Face",
+  "stat": "Might",
+  "tags": [
+    "eyewear",
+    "face"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/37395874-6f16-4437-bf5e-03af1dd50922",
+    "generation": {
+      "prompt": "Anime digital art of a Chrome Dermal Optic, a futuristic cyberpunk ocular implant. The device features a polished, mirror-finish chrome surface with reinforced orbital plating that extends beyond the eye socket. At the center is a glowing, piercing crimson lens. Clean dark ink linework, bold cel shading, and high-contrast flat color blocks. The object is rendered dead-center as a dimensional product shot on a plain, solid black background. No text, no face, only the mechanical implant.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:49:03.982Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +1 Finesse. You can see in total darkness out to 60 ft.",
+  "rarity": "Very Rare",
+  "setting": "Cyberpunk",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "Ocular implant in polished chrome, set with a crimson lens inside reinforced orbital plating. The plating takes up more of the socket than the eye does. It reads an incoming strike a half second early.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 1,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

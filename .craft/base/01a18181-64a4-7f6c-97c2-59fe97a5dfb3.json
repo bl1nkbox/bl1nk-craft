@@ -1,0 +1,26 @@
+{
+  "name": "Beam Heal",
+  "tags": [
+    "vitakinesis",
+    "life",
+    "healing"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/a118c7cc-edda-4b5f-8bb7-59048a68a35b",
+    "generation": {
+      "prompt": "Flat vector icon of a \"Beam Heal\" ability, featuring a stylized, linear beam of energy extending horizontally through a series of simplified humanoid silhouettes arranged in a straight line. Lineless design with bold, simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:02:25.311Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Restore 2 Health to yourself and every ally in a 30 ft line starting from you.",
+  "xpCost": 10,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You heal everyone standing in a line.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

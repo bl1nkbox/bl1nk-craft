@@ -1,0 +1,54 @@
+{
+  "name": "Finesse Mastery",
+  "tags": [
+    "combat"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/d819ecf2-f0b2-420d-8141-f698e8c9b9e7",
+    "generation": {
+      "prompt": "A minimalist vector icon representing \"Finesse Mastery,\" featuring a stylized, elegant rapier blade crossing a slender, agile hand in a graceful gesture of precision. The composition is centered and symmetrical, focusing on fluid lines and sharp points to evoke dexterity and combat skill. Flat vector icon, lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:38:24.815Z"
+    }
+  },
+  "effect": "Passive. Permanent +1 Finesse.",
+  "xpCost": 30,
+  "upgradesTo": [],
+  "description": "Drilled reflexes and balance that no longer need thought.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "finesse-training-iii",
+      "referenceId": "019edd1c-2b00-73bc-8237-478ff97c3ff4",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 1,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "resourceCategory": "None",
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

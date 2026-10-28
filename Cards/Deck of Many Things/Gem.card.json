@@ -1,0 +1,15 @@
+{
+  "$craft": {
+    "referenceId": "019f5dbe-1ee7-7f94-8e23-64f237cb5cc1"
+  },
+  "name": "Gem",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/1b5cdb2f-15bd-40c5-bd5a-634933d73569/images/82b7b707-5dbe-474b-9be6-53bf0485ca21",
+    "generation": {
+      "prompt": "A high-detail, top-down orthographic TTRPG battlemap illustration of a lavish hoard of treasure spilled across a dark stone floor. The composition features a glittering heap of fifty precision-cut gemstones—rubies, sapphires, and emeralds—intermingled with twenty-five ornate pieces of gold jewelry, including heavy necklaces, intricate rings, and jeweled bracelets. The art style is hand-drawn cartography in the style of Mike Schley, featuring crisp black ink linework paired with soft, layered watercolor textures. A vibrant yet grounded color palette makes the gems glow against the muted grey slate of the environment. Soft drop shadows create a tactile sense of depth and dimensionality for each individual jewel and gold chain. No grid, borderless, high resolution, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-13T23:15:56.174Z"
+    }
+  },
+  "description": "Twenty-five pieces of jewelry worth 2,000 GP each or fifty gems worth 1,000 GP each appear at your feet."
+}

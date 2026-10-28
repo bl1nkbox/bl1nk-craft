@@ -1,0 +1,38 @@
+{
+  "name": "Kinetic Barrage",
+  "tags": [
+    "enhanced-speed",
+    "speed",
+    "ranged"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/a5959a89-2962-46a2-a275-49637745e92c",
+    "generation": {
+      "prompt": "Flat vector icon of a kinetic barrage. A central point erupting into three sharp, symmetrical projectile streaks radiating outward in a fan shape, representing rapid ranged blasts. Lineless design with bold, simple geometric shapes and high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat colors only, no glow, no gradients, no shading. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "60 ft",
+  "effect": "3 Physical damage, up to 3 targets, 60 ft range, attack roll.",
+  "xpCost": 16,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "accelerated-particles",
+      "referenceId": "1a9727b4-0a7e-40ae-9ef3-17b72d02f64b",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "You fire rapid kinetic blasts at several targets.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "kinetic-dart",
+      "referenceId": "3a3d617e-dbd9-4a4d-ab16-2c6a7918040f",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

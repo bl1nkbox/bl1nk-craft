@@ -1,0 +1,17 @@
+{
+  "$craft": {
+    "referenceId": "019ee2fc-da74-7624-86fc-7d8c01cf1635"
+  },
+  "code": "S+",
+  "name": "S Plus Rank",
+  "baseWit": 1,
+  "featMax": 9,
+  "featMin": 7,
+  "baseMove": 30,
+  "baseMight": 3,
+  "baseHealth": 42,
+  "baseActions": 4,
+  "baseFinesse": 2,
+  "description": "",
+  "threatValue": 29
+}

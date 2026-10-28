@@ -1,0 +1,38 @@
+{
+  "name": "Crippling Blow",
+  "tags": [
+    "close-combat-mastery",
+    "technique",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/85b74711-dcbb-4d5e-b917-6a520431c3c1",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized humanoid knee joint being struck by a precise, sharp-edged fist, capturing the moment of impact and collapse. Lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "3 Physical damage, melee, attack roll. On a hit, Finesse Save or Prone until the end of its next turn.",
+  "xpCost": 12,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "joint-lock",
+      "referenceId": "545fdec1-a3ae-4730-827e-3e134a1a9eb4",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "You strike a joint and take it out.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "precision-strike",
+      "referenceId": "a7288d46-80e6-48f3-a3f1-2772d61a6e86",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

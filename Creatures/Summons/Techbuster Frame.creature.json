@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "019f62b6-b4ae-74bb-98ec-131e65c78297"
+  },
+  "name": "Techbuster Frame",
+  "rank": {
+    "slug": "summon-rank-iii",
+    "referenceId": "019f2952-1f06-7128-a4d6-4448ce65e66b",
+    "fileTypeSlug": "creature-rank"
+  },
+  "rawWit": 0,
+  "rawMight": 0,
+  "rawFinesse": -1,
+  "description": "The collapsible combat frame deployed by the Techbuster Armor feat — the answer to problems that ignore rifles. The summoner pilots it from a crash cage in the torso: servo-driven blades, layered ablative plate, and jump jets that clear a city intersection in one burn. When the frame dies, it spends its last charge throwing its pilot clear.",
+  "utilityFeat": [
+    {
+      "slug": "jump-jets",
+      "referenceId": "019f5e5f-0039-746e-9411-296b0471ee60",
+      "fileTypeSlug": "creature-utility-feat"
+    },
+    {
+      "slug": "servo-legs",
+      "referenceId": "019f5e5f-0039-746e-9411-42c476e9169e",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "rawHealthMax": 6,
+  "currentHealth": 25,
+  "defensiveFeat": [
+    {
+      "slug": "ablative-plating-iv",
+      "referenceId": "019f5e5f-0039-746e-9410-7c0642ccb452",
+      "fileTypeSlug": "creature-defensive-feat"
+    },
+    {
+      "slug": "hardened-chassis",
+      "referenceId": "019f5e5f-0039-746e-9410-9b2224d3be7e",
+      "fileTypeSlug": "creature-defensive-feat"
+    }
+  ],
+  "offensiveFeat": [
+    {
+      "slug": "servo-blade-vi",
+      "referenceId": "019f5e5f-0039-746e-9411-085b64de433c",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ]
+}

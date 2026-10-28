@@ -1,0 +1,1054 @@
+{
+  "fileTypeId": "01a18181-6027-7e20-a001-7e4b1c0f2db6",
+  "slug": "shield",
+  "name": "Shield",
+  "contentType": "json",
+  "designation": null,
+  "schemaHash": "c09537e4-0d22-15f9-d311-00fff4adad18",
+  "schema": {
+    "type": "object",
+    "required": [
+      "name",
+      "cost",
+      "effect",
+      "category"
+    ],
+    "properties": {
+      "lie": {
+        "type": "number",
+        "default": 0
+      },
+      "wit": {
+        "type": "number"
+      },
+      "cost": {
+        "type": "number"
+      },
+      "mana": {
+        "type": "number",
+        "default": 0,
+        "maximum": 20
+      },
+      "name": {
+        "type": "string",
+        "title": "Name",
+        "minLength": 1
+      },
+      "stat": {
+        "type": "string"
+      },
+      "image": {
+        "type": "object",
+        "title": "Image",
+        "format": "image",
+        "properties": {
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "focalPoint": {
+            "type": "object",
+            "properties": {
+              "x": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              },
+              "y": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              }
+            }
+          },
+          "generation": {
+            "type": "object",
+            "properties": {
+              "error": {
+                "type": "string"
+              },
+              "prompt": {
+                "type": "string"
+              },
+              "status": {
+                "enum": [
+                  "generating",
+                  "success",
+                  "error"
+                ],
+                "type": "string"
+              },
+              "startedAt": {
+                "type": "string"
+              },
+              "finishedAt": {
+                "type": "string"
+              }
+            }
+          },
+          "overlayUrl": {
+            "type": "string",
+            "format": "uri"
+          }
+        }
+      },
+      "might": {
+        "type": "number",
+        "default": 0,
+        "maximum": 2
+      },
+      "speed": {
+        "type": "number",
+        "default": 0
+      },
+      "damage": {
+        "type": "number"
+      },
+      "effect": {
+        "type": "string"
+      },
+      "energy": {
+        "type": "number",
+        "default": 0,
+        "maximum": 20
+      },
+      "health": {
+        "type": "number",
+        "default": 0,
+        "maximum": 20
+      },
+      "rarity": {
+        "enum": [
+          "Common",
+          "Uncommon",
+          "Rare",
+          "Very Rare",
+          "Legendary"
+        ],
+        "type": "string"
+      },
+      "defense": {
+        "type": "number",
+        "default": 0,
+        "maximum": 3
+      },
+      "finesse": {
+        "type": "number",
+        "default": 0,
+        "maximum": 2
+      },
+      "resolve": {
+        "type": "number",
+        "default": 0
+      },
+      "stamina": {
+        "type": "number",
+        "default": 0,
+        "maximum": 2
+      },
+      "stealth": {
+        "type": "number",
+        "default": 0
+      },
+      "witSave": {
+        "type": "number",
+        "default": 0
+      },
+      "category": {
+        "type": "string"
+      },
+      "costUnit": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "referencedFileTypeSlug": "currency"
+      },
+      "exertion": {
+        "type": "number",
+        "default": 0
+      },
+      "isWeapon": {
+        "type": "number",
+        "expression": "0"
+      },
+      "mobility": {
+        "type": "number",
+        "default": 0
+      },
+      "persuade": {
+        "type": "number",
+        "default": 0
+      },
+      "awareness": {
+        "type": "number",
+        "default": 0
+      },
+      "endurance": {
+        "type": "number",
+        "default": 0
+      },
+      "influence": {
+        "type": "number",
+        "default": 0
+      },
+      "knowledge": {
+        "type": "number",
+        "default": 0
+      },
+      "mightSave": {
+        "type": "number",
+        "default": 0
+      },
+      "precision": {
+        "type": "number",
+        "default": 0
+      },
+      "damageType": {
+        "type": "string"
+      },
+      "initiative": {
+        "type": "number",
+        "default": 0
+      },
+      "intimidate": {
+        "type": "number",
+        "default": 0
+      },
+      "weaponType": {
+        "enum": [
+          "Melee",
+          "Ranged",
+          "Melee & Ranged"
+        ],
+        "type": "string"
+      },
+      "description": {
+        "type": "string",
+        "title": "Description",
+        "format": "textarea"
+      },
+      "finesseSave": {
+        "type": "number",
+        "default": 0
+      },
+      "costUnitName": {
+        "type": "string",
+        "expression": "($self.costUnit?.slug ?? $self.costUnit)?.length > 0 ? load($self.costUnit)?.name : \"\""
+      },
+      "bonusToFeatType": {
+        "enum": [
+          "Stamina",
+          "Mana",
+          "Energy",
+          "Stamina & Mana",
+          "Mana & Energy",
+          "Energy & Stamina",
+          "All"
+        ],
+        "type": "string"
+      },
+      "bonusToFeatRange": {
+        "enum": [
+          "Melee",
+          "Ranged",
+          "Melee & Ranged"
+        ],
+        "type": "string"
+      },
+      "bonusToFeatDamage": {
+        "enum": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "type": "string"
+      },
+      "manaFeatDamageBonus": {
+        "type": "number",
+        "expression": "$self.bonusToFeatType == \"Mana\" || $self.bonusToFeatType == \"Stamina & Mana\" || $self.bonusToFeatType == \"Mana & Energy\" || $self.bonusToFeatType == \"All\" ? $self.bonusToFeatDamage == \"1\" ? 1 : $self.bonusToFeatDamage == \"2\" ? 2 : $self.bonusToFeatDamage == \"3\" ? 3 : $self.bonusToFeatDamage == \"4\" ? 4 : $self.bonusToFeatDamage == \"5\" ? 5 : 0 : 0"
+      },
+      "energyFeatDamageBonus": {
+        "type": "number",
+        "expression": "$self.bonusToFeatType == \"Energy\" || $self.bonusToFeatType == \"Mana & Energy\" || $self.bonusToFeatType == \"Energy & Stamina\" || $self.bonusToFeatType == \"All\" ? $self.bonusToFeatDamage == \"1\" ? 1 : $self.bonusToFeatDamage == \"2\" ? 2 : $self.bonusToFeatDamage == \"3\" ? 3 : $self.bonusToFeatDamage == \"4\" ? 4 : $self.bonusToFeatDamage == \"5\" ? 5 : 0 : 0"
+      },
+      "staminaFeatDamageBonus": {
+        "type": "number",
+        "expression": "$self.bonusToFeatType == \"Stamina\" || $self.bonusToFeatType == \"Stamina & Mana\" || $self.bonusToFeatType == \"Energy & Stamina\" || $self.bonusToFeatType == \"All\" ? $self.bonusToFeatDamage == \"1\" ? 1 : $self.bonusToFeatDamage == \"2\" ? 2 : $self.bonusToFeatDamage == \"3\" ? 3 : $self.bonusToFeatDamage == \"4\" ? 4 : $self.bonusToFeatDamage == \"5\" ? 5 : 0 : 0"
+      },
+      "manaFeatDamageBonusMelee": {
+        "type": "number",
+        "expression": "($self.bonusToFeatRange == \"Melee\" || $self.bonusToFeatRange == \"Melee & Ranged\") && ($self.bonusToFeatType == \"Mana\" || $self.bonusToFeatType == \"Stamina & Mana\" || $self.bonusToFeatType == \"Mana & Energy\" || $self.bonusToFeatType == \"All\") ? ($self.bonusToFeatDamage == \"1\" ? 1 : $self.bonusToFeatDamage == \"2\" ? 2 : $self.bonusToFeatDamage == \"3\" ? 3 : $self.bonusToFeatDamage == \"4\" ? 4 : $self.bonusToFeatDamage == \"5\" ? 5 : 0) : 0"
+      },
+      "manaFeatDamageBonusRanged": {
+        "type": "number",
+        "expression": "($self.bonusToFeatRange == \"Ranged\" || $self.bonusToFeatRange == \"Melee & Ranged\") && ($self.bonusToFeatType == \"Mana\" || $self.bonusToFeatType == \"Stamina & Mana\" || $self.bonusToFeatType == \"Mana & Energy\" || $self.bonusToFeatType == \"All\") ? ($self.bonusToFeatDamage == \"1\" ? 1 : $self.bonusToFeatDamage == \"2\" ? 2 : $self.bonusToFeatDamage == \"3\" ? 3 : $self.bonusToFeatDamage == \"4\" ? 4 : $self.bonusToFeatDamage == \"5\" ? 5 : 0) : 0"
+      },
+      "energyFeatDamageBonusMelee": {
+        "type": "number",
+        "expression": "($self.bonusToFeatRange == \"Melee\" || $self.bonusToFeatRange == \"Melee & Ranged\") && ($self.bonusToFeatType == \"Energy\" || $self.bonusToFeatType == \"Mana & Energy\" || $self.bonusToFeatType == \"Energy & Stamina\" || $self.bonusToFeatType == \"All\") ? ($self.bonusToFeatDamage == \"1\" ? 1 : $self.bonusToFeatDamage == \"2\" ? 2 : $self.bonusToFeatDamage == \"3\" ? 3 : $self.bonusToFeatDamage == \"4\" ? 4 : $self.bonusToFeatDamage == \"5\" ? 5 : 0) : 0"
+      },
+      "energyFeatDamageBonusRanged": {
+        "type": "number",
+        "expression": "($self.bonusToFeatRange == \"Ranged\" || $self.bonusToFeatRange == \"Melee & Ranged\") && ($self.bonusToFeatType == \"Energy\" || $self.bonusToFeatType == \"Mana & Energy\" || $self.bonusToFeatType == \"Energy & Stamina\" || $self.bonusToFeatType == \"All\") ? ($self.bonusToFeatDamage == \"1\" ? 1 : $self.bonusToFeatDamage == \"2\" ? 2 : $self.bonusToFeatDamage == \"3\" ? 3 : $self.bonusToFeatDamage == \"4\" ? 4 : $self.bonusToFeatDamage == \"5\" ? 5 : 0) : 0"
+      },
+      "staminaFeatDamageBonusMelee": {
+        "type": "number",
+        "expression": "($self.bonusToFeatRange == \"Melee\" || $self.bonusToFeatRange == \"Melee & Ranged\") && ($self.bonusToFeatType == \"Stamina\" || $self.bonusToFeatType == \"Stamina & Mana\" || $self.bonusToFeatType == \"Energy & Stamina\" || $self.bonusToFeatType == \"All\") ? ($self.bonusToFeatDamage == \"1\" ? 1 : $self.bonusToFeatDamage == \"2\" ? 2 : $self.bonusToFeatDamage == \"3\" ? 3 : $self.bonusToFeatDamage == \"4\" ? 4 : $self.bonusToFeatDamage == \"5\" ? 5 : 0) : 0"
+      },
+      "staminaFeatDamageBonusRanged": {
+        "type": "number",
+        "expression": "($self.bonusToFeatRange == \"Ranged\" || $self.bonusToFeatRange == \"Melee & Ranged\") && ($self.bonusToFeatType == \"Stamina\" || $self.bonusToFeatType == \"Stamina & Mana\" || $self.bonusToFeatType == \"Energy & Stamina\" || $self.bonusToFeatType == \"All\") ? ($self.bonusToFeatDamage == \"1\" ? 1 : $self.bonusToFeatDamage == \"2\" ? 2 : $self.bonusToFeatDamage == \"3\" ? 3 : $self.bonusToFeatDamage == \"4\" ? 4 : $self.bonusToFeatDamage == \"5\" ? 5 : 0) : 0"
+      }
+    }
+  },
+  "layout": {
+    "root": "page",
+    "elements": {
+      "body": {
+        "type": "Card",
+        "props": {
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "2xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-6 md:p-8 border shadow-xl",
+          "borderColor": "#2b3a5c"
+        },
+        "children": [
+          "body-stack"
+        ]
+      },
+      "hero": {
+        "type": "ImageHeader",
+        "props": {
+          "src": {
+            "$state": "/image"
+          },
+          "title": {
+            "$state": "/name"
+          },
+          "subtitle": {
+            "$state": "/description"
+          },
+          "className": null,
+          "aspectRatio": "video"
+        },
+        "visible": {
+          "$state": "/image"
+        },
+        "children": []
+      },
+      "page": {
+        "type": "Stack",
+        "props": {
+          "gap": "lg",
+          "align": "stretch",
+          "bgColor": "rgba(8,11,20,.5)",
+          "justify": "start",
+          "className": "min-h-screen p-4 md:p-8",
+          "direction": "vertical"
+        },
+        "children": [
+          "hero",
+          "body"
+        ]
+      },
+      "details": {
+        "type": "FieldList",
+        "props": {
+          "items": [
+            [
+              "Category",
+              {
+                "$state": "/category"
+              }
+            ]
+          ],
+          "className": null,
+          "labelColor": "#9CA3AF",
+          "valueColor": "#F8F8FC"
+        },
+        "children": []
+      },
+      "cost-card": {
+        "type": "Card",
+        "props": {
+          "title": "Market Value",
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "xl",
+          "centered": true,
+          "maxWidth": "sm",
+          "className": "p-5 border lg:col-span-2 mx-auto w-full text-center",
+          "borderColor": "#2b3a5c"
+        },
+        "children": [
+          "cost-stack"
+        ]
+      },
+      "body-stack": {
+        "type": "Stack",
+        "props": {
+          "gap": "lg",
+          "align": "stretch",
+          "justify": "start",
+          "className": null,
+          "direction": "vertical"
+        },
+        "children": [
+          "title-section",
+          "description-card",
+          "item-details-grid",
+          "bonuses-increases-collapsible",
+          "bonus-feat-section"
+        ]
+      },
+      "cost-stack": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "justify": "center",
+          "className": "text-center py-2 w-full items-center",
+          "direction": "vertical"
+        },
+        "children": [
+          "cost-number",
+          "cost-unit-text"
+        ]
+      },
+      "item-badge": {
+        "type": "Badge",
+        "props": {
+          "text": "Shield",
+          "color": "#9CA3AF",
+          "variant": "outline",
+          "className": null
+        },
+        "children": []
+      },
+      "cost-number": {
+        "type": "FormattedNumber",
+        "props": {
+          "color": "#F8F8FC",
+          "style": "decimal",
+          "value": {
+            "$state": "/cost"
+          },
+          "className": null
+        },
+        "children": []
+      },
+      "effect-text": {
+        "type": "Markdown",
+        "props": {
+          "color": "#F8F8FC",
+          "content": {
+            "$state": "/effect"
+          },
+          "className": null
+        },
+        "children": []
+      },
+      "name-heading": {
+        "type": "Heading",
+        "props": {
+          "text": {
+            "$state": "/name"
+          },
+          "color": "#F8F8FC",
+          "level": "h1",
+          "className": null
+        },
+        "children": []
+      },
+      "rarity-badge": {
+        "type": "Badge",
+        "props": {
+          "text": {
+            "$state": "/rarity"
+          },
+          "color": "#A78BFA",
+          "variant": "secondary",
+          "className": null
+        },
+        "visible": {
+          "$state": "/rarity"
+        },
+        "children": []
+      },
+      "title-section": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "stretch",
+          "justify": "start",
+          "className": null,
+          "direction": "vertical"
+        },
+        "children": [
+          "name-heading",
+          "item-badge-row"
+        ]
+      },
+      "category-badge": {
+        "type": "Badge",
+        "props": {
+          "text": {
+            "$state": "/category"
+          },
+          "color": "#9CA3AF",
+          "variant": "secondary",
+          "className": null
+        },
+        "children": []
+      },
+      "cost-unit-text": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$state": "/costUnitName"
+          },
+          "color": "#F8F8FC",
+          "variant": "caption",
+          "className": null
+        },
+        "visible": {
+          "$state": "/costUnitName"
+        },
+        "children": []
+      },
+      "effect-heading": {
+        "type": "Heading",
+        "props": {
+          "text": "Effect",
+          "color": "#F8F8FC",
+          "level": "h3",
+          "className": null
+        },
+        "children": []
+      },
+      "effect-section": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "stretch",
+          "justify": "start",
+          "className": null,
+          "direction": "vertical"
+        },
+        "visible": {
+          "$state": "/effect"
+        },
+        "children": [
+          "effect-heading",
+          "effect-text"
+        ]
+      },
+      "increases-card": {
+        "type": "Card",
+        "props": {
+          "title": "Increases",
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-5 border text-xs",
+          "borderColor": "#2b3a5c",
+          "description": "Compact stat increases"
+        },
+        "children": [
+          "increases-stat-grid"
+        ]
+      },
+      "item-badge-row": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "wrap": true,
+          "align": "center",
+          "justify": "start",
+          "className": null,
+          "direction": "horizontal"
+        },
+        "children": [
+          "item-badge",
+          "weapontype-badge",
+          "category-badge",
+          "rarity-badge"
+        ]
+      },
+      "description-card": {
+        "type": "Card",
+        "props": {
+          "title": "Description",
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#2b3a5c"
+        },
+        "visible": {
+          "$state": "/description"
+        },
+        "children": [
+          "description-text"
+        ]
+      },
+      "description-text": {
+        "type": "Markdown",
+        "props": {
+          "color": "#F8F8FC",
+          "content": {
+            "$state": "/description"
+          },
+          "className": null
+        },
+        "visible": {
+          "$state": "/description"
+        },
+        "children": []
+      },
+      "weapontype-badge": {
+        "type": "Badge",
+        "props": {
+          "text": {
+            "$state": "/weaponType"
+          },
+          "color": "#9CA3AF",
+          "variant": "secondary",
+          "className": null
+        },
+        "visible": {
+          "$state": "/weaponType"
+        },
+        "children": []
+      },
+      "bonus-feat-middle": {
+        "type": "Text",
+        "props": {
+          "text": "damage to",
+          "color": "#F8F8FC",
+          "variant": "body",
+          "className": null
+        },
+        "children": []
+      },
+      "bonus-feat-prefix": {
+        "type": "Text",
+        "props": {
+          "text": "While equipped, this shield adds an additional",
+          "color": "#F8F8FC",
+          "variant": "body",
+          "className": null
+        },
+        "children": []
+      },
+      "bonus-feat-suffix": {
+        "type": "Text",
+        "props": {
+          "text": "Feats that deal damage.",
+          "color": "#F8F8FC",
+          "variant": "body",
+          "className": null
+        },
+        "children": []
+      },
+      "item-details-grid": {
+        "type": "Grid",
+        "props": {
+          "gap": "lg",
+          "columns": 2,
+          "className": "grid-cols-1 lg:grid-cols-2"
+        },
+        "children": [
+          "effect-profile-card",
+          "item-profile-card",
+          "cost-card"
+        ]
+      },
+      "item-profile-card": {
+        "type": "Card",
+        "props": {
+          "title": "Shield Profile",
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#2b3a5c",
+          "description": "Category and inventory details"
+        },
+        "children": [
+          "details"
+        ]
+      },
+      "bonus-feat-heading": {
+        "type": "Heading",
+        "props": {
+          "text": "Bonus Damage to Feats",
+          "color": "#F8F8FC",
+          "level": "h3",
+          "className": null
+        },
+        "children": []
+      },
+      "bonus-feat-section": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": null,
+          "justify": "start",
+          "rounded": null,
+          "className": "pt-5 mt-4 border-t",
+          "direction": "vertical"
+        },
+        "children": [
+          "bonus-feat-heading",
+          "bonus-feat-sentence"
+        ]
+      },
+      "bonus-feat-sentence": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "wrap": true,
+          "align": "center",
+          "bgColor": null,
+          "justify": "start",
+          "rounded": null,
+          "className": null,
+          "direction": "horizontal"
+        },
+        "children": [
+          "bonus-feat-prefix",
+          "bonus-feat-damage-select",
+          "bonus-feat-middle",
+          "bonus-feat-range-select",
+          "bonus-feat-type-select",
+          "bonus-feat-suffix"
+        ]
+      },
+      "effect-profile-card": {
+        "type": "Card",
+        "props": {
+          "title": "Shield Effect",
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#2b3a5c",
+          "description": "Rules and usage"
+        },
+        "visible": {
+          "$state": "/effect"
+        },
+        "children": [
+          "effect-profile-stack"
+        ]
+      },
+      "increases-stat-grid": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 4,
+          "color": "#F8F8FC",
+          "items": [
+            [
+              "Wit",
+              {
+                "$state": "/wit"
+              }
+            ],
+            [
+              "Might",
+              {
+                "$state": "/might"
+              }
+            ],
+            [
+              "Finesse",
+              {
+                "$state": "/finesse"
+              }
+            ],
+            [
+              "Defense",
+              {
+                "$state": "/defense"
+              }
+            ],
+            [
+              "Health",
+              {
+                "$state": "/health"
+              }
+            ],
+            [
+              "Stamina",
+              {
+                "$state": "/stamina"
+              }
+            ],
+            [
+              "Mana",
+              {
+                "$state": "/mana"
+              }
+            ],
+            [
+              "Energy",
+              {
+                "$state": "/energy"
+              }
+            ],
+            [
+              "Might Save",
+              {
+                "$state": "/mightSave"
+              }
+            ],
+            [
+              "Finesse Save",
+              {
+                "$state": "/finesseSave"
+              }
+            ],
+            [
+              "Wit Save",
+              {
+                "$state": "/witSave"
+              }
+            ],
+            [
+              "Exertion",
+              {
+                "$state": "/exertion"
+              }
+            ],
+            [
+              "Endurance",
+              {
+                "$state": "/endurance"
+              }
+            ],
+            [
+              "Mobility",
+              {
+                "$state": "/mobility"
+              }
+            ],
+            [
+              "Stealth",
+              {
+                "$state": "/stealth"
+              }
+            ],
+            [
+              "Precision",
+              {
+                "$state": "/precision"
+              }
+            ],
+            [
+              "Awareness",
+              {
+                "$state": "/awareness"
+              }
+            ],
+            [
+              "Knowledge",
+              {
+                "$state": "/knowledge"
+              }
+            ],
+            [
+              "Influence",
+              {
+                "$state": "/influence"
+              }
+            ],
+            [
+              "Lie",
+              {
+                "$state": "/lie"
+              }
+            ],
+            [
+              "Persuade",
+              {
+                "$state": "/persuade"
+              }
+            ],
+            [
+              "Intimidate",
+              {
+                "$state": "/intimidate"
+              }
+            ],
+            [
+              "Resolve",
+              {
+                "$state": "/resolve"
+              }
+            ],
+            [
+              "Speed",
+              {
+                "$state": "/speed"
+              }
+            ],
+            [
+              "Initiative",
+              {
+                "$state": "/initiative"
+              }
+            ]
+          ],
+          "bgColor": "rgba(8,11,20,.5)",
+          "className": null
+        },
+        "children": []
+      },
+      "effect-profile-stack": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "align": "stretch",
+          "justify": "start",
+          "className": null,
+          "direction": "vertical"
+        },
+        "children": [
+          "effect-section"
+        ]
+      },
+      "bonus-feat-type-select": {
+        "type": "Select",
+        "props": {
+          "label": null,
+          "value": {
+            "$state": "/bonusToFeatType"
+          },
+          "options": [
+            {
+              "label": "Stamina",
+              "value": "Stamina"
+            },
+            {
+              "label": "Mana",
+              "value": "Mana"
+            },
+            {
+              "label": "Energy",
+              "value": "Energy"
+            },
+            {
+              "label": "Stamina & Mana",
+              "value": "Stamina & Mana"
+            },
+            {
+              "label": "Mana & Energy",
+              "value": "Mana & Energy"
+            },
+            {
+              "label": "Energy & Stamina",
+              "value": "Energy & Stamina"
+            },
+            {
+              "label": "All",
+              "value": "All"
+            }
+          ],
+          "className": null,
+          "placeholder": "Choose feat type"
+        },
+        "children": []
+      },
+      "bonus-feat-range-select": {
+        "type": "Select",
+        "props": {
+          "label": null,
+          "value": {
+            "$state": "/bonusToFeatRange"
+          },
+          "options": [
+            {
+              "label": "Melee",
+              "value": "Melee"
+            },
+            {
+              "label": "Ranged",
+              "value": "Ranged"
+            },
+            {
+              "label": "Melee & Ranged",
+              "value": "Melee & Ranged"
+            }
+          ],
+          "className": null,
+          "placeholder": "Choose range"
+        },
+        "children": []
+      },
+      "bonus-feat-damage-select": {
+        "type": "Select",
+        "props": {
+          "label": null,
+          "value": {
+            "$state": "/bonusToFeatDamage"
+          },
+          "options": [
+            {
+              "label": "0",
+              "value": "0"
+            },
+            {
+              "label": "1",
+              "value": "1"
+            },
+            {
+              "label": "2",
+              "value": "2"
+            },
+            {
+              "label": "3",
+              "value": "3"
+            },
+            {
+              "label": "4",
+              "value": "4"
+            },
+            {
+              "label": "5",
+              "value": "5"
+            }
+          ],
+          "className": null,
+          "placeholder": "Choose damage"
+        },
+        "children": []
+      },
+      "bonuses-increases-collapsible": {
+        "type": "Collapsible",
+        "props": {
+          "title": "Bonuses",
+          "className": null,
+          "defaultOpen": false
+        },
+        "children": [
+          "increases-card"
+        ]
+      }
+    }
+  },
+  "imageStyleInstructions": "Fantasy digital art, lineless, bold flat shapes, high contrast. Object render: the shield itself dead-center on a solid near-black background, product-shot framing, dimensional form and real material detail, not a symbol or emblem, nothing else in frame. Palette, these exact colors only: flat #0F1115 near-black ground, lit by #6366F1 indigo with #4C4A9E deep-indigo shadows and cool desaturated mid-tones, plus one warm #E8A33D amber rim light along a single edge covering no more than 10% of the frame. No fourth hue, no glow, no gradient washes.",
+  "showCoverImage": true,
+  "creationFlow": null
+}

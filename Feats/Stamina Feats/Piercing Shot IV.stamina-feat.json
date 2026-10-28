@@ -1,0 +1,36 @@
+{
+  "$craft": {
+    "referenceId": "019fd804-9421-772e-87d5-a889995dcfa1"
+  },
+  "name": "Piercing Shot IV",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/e01cb070-a9ab-475c-909a-c63452adcd00",
+    "generation": {
+      "prompt": "A bold graphic illustration of a stylized arrow head piercing through a central point of impact, creating a violent, explosive starburst of sharp, angular shards radiating outward. The composition is centered and symmetrical, evoking a sense of high-velocity penetration and power. A Roman numeral \"IV\" is positioned centrally beneath the symbol. The entire scene is contained within a thick, stylized red square border, set against a solid black background. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-08-06T17:38:08.367Z"
+    }
+  },
+  "range": "45 ft",
+  "effect": "5 Physical damage, 45 ft range, attack roll.",
+  "xpCost": 18,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "piercing-shot-v",
+      "referenceId": "019fd804-9421-772e-87d5-b4701941bf66",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Piercing Shot IV: a Stamina-powered feat. 5 Physical damage, 45 ft range, attack roll. Costs 5 Stamina per use.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "piercing-shot-iii",
+      "referenceId": "019fd804-9421-772e-87d5-a77f54148372",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

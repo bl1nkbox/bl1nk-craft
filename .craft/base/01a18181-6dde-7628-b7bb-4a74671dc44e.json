@@ -1,0 +1,27 @@
+{
+  "name": "Frost Spread (3 targets)",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/d777a26b-a367-4348-a3f4-2a952d71bb39",
+    "generation": {
+      "prompt": "A stylized graphic icon representing a \"Frost Spread\" mana ability. The central symbol consists of a sharp, crystalline snowflake burst with jagged, radiating ice shards splintering outwards in three distinct directions. The symbol is encased within a bold, stylized blue square outline, set against a solid, deep black background. Centered beneath the symbol, inside the square, is a bold Roman numeral \"X\". The composition is flat and symmetrical, emphasizing geometric precision and sharp angles. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:54:49.838Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Cold damage, up to 3 targets, 30 ft range, attack roll. Targets hit must pass a Might Save or be chilled, losing half their movement until the start of your next turn.",
+  "xpCost": 11,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Frost Spread (3 targets): a Mana-powered feat. 2 Cold damage, up to 3 targets, 30 ft range, attack roll. Targets hit must pass a Might Save or be chilled, losing half their movement until the start of your next turn. Costs 2 Mana per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "frost-spread-2-targets",
+      "referenceId": "019edd4b-46e3-7aac-ba37-7796a7ef57ac",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

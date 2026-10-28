@@ -1,0 +1,30 @@
+{
+  "$craft": {
+    "referenceId": "019ee2b5-709e-7d00-b521-8890460ed7b6"
+  },
+  "name": "Spit IV",
+  "rank": "B",
+  "effect": "+2 Wit",
+  "featRank": 0.25,
+  "upgradesTo": [
+    {
+      "slug": "spit-v",
+      "referenceId": "019ee2b5-ac37-7dc4-a933-ff206bad9930",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ],
+  "description": "",
+  "witIncrease": 2,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, 1 target within 40 ft, 2d6+Wit to hit, 4 Acid damage.",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "spit-iii",
+      "referenceId": "019ee2b5-2c91-7d70-8d2a-95d0cf9018b3",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ],
+  "healthIncrease": 0,
+  "finesseIncrease": 0
+}

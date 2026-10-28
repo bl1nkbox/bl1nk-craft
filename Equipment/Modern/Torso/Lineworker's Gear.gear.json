@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "1c9be83b-ca31-4066-88f1-c1fe6d9f8edd"
+  },
+  "cost": 40,
+  "kind": "Armor",
+  "name": "Lineworker's Gear",
+  "slot": "Torso",
+  "stat": "Might",
+  "tags": [
+    "armor",
+    "torso"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/db5cc63a-11ed-4eb7-95ba-7e086ae3299f",
+    "generation": {
+      "prompt": "Anime digital art of a set of Lineworker's Gear, heavy insulated industrial coveralls, centered as a product shot on a plain black background. The gear features thick, durable fabric with bold reinforced stitching and integrated utility harness attachment points and metal D-rings. High contrast cel shading with bold flat color blocks in industrial grey and safety orange. Clean dark ink linework defining the folds of the heavy material and the dimensional form of the garment. No background, no character, just the isolated armor piece in a professional gear render style.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:43:14.826Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +1 Defense, Defense uses Finesse.",
+  "rarity": "Common",
+  "setting": "Modern",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "Heavy insulated coveralls with reinforced stitching and utility harness attachment points.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 1,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": true,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

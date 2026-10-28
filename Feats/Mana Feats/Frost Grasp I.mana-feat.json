@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "019fd804-9421-772e-87d5-6ae16c1b85fe"
+  },
+  "name": "Frost Grasp I",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/b062aa6c-6bc9-4ad9-a925-28c657c0e276",
+    "generation": {
+      "prompt": "A graphic symbol representing \"Frost Grasp I,\" featuring a stylized, crystalline hand reaching outward, clutching a frozen core of energy. The hand is composed of sharp, geometric shards of ice and jagged frozen spikes. The entire symbol is centered within a thick, stylized denim blue square outline, set against a solid black background. Below the symbol, a clean Roman numeral \"I\" is centered. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-08-06T17:33:40.539Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "2 Cold damage, melee, attack roll. On hit, Might Save or the target is chilled, losing half its movement until the start of your next turn.",
+  "xpCost": 2,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "frost-grasp-ii",
+      "referenceId": "019fd804-9421-772e-87d5-6e1a8d5db0b3",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "frost-restrained-grasp-i",
+      "referenceId": "019fd804-9421-772e-87d5-88d360553f83",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Frost Grasp I: a Mana-powered feat. 2 Cold damage, melee, attack roll. On hit, Might Save or the target is chilled, losing half its movement until the start of your next turn. Costs 2 Mana per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

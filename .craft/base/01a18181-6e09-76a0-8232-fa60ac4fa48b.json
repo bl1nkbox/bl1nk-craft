@@ -1,0 +1,5 @@
+{
+  "content": "Before reducing `currentHealth`, check the target's file for mitigation.\n\n1. Scan worn gear slots, a shield in `offHand`, and `accessory1`-`accessory3` for Damage Reduction, Resistance, or Immunity to the damage type.\n2. Check `speciesPowers` and General, Mana, Energy, Stamina, or Creature Defensive feats for effects that reduce or negate the damage.\n3. Apply all reductions first, then subtract what remains from `currentHealth`.\n",
+  "name": "A player character, NPC, or creature takes damage.",
+  "description": ""
+}

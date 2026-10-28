@@ -1,0 +1,38 @@
+{
+  "name": "Mending II",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/c5401f34-e278-4384-b2bb-bd0ac2584cd5",
+    "generation": {
+      "prompt": "A graphic, stylized icon representing the \"Mending II\" mana ability. The central focal point is a glowing, ethereal medical cross infused with shimmering arcane energy, radiating soft light to symbolize healing and restoration. This symbol is centered within a bold, stylized denim blue square frame. The composition is set against a solid, deep black background. Below the symbol, a clean Roman numeral \"II\" is prominently displayed. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:57:05.605Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Restore 4 Health, 30 ft range.",
+  "xpCost": 5,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "mending-iii",
+      "referenceId": "019edd4d-3dd6-767c-a1d4-d3c034cff6c9",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "group-mending-2-allies",
+      "referenceId": "019edd4d-bf17-7c18-9754-19e797f8f597",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Mending II: a Mana-powered feat. Restore 4 Health, 30 ft range. Costs 2 Mana per use.",
+  "resourceCost": 2,
+  "actionEconomy": "2 Actions",
+  "prerequisites": [
+    {
+      "slug": "mending-i",
+      "referenceId": "019edd4d-30dd-704c-a589-0c62aa78affc",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

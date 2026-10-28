@@ -1,0 +1,85 @@
+{
+  "fileTypeId": "01a18181-6025-7014-8bc1-8437a803a0a6",
+  "slug": "game-start",
+  "name": "Game Start",
+  "contentType": "json",
+  "designation": "game_start",
+  "schemaHash": "18561dca-88aa-9762-50ea-5baf86fb9c4f",
+  "schema": {
+    "type": "object",
+    "required": [
+      "name"
+    ],
+    "properties": {
+      "name": {
+        "type": "string",
+        "title": "Name",
+        "minLength": 1
+      },
+      "image": {
+        "type": "object",
+        "title": "Image",
+        "format": "image",
+        "properties": {
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "focalPoint": {
+            "type": "object",
+            "properties": {
+              "x": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              },
+              "y": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              }
+            }
+          },
+          "generation": {
+            "type": "object",
+            "properties": {
+              "error": {
+                "type": "string"
+              },
+              "prompt": {
+                "type": "string"
+              },
+              "status": {
+                "enum": [
+                  "generating",
+                  "success",
+                  "error"
+                ],
+                "type": "string"
+              },
+              "startedAt": {
+                "type": "string"
+              },
+              "finishedAt": {
+                "type": "string"
+              }
+            }
+          },
+          "overlayUrl": {
+            "type": "string",
+            "format": "uri"
+          }
+        }
+      },
+      "description": {
+        "type": "string",
+        "title": "Description",
+        "format": "textarea"
+      }
+    }
+  },
+  "layout": null,
+  "imageStyleInstructions": "Fantasy digital art, lineless, bold flat shapes, high contrast. Cover art: cinematic opening scene, dramatic lighting, wide composition. Palette, these exact colors only: flat #0F1115 near-black ground, lit by #6366F1 indigo with #4C4A9E deep-indigo shadows and cool desaturated mid-tones, plus one warm #E8A33D amber rim light along a single edge covering no more than 10% of the frame. No fourth hue, no glow, no gradient washes.",
+  "showCoverImage": true,
+  "creationFlow": null
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Swarm Scout",
+  "tags": [
+    "nature",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/3961ec6f-bd28-404e-b399-2a15dd240fc3",
+    "generation": {
+      "prompt": "A minimalist, stylized representation of a \"Swarm Scout\" ability. The composition features a central, abstract cluster of tiny, insect-like silhouettes forming a swirling, cohesive cloud of reconnaissance. The swarm is depicted in a focused, orbiting motion, suggesting a collective consciousness and surveillance. High-contrast composition with a solid indigo-violet symbol of the swarm set against a deep, near-black void. No text, no labels, no watermarks. Flat vector icon, lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:32:11.057Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Spend 1 Mana to create a tiny scout swarm for 1 minute. It can move up to 120ft from you, fit through 1-inch gaps, and relay basic sight and sound to you while you spend 1 Action each turn to focus on it.",
+  "xpCost": 8,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "living-veil",
+      "referenceId": "019f006b-9045-7c6c-a8aa-37a3548b280c",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Exploration scout with range and focus limits.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "minor-swarm",
+      "referenceId": "019f006b-7b83-728c-889a-7c05df92088c",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

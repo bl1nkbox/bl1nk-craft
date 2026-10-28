@@ -1,0 +1,40 @@
+{
+  "$craft": {
+    "referenceId": "019edd2a-345b-748c-9481-a19545dff2b3"
+  },
+  "name": "Brutal Burst (20 ft cube)",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/b642f876-3d49-467f-830a-fd3b13991c78",
+    "generation": {
+      "prompt": "A minimalist vector icon representing a violent shockwave of physical power. The composition features a centralized, explosive burst of jagged, radiating shards and expanding concentric geometric rings, symbolizing a 20ft cube of impact. The imagery is a solid indigo-violet symbol set against a stark, near-black background. No gradients, no glow, no text, no labels, no watermarks. Only purple and black. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "3 Physical damage, 20 ft cube, melee range, Might Save, half damage on a successful save. Targets that fail also have Disadvantage on their next attack before the end of their next turn.",
+  "xpCost": 34,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "brutal-burst-25-ft-cube",
+      "referenceId": "019edd2d-51af-72cc-a06c-17b2132db97d",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Brutal Burst (20 ft cube): a Stamina-powered feat. 3 Physical damage, 20 ft cube, melee range, Might Save, half damage on a successful save. Targets that fail also have Disadvantage on their next attack before the end of their next turn. Costs 3 Stamina per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "brutal-burst-10-ft-cube",
+      "referenceId": "019edd2a-2c5f-7ea0-b800-7a02e1689583",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Shunt Strike",
+  "tags": [
+    "spatial-manipulation",
+    "space",
+    "ranged"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/6514c839-406f-44e8-9ecc-bd197ac938eb",
+    "generation": {
+      "prompt": "A flat vector icon depicting a \"Shunt Strike\" spatial ability. The composition features a bold, stylized silhouette of a humanoid figure being violently displaced through a jagged, diamond-shaped rift in space. A singular, sharp bolt of energy strikes the figure, creating a sense of sudden kinetic force and teleportation. Lineless design using bold, simple shapes and high contrast. Two-tone palette: the entire symbol is a solid indigo-violet set against a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "60 ft",
+  "effect": "3 Magic damage, 60 ft range, attack roll. On a hit, Might Save or Prone until the end of its next turn.",
+  "xpCost": 15,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You hit a target with warped space and drop it somewhere worse.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "rift-bolt",
+      "referenceId": "b8022170-1a85-47fc-8324-859c9aaefe1b",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

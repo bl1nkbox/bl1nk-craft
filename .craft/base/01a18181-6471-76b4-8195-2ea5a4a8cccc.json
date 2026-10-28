@@ -1,0 +1,32 @@
+{
+  "name": "Tsunami Strike",
+  "tags": [
+    "hydromancy",
+    "water",
+    "area"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/77cd50c9-619f-4108-9d88-1661660f8df9",
+    "generation": {
+      "prompt": "Flat vector icon of a powerful, crashing tsunami wave curling forward in a wide arc. The design uses bold, simple, lineless shapes to depict the rushing water and foam of a massive tidal surge. High contrast composition featuring a solid indigo-violet symbol centered on a near-black background. Flat color only, no gradients, no glow, no shading. Minimalist geometric style, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "5 Cold damage, 30 ft cone, placed with its edge within 5 ft of you, Might Save, half damage on a successful save. Targets that fail are also Prone and Restrained until the end of their next turn.",
+  "xpCost": 52,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You bring down a wave across everything in front of you.",
+  "resourceCost": 7,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "wall-of-water",
+      "referenceId": "939eabbf-761e-40bd-b4e0-fa11b8853eda",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

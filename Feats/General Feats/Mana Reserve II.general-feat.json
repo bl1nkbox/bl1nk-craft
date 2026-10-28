@@ -1,0 +1,57 @@
+{
+  "$craft": {
+    "referenceId": "019edd1c-4567-7120-9abb-4ae7d43cf4d0"
+  },
+  "name": "Mana Reserve II",
+  "tags": [
+    "endurance"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/71dbb2dd-e4de-4bc1-b263-6d70518516cc",
+    "generation": {
+      "prompt": "A minimalist, symbolic representation of expanded magical power. A central, stylized crystal shard or a geometric mana-well icon, composed of intersecting sharp lines and circles that suggest growth and depth. The composition is centered and symmetrical, evoking a sense of stability and endurance. No text, no labels, no watermarks. Flat vector icon, lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:38:24.815Z"
+    }
+  },
+  "effect": "Passive. Permanent +5 Mana and +1 Resolve.",
+  "xpCost": 30,
+  "upgradesTo": [],
+  "description": "Practice that deepens the well of Mana you can hold.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 5,
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "mana-reserve-i",
+      "referenceId": "019edd1c-3f70-7d90-9872-a87d4ef57ffa",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 1,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "resourceCategory": "None",
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

@@ -1,0 +1,27 @@
+{
+  "$craft": {
+    "referenceId": "019ee2d4-7feb-731c-ac4a-32736b6da464"
+  },
+  "name": "Magic Immunity",
+  "rank": "S",
+  "effect": "Immune to Magic damage; Vulnerable to Physical; +12 HP",
+  "featRank": 0.65,
+  "moveBonus": 0,
+  "immunities": [
+    "Magic"
+  ],
+  "upgradesTo": [],
+  "description": "",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 12,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": [
+    "Physical"
+  ]
+}

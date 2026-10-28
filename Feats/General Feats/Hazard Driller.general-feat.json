@@ -1,0 +1,50 @@
+{
+  "$craft": {
+    "referenceId": "c4f15c3f-1614-4abd-bed4-d5d6038cfccc"
+  },
+  "name": "Hazard Driller",
+  "tags": [
+    "hazard",
+    "survival"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/982822a9-f941-4ce2-b8ae-ebb829de0f3b",
+    "generation": {
+      "prompt": "A flat vector icon of a heavy-duty industrial drill bit piercing through a stylized geological strata layer, symbolizing environmental hazard detection and survival. Bold, simple shapes with a lineless design. High contrast composition featuring a solid indigo-violet symbol centered on a near-black background. Flat colors only, no glow, no gradients, no shading. Minimalist geometric representation of survival and endurance. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:00:49.550Z"
+    }
+  },
+  "effect": "Passive. Permanent +1 Endurance and +1 Finesse Save.",
+  "xpCost": 8,
+  "upgradesTo": [],
+  "description": "You have drilled for environmental hazards until it is automatic.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 1,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 1
+}

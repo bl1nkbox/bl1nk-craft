@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "019ee1ad-c7f1-781c-a0a2-a26d5bd1b011"
+  },
+  "name": "Dexterous",
+  "genre": "Universal",
+  "rarity": "Common",
+  "playsLike": "You are quick with your hands and light on your feet. Blows miss you and locks open for you.\n\nStarting feats: Sidestep Weave and Deft Fingers.\n\nThis archetype uses the Rapid Strike, Blade Adept and Enhanced Speed branches.",
+  "description": "Dexterous people have fast reflexes and steady fingers. They make fine duelists, thieves and escape artists.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "sidestep-weave",
+      "referenceId": "01a0dcf4-8db3-70e6-abd6-21675e04e4db",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "deft-fingers",
+      "referenceId": "01a0dcf4-8db3-70e6-abd6-1ff5997ca1fc",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "archetypeBonus": "+2 Finesse, +10 Stamina, +1 Mobility",
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 2,
+  "resolveIncrease": 0,
+  "staminaIncrease": 10,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 1,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

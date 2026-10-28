@@ -1,0 +1,25 @@
+{
+  "$craft": {
+    "referenceId": "019ee2cd-722f-7a6c-a6d9-a3432a45cb55"
+  },
+  "name": "Damage Reduction V",
+  "rank": "S+",
+  "effect": "Reduce each instance of damage taken by 2 (min 0), Health +20",
+  "featRank": 1,
+  "upgradesTo": [],
+  "description": "",
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "damage-reduction-iv",
+      "referenceId": "019ee2cd-37dc-7328-b18e-9a119af7c214",
+      "fileTypeSlug": "creature-defensive-feat"
+    }
+  ],
+  "healthIncrease": 20,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Frightful Presence III",
+  "rank": "C",
+  "effect": "Fear aura",
+  "featRank": 0.3,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [
+    {
+      "slug": "frightful-presence-iv",
+      "referenceId": "019ee2cf-6209-7908-9804-4c72eb2d3ada",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "description": "",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, enemies within 15 ft save vs 9 or Frightened (1 min).",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "frightful-presence-ii",
+      "referenceId": "019ee2ce-cdcc-76e0-9695-a2e6b82bdc1a",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

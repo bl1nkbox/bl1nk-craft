@@ -1,0 +1,23 @@
+{
+  "$craft": {
+    "referenceId": "019f5e5f-0039-746e-9410-6d658fa13243"
+  },
+  "name": "Witchlight",
+  "rank": "F",
+  "effect": "Marking motes",
+  "featRank": 0.1,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "Cold blue sparks that follow a chosen victim like loyal insects, pointing them out to everything hungry.",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "1 Free Action per turn",
+  "activeAbility": "1 Free Action, mark 1 creature within 30 ft with clinging motes of light: it cannot Hide and attacks against it gain +1 until the end of its next turn.",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

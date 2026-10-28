@@ -1,0 +1,34 @@
+{
+  "$craft": {
+    "referenceId": "019edd4d-dd51-7bc0-9088-66619a48e9eb"
+  },
+  "name": "Hex of Wounds",
+  "tags": [
+    "combat",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/0bb4102e-51c7-4d18-86a9-c09fe7757732",
+    "generation": {
+      "prompt": "A stylized, symbolic representation of the \"Hex of Wounds\" magic ability. The composition features a central, aggressive icon consisting of a jagged, shattered crystalline heart entwined with sharp, thorn-like shards and dripping droplets, symbolizing internal rupture and bleeding. The design is centered and symmetrical, evoking a dark occult seal or a magical rune of agony. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat vector icon, lineless, bold simple shapes, high contrast, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:32:11.057Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Might Save or Bleeding until the end of its next turn, 30 ft range.",
+  "xpCost": 4,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "lasting-hex-of-wounds",
+      "referenceId": "019edd4d-e5bb-7ac0-a7bb-adedd043bda2",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Hex of Wounds: a Mana-powered feat. Might Save or Bleeding until the end of its next turn, 30 ft range. Costs 1 Mana per use.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

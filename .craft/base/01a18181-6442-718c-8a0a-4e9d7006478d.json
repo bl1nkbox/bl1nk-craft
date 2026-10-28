@@ -1,0 +1,32 @@
+{
+  "name": "Air Dart",
+  "tags": [
+    "aeromancy",
+    "air",
+    "ranged"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/f9a0d85f-dad0-4ffe-818a-1c7386962008",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized, sharp projectile of compressed air, depicted as a streamlined, aerodynamic dart shape with trailing wind streaks to indicate high velocity. Bold simple shapes, lineless design, high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Physical damage, 30 ft range, attack roll.",
+  "xpCost": 5,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "gusting-blast",
+      "referenceId": "d2e96640-d528-4d54-a8c3-a73bf61bb58d",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You throw a tight blast of compressed air at one thing.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

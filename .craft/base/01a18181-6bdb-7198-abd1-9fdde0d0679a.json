@@ -1,0 +1,33 @@
+{
+  "name": "Bone Guard",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/5a550ff9-5901-4dc0-b323-115b678f72b9",
+    "generation": {
+      "prompt": "A bold graphic illustration of a Bone Guard, a towering undead sentinel constructed from dense, weathered bone and ancient armor fragments. The creature stands in a stoic, defensive pose, clutching a massive bone shield and a heavy blunt weapon. The composition is a centered, iconic shot against a solid black background, framed within a stylized denim-blue square outline. Below the figure, a sharp, off-white Roman numeral \"X\" is centered. The lighting is dramatic and high-contrast, creating deep, angular shadow blocks that define the skeletal structure. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:59:07.237Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 10 Mana to raise a bone guard instead of a bone servitor, for 1 minute. Its stat block is Bone Guard in Creatures/Summons. It has 12 Health, Defense 9, Might +3, Finesse -1, Wit -1, 30ft move, immunity to Poison, and a melee attack for 1 Physical damage. It acts on your turn and does what you tell it. You can have one Bone Guard at a time. When you unlock Bone Champion, you can have up to two.",
+  "xpCost": 8,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "hardened-bones",
+      "referenceId": "019effdc-8414-7a44-aa3e-548b2226cba8",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Tankier undead option.",
+  "resourceCost": 10,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "bone-servitor",
+      "referenceId": "019effdc-6eec-7bcc-a884-f4840f9e2abd",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

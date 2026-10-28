@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "4b85642b-6bea-42b9-bba9-5d1549f09462"
+  },
+  "cost": 250,
+  "kind": "Armor",
+  "name": "Knight's Plate",
+  "slot": "Torso",
+  "stat": "Might",
+  "tags": [
+    "armor",
+    "torso"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/f9d3af67-f99f-42c3-ace0-d1368ef51e6e",
+    "generation": {
+      "prompt": "Anime digital art of a full suit of Knight's Plate armor, centered on a plain black background. The armor features a streamlined, matte-grey steel breastplate and full articulation, designed for a shield wall. Clean dark ink linework, bold cel shading, and high-contrast flat color blocks. Product-shot framing focusing on the dimensional form and metallic texture of the matte plate. No text, no background elements, only the armor floating in the center.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:47:19.383Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +1 Defense, +1 Finesse Save, Defense uses Might.",
+  "rarity": "Uncommon",
+  "setting": "Fantasy",
+  "costUnit": {
+    "slug": "gold",
+    "referenceId": "01a022d5-5bc7-72cd-bfe9-23b21c54cf5e",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Might",
+  "description": "A full suit of matte plate armor with a streamlined breastplate. It is at its best in a shield wall.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": true,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 1,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 1,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

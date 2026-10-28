@@ -1,0 +1,26 @@
+{
+  "name": "Uplink Node I",
+  "rank": "F",
+  "effect": "+1 to its attack rolls while a networked ally is within 5 ft of its target",
+  "featRank": 0.1,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [
+    {
+      "slug": "uplink-node-ii",
+      "referenceId": "019f5e5f-0039-746e-9411-571c573b239f",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "description": "An antenna cluster ties this unit into Center's local mesh. Every networked thrall sees what every other one sees — and they strike together.",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

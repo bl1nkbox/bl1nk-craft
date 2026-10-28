@@ -1,0 +1,33 @@
+{
+  "name": "Bonded Beast",
+  "rank": {
+    "slug": "summon-rank-ii",
+    "referenceId": "019f294a-6e81-700c-ae4e-c0ecdbd45706",
+    "fileTypeSlug": "creature-rank"
+  },
+  "rawWit": -1,
+  "rawMight": -1,
+  "rawFinesse": -3,
+  "description": "Summoned Bonded Beast about the size of a Tiger. ",
+  "utilityFeat": [
+    {
+      "slug": "dash-iii",
+      "referenceId": "019ee2ce-dde7-7918-a365-87e799810ab9",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "rawHealthMax": -2,
+  "currentHealth": 8,
+  "offensiveFeat": [
+    {
+      "slug": "bite-i",
+      "referenceId": "019ee2b1-9c93-7474-99a7-2b368653a118",
+      "fileTypeSlug": "creature-offensive-feat"
+    },
+    {
+      "slug": "claw-i",
+      "referenceId": "019ee2b1-9614-78e0-b992-df2734b47fb8",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ]
+}

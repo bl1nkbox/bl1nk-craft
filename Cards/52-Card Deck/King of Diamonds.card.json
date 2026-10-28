@@ -1,0 +1,21 @@
+{
+  "$craft": {
+    "referenceId": "019f5d97-e42b-73e0-9c99-18111e24e74a"
+  },
+  "deck": {
+    "slug": "standard-52-card-deck",
+    "referenceId": "019f5d98-87f0-74ac-be5c-d4c1c5ac3e9e",
+    "fileTypeSlug": "deck"
+  },
+  "name": "King of Diamonds",
+  "rank": "King",
+  "suit": "Diamonds",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/1b5cdb2f-15bd-40c5-bd5a-634933d73569/images/ee66e1cc-7eab-4f49-892f-96a0059c5635",
+    "generation": {
+      "prompt": "A high-fantasy reimagining of the King of Diamonds playing card. The central figure is a regal, imposing Dwarven monarch clad in ornate, heavy plate armor forged from polished gold and inlaid with shimmering diamonds. He sits upon a crystalline throne of raw quartz and gemstone. He holds a massive, jewel-encrusted scepter in one hand and a shimmering diamond-shaped shield in the other. The composition is a symmetrical, mirrored card layout. The art style features crisp black ink linework with soft, layered watercolor textures and a vibrant, grounded color palette of royal gold, deep crimson, and brilliant white. Ornate filigree borders frame the scene with intricate geometric diamond patterns. Dramatic lighting creates soft drop shadows for depth, emphasizing the metallic luster and gemstone brilliance. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-13T22:48:11.492Z"
+    }
+  }
+}

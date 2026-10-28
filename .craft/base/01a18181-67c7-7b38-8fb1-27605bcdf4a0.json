@@ -1,0 +1,58 @@
+{
+  "name": "Pulse Shot II",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/dbbc3f61-00ef-469c-824b-ac85ef5e6195",
+    "generation": {
+      "prompt": "A minimalist vector icon representing a \"Pulse Shot,\" featuring a stylized, concentrated bolt of energy emanating from a geometric focal point. The composition is centered and symmetrical, depicting a sharp, linear projectile of power cutting through a void. The design uses only two colors: a solid, vivid indigo-violet for the energy symbol set against a deep, near-black background. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Energy damage, 30 ft range, attack roll.",
+  "xpCost": 5,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "pulse-shot-iii",
+      "referenceId": "019edd51-30ce-7e7c-b8f7-d60ba982c83c",
+      "fileTypeSlug": "energy-feat"
+    },
+    {
+      "slug": "pulse-lance",
+      "referenceId": "019edd51-544a-79d4-b4d7-e69d5ade096f",
+      "fileTypeSlug": "energy-feat"
+    },
+    {
+      "slug": "pulse-spread-2-targets",
+      "referenceId": "019edd51-627b-7cfc-891d-2275ac306939",
+      "fileTypeSlug": "energy-feat"
+    },
+    {
+      "slug": "pulse-burst-10-ft-cube",
+      "referenceId": "019edd51-7940-7980-b552-8aeb7eaefaf7",
+      "fileTypeSlug": "energy-feat"
+    },
+    {
+      "slug": "pulse-beam-30-ft-line",
+      "referenceId": "019edd54-2afb-7968-a14d-ab5e3d568c1f",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Pulse Shot II: an Energy-powered feat. 2 Energy damage, 30 ft range, attack roll. Costs 2 Energy per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "pulse-shot-i",
+      "referenceId": "019edd51-201e-704c-91e7-faf019149060",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

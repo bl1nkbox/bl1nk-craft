@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "7d9ee13d-4cdc-477e-b3d2-b2a86180702b"
+  },
+  "cost": 150,
+  "kind": "Worn",
+  "name": "Breaching Ring",
+  "slot": "Hands",
+  "stat": "Might",
+  "tags": [
+    "hands",
+    "ring"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/5ec63e9f-2e34-49d7-b5e6-75617849b1a0",
+    "generation": {
+      "prompt": "Anime digital art, high-contrast object render of a Breaching Ring centered on a plain black background. The ring is crafted from brushed gunmetal titanium, featuring intricate etched micro-circuitry tracing its circumference. A tiny, glowing red digital interface is embedded in the band, emitting a sharp crimson light. Minute, needle-thin retractable precision probes extend slightly from the inner rim. Clean dark ink linework, cel shading, bold flat color blocks, and a professional product-shot composition. No text, no background elements.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:45:54.016Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "+2 on Precision rolls to pick locks and disable devices.",
+  "rarity": "Uncommon",
+  "setting": "Modern",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A gunmetal titanium ring with micro-circuitry, a small red interface, and tiny retractable precision probes.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

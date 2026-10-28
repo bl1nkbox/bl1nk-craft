@@ -1,0 +1,47 @@
+{
+  "name": "Safe Harvester",
+  "tags": [
+    "harvesting",
+    "medicine"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/a4a02f27-629d-4204-955e-a660b552b7f9",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized surgical scalpel precisely carving a circular organic gland from a monstrous, textured hide. Lineless, bold simple shapes, high contrast composition. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:00:49.550Z"
+    }
+  },
+  "effect": "Passive. Permanent +1 Knowledge and +1 Might Save. You can cut organs, glands and hazardous tissue out of a dead monster intact.",
+  "xpCost": 14,
+  "upgradesTo": [],
+  "description": "You cut usable material out of dead monsters without poisoning yourself.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 1,
+  "mightSaveIncrease": 1,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

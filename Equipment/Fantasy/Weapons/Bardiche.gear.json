@@ -1,0 +1,72 @@
+{
+  "$craft": {
+    "referenceId": "289e0157-0bf5-492d-b0d5-b11a214169d7"
+  },
+  "cost": 1000,
+  "kind": "Weapon",
+  "name": "Bardiche",
+  "slot": "Held",
+  "stat": "Might",
+  "tags": [
+    "held",
+    "melee",
+    "weapon"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/7efb253b-5b85-4dfc-b422-122bcd6f693c",
+    "generation": {
+      "prompt": "Anime digital art of a Bardiche polearm, centered on a plain black background. The weapon features a large, heavy crescent-shaped steel blade with a sharp, polished edge, seamlessly attached to a long wooden shaft. The shaft is reinforced with dark iron bands and rivets for structural support. Clean dark ink linework, bold cel shading, and high-contrast flat color blocks. Product-shot framing showcasing the dimensional form and material textures of cold steel and weathered wood. No text, logos, or watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:47:23.976Z"
+    }
+  },
+  "range": "5 ft",
+  "damage": 2,
+  "effect": "While equipped: +1 damage to melee Stamina Feats.",
+  "rarity": "Rare",
+  "setting": "Fantasy",
+  "costUnit": {
+    "slug": "gold",
+    "referenceId": "01a022d5-5bc7-72cd-bfe9-23b21c54cf5e",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "Physical",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A polearm with a crescent steel blade on an iron-banded wooden shaft.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 1,
+  "staminaFeatDamageBonusRanged": 0
+}

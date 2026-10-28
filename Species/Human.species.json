@@ -1,0 +1,14 @@
+{
+  "$craft": {
+    "referenceId": "019ee1a6-d185-702c-846a-923b412b5f1f"
+  },
+  "name": "Human",
+  "traits": "Nothing about you is specialised. Everything you are good at, you are good at because you trained for it, and you have trained for more than most people.",
+  "description": "Ordinary people in any world, and anything close enough to use the Human rules. A character with implants, a touch of magic or an unusual birth can still be Human. What they lack in raw talent they make up for with schooling, work and practice.",
+  "witIncrease": 0,
+  "speciesBonus": "No stat bonus. Two Human Feats instead",
+  "mightIncrease": 0,
+  "speciesPowers": "- **Common Ground** (Passive). Ordinary people treat you as one of their own. You never stand out in a crowd of everyday folk, and guards and officials search you last.\n- **Trained, Not Gifted** (Passive). Choose one skill when you build the character and write it in your notes. You roll that skill with Advantage.\n- **Human Training** (Passive). Choose **two** different feats from the Human Feats when you build the character and link them in `generalFeat`. They cost no XP. Human Feats are skills and habits learned from school, work or training. You can learn more later for 6 XP each.",
+  "healthIncrease": 0,
+  "finesseIncrease": 0
+}

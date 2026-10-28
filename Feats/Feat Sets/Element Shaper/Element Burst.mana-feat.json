@@ -1,0 +1,43 @@
+{
+  "$craft": {
+    "referenceId": "019f0052-ee2e-7e4c-b4cb-66b741e46847"
+  },
+  "name": "Element Burst",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/88e81b89-d73b-41e3-93c6-bc320cfbc403",
+    "generation": {
+      "prompt": "A bold graphic symbol representing an \"Element Burst,\" featuring a central glowing core of warm off-white energy exploding outward into sharp, jagged shards of red fire, blue lightning, and olive-green acid. The composition is a centered, radial explosion of geometric spikes and shards, contained within a thick, stylized denim blue square outline. The entire emblem is set against a solid, deep black background. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:57:05.605Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 2 Mana and make a Wit attack against each creature in a 10ft cube within 30ft. On hit, deal 1 Fire, Cold, Lightning, or Acid damage. Choose the type when you use the feat.",
+  "xpCost": 10,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "element-lance",
+      "referenceId": "019f0052-fa92-7230-b0b8-4f512d7f6506",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Small AoE damage.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "element-bolt",
+      "referenceId": "019f0052-ded4-7e44-b72b-a16e248c9c70",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Mana"
+}

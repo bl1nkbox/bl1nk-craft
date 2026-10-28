@@ -1,0 +1,72 @@
+{
+  "$craft": {
+    "referenceId": "48daa349-21ce-4bf1-98e6-e7534a71d52e"
+  },
+  "cost": 1000,
+  "kind": "Weapon",
+  "name": "Plasma-Rune Cannon",
+  "slot": "Held",
+  "stat": "Finesse",
+  "tags": [
+    "held",
+    "ranged",
+    "weapon"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/b22f7762-7ddb-4e4e-b9a3-d793592b30e1",
+    "generation": {
+      "prompt": "Anime digital art of a Plasma-Rune Cannon, a heavy shoulder-mounted sci-fi weapon centered on a plain black background. The cannon is constructed from matte industrial grey plating and heavy reinforced steel. Deeply etched into the metal housing are glowing, jagged alien sigils and occult runes that pulse with a vibrant neon energy, contrasting with the utilitarian military design. The weapon features a thick energy barrel and mechanical mounting brackets. Clean dark ink linework, bold cel shading, and flat color blocks with high contrast. Product-shot framing, dimensional form, isolated object render.",
+      "status": "success",
+      "finishedAt": "2026-09-17T17:19:07.128Z"
+    }
+  },
+  "range": "60 ft",
+  "damage": 2,
+  "effect": "While equipped: +1 damage to ranged Energy Feats. On a hit, Finesse Save or Burning until the end of its next turn.",
+  "rarity": "Rare",
+  "setting": "Sci-Fi",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "Energy",
+  "weaponType": "Ranged",
+  "defenseStat": "Finesse",
+  "description": "Shoulder-mounted cannon of industrial plating cut with alien sigils across the housing. The sigils were not part of the original manufacture.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 1,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

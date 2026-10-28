@@ -1,0 +1,29 @@
+{
+  "$craft": {
+    "referenceId": "072b2a16-dffb-4a7f-a8ea-d06a0565f2e2"
+  },
+  "name": "Restraining Foam",
+  "tags": [
+    "tactical-equipment",
+    "equipment",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/541f5455-76f8-4491-8a7c-467eb1383108",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized spray nozzle deploying a thick, expanding blob of hardening chemical foam that traps a silhouette of a humanoid limb. Lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:19:57.344Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Up to 2 targets, 30 ft range, Might Save or Restrained for 1 minute.",
+  "xpCost": 34,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You deploy quick hardening foam.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Energy"
+}

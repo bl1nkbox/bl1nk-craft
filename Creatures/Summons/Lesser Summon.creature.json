@@ -1,0 +1,24 @@
+{
+  "$craft": {
+    "referenceId": "019f2984-80ec-75d0-9b0a-55d44121c595"
+  },
+  "name": "Lesser Summon",
+  "rank": {
+    "slug": "summon-rank-i",
+    "referenceId": "019f2949-064e-7b34-8612-d9f762110406",
+    "fileTypeSlug": "creature-rank"
+  },
+  "rawWit": 0,
+  "rawMight": -1,
+  "rawFinesse": 0,
+  "description": "A lesser summon about the size of a human. It takes the form of whatever the summoner wants. ",
+  "rawHealthMax": 0,
+  "currentHealth": 3,
+  "offensiveFeat": [
+    {
+      "slug": "rend-i",
+      "referenceId": "019ee2b0-109e-70b0-bfc9-bcf7dcb3b244",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ]
+}

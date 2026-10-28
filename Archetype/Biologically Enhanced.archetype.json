@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "019f6220-7406-7482-9462-0416c1b662f8"
+  },
+  "name": "Biologically Enhanced",
+  "genre": "Universal",
+  "rarity": "Common",
+  "playsLike": "Your body has been changed to be tougher than normal. You heal fast and you shrug off sickness.\n\nStarting feats: Tissue Knit and Tuned Metabolism.\n\nThis archetype uses the Adaptive Body, Enhanced Durability and Enhanced Strength branches.",
+  "description": "These people had their bodies changed, by accident or on purpose. Their flesh, blood and organs work better than they should.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "tissue-knit",
+      "referenceId": "01a0dcf4-8db3-70e6-abd6-0786b0953ca1",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "tuned-metabolism",
+      "referenceId": "01a0dcf4-8db3-70e6-abd6-0809967c8542",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "archetypeBonus": "+10 Health, +10 Stamina, +1 Might Save, +2 Endurance",
+  "energyIncrease": 0,
+  "healthIncrease": 10,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 10,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 2,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 1,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

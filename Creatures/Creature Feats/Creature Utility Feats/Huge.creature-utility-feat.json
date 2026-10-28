@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "019ee2d3-a3eb-7714-b3cf-105ed26713b3"
+  },
+  "name": "Huge",
+  "rank": "A",
+  "effect": "This creature is Huge; +2 Might; +8 HP",
+  "featRank": 0.5,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [
+    {
+      "slug": "gargantuan",
+      "referenceId": "019ee2d4-c633-7338-8f8a-1d72df114279",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "description": "",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 2,
+  "prerequisites": [
+    {
+      "slug": "large",
+      "referenceId": "019ee2d2-690a-79fc-b709-62dc5a97f6cb",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "healthIncrease": 8,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

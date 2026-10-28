@@ -1,0 +1,27 @@
+{
+  "$craft": {
+    "referenceId": "019ee2d3-10cc-730c-88c1-22dc9bcb5319"
+  },
+  "name": "Magic Resistance",
+  "rank": "C",
+  "effect": "Resist Magic; Vulnerable to Physical; +1 Wit and +3 HP",
+  "featRank": 0.3,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "",
+  "resistances": [
+    "Magic"
+  ],
+  "witIncrease": 1,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 3,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": [
+    "Physical"
+  ]
+}

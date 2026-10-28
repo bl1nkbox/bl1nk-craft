@@ -1,0 +1,27 @@
+{
+  "name": "Defensive Stance (Sustained)",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/52392f02-af7a-48fb-883a-f6da2d35c43b",
+    "generation": {
+      "prompt": "A bold graphic symbol representing \"Defensive Stance,\" featuring a stylized, geometric shield intersected by sharp, explosive shards and jagged pulse lines, centered within a distressed red square frame. The composition is symmetrical and aggressive, set against a solid black background. Below the central symbol, a sharp, bold Roman numeral \"X\" is positioned. The image has a gritty, weathered texture with high-contrast lighting. No text, no labels, no watermarks. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no accidental text, no logo, watermark, label, or typography.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:46:00.091Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Set your guard, angle your stance, and give ground only by inches. Gain +2 Defense for 1 hour.",
+  "xpCost": 60,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Defensive Stance (Sustained): a Stamina-powered feat. Set your guard, angle your stance, and give ground only by inches. Gain +2 Defense for 1 hour. Costs 7 Stamina per use.",
+  "resourceCost": 7,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "defensive-stance",
+      "referenceId": "019edd2c-8167-7820-9add-ff2d9199a324",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

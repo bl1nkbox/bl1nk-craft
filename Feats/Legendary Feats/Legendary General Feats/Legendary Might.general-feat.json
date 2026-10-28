@@ -1,0 +1,47 @@
+{
+  "$craft": {
+    "referenceId": "019f0599-d5e3-7084-980e-0e735c5737e5"
+  },
+  "name": "Legendary Might",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/ee8a8429-9250-41a3-8fed-25bbcc04b251",
+    "generation": {
+      "prompt": "A bold, abstract graphic symbol representing \"Legendary Might,\" depicted as a concentrated explosion of sharp, geometric shards and radial energy beams bursting from a central core. The composition is a powerful, symmetrical emblem centered within a weathered, stylized gray square border against a solid black background. A large, clean Roman numeral \"L\" is centered below the symbol. The imagery conveys raw physical power and peak strength through aggressive diagonal lines and fragmented shapes. No text, no labels, no watermarks. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements.",
+      "status": "success",
+      "finishedAt": "2026-07-10T19:14:09.018Z"
+    }
+  },
+  "effect": "To purchase this feat you must have a Character Power of 14. Permanent +1 to your Might.",
+  "xpCost": 100,
+  "upgradesTo": [],
+  "description": "",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 1,
+  "prerequisites": [],
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "resourceCategory": "General",
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

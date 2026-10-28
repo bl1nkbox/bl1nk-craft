@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "019ee2cf-363a-7534-8106-0432a8a157d6"
+  },
+  "name": "Climber III",
+  "rank": "C",
+  "effect": "+1 Finesse; climb speed equal to its Move; ignores climbing penalties",
+  "featRank": 0.3,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [
+    {
+      "slug": "climber-iv",
+      "referenceId": "019ee2cf-557e-74e4-9738-664c4bdfcfdd",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "description": "",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "climber-ii",
+      "referenceId": "019ee2ce-c6c5-7560-bc7c-ac80690b6a0a",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 1,
+  "vulnerabilities": []
+}

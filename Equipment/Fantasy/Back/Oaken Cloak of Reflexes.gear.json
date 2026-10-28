@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "59d56928-eee4-4d63-9d33-ea2fdee92a17"
+  },
+  "cost": 750,
+  "kind": "Worn",
+  "name": "Oaken Cloak of Reflexes",
+  "slot": "Back",
+  "stat": "Might",
+  "tags": [
+    "back",
+    "cloak"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/fc73a118-6b2a-4d8a-a293-8559d9b75dd5",
+    "generation": {
+      "prompt": "Anime digital art, product render of the Oaken Cloak of Reflexes centered on a plain black background. The cloak is crafted from overlapping scales of flexible, polished oak bark in warm tan hues, intricately interwoven with shimmering emerald-green vines and living ivy. Clean dark ink linework, bold cel shading, and high contrast. The garment has a structured yet organic flow, showcasing a mix of rigid wood textures and supple plant fibers. Dimensional form, high-quality material detail, flat color blocks, no text or background elements.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:56:21.313Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +2 Initiative.",
+  "rarity": "Rare",
+  "setting": "Fantasy",
+  "costUnit": {
+    "slug": "gold",
+    "referenceId": "01a022d5-5bc7-72cd-bfe9-23b21c54cf5e",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A cloak of flexible oak bark and woven vines in green and tan.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 2,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

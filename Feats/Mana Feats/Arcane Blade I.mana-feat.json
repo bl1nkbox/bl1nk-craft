@@ -1,0 +1,39 @@
+{
+  "$craft": {
+    "referenceId": "019fd804-9420-7236-afbb-64dc3cdbe640"
+  },
+  "name": "Arcane Blade I",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/00bef736-f51d-41cc-8eca-37e5346f6f7b",
+    "generation": {
+      "prompt": "A minimalist, centered graphic of a sleek sword blade enveloped in sharp, geometric magical energy. The composition is a stark, stylized emblem focusing on the silhouette of a weapon forged from raw mana, emphasizing clean lines and powerful symmetry. Only two colors: deep indigo-violet and near-black. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:33:55.824Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "2 Magic damage, melee, attack roll.",
+  "xpCost": 2,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "arcane-blade-ii",
+      "referenceId": "019fd804-9420-7236-afbb-6b4c81bc81e6",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "arcane-frightened-blade-i",
+      "referenceId": "019fd804-9421-772e-87d5-2f41192045ae",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Arcane Blade I: a Mana-powered feat. 2 Magic damage, melee, attack roll. Costs 2 Mana per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

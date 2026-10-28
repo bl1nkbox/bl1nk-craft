@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "35893148-7b41-44a2-86da-2b108416cf30"
+  },
+  "cost": 15,
+  "kind": "Worn",
+  "name": "Servo Harness Rig",
+  "slot": "Back",
+  "stat": "Might",
+  "tags": [
+    "back",
+    "worn"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/39dd8aef-de30-460d-8ded-11f74446ad0a",
+    "generation": {
+      "prompt": "Anime digital art, product-shot of a Servo Harness Rig centered on a plain black background. The device is a rugged sci-fi powered exoskeleton back harness made of matte industrial grey steel and heavy-duty reinforced nylon webbing. It features hydraulic pistons along the spine, thick mechanical struts, and integrated power cells with small glowing blue indicator lights. Clean dark ink linework, bold flat color blocks, and high-contrast cel shading. Dimensional form showing metallic textures and wear, isolated with no other elements in frame.",
+      "status": "success",
+      "finishedAt": "2026-09-17T17:32:24.987Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "",
+  "rarity": "Common",
+  "setting": "Sci-Fi",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A powered back harness that takes load off the spine. The wearer can carry a casualty or a crate all day without failing.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

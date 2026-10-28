@@ -1,0 +1,38 @@
+{
+  "name": "Impenetrable Bulwark",
+  "tags": [
+    "enhanced-strength",
+    "strength",
+    "defence"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/3c4abd97-d650-410b-8964-c5136b963d87",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized, heavy tower shield planted firmly in the ground, representing an impenetrable bulwark. Lineless design with bold simple shapes and high contrast. The composition is a centered, symmetrical symbol of an unbreakable barrier. Two-tone palette: a solid indigo-violet symbol on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain +4 Defense and resistance to Physical damage.",
+  "xpCost": 27,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "apex-form",
+      "referenceId": "26fa5e8b-62fa-4be7-b541-75602229dec4",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "You set yourself and become almost impossible to hurt.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "adamantine-shell",
+      "referenceId": "83281b4e-d1ff-4d4e-836c-cc7d2bdc0293",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

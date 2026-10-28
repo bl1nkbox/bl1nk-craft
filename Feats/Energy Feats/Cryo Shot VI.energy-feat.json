@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "019edd52-1a97-75fc-be3e-26796fbd4a18"
+  },
+  "name": "Cryo Shot VI",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/12c1d4bc-c08c-48d9-8620-bae31dd898e0",
+    "generation": {
+      "prompt": "A minimalist vector icon representing a \"Cryo Shot,\" featuring a sharp, stylized projectile or a frozen crystalline bolt streaking horizontally. The design uses bold, geometric shapes to convey speed and freezing energy, centered on a deep black void. Two-tone palette: solid indigo-violet symbol on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "6 Cold damage, 30 ft range, attack roll. On hit, Might Save or the target is Restrained until the start of your next turn.",
+  "xpCost": 83,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Cryo Shot VI: an Energy-powered feat. 6 Cold damage, 30 ft range, attack roll. On hit, Might Save or the target is Restrained until the start of your next turn. Costs 8 Energy per use.",
+  "resourceCost": 8,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "cryo-shot-v",
+      "referenceId": "019edd52-14aa-79f8-8af2-a492b43c651f",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

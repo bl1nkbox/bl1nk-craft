@@ -1,0 +1,26 @@
+{
+  "name": "Sensory Overload",
+  "tags": [
+    "reality-warping",
+    "reality",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/b00fdabb-cfea-4b2d-b39e-2ecf1584e70d",
+    "generation": {
+      "prompt": "A flat vector icon representing \"Sensory Overload.\" The composition features a stylized human head silhouette in profile, exploding outward into a chaotic storm of jagged shards, overlapping concentric circles, and erratic geometric zig-zags to symbolize a mind flooded with impossible input. Lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "3 Magic damage, 30 ft range, attack roll. On a hit, Wit Save or Stunned until the end of its next turn.",
+  "xpCost": 13,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You flood a mind with impossible input that hurts and leaves the target unable to act.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

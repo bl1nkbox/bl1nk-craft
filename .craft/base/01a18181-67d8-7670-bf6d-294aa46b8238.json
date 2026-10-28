@@ -1,0 +1,50 @@
+{
+  "name": "Hardy I",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/1098eb82-7bd5-4acb-ab1a-3331cd058042",
+    "generation": {
+      "prompt": "A bold graphic symbol representing resilience and physical endurance, featuring a stylized, reinforced shield or a geometric heart encased in sharp, interlocking angular plates. The design is centered within a weathered, thick gray square border against a solid black background. Below the central symbol, a clean Roman numeral \"I\" is positioned. The composition is stark and symmetrical, utilizing a fragmented, explosive geometry with sharp shards radiating from the center. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T19:14:09.018Z"
+    }
+  },
+  "effect": "Passive. Permanent +2 Health.",
+  "xpCost": 10,
+  "upgradesTo": [
+    {
+      "slug": "hardy-ii",
+      "referenceId": "019edd1c-7bf8-7180-82a3-c4681f5c08dd",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "description": "You are tougher than you look.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 2,
+  "actionsIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "resourceCategory": "None",
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

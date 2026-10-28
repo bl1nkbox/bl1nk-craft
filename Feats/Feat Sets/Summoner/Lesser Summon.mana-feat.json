@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "019effdc-36c4-7a70-af14-139b08469796"
+  },
+  "name": "Lesser Summon",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/6ea5b2d6-e66d-4f75-ba1e-0303de66ac7d",
+    "generation": {
+      "prompt": "A stylized graphic symbol representing a \"Lesser Summon,\" depicting a singular, geometric spark of magical energy emerging from a central core. The icon is centered within a bold, denim-blue square outline against a solid black background. Below the symbol, a clean, serif Roman numeral \"X\" is placed. Bold graphic anime style, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, and dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T19:05:12.446Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 3 Mana to summon one lesser companion in an empty space within 30ft for 1 minute. Its stat block is Lesser Summon in Creatures/Summons. It has 3 Health, Defense 9, Might +1, Finesse +1, Wit +0, 30ft move, and a melee attack for 1 Physical damage. It acts on your turn and does what you tell it. You can have a number of Lesser Summons equal to your Wit.",
+  "xpCost": 4,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "pack-training",
+      "referenceId": "019effdc-391e-704c-a5cf-32fa8b972ac8",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "guard-summon",
+      "referenceId": "019effdc-4332-7628-ba8a-017e014b1eb2",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "The basic summon, with a small fixed stat block.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

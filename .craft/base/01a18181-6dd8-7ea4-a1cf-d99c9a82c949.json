@@ -1,0 +1,15 @@
+{
+  "name": "Suppressing Fire",
+  "rank": "B",
+  "effect": "+2 Finesse",
+  "featRank": 0.25,
+  "upgradesTo": [],
+  "description": "A hail of shots meant to own the ground more than the bodies on it. Heads go down; the line holds.",
+  "witIncrease": 0,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, 15-ft cone within 40 ft, each creature saves vs 10 or takes 2 Physical damage and cannot move closer to this creature until the end of its next turn.",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "finesseIncrease": 2
+}

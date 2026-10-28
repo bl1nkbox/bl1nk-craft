@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "f00195de-6e6c-43b1-952f-7d5e9deb132e"
+  },
+  "name": "Venomous Bite",
+  "tags": [
+    "shapeshift",
+    "shapeshift",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/924b9739-2e7d-4f5f-823f-4a5d059074d2",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized, open monstrous maw with elongated, sharp fangs and a single, prominent drop of venom dripping from a canine tooth. Bold simple shapes, lineless composition, high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "3 Physical damage, melee, attack roll. On a hit, Might Save or Poisoned until the end of its next turn.",
+  "xpCost": 12,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Your mouth changes and your bite carries venom.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "natural-weapons",
+      "referenceId": "d763ec9f-d2d0-4d47-8b7d-4fa0fdd2be49",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

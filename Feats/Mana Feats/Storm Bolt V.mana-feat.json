@@ -1,0 +1,36 @@
+{
+  "$craft": {
+    "referenceId": "019edd4a-5701-74e4-9766-daae6853d099"
+  },
+  "name": "Storm Bolt V",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/4f512ffa-9688-4164-bfff-280e582d33ed",
+    "generation": {
+      "prompt": "A bold graphic symbol of a jagged, stylized lightning bolt erupting from a central circular core, radiating outward in sharp, explosive geometric shards. The composition is centered and symmetrical, enclosed within a thick, stylized denim blue square border. Below the symbol, a clean Roman numeral \"V\" is positioned centrally. The background is a solid, void-like black, creating a stark contrast with the off-white and red accents of the bolt. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:57:05.605Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "5 Lightning damage, 30 ft range, attack roll. On hit, Might Save or the target is jolted, suffering Disadvantage on its next attack before the end of its next turn.",
+  "xpCost": 47,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "storm-bolt-vi",
+      "referenceId": "019edd4a-615d-7b90-b886-c4e5e470f736",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Storm Bolt V: a Mana-powered feat. 5 Lightning damage, 30 ft range, attack roll. On hit, Might Save or the target is jolted, suffering Disadvantage on its next attack before the end of its next turn. Costs 7 Mana per use.",
+  "resourceCost": 7,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "storm-bolt-iv",
+      "referenceId": "019edd4a-51d5-7310-9bd2-f5d8f04acedd",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Cryo Spread (3 targets)",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/eda0ea4a-c920-4177-95cf-ebc426093ff0",
+    "generation": {
+      "prompt": "A minimalist vector icon representing a \"Cryo Spread\" ability. The composition features a central stylized frost crystal or snowflake emitting three sharp, symmetrical shards of ice radiating outward in a wide arc. The design uses bold, simple geometric shapes to convey a freezing blast of energy. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat colors only, no glow, no gradients, no shadows. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Cold damage, up to 3 targets, 30 ft range, attack roll. Targets hit must pass a Might Save or be Restrained until the start of your next turn.",
+  "xpCost": 11,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Cryo Spread (3 targets): an Energy-powered feat. 2 Cold damage, up to 3 targets, 30 ft range, attack roll. Targets hit must pass a Might Save or be Restrained until the start of your next turn. Costs 2 Energy per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "cryo-spread-2-targets",
+      "referenceId": "019edd52-3026-7cc0-a0aa-ce57d4f30628",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Soothing Mist",
+  "tags": [
+    "hydromancy",
+    "water",
+    "healing"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/dfa5f516-6f41-4b31-b2db-6d98e661ca4d",
+    "generation": {
+      "prompt": "A flat vector icon of a soothing restorative mist, depicted as stylized, swirling concentric curves and soft droplets expanding outward from a central point. Bold simple shapes, lineless design, high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat colors only, no gradients, no glow, no shadows. Minimalist hydromancy symbol. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Restore 2 Health to yourself and every ally within 30 ft.",
+  "xpCost": 20,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "A restorative mist spreads around you.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "hydrate",
+      "referenceId": "d2e43fca-7100-4d77-99d3-dda0970b4239",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

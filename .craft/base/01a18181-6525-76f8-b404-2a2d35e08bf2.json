@@ -1,0 +1,32 @@
+{
+  "name": "Displacement Field",
+  "tags": [
+    "enhanced-speed",
+    "speed",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/70437af6-67f8-455d-b6a8-c2a46f3e903c",
+    "generation": {
+      "prompt": "A flat vector icon depicting a \"Displacement Field.\" The design features a stylized silhouette of a humanoid figure trapped within concentric, fragmented concentric circles and jagged, shifting shards that imply refracted motion and kinetic energy. Bold simple shapes, lineless design, high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist composition, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "3 Physical damage, 30 ft range, attack roll. On a hit, Might Save or Restrained and Stunned until the end of its next turn.",
+  "xpCost": 20,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You wrap shifting motion around somebody else.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "velocity-shackles",
+      "referenceId": "786b4d4f-0f0b-4629-8945-4530d2860842",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

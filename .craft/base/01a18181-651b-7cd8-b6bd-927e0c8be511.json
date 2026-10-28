@@ -1,0 +1,29 @@
+{
+  "name": "Elite Athlete",
+  "tags": [
+    "fitness",
+    "sport",
+    "renown"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/9a788c7b-ad48-40b1-b69f-047cde976453",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized, triumphant athlete in a powerful pose, depicting a silhouette of a runner crossing a finish line or a champion hoisting a heavy weight. Bold simple shapes, lineless design, high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Passive. Permanent +2 Exertion, +1 Mobility and +1 Endurance. Anyone who follows sport in your world knows your name and face.",
+  "xpCost": 22,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You compete, or once competed, at the highest level your world offers.",
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "prerequisites": [],
+  "exertionIncrease": 2,
+  "mobilityIncrease": 1,
+  "resourceCategory": "Stamina",
+  "enduranceIncrease": 1
+}

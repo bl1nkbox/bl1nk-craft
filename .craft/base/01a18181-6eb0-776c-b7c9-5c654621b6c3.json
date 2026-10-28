@@ -1,0 +1,39 @@
+{
+  "name": "Vital Surge",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/de523510-3b26-4950-b5b3-767ebb2b23cb",
+    "generation": {
+      "prompt": "A bold graphic symbol representing \"Vital Surge,\" featuring a central luminous core radiating sharp, geometric shards of energy like a stylized sunburst or a crystalline pulse of healing light. The symbol is centered within a thick, stylized denim-blue square frame. Below the symbol, a clean Roman numeral \"X\" is positioned. The entire composition is set against a solid, deep black background. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:59:07.237Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 3 Mana to heal up to three creatures within 30ft for 3 Health each and remove one of these conditions from each healed target: Poisoned, Bleeding, Burning, or Frightened.",
+  "xpCost": 22,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Capstone group heal and cleanse with explicit condition list.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "restorative-field",
+      "referenceId": "019f000d-c77b-79c0-9aa1-a608c398e375",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "life-thread",
+      "referenceId": "019f000d-cd16-7afc-adb2-e6d78e5ab680",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Mana"
+}

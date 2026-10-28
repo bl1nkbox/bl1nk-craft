@@ -1,0 +1,27 @@
+{
+  "name": "Group Repair (2 allies)",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/ba6b6292-a499-489a-8531-62920d38750d",
+    "generation": {
+      "prompt": "A bold graphic symbol representing \"Group Repair,\" depicting two stylized, interlocking mechanical wrenches or geometric repair tools forming a circular emblem of restoration. The symbol is rendered in a striking combination of warm off-white and denim blue, emitting a subtle energy glow. The entire composition is centered within a weathered, olive green square frame with a Roman numeral \"X\" positioned at the bottom center. The background is a solid, deep black, creating a high-contrast, iconic look. No text, no labels, no watermarks. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements.",
+      "status": "success",
+      "finishedAt": "2026-07-10T19:10:34.291Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Restore 4 Health, up to 2 targets, 30 ft range.",
+  "xpCost": 7,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Group Repair (2 allies): an Energy-powered feat. Restore 4 Health, up to 2 targets, 30 ft range. Costs 2 Energy per use.",
+  "resourceCost": 2,
+  "actionEconomy": "2 Actions",
+  "prerequisites": [
+    {
+      "slug": "repair-ii",
+      "referenceId": "019edd55-d1d8-7784-807a-29a0ac6ad808",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

@@ -1,0 +1,62 @@
+{
+  "$craft": {
+    "referenceId": "a85912e8-474d-484d-9e96-1103c9cb7bc3"
+  },
+  "name": "Detective",
+  "tags": [
+    "investigation",
+    "profession"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/41d3e915-d171-4221-b434-db6e277531ff",
+    "generation": {
+      "prompt": "A flat vector icon of a classic magnifying glass centered over a stylized fingerprint. Lineless design using bold, simple shapes and high contrast. Two-tone palette featuring a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist composition, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:00:49.550Z"
+    }
+  },
+  "effect": "Passive. Permanent +2 Awareness and +1 Knowledge. You can reconstruct the last hour of events in any room from its physical state.",
+  "xpCost": 18,
+  "upgradesTo": [
+    {
+      "slug": "master-detective",
+      "referenceId": "29146d6c-e81e-4fd2-af26-db04b3524fa8",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "description": "You solve cases that other people have given up on.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "investigator",
+      "referenceId": "019edd1b-3b46-7de4-8d63-a48a320c1c65",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 2,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 1,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

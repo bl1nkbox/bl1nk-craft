@@ -1,0 +1,72 @@
+{
+  "$craft": {
+    "referenceId": "47f7f9bc-5a2c-43ea-a17b-e9807bcb9898"
+  },
+  "cost": 1000,
+  "kind": "Weapon",
+  "name": "M-7 Phantom Sniper Rifle",
+  "slot": "Held",
+  "stat": "Wit",
+  "tags": [
+    "held",
+    "ranged",
+    "weapon"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/788f2a15-91be-43dd-9676-8bb1d70dc253",
+    "generation": {
+      "prompt": "Anime digital art, product-shot of the M-7 Phantom Sniper Rifle centered on a plain black background. A high-tech, modern sniper rifle featuring a matte black finish and a long, precision optical scope. The barrel is infused with mana, showing faint, glowing arcane conduits etched into the metal. A folded bipod is tucked neatly under the fore-end. Clean dark ink linework, bold cel shading, and high-contrast flat color blocks. Dimensional form with realistic material detail of cold steel and polymer. No text, no logos, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:43:14.826Z"
+    }
+  },
+  "range": "90 ft",
+  "damage": 2,
+  "effect": "While equipped: +2 Stealth, +1 damage to ranged Mana Feats.",
+  "rarity": "Rare",
+  "setting": "Modern",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "Magic",
+  "weaponType": "Ranged",
+  "defenseStat": "Finesse",
+  "description": "Matte black sniper rifle with a mana-infused barrel and a long scope. The bipod folds under the fore-end and the bolt runs almost silent.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 2,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 1,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

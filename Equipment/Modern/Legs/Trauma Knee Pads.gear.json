@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "dda05dcf-0d9d-4c10-ae16-1b82189b83e2"
+  },
+  "cost": 150,
+  "kind": "Worn",
+  "name": "Trauma Knee Pads",
+  "slot": "Legs",
+  "stat": "Might",
+  "tags": [
+    "armor-piece",
+    "legs"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/71cf8979-832f-4d14-bdc8-ebdcff01b469",
+    "generation": {
+      "prompt": "Anime digital art of a pair of tactical Trauma Knee Pads, dead-center on a plain black background. The gear features hard-shell black polymer caps with a matte finish, reinforced olive nylon fabric bases, and thick shock-absorbing foam inserts visible at the edges. Heavy-duty tan nylon straps with metallic buckles wrap around the pads. Clean dark ink linework, bold cel shading, and high-contrast flat color blocks. Product-shot framing focusing on the dimensional form and material textures of the equipment. No text, no logos, no background elements.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:45:54.016Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "1 Action, once per day: restore 2 Health to yourself.",
+  "rarity": "Uncommon",
+  "setting": "Modern",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A pair of black polymer and olive nylon knee pads with shock-absorbing foam inserts and buckled tan straps.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

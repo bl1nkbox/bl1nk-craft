@@ -1,0 +1,17 @@
+{
+  "formatVersion": 1,
+  "remote": "https://api.craftrpgs.com",
+  "projectId": "01a18181-6015-7af4-89f8-7d46cbda97a3",
+  "containerId": "01a18181-601c-7abc-a9ad-8d58af1e870c",
+  "clonedAt": "2026-10-28T08:01:19.547Z",
+  "packages": [
+    {
+      "packageId": "01a00d6a-23bb-7ef4-968c-f943f485181f",
+      "packageReleaseId": "01a0f62e-66f3-7534-b5a1-44910088ebf5"
+    },
+    {
+      "packageId": "01a0f5e7-4b72-76a0-9038-b4bb508d282f",
+      "packageReleaseId": "01a0f5ec-f109-776c-b477-a661c9979ef4"
+    }
+  ]
+}

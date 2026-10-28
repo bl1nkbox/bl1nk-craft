@@ -1,0 +1,20 @@
+{
+  "name": "Jump Jets",
+  "rank": "C",
+  "effect": "Can leap up to 30 ft as part of its Move; takes no fall damage",
+  "featRank": 0.3,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "Compressed-gas thrusters in the calves and back. Rooftop to rooftop, window to street — vertical is not cover.",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

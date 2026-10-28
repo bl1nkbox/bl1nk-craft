@@ -1,0 +1,72 @@
+{
+  "$craft": {
+    "referenceId": "b74fdea8-d1df-4f4e-a786-684e2288b6cb"
+  },
+  "cost": 25,
+  "kind": "Shield",
+  "name": "Iron Shield",
+  "slot": "Held",
+  "stat": "Might",
+  "tags": [
+    "held",
+    "melee",
+    "shield"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/b4a2b84b-d897-4420-a115-5c537cc01b99",
+    "generation": {
+      "prompt": "Anime digital art of a hammered iron heater shield, centered product shot on a plain black background. The shield features a classic pointed bottom and curved top, crafted from heavy, dark grey iron with a rough, hand-hammered texture. Heavy industrial rivets line the reinforced edges. Clean dark ink linework, bold cel shading, and high-contrast flat color blocks. Dimensional form with metallic highlights, showing slight wear and battle-scuffs on the metal surface. No text, no background elements.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:47:19.383Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +1 Defense.",
+  "rarity": "Common",
+  "setting": "Fantasy",
+  "costUnit": {
+    "slug": "gold",
+    "referenceId": "01a022d5-5bc7-72cd-bfe9-23b21c54cf5e",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A hammered iron heater shield with visible rivets.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 1,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

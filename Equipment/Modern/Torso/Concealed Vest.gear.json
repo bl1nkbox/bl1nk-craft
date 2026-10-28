@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "04b403b5-1018-42cc-907f-93836060f951"
+  },
+  "cost": 40,
+  "kind": "Armor",
+  "name": "Concealed Vest",
+  "slot": "Torso",
+  "stat": "Might",
+  "tags": [
+    "armor",
+    "torso"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/8302f0d5-1c36-4d40-95d3-3ecfaf8f383a",
+    "generation": {
+      "prompt": "Anime digital art, product-shot of a concealed ballistic vest centered on a plain black background. The vest is charcoal grey, featuring a low-profile, sleek tactical design with matte ballistic nylon textures and reinforced stitching. It is shown as a standalone piece of gear with a slim silhouette, utilizing clean dark ink linework and bold cel shading. High contrast lighting emphasizes the dimensional form of the fabric and straps. Flat color blocks of deep grey and slate, high-quality anime aesthetic, no background elements.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:43:14.826Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +1 Defense, Defense uses Finesse.",
+  "rarity": "Common",
+  "setting": "Modern",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A low-profile charcoal ballistic vest designed to be worn under clothing.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 1,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": true,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

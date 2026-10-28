@@ -1,0 +1,40 @@
+{
+  "$craft": {
+    "referenceId": "019edd51-8d38-74b4-bbc7-4d3d6d1eec37"
+  },
+  "name": "Plasma Shot I",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/143d0790-9a14-4b68-9cc9-311eb8855483",
+    "generation": {
+      "prompt": "A minimalist vector icon of a concentrated plasma bolt firing horizontally, depicted as a sharp, stylized projectile of energy with a streamlined trail. The composition is centered and symmetrical, focusing on the raw geometry of a high-velocity energy shot. A strict two-tone palette consisting only of a solid indigo-violet symbol set against a near-black background. No glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "1 Fire damage, 30 ft range, attack roll. On hit, Finesse Save or Burning until the end of its next turn.",
+  "xpCost": 2,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "plasma-shot-ii",
+      "referenceId": "019edd51-924a-7818-ae97-abb32aaab0ed",
+      "fileTypeSlug": "energy-feat"
+    },
+    {
+      "slug": "plasma-burning-shot-i",
+      "referenceId": "019edd54-caf4-7ef4-b632-d55dcd19c62e",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Plasma Shot I: an Energy-powered feat. 1 Fire damage, 30 ft range, attack roll. On hit, Finesse Save or Burning until the end of its next turn. Costs 1 Energy per use.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Energy"
+}

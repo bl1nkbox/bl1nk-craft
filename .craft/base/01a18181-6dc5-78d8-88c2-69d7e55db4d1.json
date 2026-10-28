@@ -1,0 +1,20 @@
+{
+  "name": "Optic Suite",
+  "rank": "F",
+  "effect": "+1 Wit; sees in total darkness; advantage to notice at any range",
+  "featRank": 0.1,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "Replacement eyes with thermal, low-light, and telescopic bands. Converts stop blinking; observers notice.",
+  "resistances": [],
+  "witIncrease": 1,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

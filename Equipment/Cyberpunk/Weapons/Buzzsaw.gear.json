@@ -1,0 +1,72 @@
+{
+  "$craft": {
+    "referenceId": "c2e84feb-97c6-4cf4-9b85-1716c6a2465e"
+  },
+  "cost": 1000,
+  "kind": "Weapon",
+  "name": "Buzzsaw",
+  "slot": "Held",
+  "stat": "Might",
+  "tags": [
+    "held",
+    "melee",
+    "weapon"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/3442e95d-7215-49dc-97d7-b1f8da38da63",
+    "generation": {
+      "prompt": "Anime digital art, high-contrast product shot of a cyberpunk buzzsaw weapon centered on a plain black background. The item consists of a heavy-duty industrial motorized handle made of matte black polymer and reinforced steel, connected to a large, circular serrated blade. The blade is crafted from weathered, scratched steel with visible nicks and grime along the sharp, jagged teeth. Clean dark ink linework, bold cel shading, and flat color blocks. Dimensional form with sharp highlights reflecting off the metallic edges. No background elements, no text, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T17:19:07.128Z"
+    }
+  },
+  "range": "5 ft",
+  "damage": 2,
+  "effect": "While equipped: +1 damage to melee Energy Feats. On a hit, Might Save or Bleeding until the end of its next turn.",
+  "rarity": "Rare",
+  "setting": "Cyberpunk",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "Physical",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A motorized handle mounting a large circular serrated blade of weathered steel.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 1,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

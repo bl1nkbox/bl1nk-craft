@@ -1,0 +1,36 @@
+{
+  "$craft": {
+    "referenceId": "019edd4e-f976-7604-987e-872cc4be7fdb"
+  },
+  "name": "Flame Beam (50 ft line)",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/e5237074-47cc-4b1a-99c3-2f924cb25288",
+    "generation": {
+      "prompt": "A stylized graphic symbol representing a concentrated beam of fire, depicted as a sharp, piercing bolt of energy radiating from a central core. The symbol is centered within a bold blue square frame, set against a solid, deep black background. Below the symbol, a clean Roman numeral \"X\" is centered. The composition is symmetrical and aggressive, using sharp geometric shards and concentric circular echoes to suggest power and propulsion. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:54:49.838Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Fire damage, 50 ft line, 30 ft range, Might Save, half damage on a successful save. Targets that fail are also Burning for up to 3 turns.",
+  "xpCost": 25,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "flame-beam-80-ft-line",
+      "referenceId": "019edd4f-267f-7c80-8693-20eb23719b79",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Flame Beam (50 ft line): a Mana-powered feat. 2 Fire damage, 50 ft line, 30 ft range, Might Save, half damage on a successful save. Targets that fail are also Burning for up to 3 turns. Costs 2 Mana per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "flame-beam-30-ft-line",
+      "referenceId": "019edd4c-136d-7650-a7f9-d198428cefca",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

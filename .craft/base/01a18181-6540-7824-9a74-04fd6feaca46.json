@@ -1,0 +1,42 @@
+{
+  "name": "Disarm",
+  "tags": [
+    "weapon-mastery",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/1e07cbda-876d-428d-bd86-26949e311e3e",
+    "generation": {
+      "prompt": "Flat vector icon of a conjured ethereal blade shattering a shield upon impact. Lineless, bold simple shapes, high contrast. A solid indigo-violet symbol depicting a sword slicing through a broken guard, set against a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "2 Physical damage, melee, attack roll. On a hit, Might Save or Sunder until the end of its next turn.",
+  "xpCost": 4,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You strike the target's gear and wreck what you hit.",
+  "lieIncrease": 0,
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "speedIncrease": 0,
+  "resolveIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "resourceCategory": "Stamina",
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

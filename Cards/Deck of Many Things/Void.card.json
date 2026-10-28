@@ -1,0 +1,15 @@
+{
+  "$craft": {
+    "referenceId": "019f5dbe-608b-741c-8f30-957bb3d8e012"
+  },
+  "name": "Void",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/1b5cdb2f-15bd-40c5-bd5a-634933d73569/images/4035a2fb-2eb2-4c02-82c0-42ff8851b743",
+    "generation": {
+      "prompt": "A haunting, high-detail illustration of a soul-trap. In the center, a fragile, ornate crystalline phylactery floats atop a cold obsidian pedestal, pulsing with a trapped, ethereal ghostly light that represents a captured soul. Surrounding the pedestal is a vast, oppressive void of swirling deep purples and cosmic blacks, where the silhouette of a towering, multi-eyed celestial guardian looms in the background, watching over the relic. To the side, a lifeless, grey-skinned humanoid body lies in a state of perfect stasis, frozen in time. Hand-drawn cartography style with crisp black ink linework, soft layered watercolor textures, and a grounded yet vibrant palette of amethyst and charcoal. Ethereal lighting casting soft drop shadows for depth. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-13T23:15:56.174Z"
+    }
+  },
+  "description": "Your soul is drawn from your body and contained in an object in a place of the DM's choice. One or more powerful beings guard the place. While your soul is trapped in this way, your body is inert, ceases aging, and requires no food, air, or water. A Wish spell can't return your soul to your body, but the spell reveals the location of the object that holds your soul. You draw no more cards."
+}

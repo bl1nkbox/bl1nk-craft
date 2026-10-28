@@ -1,0 +1,14 @@
+{
+  "code": "S",
+  "name": "S Rank",
+  "baseWit": 1,
+  "featMax": 8,
+  "featMin": 6,
+  "baseMove": 30,
+  "baseMight": 2,
+  "baseHealth": 30,
+  "baseActions": 3,
+  "baseFinesse": 2,
+  "description": "",
+  "threatValue": 17
+}

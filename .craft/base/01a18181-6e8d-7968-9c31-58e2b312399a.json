@@ -1,0 +1,45 @@
+{
+  "name": "Wage Worker",
+  "genre": "Cyberpunk",
+  "rarity": "Everyday Common",
+  "playsLike": "You clock in, keep your head down and know how the building works. Nobody looks twice at you.\n\nStarting feats: Company Badge and Double Shift.\n\nThis archetype uses the Hardy and Might Training branches.",
+  "description": "Wage workers keep the corporate towers running for pay that barely covers rent. They know the service halls, the shift changes and which guard sleeps on duty.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "company-badge",
+      "referenceId": "01a0dcf4-8db3-70e6-abd3-b72ca2ce07f2",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "double-shift",
+      "referenceId": "01a0dcf4-8db3-70e6-abd3-baed0c2c5922",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "archetypeBonus": "+10 Health, +1 Endurance, +1 Awareness, +1 Knowledge, +1 Influence (Persuade)",
+  "energyIncrease": 0,
+  "healthIncrease": 10,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 1,
+  "awarenessIncrease": 1,
+  "enduranceIncrease": 1,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 1,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

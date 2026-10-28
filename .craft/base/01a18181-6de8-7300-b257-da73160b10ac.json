@@ -1,0 +1,27 @@
+{
+  "name": "Brutal Charge (30 ft line)",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/4ee64e0a-37f5-4a8d-94a5-920bba218dd4",
+    "generation": {
+      "prompt": "A bold graphic symbol representing a \"Brutal Beam,\" depicted as a violent, explosive burst of kinetic energy radiating outward in a sharp, linear trajectory. The composition features a central core of concentrated power with jagged, splintering shards of light and force screaming horizontally. The symbol is centered within a stylized, weathered red square frame, set against a solid, deep black background. Below the central symbol, a stark Roman numeral \"X\" is positioned. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:46:00.091Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "Dash 30 ft in a straight line, striking everything in your path. 3 Physical damage, 30 ft line, Might Save, half damage on a successful save. Targets that fail also have Disadvantage on their next attack before the end of their next turn.",
+  "xpCost": 24,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Brutal Charge (30 ft line): a Stamina-powered feat. Dash 30 ft in a straight line, striking everything in your path. 3 Physical damage, 30 ft line, Might Save, half damage on a successful save. Targets that fail also have Disadvantage on their next attack before the end of their next turn. Costs 3 Stamina per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "brutal-strike-ii",
+      "referenceId": "019edd28-4c8e-79ac-92fc-cb707f378045",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

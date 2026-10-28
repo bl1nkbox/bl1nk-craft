@@ -1,0 +1,24 @@
+{
+  "$craft": {
+    "referenceId": "019ee2b6-167b-7ed0-813a-968206411396"
+  },
+  "name": "Rend VII",
+  "rank": "S+",
+  "effect": "+3 Might",
+  "featRank": 0.5,
+  "upgradesTo": [],
+  "description": "",
+  "witIncrease": 0,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, 1 target within 5 ft, 2d6+Might to hit, 7 Physical damage.",
+  "mightIncrease": 3,
+  "prerequisites": [
+    {
+      "slug": "rend-vi",
+      "referenceId": "019ee2b5-c7e5-7190-9496-f20031a22977",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ],
+  "healthIncrease": 0,
+  "finesseIncrease": 0
+}

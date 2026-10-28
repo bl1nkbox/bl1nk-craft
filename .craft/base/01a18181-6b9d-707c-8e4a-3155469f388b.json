@@ -1,0 +1,26 @@
+{
+  "name": "Sensory Shift",
+  "tags": [
+    "shapeshift",
+    "shapeshift",
+    "perception"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/957b55cd-d7b1-419c-a68c-4e97a433416c",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized, abstract eye merged with a canine nose, representing heightened perception and sensory adaptation. Lineless design using bold, simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist geometric composition. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain sight in total darkness out to 60 ft and you can follow a scent trail.",
+  "xpCost": 21,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You rebuild your senses for the situation.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

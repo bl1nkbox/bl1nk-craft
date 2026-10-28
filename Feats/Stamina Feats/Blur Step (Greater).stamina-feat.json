@@ -1,0 +1,30 @@
+{
+  "$craft": {
+    "referenceId": "019edd2c-901c-7e84-9f53-80de6f9d425c"
+  },
+  "name": "Blur Step (Greater)",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/54055416-a1ee-4ac1-87b6-a4e98def433c",
+    "generation": {
+      "prompt": "A bold graphic emblem for a teleportation ability called \"Blur Step.\" The central subject is a sharp, explosive starburst symbol with jagged, radiating shards that create a sense of sudden movement and kinetic energy. At the heart of the burst is a deep red circular core, suggesting a focal point of power. Below the symbol, a large, stark Roman numeral \"X\" is positioned. The entire composition is enclosed within a weathered, stylized red square border, all set against a solid, deep black background. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:46:00.091Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Explode into a burst of footwork too fast to follow, crossing up to 150 ft in a blink. This movement is in addition to your normal Move.",
+  "xpCost": 45,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Blur Step (Greater): a Stamina-powered feat. Explode into a burst of footwork too fast to follow, crossing up to 150 ft in a blink. This movement is in addition to your normal Move. Costs 3 Stamina per use.",
+  "resourceCost": 3,
+  "actionEconomy": "Free Action, Once per turn",
+  "prerequisites": [
+    {
+      "slug": "blur-step-far",
+      "referenceId": "019edd2c-8314-79a4-bc0c-aab565675ccd",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Radiant Touch",
+  "tags": [
+    "photomancy",
+    "light",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/f71f4c42-f54c-42ea-954f-a0e8903bf743",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized hand striking forward, fingertips transforming into a sharp, bursting sunburst of light to represent a burning melee strike. Lineless design using bold, simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat colors only, no glow, no gradients, no shading. Minimalist composition, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "3 Fire damage, melee, attack roll.",
+  "xpCost": 5,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "brilliant-strike",
+      "referenceId": "dab4195f-b15c-4530-9745-00512ffb6b77",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Your strike carries burning light.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

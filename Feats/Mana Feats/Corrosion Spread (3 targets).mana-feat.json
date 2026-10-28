@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "019edd4b-6ec0-785c-82a6-d43513f968bc"
+  },
+  "name": "Corrosion Spread (3 targets)",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/edf5749a-1c6d-49a1-aaa2-289f6262f332",
+    "generation": {
+      "prompt": "A stylized vector icon representing a corrosive magical blast. The composition features three distinct, jagged streaks of acidic energy erupting outward from a single point, splitting into three sharp trajectories to represent multiple targets. The shapes are aggressive and caustic, resembling melting liquid or corrosive chemical sprays. Flat design, no gradients, no shading, no glow. A solid indigo-violet symbol set against a stark near-black background. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:33:55.824Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Acid damage, up to 3 targets, 30 ft range, attack roll. Targets hit must pass a Finesse Save or have their Defense reduced by 1 until the start of your next turn.",
+  "xpCost": 11,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Corrosion Spread (3 targets): a Mana-powered feat. 2 Acid damage, up to 3 targets, 30 ft range, attack roll. Targets hit must pass a Finesse Save or have their Defense reduced by 1 until the start of your next turn. Costs 2 Mana per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "corrosion-spread-2-targets",
+      "referenceId": "019edd4b-65de-7a10-ba4c-605a800e836c",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

@@ -1,0 +1,46 @@
+{
+  "$craft": {
+    "referenceId": "019fd804-9420-7236-afbb-44ae6ee5467f"
+  },
+  "name": "Shock Gauntlet III",
+  "tags": [
+    "combat",
+    "melee",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/c0a07db1-73c2-402d-a66c-08cc042ba97c",
+    "generation": {
+      "prompt": "A minimalist vector icon of a futuristic combat gauntlet, clenched in a powerful fist. The design features sharp, angular plating and stylized electric bolts surging around the knuckles to represent lightning energy. The composition is a centered, symmetrical silhouette. Two-tone palette: solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "4 Lightning damage, melee, attack roll. On hit, Might Save or the target is Shocked until the start of your next turn.",
+  "xpCost": 11,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "shock-gauntlet-iv",
+      "referenceId": "019fd804-9420-7236-afbb-4b997962ed5a",
+      "fileTypeSlug": "energy-feat"
+    },
+    {
+      "slug": "efficient-shock-gauntlet",
+      "referenceId": "019fd804-9420-7236-afba-ea8b891c3a25",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Shock Gauntlet III: an Energy-powered feat. 4 Lightning damage, melee, attack roll. On hit, Might Save or the target is Shocked until the start of your next turn. Costs 4 Energy per use.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "shock-gauntlet-ii",
+      "referenceId": "019fd804-9420-7236-afbb-40abf784616f",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

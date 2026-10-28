@@ -1,0 +1,30 @@
+{
+  "$craft": {
+    "referenceId": "019fd804-9421-772e-87d5-4411155e40c4"
+  },
+  "name": "Flame Burning Lash II",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/a213b40b-bcfe-4661-81ee-9e623c0d98e6",
+    "generation": {
+      "prompt": "A bold graphic symbol representing a \"Flame Burning Lash,\" featuring a stylized, jagged whip of fire spiraling outward from a central core. The design consists of sharp, aggressive geometric shards and sweeping curves of flame. The symbol is centered within a stylized denim-blue square outline, set against a solid black background. Below the symbol, the Roman numeral \"II\" is centered. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, and dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-08-06T17:33:40.539Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "2 Fire damage, melee, attack roll. On hit applies Burning for up to 3 turns.",
+  "xpCost": 7,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Flame Burning Lash II: a Mana-powered feat. 2 Fire damage, melee, attack roll. On hit applies Burning for up to 3 turns. Costs 3 Mana per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "flame-burning-lash-i",
+      "referenceId": "019fd804-9421-772e-87d5-4002bfb13c94",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

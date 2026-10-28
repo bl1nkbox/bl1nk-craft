@@ -1,0 +1,85 @@
+{
+  "fileTypeId": "01a18181-602f-7f74-970e-bd2188e6b840",
+  "slug": "gm-instructions",
+  "name": "GM Instructions",
+  "contentType": "markdown",
+  "designation": "gm_instructions",
+  "schemaHash": "394a0b59-94ae-e355-fdbd-ae4252ed0d82",
+  "schema": {
+    "type": "object",
+    "required": [
+      "name"
+    ],
+    "properties": {
+      "name": {
+        "type": "string",
+        "title": "Name",
+        "minLength": 1
+      },
+      "image": {
+        "type": "object",
+        "title": "Image",
+        "format": "image",
+        "properties": {
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "focalPoint": {
+            "type": "object",
+            "properties": {
+              "x": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              },
+              "y": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              }
+            }
+          },
+          "generation": {
+            "type": "object",
+            "properties": {
+              "error": {
+                "type": "string"
+              },
+              "prompt": {
+                "type": "string"
+              },
+              "status": {
+                "enum": [
+                  "generating",
+                  "success",
+                  "error"
+                ],
+                "type": "string"
+              },
+              "startedAt": {
+                "type": "string"
+              },
+              "finishedAt": {
+                "type": "string"
+              }
+            }
+          },
+          "overlayUrl": {
+            "type": "string",
+            "format": "uri"
+          }
+        }
+      },
+      "description": {
+        "type": "string",
+        "title": "Description",
+        "format": "textarea"
+      }
+    }
+  },
+  "layout": null,
+  "imageStyleInstructions": "Fantasy digital art, lineless, bold flat shapes, high contrast. Instruction icon: a single bold game-master guidance symbol, centered on a plain flat background. Two-tone palette, these exact colors only: a solid #6366F1 indigo symbol on a flat #0F1115 near-black background. Flat color only, no gradients, no glow, no rim light, no third color.",
+  "showCoverImage": true,
+  "creationFlow": null
+}

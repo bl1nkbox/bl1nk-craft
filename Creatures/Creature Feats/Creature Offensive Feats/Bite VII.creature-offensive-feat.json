@@ -1,0 +1,24 @@
+{
+  "$craft": {
+    "referenceId": "019ee2b6-2d8b-7f54-bc2c-34acea20d9ea"
+  },
+  "name": "Bite VII",
+  "rank": "S+",
+  "effect": "+3 Might",
+  "featRank": 0.5,
+  "upgradesTo": [],
+  "description": "",
+  "witIncrease": 0,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, 1 target within 5 ft, 2d6+Might to hit, 7 Physical damage; on hit, target is Bleeding (Might save vs 13 ends).",
+  "mightIncrease": 3,
+  "prerequisites": [
+    {
+      "slug": "bite-vi",
+      "referenceId": "019ee2b5-f0d1-7c1c-a00a-a13fe902115d",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ],
+  "healthIncrease": 0,
+  "finesseIncrease": 0
+}

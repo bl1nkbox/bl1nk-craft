@@ -1,0 +1,30 @@
+{
+  "$craft": {
+    "referenceId": "019edd4b-5c74-7440-9395-a321e5f13f6a"
+  },
+  "name": "Storm Spread (3 targets)",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/bb03a7d7-06a8-4bf7-9a03-ebe9c2cccf49",
+    "generation": {
+      "prompt": "A bold graphic illustration of a magical \"Storm Spread\" ability. In the center, three jagged, sharp bolts of electric lightning radiate outward from a central glowing core, striking in different directions to represent multiple targets. The composition is centered and symmetrical, emphasizing power and energy. The entire scene is framed within a thick, stylized denim-blue square outline, set against a stark, solid black background. Below the central lightning symbol, a large, clean Roman numeral \"X\" is positioned. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:57:05.605Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Lightning damage, up to 3 targets, 30 ft range, attack roll. Targets hit must pass a Might Save or be jolted, suffering Disadvantage on their next attack before the end of their next turn.",
+  "xpCost": 11,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Storm Spread (3 targets): a Mana-powered feat. 2 Lightning damage, up to 3 targets, 30 ft range, attack roll. Targets hit must pass a Might Save or be jolted, suffering Disadvantage on their next attack before the end of their next turn. Costs 2 Mana per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "storm-spread-2-targets",
+      "referenceId": "019edd4b-5772-70f8-a5e5-9b36d28db338",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

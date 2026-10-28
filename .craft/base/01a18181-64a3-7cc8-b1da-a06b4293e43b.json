@@ -1,0 +1,43 @@
+{
+  "name": "Shadow Tendrils",
+  "tags": [
+    "umbramancy",
+    "shadow",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/2d078bd5-d36c-4c4e-aace-efb04e73b6c6",
+    "generation": {
+      "prompt": "A flat vector icon of \"Shadow Tendrils.\" The design features a stylized, clenched fist striking downward, with sharp, twisting shadow vines and swirling tendrils erupting from the impact point to coil and bind an unseen target. Lineless composition using bold, simple geometric shapes and high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no gradients, no glow, no shading. Minimalist symbolic representation of umbramancy and restraint. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "3 Magic damage, melee, attack roll. On a hit, Might Save or Restrained until the end of its next turn.",
+  "xpCost": 7,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "enervating-shadow",
+      "referenceId": "d2a1fd7c-aec1-4132-9f17-6a9c47fd2a6f",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "shadow-binding",
+      "referenceId": "90f79ce7-f051-44ca-abb4-262c73cad031",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Your strike puts tendrils around the target.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "shadow-strike",
+      "referenceId": "79b1c50c-4ecb-4041-921a-8a4ddb7f0d7d",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

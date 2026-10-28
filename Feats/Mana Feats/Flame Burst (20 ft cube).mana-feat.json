@@ -1,0 +1,41 @@
+{
+  "$craft": {
+    "referenceId": "019edd4b-b173-7dd8-a442-0cd14c9d2782"
+  },
+  "name": "Flame Burst (20 ft cube)",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/6c5937c2-33cc-46ec-b296-f9d8b7904f87",
+    "generation": {
+      "prompt": "A bold graphic symbol of a \"Flame Burst\" centered within a stylized denim blue square outline, set against a solid black background. The symbol consists of a central off-white core erupting into sharp, jagged shards of red and olive green fire, arranged in a dynamic, explosive radial composition. Below the symbol, a clean Roman numeral \"X\" is rendered in warm off-white. The design uses flat, geometric shapes and high-contrast shadow blocks. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:54:49.838Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Fire damage, 20 ft cube, 30 ft range, Might Save, half damage on a successful save. Targets that fail are also Burning for up to 3 turns.",
+  "xpCost": 20,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "flame-detonation-30-ft-cube",
+      "referenceId": "019edd4c-b86f-7c90-b333-396deae5caaf",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "flame-burst-25-ft-cube",
+      "referenceId": "019edd4e-92d3-7e58-9c38-534949318d35",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Flame Burst (20 ft cube): a Mana-powered feat. 2 Fire damage, 20 ft cube, 30 ft range, Might Save, half damage on a successful save. Targets that fail are also Burning for up to 3 turns. Costs 2 Mana per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "flame-burst-10-ft-cube",
+      "referenceId": "019edd4b-a60a-73c0-bc3b-b0bbde8854ad",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

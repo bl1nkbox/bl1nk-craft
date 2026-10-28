@@ -1,0 +1,20 @@
+{
+  "name": "Mistform Step",
+  "rank": "D",
+  "effect": "Short teleport",
+  "featRank": 0.2,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "It stops being here and resumes being there. The mist between is cold and smells like rain on stone.",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, collapse into mist and reappear at a point it can see within 20 ft.",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

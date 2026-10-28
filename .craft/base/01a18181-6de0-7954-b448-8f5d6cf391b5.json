@@ -1,0 +1,38 @@
+{
+  "name": "Mending III",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/e214975c-4ec8-45f9-922f-083311408f21",
+    "generation": {
+      "prompt": "A graphic symbol representing \"Mending III,\" depicting a stylized, radiant heart centered within a series of concentric, interlocking geometric rings that evoke a sense of healing energy and orbital stability. The heart is composed of sharp, clean shards of light that converge at the center. The entire composition is encased within a bold, stylized blue square outline, centered against a solid black background. Below the symbol, a clean Roman numeral \"III\" is positioned. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:57:05.605Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Restore 6 Health, 30 ft range.",
+  "xpCost": 11,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "mending-iv",
+      "referenceId": "019edd4d-5bc4-74cc-aba4-ae085ca7086f",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "group-mending-3-allies",
+      "referenceId": "019edd4d-c691-74b0-9fcd-37ff188ee05c",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Mending III: a Mana-powered feat. Restore 6 Health, 30 ft range. Costs 3 Mana per use.",
+  "resourceCost": 3,
+  "actionEconomy": "2 Actions",
+  "prerequisites": [
+    {
+      "slug": "mending-ii",
+      "referenceId": "019edd4d-3b6e-7e58-9828-3b12d7dd2f3d",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

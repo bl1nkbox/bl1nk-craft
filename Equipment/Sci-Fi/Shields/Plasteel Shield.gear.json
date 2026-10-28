@@ -1,0 +1,72 @@
+{
+  "$craft": {
+    "referenceId": "946d4c4b-c44d-4260-b64a-0c19d4ff6271"
+  },
+  "cost": 25,
+  "kind": "Shield",
+  "name": "Plasteel Shield",
+  "slot": "Held",
+  "stat": "Might",
+  "tags": [
+    "held",
+    "melee",
+    "shield"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/9b8c5b6a-bd15-47d9-96dc-27bfeffd4685",
+    "generation": {
+      "prompt": "Anime digital art of a rugged sci-fi plasteel shield, centered as a product shot against a solid black background. The shield is constructed from heavy-duty industrial matte-grey plasteel with visible scuffs, scratches, and reinforced metallic edges showing wear and battle damage. Clean dark ink linework with bold cel shading and high-contrast flat color blocks. Dimensional form with detailed handles on the reverse side, emphasizing a functional, utilitarian military design. No text, no logos, no background elements.",
+      "status": "success",
+      "finishedAt": "2026-09-17T17:32:31.603Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +1 Defense.",
+  "rarity": "Common",
+  "setting": "Sci-Fi",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A rugged plasteel shield with a matte finish and scuffed reinforced edges.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 1,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

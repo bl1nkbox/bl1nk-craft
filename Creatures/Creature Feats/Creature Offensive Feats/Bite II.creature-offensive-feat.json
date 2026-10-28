@@ -1,0 +1,30 @@
+{
+  "$craft": {
+    "referenceId": "019ee2b4-e43e-7a08-bd2e-f5d27ff20207"
+  },
+  "name": "Bite II",
+  "rank": "D",
+  "effect": "+1 Might",
+  "featRank": 0.15,
+  "upgradesTo": [
+    {
+      "slug": "bite-iii",
+      "referenceId": "019ee2b5-2197-7b78-8d84-aae626ba4aed",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ],
+  "description": "",
+  "witIncrease": 0,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, 1 target within 5 ft, 2d6+Might to hit, 2 Physical damage.",
+  "mightIncrease": 1,
+  "prerequisites": [
+    {
+      "slug": "bite-i",
+      "referenceId": "019ee2b1-9c93-7474-99a7-2b368653a118",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ],
+  "healthIncrease": 0,
+  "finesseIncrease": 0
+}

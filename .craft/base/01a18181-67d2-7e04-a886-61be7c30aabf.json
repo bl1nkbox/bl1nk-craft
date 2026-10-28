@@ -1,0 +1,33 @@
+{
+  "name": "Frost Beam (30 ft line)",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/39096628-a468-42dc-8741-05e4e79cc27d",
+    "generation": {
+      "prompt": "A bold graphic illustration of a \"Frost Beam\" ability symbol. The central icon features a stylized, crystalline beam of freezing energy erupting forward in a sharp, linear blast, surrounded by jagged ice shards and concentric frozen ripples. The symbol is encased within a thick, stylized denim-blue square outline. The entire composition is set against a solid, deep black background. Below the central symbol, a clean, off-white Roman numeral \"X\" is centered. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:54:49.838Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Cold damage, 30 ft line, 30 ft range, Might Save, half damage on a successful save. Targets that fail are chilled, losing half their movement until the start of your next turn.",
+  "xpCost": 15,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "frost-beam-50-ft-line",
+      "referenceId": "019edd4e-fb5c-734c-9ec7-ef2ab9e1c770",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Frost Beam (30 ft line): a Mana-powered feat. 2 Cold damage, 30 ft line, 30 ft range, Might Save, half damage on a successful save. Targets that fail are chilled, losing half their movement until the start of your next turn. Costs 2 Mana per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "frost-bolt-ii",
+      "referenceId": "019edd48-5952-7908-80b7-61b456f283bf",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

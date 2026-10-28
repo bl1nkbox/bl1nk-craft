@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "019ee2d0-2841-77c0-a598-66cc7f52f8f8"
+  },
+  "name": "Camouflage VI",
+  "rank": "S",
+  "effect": "+1 Finesse; advantage on Stealth; may Hide as part of its Move",
+  "featRank": 0.65,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [
+    {
+      "slug": "camouflage-vii",
+      "referenceId": "019ee2d0-5a6f-7a10-a95a-cc07854f3d9c",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "description": "",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "camouflage-v",
+      "referenceId": "019ee2cf-81a6-7320-ac32-20aff3b55d45",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 1,
+  "vulnerabilities": []
+}

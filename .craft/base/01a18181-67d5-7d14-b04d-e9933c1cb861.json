@@ -1,0 +1,42 @@
+{
+  "name": "Sweeping Strike III",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/6ad0ec37-0eef-4c04-b5e6-60b0930b5b88",
+    "generation": {
+      "prompt": "A stylized, minimalist icon representing a \"Sweeping Strike.\" The composition features a bold, curved kinetic arc of a blade slicing through the air in a wide, horizontal motion, symbolizing a powerful melee sweep. The design is a flat vector symbol, centered and symmetrical, using only a solid indigo-violet color for the blade and motion arc against a deep, near-black background. No glow, no gradients, no shading. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "4 Physical damage, melee, attack roll. On hit, Finesse Save or the target suffers Sunder until the start of your next turn.",
+  "xpCost": 8,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "sweeping-strike-iv",
+      "referenceId": "019edd28-3a79-7cf0-8c30-87e6d25a40df",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "efficient-sweeping-strike",
+      "referenceId": "019edd2d-1cff-7f2c-bf3f-a29cfb46aa88",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Sweeping Strike III: a Stamina-powered feat. 4 Physical damage, melee, attack roll. On hit, Finesse Save or the target suffers Sunder until the start of your next turn. Costs 4 Stamina per use.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "sweeping-strike-ii",
+      "referenceId": "019edd28-2835-740c-ac62-9c73f255a733",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

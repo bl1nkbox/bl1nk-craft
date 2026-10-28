@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "c958fc95-5088-47ec-b87e-7187c59ebfcb"
+  },
+  "name": "Flicker Step",
+  "tags": [
+    "pyromancy",
+    "fire",
+    "movement"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/39a53f70-a964-4284-9db1-68e4edf24640",
+    "generation": {
+      "prompt": "A flat vector icon representing \"Flicker Step,\" featuring a stylized silhouette of a humanoid figure mid-dash. The figure is composed of bold, simple shapes, trailing three sharp, jagged flame-like streaks behind them to signify rapid, heat-driven movement. Lineless design with high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat colors only, no gradients, no glow, no shading. Minimalist composition, centered, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Move up to 30 ft in a straight line. You pass through fire and smoke unharmed. This movement is in addition to your normal Move.",
+  "xpCost": 5,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "fire-teleport",
+      "referenceId": "dfa360e0-2166-4832-996a-912916cd7a96",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Heat comes off you and you move faster than you should.",
+  "resourceCost": 2,
+  "actionEconomy": "Free Action, Once per turn",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

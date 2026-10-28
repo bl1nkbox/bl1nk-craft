@@ -1,0 +1,15 @@
+{
+  "$craft": {
+    "referenceId": "019f5dbe-5b08-7dd8-94bf-0ef5d80084db"
+  },
+  "name": "Throne",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/1b5cdb2f-15bd-40c5-bd5a-634933d73569/images/4f357151-6400-4591-8b1c-a7ea4f6d765e",
+    "generation": {
+      "prompt": "A high-detail character portrait of a noble claimant standing before the rusted, iron-bound gates of a ruined small keep. The figure is dressed in weathered regal attire—worn velvet and tarnished gold filigree armor—holding a heavy ancient key and a sword. The atmosphere is one of melancholy determination. In the background, the keep looms under a twilight sky, with ominous, glowing eyes of unseen monsters peering from the crumbling battlements. High-detail hand-drawn cartography style with crisp black ink linework, soft layered watercolor textures, and a vibrant yet grounded color palette. Dramatic lighting with soft drop shadows for depth, reminiscent of professional TTRPG sourcebook art. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-13T23:15:56.174Z"
+    }
+  },
+  "description": "You gain proficiency and Expertise in your choice of History, Insight, Intimidation, or Persuasion. In addition, you gain rightful ownership of a small keep somewhere in the world. However, the keep is currently home to one or more monsters, which must be cleared out before you can claim the keep as yours."
+}

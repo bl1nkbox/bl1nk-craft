@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "ee7477c6-07d0-4fb7-9ff8-067f13feb2ba"
+  },
+  "name": "Elemental Form (Ice)",
+  "tags": [
+    "cryomancy",
+    "ice",
+    "transformation"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/276fdeb1-d473-4154-b369-c719271985a9",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized human silhouette transforming into jagged crystalline ice, bold simple shapes, lineless. The figure is composed of sharp, geometric shards and frozen fractals. High contrast, two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain +2 Defense, +15 ft Speed, resistance to Physical damage and immunity to Cold damage.",
+  "xpCost": 34,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You become ice.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "resist-cold",
+      "referenceId": "b9ee5ccb-5c85-46ff-98a9-b05ebacee19c",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

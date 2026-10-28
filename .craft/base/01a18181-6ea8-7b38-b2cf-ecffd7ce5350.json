@@ -1,0 +1,33 @@
+{
+  "name": "Wall of Lies",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/74aa4e0b-f6ae-41db-b897-e5300bd4a2d2",
+    "generation": {
+      "prompt": "A bold graphic symbol representing \"Wall of Lies,\" consisting of a shimmering, fragmented geometric wall that splits and refracts into shards of illusion, centered within a stylized denim blue square frame. Below the symbol, a stark off-white Roman numeral \"X\" is positioned. The entire composition is set against a solid, void-black background. The imagery uses sharp, aggressive angles and overlapping planes to evoke a sense of deception and obscured sight. No text, no labels, no watermarks. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:57:05.605Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 2 Mana to create an illusory wall, fog bank, doorway, or terrain feature in a 15ft cube within 30ft for 1 minute. It blocks line of sight until a creature touches it or wins a Wit contest against your Wit.",
+  "xpCost": 12,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "perfect-fake",
+      "referenceId": "019f006b-5b88-7de4-90db-14dbc1a1cb08",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Line-of-sight illusion with counters.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "silent-image",
+      "referenceId": "019f006b-43ac-72a4-8b65-bcd098e18114",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

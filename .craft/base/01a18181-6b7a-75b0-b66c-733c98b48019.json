@@ -1,0 +1,37 @@
+{
+  "name": "Courage Chorus",
+  "tags": [
+    "control",
+    "social"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/73b9f57f-7d4f-4002-8005-6a857cb2e046",
+    "generation": {
+      "prompt": "A stylized symbolic representation of \"Courage Chorus,\" depicting a soaring, stylized musical note merging with a shielding heraldic crest. The composition is centered and symmetrical, evoking a sense of resonance and unwavering protection. The image features a bold, singular indigo-violet emblem set against a stark, near-black void. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:32:11.057Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 2 Mana to choose up to three allies within 30ft. Until the start of your next turn, they ignore the penalties from Frightened and gain +1 Defense.",
+  "xpCost": 12,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "resonant-dominion",
+      "referenceId": "019f006b-b824-77b8-b42e-b447a9c6439e",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Anti-fear team support.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "rally-chord",
+      "referenceId": "019f006b-a867-7528-a4ce-f9c63d01d884",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

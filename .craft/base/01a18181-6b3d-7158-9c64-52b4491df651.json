@@ -1,0 +1,15 @@
+{
+  "name": "Singularity Cannon",
+  "rank": "S+",
+  "effect": "+3 Wit",
+  "featRank": 0.5,
+  "upgradesTo": [],
+  "description": "A gravitic lance that folds space along its firing path. Only one has ever been recovered, and it ate the containment lab's floor.",
+  "witIncrease": 3,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, 60-ft line, each creature saves vs 13 for half, 7 Energy damage; failed saves are pulled 15 ft toward the center of the line.",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "finesseIncrease": 0
+}

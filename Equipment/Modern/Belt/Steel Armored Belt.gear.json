@@ -1,0 +1,70 @@
+{
+  "$craft": {
+    "referenceId": "a6bd7ee6-e452-4355-8599-abd2be827447"
+  },
+  "cost": 150,
+  "kind": "Worn",
+  "name": "Steel Armored Belt",
+  "slot": "Belt",
+  "stat": "Might",
+  "tags": [
+    "belt"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/26774c76-5aa2-41e4-bb94-130fe1e85d62",
+    "generation": {
+      "prompt": "Anime digital art of a Steel Armored Belt, centered on a plain black background. The belt is constructed from thick, overlapping plates of brushed industrial steel, showing subtle scratches and wear. At the center is an oversized, heavy mechanical buckle with visible bolts and gear-like teeth. Clean dark ink linework, bold cel shading, and high-contrast flat color blocks. Product-shot framing, dimensional 3D form, metallic textures, high contrast lighting. No text, no logos, no background elements.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:47:23.976Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +1 Might Save.",
+  "rarity": "Uncommon",
+  "setting": "Modern",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A thick metal belt of overlapping steel plates with an oversized mechanical buckle.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 1,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

@@ -1,0 +1,36 @@
+{
+  "$craft": {
+    "referenceId": "019fd804-9421-772e-87d5-54cd761da9fb"
+  },
+  "name": "Flame Lash IV",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/882e9b6f-479b-4749-a365-01688a7564e6",
+    "generation": {
+      "prompt": "A bold graphic illustration of a \"Flame Lash,\" depicted as a stylized, whip-like streak of intense fire and kinetic energy. The lash curls in a dynamic, aggressive arc, radiating sharp sparks and jagged heat waves. The entire composition is centered within a thick, stylized denim-blue square outline, set against a solid, void-black background. Below the symbol, a clean Roman numeral \"IV\" is prominently placed. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, and dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-08-06T17:33:40.539Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "5 Fire damage, melee, attack roll. On hit, Finesse Save or Burning for up to 3 turns.",
+  "xpCost": 23,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "flame-lash-v",
+      "referenceId": "019fd804-9421-772e-87d5-62cdde528e21",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Flame Lash IV: a Mana-powered feat. 5 Fire damage, melee, attack roll. On hit, Finesse Save or Burning for up to 3 turns. Costs 5 Mana per use.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "flame-lash-iii",
+      "referenceId": "019fd804-9421-772e-87d5-5302ae372e1b",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

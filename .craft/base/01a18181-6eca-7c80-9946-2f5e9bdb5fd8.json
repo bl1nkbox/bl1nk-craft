@@ -1,0 +1,40 @@
+{
+  "name": "Vezrath the Unbound (Named Contract)",
+  "rank": {
+    "slug": "summon-rank-iii",
+    "referenceId": "019f2952-1f06-7128-a4d6-4448ce65e66b",
+    "fileTypeSlug": "creature-rank"
+  },
+  "rawWit": 0,
+  "rawMight": 1,
+  "rawFinesse": -2,
+  "description": "The old names say Vezrath wore chains once, and the chains lost. A slab-shouldered titan spirit wrapped in cracked manacle-iron, it answers the Greater Named Contract to do one thing: break. Fire and frost roll off its hide; whatever it seizes gets torn apart with joyless, methodical strength.",
+  "utilityFeat": [
+    {
+      "slug": "large",
+      "referenceId": "019ee2d2-690a-79fc-b709-62dc5a97f6cb",
+      "fileTypeSlug": "creature-utility-feat"
+    },
+    {
+      "slug": "insulating-aura",
+      "referenceId": "019ee2d3-6812-7558-b2cd-8d8b77dc3500",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "rawHealthMax": -2,
+  "currentHealth": 21,
+  "defensiveFeat": [
+    {
+      "slug": "natural-armor-iv",
+      "referenceId": "019ee2cc-9c46-7748-86ec-47b5c84f84ac",
+      "fileTypeSlug": "creature-defensive-feat"
+    }
+  ],
+  "offensiveFeat": [
+    {
+      "slug": "rend-v",
+      "referenceId": "019ee2b5-8de2-7be0-a661-14adedec44d7",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ]
+}

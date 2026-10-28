@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "d1760231-a7e8-48ff-93fb-2412203b7fc8"
+  },
+  "name": "Dislocate",
+  "tags": [
+    "spatial-manipulation",
+    "space",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/9d593def-71ca-44f8-8fbb-8a8fc5013e37",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized humanoid figure being violently propelled backward by a spatial rift, depicted as a sharp, geometric fracture in space. The figure is tilted at a precarious angle, conveying a sudden loss of balance and forceful displacement. Lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "One target, 30 ft range, Might Save or Prone until the end of its next turn.",
+  "xpCost": 4,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "dimensional-timeout",
+      "referenceId": "2fff6e24-fae6-49d7-b8a7-8418a637bf7b",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You shove a target through space so it lands hard and off its feet.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

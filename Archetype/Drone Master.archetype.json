@@ -1,0 +1,53 @@
+{
+  "$craft": {
+    "referenceId": "6d00d2c9-ef64-4fcb-b317-4c2b8118e3e2"
+  },
+  "name": "Drone Master",
+  "genre": "Sci-Fi",
+  "rarity": "Uncommon",
+  "playsLike": "You fight through a small cloud of drones. One guards you, one scouts ahead and the rest swarm your enemies.\n\nStarting feats, pick two: Escort Drone, Survey Drone or Microdrone Swarm.\n\nThis archetype uses the Drone Handler and Tech Marksman branches.",
+  "description": "Drone masters run the machines that scout, guard and fight for crews across settled space. They rarely stand at the front, and they rarely need to.",
+  "lieIncrease": 0,
+  "witIncrease": 1,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "escort-drone",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-72786c799c1d",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "survey-drone",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-79d9b4ba8a68",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "microdrone-swarm",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-75ad280b2ae1",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Wit, +15 Energy, +1 Precision, +1 Awareness",
+  "energyIncrease": 15,
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 1,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 1,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

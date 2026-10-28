@@ -1,0 +1,27 @@
+{
+  "name": "Efficient Rapid Shot",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/eb103b6f-896f-49f9-8772-f6fe758ae7cc",
+    "generation": {
+      "prompt": "A bold graphic symbol representing \"Efficient Rapid Shot,\" featuring a stylized, sharp-edged arrow or projectile piercing through a series of fragmented, concentric speed lines and sonic bursts to evoke rapid motion and precision. Below the symbol, a large, stark Roman numeral \"X\" is centered. The entire composition is enclosed within a thick, weathered red square frame, set against a solid, deep black background. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-08-06T17:38:08.367Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "4 Physical damage, 30 ft range, attack roll. After the attack you may immediately move 5 ft for free.",
+  "xpCost": 16,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Efficient Rapid Shot: a Stamina-powered feat. 4 Physical damage, 30 ft range, attack roll. After the attack you may immediately move 5 ft for free. Costs 1 Stamina per use.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "rapid-shot-iii",
+      "referenceId": "019fd804-9421-772e-87d5-e65607776873",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

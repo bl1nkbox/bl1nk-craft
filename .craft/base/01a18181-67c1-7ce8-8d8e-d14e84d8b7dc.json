@@ -1,0 +1,27 @@
+{
+  "name": "Repair I",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/14bbb04a-5552-4e92-8e85-e09ef57bca3a",
+    "generation": {
+      "prompt": "A bold graphic symbol representing \"Repair,\" depicting a stylized, glowing mechanical wrench crossing a sparking energy bolt, centered within a distressed olive green square border. Below the symbol, a clean Roman numeral \"I\" is centered. The entire composition is set against a solid, deep black background. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T19:10:34.291Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Restore 2 Health, 30 ft range.",
+  "xpCost": 3,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "repair-ii",
+      "referenceId": "019edd55-d1d8-7784-807a-29a0ac6ad808",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Repair I: an Energy-powered feat. Restore 2 Health, 30 ft range. Costs 1 Energy per use.",
+  "resourceCost": 1,
+  "actionEconomy": "2 Actions",
+  "prerequisites": [],
+  "resourceCategory": "Energy"
+}

@@ -1,0 +1,72 @@
+{
+  "$craft": {
+    "referenceId": "fb2bd654-924c-4dec-94ec-27007f783a15"
+  },
+  "cost": 25000,
+  "kind": "Shield",
+  "name": "Aegis Shield",
+  "slot": "Held",
+  "stat": "Might",
+  "tags": [
+    "held",
+    "melee",
+    "shield"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/d70d6e88-3111-4211-aa4a-c9fae6eb0d05",
+    "generation": {
+      "prompt": "Anime digital art of a legendary Aegis Shield, centered on a plain black background. The shield is crafted from heavy, battle-worn steel with a prominent, broad central boss and a thick reinforced rim. The metal surface is heavily scarred with deep gouges and scratches from blocked blows, showing high-contrast metallic textures. Thick, padded brown leather straps are visible on the rear. Clean dark ink linework, bold flat color blocks, and sharp cel shading create a high-contrast product-shot render. Dimensional form, professional fantasy prop art.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:47:19.383Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +1 Might, +3 Defense. 1 Action: teleport up to 30 ft to a space you can see.",
+  "rarity": "Legendary",
+  "setting": "Fantasy",
+  "costUnit": {
+    "slug": "gold",
+    "referenceId": "01a022d5-5bc7-72cd-bfe9-23b21c54cf5e",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "Steel shield with a broad central boss and a reinforced rim. The face is scarred from blocked blows and the arm straps are thick padded leather.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 1,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 3,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

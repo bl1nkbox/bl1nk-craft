@@ -1,0 +1,32 @@
+{
+  "name": "Ensnare II",
+  "rank": "D",
+  "effect": "Restrain a target",
+  "featRank": 0.2,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [
+    {
+      "slug": "ensnare-iii",
+      "referenceId": "019ee2cf-4673-7b68-a6ce-a4cbebfe6e40",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "description": "",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, 1 target within 10 ft saves vs 8 or Restrained until it frees itself (1 Action).",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "ensnare-i",
+      "referenceId": "019ee2ce-b1c0-7ca8-898b-edfd8d7f0db8",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

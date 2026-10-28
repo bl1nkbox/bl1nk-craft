@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "019edd51-544a-79d4-b4d7-e69d5ade096f"
+  },
+  "name": "Pulse Lance",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/a6cc2724-789d-4420-9dd0-c17f135c7560",
+    "generation": {
+      "prompt": "A minimalist vector icon of a Pulse Lance, depicting a stylized, sharp projectile of pure energy streaking forward in a straight, piercing line. The composition is centered and symmetrical, focusing on the sleek, aerodynamic silhouette of a high-tech energy bolt. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "90 ft",
+  "effect": "2 Energy damage, 90 ft range, attack roll.",
+  "xpCost": 11,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Pulse Lance: an Energy-powered feat. 2 Energy damage, 90 ft range, attack roll. Costs 2 Energy per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "pulse-shot-ii",
+      "referenceId": "019edd51-2a72-7774-9955-65c8f9935be2",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

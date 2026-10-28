@@ -1,0 +1,19 @@
+{
+  "$craft": {
+    "referenceId": "019f5e5f-0039-746e-9410-a16e4d90c745"
+  },
+  "name": "Reactive Armor",
+  "rank": "D",
+  "effect": "Once per round, reduce one instance of damage taken by 1 (min 0); +2 HP",
+  "featRank": 0.25,
+  "upgradesTo": [],
+  "description": "Micro-charges detonate outward to meet incoming impacts, robbing them of force.",
+  "witIncrease": 0,
+  "actionEconomy": "Passive (1/round)",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 2,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0
+}

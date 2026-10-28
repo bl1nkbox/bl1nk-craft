@@ -1,0 +1,24 @@
+{
+  "name": "Curse",
+  "tags": [
+    "curses"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/54406674-79ba-4d62-8a82-38240f0f2edc",
+    "generation": {
+      "prompt": "A flat vector icon depicting a stylized, cracked shield being shattered by a jagged bolt of malevolent energy, symbolizing a failed guard. Lineless design with bold, simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat colors only, no glow, no gradients, no shading. Minimalist symbolic representation of a curse breaking a defense. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "One target, 30 ft range, Wit Save or Sunder for 1 minute.",
+  "xpCost": 24,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You can lay a curse on someone that makes their guard fail.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

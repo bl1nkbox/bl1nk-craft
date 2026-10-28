@@ -1,0 +1,41 @@
+{
+  "$craft": {
+    "referenceId": "019edd54-4896-7944-be79-1eab2eee08be"
+  },
+  "name": "Shock Beam (30 ft line)",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/1a1dee95-be17-4e39-950e-db096fad3378",
+    "generation": {
+      "prompt": "A minimalist vector icon representing a powerful electrical discharge. The composition features a sharp, jagged bolt of lightning extending in a straight, focused linear beam across the frame. The design uses bold, clean geometric shapes to convey speed and energy, centered on a deep black void. No text, no labels, no watermarks. Two-tone palette: solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Lightning damage, 30 ft line, 30 ft range, Finesse Save, half damage on a successful save. Targets that fail are Shocked until the start of your next turn.",
+  "xpCost": 25,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "shock-beam-50-ft-line",
+      "referenceId": "019edd54-7c6c-7404-97c1-550331579632",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Shock Beam (30 ft line): an Energy-powered feat. 2 Lightning damage, 30 ft line, 30 ft range, Finesse Save, half damage on a successful save. Targets that fail are Shocked until the start of your next turn. Costs 2 Energy per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "shock-shot-ii",
+      "referenceId": "019edd52-7021-7384-aaf5-d4683884372c",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

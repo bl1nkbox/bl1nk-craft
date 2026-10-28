@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "019edd56-d735-786c-9534-d90e4f3b80ce"
+  },
+  "name": "Cryo Burst (40 ft cube)",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/dba7038d-5ba2-417e-a8d8-0b7a359f4b9a",
+    "generation": {
+      "prompt": "A minimalist vector icon representing a \"Cryo Burst.\" The image features a stylized, geometric explosion of jagged ice crystals and frozen shards expanding outward in a cubic formation. The composition is centered and symmetrical, emphasizing a sudden, powerful blast of cold energy. No text, no labels, no watermarks. Two-tone palette: solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Cold damage, 40 ft cube, 30 ft range, Might Save, half damage on a successful save. Targets that fail are Restrained until the start of your next turn.",
+  "xpCost": 65,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Cryo Burst (40 ft cube): an Energy-powered feat. 2 Cold damage, 40 ft cube, 30 ft range, Might Save, half damage on a successful save. Targets that fail are Restrained until the start of your next turn. Costs 4 Energy per use.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "cryo-burst-25-ft-cube",
+      "referenceId": "019edd56-9f59-7850-bf9f-713c43badca1",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

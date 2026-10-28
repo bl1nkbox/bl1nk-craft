@@ -1,0 +1,45 @@
+{
+  "name": "Commoner",
+  "genre": "Fantasy",
+  "rarity": "Everyday Common",
+  "playsLike": "You grew up working a farm or a trade. You have no training for a fight, but you are hard to wear down and easy to trust.\n\nStarting feats: Village Welcome and Dawn to Dusk.\n\nThis archetype uses the Hardy and Might Training branches.",
+  "description": "Commoners are the farmers, millers, fishers and laborers who make up most of the realm. Few of them ever hold a sword. The ones who take to the road often surprise the heroes beside them.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "village-welcome",
+      "referenceId": "01a0dcf4-8db3-70e6-abd3-faf6db301b5b",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "dawn-to-dusk",
+      "referenceId": "01a0dcf4-8db3-70e6-abd3-f7bc1dccef5b",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "archetypeBonus": "+10 Health, +1 Endurance, +1 Awareness, +1 Influence (Persuade)",
+  "energyIncrease": 0,
+  "healthIncrease": 10,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 1,
+  "awarenessIncrease": 1,
+  "enduranceIncrease": 1,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

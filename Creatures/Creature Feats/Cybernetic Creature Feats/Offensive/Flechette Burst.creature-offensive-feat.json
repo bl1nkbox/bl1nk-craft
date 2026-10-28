@@ -1,0 +1,18 @@
+{
+  "$craft": {
+    "referenceId": "019f5e5f-0039-746e-9410-d30f19fbcf64"
+  },
+  "name": "Flechette Burst",
+  "rank": "F",
+  "effect": "+1 Finesse",
+  "featRank": 0.1,
+  "upgradesTo": [],
+  "description": "A chest-mounted launcher sprays a fan of razor slivers — cheap, loud, and effective in tight corridors.",
+  "witIncrease": 0,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, 15-ft cone, each creature saves vs 8 or takes 1 Physical damage.",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "finesseIncrease": 1
+}

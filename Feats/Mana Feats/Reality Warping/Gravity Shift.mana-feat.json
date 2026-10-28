@@ -1,0 +1,41 @@
+{
+  "$craft": {
+    "referenceId": "2ea7b2d8-ac81-4847-bf2f-844537f8d3de"
+  },
+  "name": "Gravity Shift",
+  "tags": [
+    "reality-warping",
+    "reality",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/8338dc6b-9400-4fc9-afe1-92951cb66822",
+    "generation": {
+      "prompt": "A flat vector icon representing \"Gravity Shift.\" The composition features a bold, stylized symbol of a heavy cube or a series of descending arrows suddenly snapping 90 degrees to the side, conveying a violent change in direction. Lineless, bold simple shapes with high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat colors only, no glow, no gradients, no shading. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "4 Physical damage, 25 ft cube, 30 ft range, Might Save, half damage on a successful save. Targets that fail are also Prone until the end of their next turn.",
+  "xpCost": 45,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "cataclysmic-shift",
+      "referenceId": "f69562df-2908-4339-8768-7dae59dff074",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You change which direction is down over a wide area and everything in it slams sideways.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "gravity-inversion",
+      "referenceId": "ae29f112-2ff8-4f90-8176-923be38c4aa9",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

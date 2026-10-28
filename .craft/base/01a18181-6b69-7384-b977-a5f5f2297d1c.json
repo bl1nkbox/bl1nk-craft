@@ -1,0 +1,31 @@
+{
+  "name": "Greater Frightened Field",
+  "tags": [
+    "combat",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/78f1beaa-a818-47b2-943d-94bc46c8e25b",
+    "generation": {
+      "prompt": "A stylized vector icon representing a \"Greater Frightened Field,\" depicting a central radiating eye or a jagged, pulsing shockwave emanating from a single point in a perfect circle. The design uses bold, aggressive geometric shapes to convey psychic pressure and fear. Two-tone palette: solid indigo-violet symbol on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Wit Save or Frightened for 3 turns, 30 ft range.",
+  "xpCost": 16,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Greater Frightened Field: an Energy-powered feat. Wit Save or Frightened for 3 turns, 30 ft range. Costs 1 Energy per use.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "frightened-field",
+      "referenceId": "019edd55-4bf2-72d8-ba5c-92b25971e949",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

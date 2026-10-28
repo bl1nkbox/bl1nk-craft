@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "019edd54-99d0-72a8-a89e-eb73f25ef0ae"
+  },
+  "name": "Pulse Beam (80 ft line)",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/ea400f8e-374b-4fa3-a01b-fd353719c2e7",
+    "generation": {
+      "prompt": "A minimalist vector icon depicting a powerful, concentrated beam of energy firing forward in a straight, piercing line. The composition is a stark, centered longitudinal blast extending toward the horizon, conveying immense speed and precision. The design uses only two colors: a solid, vibrant indigo-violet for the energy beam and a near-black background. No gradients, no glow, and no shading. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Energy damage, 80 ft line, 30 ft range, Finesse Save, half damage on a successful save.",
+  "xpCost": 65,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Pulse Beam (80 ft line): an Energy-powered feat. 2 Energy damage, 80 ft line, 30 ft range, Finesse Save, half damage on a successful save. Costs 4 Energy per use.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "pulse-beam-50-ft-line",
+      "referenceId": "019edd54-62fb-7334-898f-2310b034fc82",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

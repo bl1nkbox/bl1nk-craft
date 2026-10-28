@@ -1,0 +1,31 @@
+{
+  "name": "Sweeping Prone Strike II",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/d4401a21-1374-4c78-be14-35f4aa23562c",
+    "generation": {
+      "prompt": "A minimalist vector icon depicting a powerful low-angle melee attack. A stylized leg or weapon performs a wide, sweeping arc across the bottom of the frame, creating a sharp crescent-shaped motion trail that knocks an opponent backward. The composition is centered and balanced, focusing on the kinetic energy of the trip. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "3 Physical damage, melee, attack roll. On hit applies Prone until the end of its next turn.",
+  "xpCost": 12,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Sweeping Prone Strike II: a Stamina-powered feat. 3 Physical damage, melee, attack roll. On hit applies Prone until the end of its next turn. Costs 4 Stamina per use.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "sweeping-prone-strike-i",
+      "referenceId": "019edd2a-bdb9-7c4c-b99e-bc5a9b2fe25d",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

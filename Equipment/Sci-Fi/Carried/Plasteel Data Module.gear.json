@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "571e5cae-ab28-498f-a401-cee8dc5f79c6"
+  },
+  "cost": 150,
+  "kind": "Carried",
+  "name": "Plasteel Data Module",
+  "slot": "Carried",
+  "stat": "Might",
+  "tags": [
+    "carried",
+    "gear"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/bc05a46e-3db0-4732-bca3-274cfc22ab96",
+    "generation": {
+      "prompt": "Anime digital art of a Plasteel Data Module, a sleek handheld sci-fi data slab. The object is composed of brushed industrial metal and matte grey polymer, featuring a deep recessed interface port at one end and a small, glowing neon status light beside it. High-contrast cel shading with bold flat color blocks and clean dark ink linework. The module is rendered as a three-dimensional object, centered in a product-shot composition against a solid, plain black background. Dimensional form with sharp edges and a tactile, futuristic texture. No text, no logos, no background elements.",
+      "status": "success",
+      "finishedAt": "2026-09-17T17:32:24.987Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +1 Knowledge. +2 on Knowledge rolls to identify creatures.",
+  "rarity": "Uncommon",
+  "setting": "Sci-Fi",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "Data slab of polymer and metal with a recessed port at one end and a status light beside it. The whole thing lies flat against a palm.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 1,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

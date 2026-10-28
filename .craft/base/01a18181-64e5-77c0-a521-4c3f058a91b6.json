@@ -1,0 +1,49 @@
+{
+  "name": "Survivalist",
+  "tags": [
+    "survival",
+    "nature"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/be94eecb-195a-4f20-bc51-8e2acfd9e613",
+    "generation": {
+      "prompt": "Flat vector icon of a minimalist survivalist symbol, featuring a stylized silhouette of a pine tree intertwined with a hand-drawn compass rose and a small campfire. Lineless design with bold, simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:00:49.550Z"
+    }
+  },
+  "effect": "Passive. Permanent +1 Knowledge. You can keep yourself and up to five others fed and sheltered in empty country.",
+  "xpCost": 10,
+  "upgradesTo": [],
+  "description": "You can live off country that has nothing in it.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "resourceCategory": "None",
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 1,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

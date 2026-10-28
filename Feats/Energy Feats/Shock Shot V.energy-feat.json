@@ -1,0 +1,41 @@
+{
+  "$craft": {
+    "referenceId": "019edd52-85e2-7168-843c-ff97604b67ac"
+  },
+  "name": "Shock Shot V",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/4c6128ec-fbfa-48c7-8ba4-0a69ecfdd5d0",
+    "generation": {
+      "prompt": "A minimalist vector icon representing a high-voltage electrical discharge. A sharp, jagged lightning bolt strikes downward with precision, centered in a symmetrical composition. The design uses only two colors: a vivid indigo-violet for the bolt and a solid near-black for the background. No gradients, no glow, and no shading; only clean, flat shapes and hard edges. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "5 Lightning damage, 30 ft range, attack roll. On hit, Might Save or the target is Shocked until the start of your next turn.",
+  "xpCost": 47,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "shock-shot-vi",
+      "referenceId": "019edd52-8df4-7c58-927b-f5ba3f624670",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Shock Shot V: an Energy-powered feat. 5 Lightning damage, 30 ft range, attack roll. On hit, Might Save or the target is Shocked until the start of your next turn. Costs 7 Energy per use.",
+  "resourceCost": 7,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "shock-shot-iv",
+      "referenceId": "019edd52-7c8c-747c-a75f-1603f51f0c91",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

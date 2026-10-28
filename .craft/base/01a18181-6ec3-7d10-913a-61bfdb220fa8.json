@@ -1,0 +1,27 @@
+{
+  "name": "Power Shot VI",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/5efe810d-2fff-45a5-a2fb-67062378fc9a",
+    "generation": {
+      "prompt": "A bold graphic illustration of a powerful, concussive energy blast erupting from a central point, symbolizing a \"Power Shot.\" The composition is a centered, explosive burst of sharp, jagged shards and radiating shockwaves that convey immense kinetic force and physical impact. The imagery is contained within a thick, stylized red square frame, set against a solid, deep black background. Below the central explosive symbol, a clean Roman numeral \"VI\" is positioned prominently. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-08-06T17:38:08.367Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "7 Physical damage, 30 ft range, attack roll. On hit, Might Save or the target is knocked back 5 ft.",
+  "xpCost": 46,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Power Shot VI: a Stamina-powered feat. 7 Physical damage, 30 ft range, attack roll. On hit, Might Save or the target is knocked back 5 ft. Costs 7 Stamina per use.",
+  "resourceCost": 7,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "power-shot-v",
+      "referenceId": "019fd804-9421-772e-87d5-d7dc3ecb0b5a",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

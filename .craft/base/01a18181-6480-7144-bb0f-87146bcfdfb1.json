@@ -1,0 +1,37 @@
+{
+  "name": "Photon Dart",
+  "tags": [
+    "photomancy",
+    "light",
+    "ranged"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/ff872813-19bb-4191-ab7e-cfb15a408ce7",
+    "generation": {
+      "prompt": "Flat vector icon of a Photon Dart, featuring a sharp, stylized beam of light piercing forward in a straight, aggressive line. The design uses bold simple shapes and a lineless aesthetic. High contrast composition: a solid indigo-violet symbol representing a focused energy projectile set against a near-black background. Flat color only, no gradients, no glow, no shading. Minimalist geometric representation of a magical ranged attack. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "60 ft",
+  "effect": "1 Fire damage, 60 ft range, attack roll.",
+  "xpCost": 4,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "light-orb-volley",
+      "referenceId": "ee32180e-8e9e-446e-bce3-f327460ef6f9",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "searing-ray",
+      "referenceId": "97d0cea7-df5e-42bc-86a5-9e91acce636c",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You fire a focused beam of light at one target.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

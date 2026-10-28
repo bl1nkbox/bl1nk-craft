@@ -1,0 +1,18 @@
+{
+  "$craft": {
+    "referenceId": "019f5e5f-0039-746e-940f-ba1d22a0958f"
+  },
+  "name": "Entropic Grasp",
+  "rank": "D",
+  "effect": "+1 Might",
+  "featRank": 0.15,
+  "upgradesTo": [],
+  "description": "Its grip unmakes — buckles rust, weave rots, skin thins. Armor touched by it comes away from the fight years older.",
+  "witIncrease": 0,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, 1 target within 5 ft, 2d6+Might to hit, 2 Magic damage; on hit, target has -1 Defense until the end of its next turn.",
+  "mightIncrease": 1,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "finesseIncrease": 0
+}

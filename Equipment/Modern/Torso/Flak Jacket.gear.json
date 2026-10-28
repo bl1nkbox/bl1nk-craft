@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "9c736801-f86c-46d8-906e-2232291b50c4"
+  },
+  "cost": 40,
+  "kind": "Armor",
+  "name": "Flak Jacket",
+  "slot": "Torso",
+  "stat": "Might",
+  "tags": [
+    "armor",
+    "torso"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/24325ccd-a2e9-4b86-a8a8-1c2c1c66303c",
+    "generation": {
+      "prompt": "Anime digital art, product-shot render of a rugged modern Flak Jacket centered on a plain black background. The ballistic vest features a matte olive-drab nylon texture, heavy-duty reinforced plating, and detailed modular MOLLE webbing across the chest. Thick nylon straps and heavy-duty buckles are visible. Clean dark ink linework, bold cel shading, and high contrast with flat color blocks. Dimensional form with realistic material detail of synthetic fabric and hard armor inserts. No background, no characters, no text.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:43:14.826Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +1 Defense, Defense uses Finesse.",
+  "rarity": "Common",
+  "setting": "Modern",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A rugged ballistic vest with modular webbing, heavy nylon straps, and reinforced plating.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 1,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": true,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

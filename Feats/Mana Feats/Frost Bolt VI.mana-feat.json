@@ -1,0 +1,30 @@
+{
+  "$craft": {
+    "referenceId": "019edd4a-3327-79e0-b66b-ee0056d98e3a"
+  },
+  "name": "Frost Bolt VI",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/34b6115c-f677-4e95-8fed-bf42fbb1a521",
+    "generation": {
+      "prompt": "A graphic symbol representing a \"Frost Bolt,\" depicted as a stylized, jagged crystalline shard of ice radiating outward from a central arcane focal point. The design consists of sharp, geometric angles and explosive, splintering shapes to convey the impact of a magical projectile. The symbol is centered within a thick, stylized denim blue square frame, set against a solid, void-black background. Below the symbol, a bold Roman numeral \"VI\" is centered. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:57:05.605Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "6 Cold damage, 30 ft range, attack roll. On hit, Might Save or the target is chilled, losing half its movement until the start of your next turn.",
+  "xpCost": 83,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Frost Bolt VI: a Mana-powered feat. 6 Cold damage, 30 ft range, attack roll. On hit, Might Save or the target is chilled, losing half its movement until the start of your next turn. Costs 8 Mana per use.",
+  "resourceCost": 8,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "frost-bolt-v",
+      "referenceId": "019edd48-6723-7374-9a20-1b490a17542f",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

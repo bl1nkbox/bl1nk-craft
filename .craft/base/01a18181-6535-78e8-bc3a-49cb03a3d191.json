@@ -1,0 +1,33 @@
+{
+  "name": "Quick",
+  "tags": [
+    "speed",
+    "reflexes"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/27226178-b079-4149-b278-de6749daf907",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized wing and a lightning bolt intersecting to symbolize speed and reflexes, lineless design, bold simple shapes, high contrast. A solid indigo-violet symbol centered on a near-black background. Flat colors only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Passive. Permanent +1 Mobility and +1 Initiative.",
+  "xpCost": 8,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "fast",
+      "referenceId": "3940beb7-926d-4419-84e8-e239f8713e06",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "You are fast on your feet and faster to react.",
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "prerequisites": [],
+  "mobilityIncrease": 1,
+  "resourceCategory": "Stamina",
+  "initiativeIncrease": 1
+}

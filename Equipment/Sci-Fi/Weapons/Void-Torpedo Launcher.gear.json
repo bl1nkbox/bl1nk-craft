@@ -1,0 +1,72 @@
+{
+  "$craft": {
+    "referenceId": "0f5f8196-cacb-4ba0-b21a-91a64fd0a946"
+  },
+  "cost": 25000,
+  "kind": "Weapon",
+  "name": "Void-Torpedo Launcher",
+  "slot": "Held",
+  "stat": "Finesse",
+  "tags": [
+    "held",
+    "ranged",
+    "weapon"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/51782c77-87d7-47ac-a99b-7d99db4cc2ef",
+    "generation": {
+      "prompt": "Anime digital art of a Void-Torpedo Launcher, a heavy sci-fi shoulder-mounted weapon centered on a plain black background. The launcher features industrial matte grey and olive-drab plating with visible bolts and weathered edges. It has a wide, menacing launch tube; inside the bore, swirling neon purple void energy glows intensely, casting a violet light across the metallic surfaces. Clean dark ink linework, bold cel shading, and high-contrast flat color blocks. Product-shot framing, dimensional 3D form, high-detail mechanical plating, no background elements.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:36:22.116Z"
+    }
+  },
+  "range": "60 ft",
+  "damage": 4,
+  "effect": "While equipped: +3 damage to ranged Energy Feats. On a hit, Might Save or Prone until the end of its next turn. 1 Action, twice per day: make one attack with this weapon. On a hit, each creature within 5 ft of the target also makes the Might Save or is Prone until the end of its next turn.",
+  "rarity": "Legendary",
+  "setting": "Sci-Fi",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "Energy",
+  "weaponType": "Ranged",
+  "defenseStat": "Finesse",
+  "description": "Shoulder-mounted launcher in grey and olive plating with a wide launch tube. Purple energy turns over inside the tube before a shot.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 3,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

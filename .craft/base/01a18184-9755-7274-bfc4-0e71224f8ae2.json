@@ -1,0 +1,18 @@
+{
+  "deck": {
+    "slug": "standard-52-card-deck",
+    "referenceId": "019f5d98-87f0-74ac-be5c-d4c1c5ac3e9e",
+    "fileTypeSlug": "deck"
+  },
+  "name": "10 of Spades",
+  "rank": "10",
+  "suit": "Spades",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/1b5cdb2f-15bd-40c5-bd5a-634933d73569/images/548e925b-e106-4504-93e7-aebf93353579",
+    "generation": {
+      "prompt": "A high-detail fantasy playing card illustration for the 10 of Spades. The composition features a central, charismatic rogue or shadowy assassin dressed in midnight-blue leather armor and a deep cowl, holding a jagged obsidian dagger. The character is framed by ten intricately stylized spade symbols swirling around them like magical shards of glass. \n\nThe art style is high-detail hand-drawn cartography and character art in the style of Mike Schley, featuring crisp black ink linework combined with soft, layered watercolor textures. The palette consists of deep indigos, charcoal greys, and sharp silver highlights. The background is a weathered, cream-colored parchment texture with subtle coffee-stain gradients. Soft drop shadows provide depth to the character and the floating symbols. Elegant, ornate fantasy filigree borders the edges of the card. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-13T22:40:43.006Z"
+    }
+  }
+}

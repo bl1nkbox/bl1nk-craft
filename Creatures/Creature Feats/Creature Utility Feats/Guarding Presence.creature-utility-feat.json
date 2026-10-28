@@ -1,0 +1,23 @@
+{
+  "$craft": {
+    "referenceId": "01a0de62-c91b-74c8-b6e0-19b41c1223e8"
+  },
+  "name": "Guarding Presence",
+  "rank": "F",
+  "effect": "While this creature is next to an ally, that ally gains +1 Defense.",
+  "featRank": 0.1,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "It plants itself beside the people it protects and takes the blows meant for them.",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Rend III",
+  "rank": "C",
+  "effect": "+1 Might",
+  "featRank": 0.2,
+  "upgradesTo": [
+    {
+      "slug": "rend-iv",
+      "referenceId": "019ee2b5-40ff-7918-aa85-875e6c624643",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ],
+  "description": "",
+  "witIncrease": 0,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, 1 target within 5 ft, 2d6+Might to hit, 3 Physical damage.",
+  "mightIncrease": 1,
+  "prerequisites": [
+    {
+      "slug": "rend-ii",
+      "referenceId": "019ee2b1-c21b-74e8-8fb2-9bddb0a42b8d",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ],
+  "healthIncrease": 0,
+  "finesseIncrease": 0
+}

@@ -1,0 +1,45 @@
+{
+  "name": "Psion",
+  "genre": "Sci-Fi",
+  "rarity": "Common",
+  "playsLike": "You were born with psionics. You hear other minds and you can hurt them with a thought.\n\nStarting feats: Mind Lance and Thought Whisper.\n\nThis archetype uses the Mindbreaker Psychic and Telekinetic branches.",
+  "description": "Psions are rare people whose minds reach past their bodies. Most are found young and trained by the military or a research station, whether they want it or not.",
+  "lieIncrease": 0,
+  "witIncrease": 1,
+  "manaIncrease": 10,
+  "starterFeats": [
+    {
+      "slug": "mind-lance",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-d49fdb6d1b10",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "thought-whisper",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-d980e0ee1cac",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Wit, +10 Mana, +1 Wit Save, +1 Awareness, +1 Resolve",
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 1,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 1,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 1,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "6e9d3990-b0c8-445f-9ef2-94b0eedf75ca"
+  },
+  "cost": 150,
+  "kind": "Worn",
+  "name": "Ring of Readiness",
+  "slot": "Hands",
+  "stat": "Might",
+  "tags": [
+    "hands",
+    "ring"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/693cdbd7-309e-41b5-bd86-14e99e16a682",
+    "generation": {
+      "prompt": "Anime digital art of the Ring of Readiness, centered on a plain black background. The ring is crafted from brushed gunmetal with a matte, industrial finish and a single, thin, glowing crimson red line circling the outer band. High contrast, clean dark ink linework, bold cel shading, and flat color blocks. Product-shot framing, dimensional 3D form with realistic metallic texture and a sharp, vivid red accent. No text, logos, or background elements.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:36:22.116Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +1 Initiative.",
+  "rarity": "Uncommon",
+  "setting": "Fantasy",
+  "costUnit": {
+    "slug": "gold",
+    "referenceId": "01a022d5-5bc7-72cd-bfe9-23b21c54cf5e",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A gunmetal ring with a thin red line circling the band.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 1,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

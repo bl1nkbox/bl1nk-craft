@@ -1,0 +1,18 @@
+{
+  "deck": {
+    "slug": "standard-52-card-deck",
+    "referenceId": "019f5d98-87f0-74ac-be5c-d4c1c5ac3e9e",
+    "fileTypeSlug": "deck"
+  },
+  "name": "Ace of Clubs",
+  "rank": "Ace",
+  "suit": "Clubs",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/1b5cdb2f-15bd-40c5-bd5a-634933d73569/images/a7dbd513-4976-4787-b30f-8801213d2fdb",
+    "generation": {
+      "prompt": "A high-detail fantasy playing card illustration for the Ace of Clubs, designed in the style of Dungeons & Dragons concept art. The central image features a formidable warrior or a mystical druid clutching a heavy, ornate club made of iron-banded ancient oak, entwined with glowing emerald vines. The character is posed in a powerful, symmetrical stance, reflecting the prestige of an Ace. \n\nThe art style features crisp black ink linework with soft, layered watercolor textures and a vibrant, grounded color palette of forest greens, deep browns, and polished steel. Intricate filigree and celtic knots frame the edges of the card, integrating the \"Club\" symbol as a stylized clover-leaf emblem. Soft drop shadows provide depth to the character and weaponry. High resolution, professional fantasy card game art, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-13T22:40:43.006Z"
+    }
+  }
+}

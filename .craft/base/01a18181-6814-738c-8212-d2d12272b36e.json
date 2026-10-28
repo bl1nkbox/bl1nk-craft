@@ -1,0 +1,16 @@
+{
+  "name": "Fate Weave",
+  "rank": "S",
+  "effect": "Once per round, force one attack roll or save involving it to be rerolled",
+  "featRank": 0.9,
+  "upgradesTo": [],
+  "description": "It plucks the thread of a moment and the moment happens again, differently. Marksmen hate it more than anything alive.",
+  "witIncrease": 0,
+  "actionEconomy": "Passive (1/round)",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0
+}

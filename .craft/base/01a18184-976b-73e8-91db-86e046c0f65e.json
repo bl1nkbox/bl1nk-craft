@@ -1,0 +1,18 @@
+{
+  "deck": {
+    "slug": "standard-52-card-deck",
+    "referenceId": "019f5d98-87f0-74ac-be5c-d4c1c5ac3e9e",
+    "fileTypeSlug": "deck"
+  },
+  "name": "Queen of Hearts",
+  "rank": "Queen",
+  "suit": "Hearts",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/1b5cdb2f-15bd-40c5-bd5a-634933d73569/images/82e908df-afc6-4129-8c25-df2d51331502",
+    "generation": {
+      "prompt": "A high-fantasy portrait of the Queen of Hearts for a TTRPG playing card, designed in the detailed hand-drawn style of Mike Schley. The Queen is a regal, formidable figure wearing a lavish crimson gown of heavy velvet and silk, adorned with intricate gold embroidery and heart-shaped rubies. She wears a sharp, stylized golden crown and holds a jeweled scepter. Her expression is one of cold, calculating authority. The composition is a centered, symmetrical portrait against a rich, dark burgundy background with ornate floral filigree. Crisp black ink linework defines the edges, blended with soft, layered watercolor textures and a vibrant, royal color palette. Soft drop shadows provide depth to the fabrics and jewelry. High resolution, fantasy card art, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-13T22:58:00.675Z"
+    }
+  }
+}

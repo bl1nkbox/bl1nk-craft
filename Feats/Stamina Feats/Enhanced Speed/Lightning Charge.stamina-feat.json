@@ -1,0 +1,29 @@
+{
+  "$craft": {
+    "referenceId": "82472bfe-742d-4b1c-8bbb-215bd624f252"
+  },
+  "name": "Lightning Charge",
+  "tags": [
+    "enhanced-speed",
+    "speed",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/46438844-4497-49f3-9850-caa2a8b2fdd5",
+    "generation": {
+      "prompt": "A flat vector icon of a stylized lightning bolt slicing through a series of three vertical pillars, representing a high-speed charge in a straight line. Lineless design using bold, simple geometric shapes and high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist composition, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "2 Physical damage, 20 ft line, placed with its edge within 5 ft of you, Finesse Save, half damage on a successful save.",
+  "xpCost": 12,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You run straight through a long line of things.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

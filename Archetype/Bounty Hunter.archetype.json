@@ -1,0 +1,58 @@
+{
+  "$craft": {
+    "referenceId": "e65a7c43-5d24-422c-a6b4-a9483401218c"
+  },
+  "name": "Bounty Hunter",
+  "genre": "Sci-Fi",
+  "rarity": "Rare",
+  "playsLike": "You track people across star systems and bring them back. You tag them, snare them and finish the job with one clean shot.\n\nStarting feats, pick two: Tracer Tag, Bolas Cable, Bounty Shot or Hunter License.\n\nThis archetype uses the Piercing Shot, Chain Controller and Camouflage branches.",
+  "description": "Bounty hunters work for courts, colonies and anyone else with money and a name. The best of them have never lost a target, and their faces are known in every port.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "tracer-tag",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-4ab426d59933",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "bolas-cable",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-3d7aac898bb2",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "bounty-shot",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-436fa3336423",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "hunter-license",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-451a358d0ad4",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 1,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Might, +5 Health, +10 Stamina, +1 Stealth, +1 Awareness, +1 Influence (Intimidate)",
+  "energyIncrease": 0,
+  "healthIncrease": 5,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 10,
+  "stealthIncrease": 1,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 1,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 1,
+  "finesseSaveIncrease": 0
+}

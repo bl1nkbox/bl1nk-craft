@@ -1,0 +1,32 @@
+{
+  "name": "Flickering Darkness",
+  "tags": [
+    "umbramancy",
+    "shadow",
+    "movement"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/65994823-94be-497b-953b-642e1d96f20b",
+    "generation": {
+      "prompt": "Flat vector icon of two stylized, overlapping jagged silhouette portals representing a shadow leap. A bold, simplified human figure is captured in mid-stride, stepping from one sharp-edged void into another. Lineless design with bold simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Teleport up to 30 ft to a space you can see. Alternatively teleport up to 60 ft from one patch of shadow to another.",
+  "xpCost": 10,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "shadow-jaunt",
+      "referenceId": "f252c099-87c3-4c05-ae0a-dbf33cdd5fe1",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You step into one shadow and out of another.",
+  "resourceCost": 3,
+  "actionEconomy": "Free Action, Once per turn",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

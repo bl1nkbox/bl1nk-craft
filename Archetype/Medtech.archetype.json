@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "687b443e-ee1f-4b87-a395-00cc372119f7"
+  },
+  "name": "Medtech",
+  "genre": "Sci-Fi",
+  "rarity": "Common",
+  "playsLike": "You keep people alive with medgel, scanners and steady hands. When someone goes down, you are the one who runs to them.\n\nStarting feats: Medgel Patch and Biosign Read.\n\nThis archetype uses the Tactical Equipment branch.",
+  "description": "Medtechs serve on ships, in colony clinics and with every armed unit. Their scanners read wounds, poisons and alien diseases in seconds.",
+  "lieIncrease": 0,
+  "witIncrease": 1,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "medgel-patch",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-adf038a52832",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "biosign-read",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-a9ee6742b7aa",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Wit, +10 Energy, +2 Knowledge, +1 Resolve",
+  "energyIncrease": 10,
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 1,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 2,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

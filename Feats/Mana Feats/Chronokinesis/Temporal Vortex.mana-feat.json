@@ -1,0 +1,41 @@
+{
+  "$craft": {
+    "referenceId": "8c258b00-d09f-4875-b73b-e918e0e5e53a"
+  },
+  "name": "Temporal Vortex",
+  "tags": [
+    "chronokinesis",
+    "time",
+    "area"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/f7c3f430-a92f-4a6c-9bd2-64d67325249d",
+    "generation": {
+      "prompt": "A flat vector icon of a Temporal Vortex, depicted as a stylized, churning vertical column of fragmented geometric shards and swirling concentric arcs. The design uses bold, simple shapes to represent broken time spiraling inward. Lineless composition, high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat colors only, no gradients, no glow, no shading. Minimalist graphic design, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "4 Magic damage, 15 ft cube, 30 ft range, Might Save, half damage on a successful save. Targets that fail are also Restrained until the end of their next turn.",
+  "xpCost": 35,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "temporal-cataclysm",
+      "referenceId": "5c685b7f-478d-4ff8-aa66-b018c77cd2c5",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You open a churning column of broken time.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "temporal-distortion-field",
+      "referenceId": "3edeb0ba-d84f-444d-b2cb-c273088df6d2",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

@@ -1,0 +1,29 @@
+{
+  "$craft": {
+    "referenceId": "7be48d4e-1e7a-4ae0-ba6e-88fc6ddab8fc"
+  },
+  "name": "High-Explosive Round",
+  "tags": [
+    "tactical-equipment",
+    "equipment",
+    "ranged"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/38938bc9-bf5c-43b2-9041-9c5b173c627a",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized high-explosive artillery shell seen from a side profile, angled slightly. The design uses bold, simple shapes and lineless geometry to depict a tapered projectile with a distinct fuse cap. High contrast composition featuring a solid indigo-violet symbol centered on a near-black background. Flat color only, no gradients, no glow, no shading. Minimalist tactical aesthetic, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:19:57.344Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "3 Fire damage, 15 ft cube, 30 ft range, Finesse Save, half damage on a successful save.",
+  "xpCost": 31,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You load a high explosive round.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Energy"
+}

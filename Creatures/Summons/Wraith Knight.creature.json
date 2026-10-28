@@ -1,0 +1,41 @@
+{
+  "$craft": {
+    "referenceId": "01a0dcfe-ee31-73c9-8911-76b20022d124"
+  },
+  "name": "Wraith Knight",
+  "rank": {
+    "slug": "summon-rank-iii",
+    "referenceId": "019f2952-1f06-7128-a4d6-4448ce65e66b",
+    "fileTypeSlug": "creature-rank"
+  },
+  "tags": [
+    "summoned"
+  ],
+  "rawWit": 0,
+  "rawMight": -1,
+  "rawFinesse": 0,
+  "description": "A wraith in the shape of an armored knight. It fights with a heavy weapon, is hard to knock down and frightens enemies near it. It is summoned by the Arise (Wraith Knight) feat.",
+  "utilityFeat": [
+    {
+      "slug": "frightful-presence-i",
+      "referenceId": "019ee2ce-ad79-7900-b8fa-98842676538c",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "rawHealthMax": 0,
+  "currentHealth": 15,
+  "defensiveFeat": [
+    {
+      "slug": "hardy-iii",
+      "referenceId": "019ee2cb-e721-755c-bd92-a9e9415e873f",
+      "fileTypeSlug": "creature-defensive-feat"
+    }
+  ],
+  "offensiveFeat": [
+    {
+      "slug": "weapon-strike-iii",
+      "referenceId": "019f5e5f-0039-746e-9411-dfa2d829ba09",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ]
+}

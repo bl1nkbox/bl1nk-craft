@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "faadd76c-f781-4182-bedd-25348a7f5e9f"
+  },
+  "cost": 150,
+  "kind": "Worn",
+  "name": "Bronze Talisman of Restoration",
+  "slot": "Neck",
+  "stat": "Might",
+  "tags": [
+    "amulet",
+    "neck"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/9eb2aebd-b0ab-4f08-a837-4edf37b8eb3e",
+    "generation": {
+      "prompt": "Anime digital art, product shot of a Bronze Talisman of Restoration centered on a solid black background. The amulet is crafted from tarnished, weathered bronze with a deep patina, featuring a detailed embossed design of a radiating sunburst intertwined with curling organic vines. It is suspended by a coarse, braided hemp cord. Clean dark ink linework, bold cel shading, and high contrast flat color blocks. Dimensional form with realistic metal textures, professional object render, no background elements.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:47:19.383Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "+1 on Knowledge rolls to treat wounds.",
+  "rarity": "Uncommon",
+  "setting": "Fantasy",
+  "costUnit": {
+    "slug": "gold",
+    "referenceId": "01a022d5-5bc7-72cd-bfe9-23b21c54cf5e",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A tarnished bronze talisman of a sunburst and vines, hung on a hemp cord.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

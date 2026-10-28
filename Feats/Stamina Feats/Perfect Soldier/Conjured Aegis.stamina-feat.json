@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "3fc92afd-1122-4c5b-980a-c631648357fc"
+  },
+  "name": "Conjured Aegis",
+  "tags": [
+    "perfect-soldier",
+    "soldier",
+    "defence"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/fb4d1056-d9cb-44b7-b734-62ff95566c1e",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized magical shield of force, represented by a bold geometric crest and a translucent hexagonal energy barrier. Lineless design with simple, bold shapes. High contrast composition. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat colors only, no glow, no gradients, no shading. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain +2 Defense.",
+  "xpCost": 15,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "floating-blade",
+      "referenceId": "49824e8e-adca-4457-a1d6-44094d23b56d",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "You conjure a shield of force that holds in front of you.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

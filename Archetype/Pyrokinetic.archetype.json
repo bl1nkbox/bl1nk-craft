@@ -1,0 +1,53 @@
+{
+  "$craft": {
+    "referenceId": "4e54bcc4-68ce-4f7b-b2c4-5a9c3447878d"
+  },
+  "name": "Pyrokinetic",
+  "genre": "Modern",
+  "rarity": "Uncommon",
+  "playsLike": "You start fires with your mind. You set things burning at a distance and the heat never hurts you.\n\nStarting feats, pick two: Ignition Point, Heat Proof or Palm Flame.\n\nThis archetype uses the Pyromancy, Flame Lance and Hex of Embers branches.",
+  "description": "Pyrokinetics can raise the heat of anything they focus on until it bursts into flame. Most of them discover it by accident, often in a fire nobody can explain. Fire departments and insurance investigators keep quiet lists of them.",
+  "lieIncrease": 0,
+  "witIncrease": 1,
+  "manaIncrease": 15,
+  "starterFeats": [
+    {
+      "slug": "ignition-point",
+      "referenceId": "01a0dcf4-8db3-70e6-abd4-e07f15ef58db",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "heat-proof",
+      "referenceId": "01a0dcf4-8db3-70e6-abd4-de98bf96a5d1",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "palm-flame",
+      "referenceId": "01a0dcf4-8db3-70e6-abd4-e54fb0704106",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Wit, +15 Mana, +1 Finesse Save, +2 Precision",
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 2,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 1
+}

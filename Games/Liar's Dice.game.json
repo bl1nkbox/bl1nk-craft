@@ -1,0 +1,19 @@
+{
+  "$craft": {
+    "referenceId": "019f5e4f-721c-7818-9749-1f4f20f4546d"
+  },
+  "name": "Liar's Dice",
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/019e517e-193f-718c-adb4-79778aa237ce/images/1395a971-0025-41e7-9234-74f3264c2d59"
+  },
+  "rules": "# Liar's Dice Rules\n\n## Setup\n- Each player starts with **5 dice** and a cup\n- All players roll their dice simultaneously and look at their own results only\n- Keep your dice hidden from other players under your cup\n\n## Gameplay\n1. **First Turn:** The designated first player makes a bid (e.g., \"three fours\")\n2. **Next Players:** Either raise the bid OR call \"Liar!\" to challenge\n3. **Raising:** Must increase the quantity OR keep the same quantity and raise the face value\n4. **Challenging:** All players reveal their dice. Count the total of the bid face value.\n\n## Resolving a Challenge\n- If the actual count **meets or exceeds** the bid → **Challenger** loses one die\n- If the actual count is **less than** the bid → **Bidder** loses one die\n- Loser of the challenge starts the next round\n\n## Elimination\n- A player with **0 dice** is eliminated from the game\n- The last player with dice remaining **wins**",
+  "gameType": "Dice Game",
+  "deckCount": 1,
+  "objective": "Be the last player with dice remaining by outbidding or catching opponents in lies.",
+  "turnOrder": "Clockwise starting from the last loser",
+  "components": "5 dice per player, dice cups, a flat surface for rolling",
+  "maxPlayers": 8,
+  "minPlayers": 2,
+  "description": "Each player rolls their dice under a cup so only they can see them. Players take turns bidding on the total number of a specific face value across ALL players' dice. Each bid must raise the previous bid (higher quantity or same quantity with a higher face value). A player may challenge the previous bidder by calling \"Liar!\" instead of bidding. All dice are then revealed — if the actual count meets or exceeds the bid, the challenger loses a die; otherwise the bidder loses a die. A player with no dice remaining is eliminated. The last player with dice wins.",
+  "tableLayout": "Liar's Dice"
+}

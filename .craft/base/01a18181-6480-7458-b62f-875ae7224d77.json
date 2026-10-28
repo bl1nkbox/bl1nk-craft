@@ -1,0 +1,32 @@
+{
+  "name": "Prismatic Shroud",
+  "tags": [
+    "photomancy",
+    "light",
+    "defence"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/3f6050d9-eeb4-415d-af1c-119f6a8afd75",
+    "generation": {
+      "prompt": "A flat vector icon of a stylized human silhouette encased within a geometric, multi-faceted crystalline shell representing a prismatic shroud. The design uses bold, simple shapes and clean lineless geometry to suggest a defensive barrier of refracted light. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat colors only, high contrast, no gradients, no glow, no shading. no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 hour, you gain +2 Defense, +1 on saves and resistance to Fire damage.",
+  "xpCost": 52,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Shifting colour surrounds you and turns attacks aside.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "light-refraction",
+      "referenceId": "3176e4d2-b478-43a6-b7d1-20efdacfeed9",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

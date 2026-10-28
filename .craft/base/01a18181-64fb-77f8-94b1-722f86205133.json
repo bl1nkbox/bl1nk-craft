@@ -1,0 +1,32 @@
+{
+  "name": "Targeting System",
+  "tags": [
+    "tactical-equipment",
+    "equipment",
+    "ranged"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/40155545-0432-47d5-8912-09fc2e424029",
+    "generation": {
+      "prompt": "A flat vector icon of a futuristic tactical reticle and targeting crosshair, symbolizing a high-tech optic firing solution. The composition features a bold, centered circular HUD element with precise geometric alignment marks and a sharp central focal point. Lineless design using bold simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no shading. no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:19:57.344Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain +1 on attack rolls.",
+  "xpCost": 10,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "enhanced-targeting",
+      "referenceId": "6a1ca4fa-f8e0-4c0e-9219-3338f09f1a0a",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Your optics feed you firing solutions.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Energy"
+}

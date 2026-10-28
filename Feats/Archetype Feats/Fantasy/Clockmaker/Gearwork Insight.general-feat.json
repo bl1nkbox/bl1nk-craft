@@ -1,0 +1,42 @@
+{
+  "$craft": {
+    "referenceId": "01a0dcf4-8db3-70e6-abd3-ef0a2232e24d"
+  },
+  "name": "Gearwork Insight",
+  "tags": [
+    "archetype-feat",
+    "clockmaker"
+  ],
+  "effect": "After 1 minute of study you know how any lock, trap or machine works and how to jam it.",
+  "xpCost": 6,
+  "upgradesTo": [],
+  "description": "A Clockmaker feat. Characters with the Clockmaker archetype can take it free when they build the character. Anyone else can learn it later for 6 XP.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

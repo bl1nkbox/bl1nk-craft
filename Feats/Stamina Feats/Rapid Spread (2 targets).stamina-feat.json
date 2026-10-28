@@ -1,0 +1,40 @@
+{
+  "$craft": {
+    "referenceId": "019edd29-caba-7598-9079-34a2a0c1cc0c"
+  },
+  "name": "Rapid Spread (2 targets)",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/bd00d980-801f-4b92-8874-4979375e72be",
+    "generation": {
+      "prompt": "A minimalist vector icon representing a rapid melee strike. The composition features two stylized, sharp blade arcs slashing outward in opposite directions, intersecting at a central point to symbolize a dual-target attack. A dynamic motion trail follows the blades to indicate rapid movement and agility. Solid indigo-violet silhouette on a deep near-black background. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "3 Physical damage, up to 2 targets, melee, attack roll. After the attack you may immediately move 5 ft for free.",
+  "xpCost": 6,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "rapid-spread-3-targets",
+      "referenceId": "019edd29-d3ac-7f24-bfc4-a5dbf35823f5",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Rapid Spread (2 targets): a Stamina-powered feat. 3 Physical damage, up to 2 targets, melee, attack roll. After the attack you may immediately move 5 ft for free. Costs 3 Stamina per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "rapid-strike-ii",
+      "referenceId": "019edd28-6fe1-72b0-96cd-edeeec14233b",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

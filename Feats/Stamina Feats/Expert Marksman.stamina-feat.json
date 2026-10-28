@@ -1,0 +1,40 @@
+{
+  "$craft": {
+    "referenceId": "7f35e2a5-7e3d-42d4-9d71-b96e852bedb4"
+  },
+  "name": "Expert Marksman",
+  "tags": [
+    "ranged",
+    "combat"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/61974dd0-cdc6-4bd9-b761-01454e2c37b8",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized crosshair centered over a sharp, aerodynamic projectile or arrow tip, symbolizing precision and ranged combat. Lineless design using bold, simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist composition, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "90 ft",
+  "effect": "4 Physical damage, 90 ft range, attack roll.",
+  "xpCost": 28,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "master-marksman",
+      "referenceId": "bc9cf292-8784-4b54-87eb-bf4917b923b7",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "You shoot well under pressure, which is a different skill entirely.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "marksman",
+      "referenceId": "eccd3ae5-5eb8-4647-b0d9-655ce4da5177",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

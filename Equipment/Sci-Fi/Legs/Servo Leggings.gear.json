@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "d068d5f6-886b-478a-a261-0809c8ed54ed"
+  },
+  "cost": 15,
+  "kind": "Worn",
+  "name": "Servo Leggings",
+  "slot": "Legs",
+  "stat": "Might",
+  "tags": [
+    "legs",
+    "worn"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/aa783fd6-3633-47e5-925a-f8aa801b25f4",
+    "generation": {
+      "prompt": "Anime digital art of Servo Leggings, futuristic powered exoskeletal leggings centered on a plain black background. The gear features reinforced matte-grey synthetic fabric integrated with polished chrome hydraulic actuators at the hips and articulated mechanical joints at the knees. A compact, rectangular battery cell is mounted at the small of the back with glowing cyan indicator lights. Clean dark ink linework, bold cel shading, and high-contrast flat color blocks. Product-shot framing, dimensional sci-fi industrial design, focusing on the tactile contrast between the fabric and the metallic servos.",
+      "status": "success",
+      "finishedAt": "2026-09-17T17:32:31.603Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "",
+  "rarity": "Common",
+  "setting": "Sci-Fi",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "Powered leggings with a hip actuator and a battery at the small of the back.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

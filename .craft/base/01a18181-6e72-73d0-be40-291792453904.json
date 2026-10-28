@@ -1,0 +1,50 @@
+{
+  "name": "Clockmaker",
+  "genre": "Fantasy",
+  "rarity": "Uncommon",
+  "playsLike": "You build clockwork beasts, spring traps and wind-up tools. Your hound fights beside you and your traps catch what it misses.\n\nStarting feats, pick two: Clockwork Hound, Spring Snare or Gearwork Insight.\n\nThis archetype uses the Rune Engineer and Repair branches.",
+  "description": "Clockmakers are rare craftsmen who build machines of gears and springs. Their work is expensive and mistrusted, and most folk think it close to magic. Nobles pay well for their locks and their mechanical guards.",
+  "lieIncrease": 0,
+  "witIncrease": 1,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "clockwork-hound",
+      "referenceId": "01a0dcf4-8db3-70e6-abd3-eac8f442195e",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "spring-snare",
+      "referenceId": "01a0dcf4-8db3-70e6-abd3-f173ef47da5f",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "gearwork-insight",
+      "referenceId": "01a0dcf4-8db3-70e6-abd3-ef0a2232e24d",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Wit, +15 Energy, +1 Exertion, +2 Knowledge",
+  "energyIncrease": 15,
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 1,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 2,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

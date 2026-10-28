@@ -1,0 +1,218 @@
+{
+  "name": "bl1nk-first",
+  "description": "The core Craft Lite game system, stripped of setting content. Rules, GM instructions, feats, equipment, creature-building libraries, and example files — ready to build any world on top.",
+  "settings": {
+    "theme": {
+      "fonts": {
+        "body": "Fira Sans",
+        "heading": "Raleway"
+      },
+      "colors": {
+        "card": "#1a1d24",
+        "ring": "#6366f1",
+        "input": "#252833",
+        "muted": "#252833",
+        "accent": "#8b5cf6",
+        "border": "#374151",
+        "primary": "#6366f1",
+        "success": "#22c55e",
+        "secondary": "#2d3140",
+        "background": "#0f1115",
+        "foreground": "#f8f8fc",
+        "destructive": "#ef4444",
+        "cardForeground": "#f8f8fc",
+        "mutedForeground": "#9ca3af",
+        "accentForeground": "#ffffff",
+        "primaryForeground": "#ffffff",
+        "successForeground": "#ffffff",
+        "secondaryForeground": "#f8f8fc",
+        "destructiveForeground": "#ffffff"
+      },
+      "radius": "0.5rem",
+      "baseMode": "dark",
+      "presetId": "contemporary"
+    },
+    "image": {
+      "url": "https://media.craftrpgs.com/projects/019f961b-7e76-7f58-9f2d-6ecac88fe758/images/b2c3a0cc-e87c-44e8-b29b-83a7e1276188"
+    },
+    "gameSystemName": "Craft Lite",
+    "headlineLabel": "The Base System",
+    "headline": "A complete, genre-neutral 2d6 game system. Bring the world.",
+    "body": "Craft Lite is a simple, fast 2d6 RPG built on three stats (Might, Wit, Finesse) and three resource pools (Mana, Energy, Stamina). This project is the complete base system with the setting stripped out: full rules, GM instructions, a large feat and equipment catalog spanning fantasy, modern, cyberpunk, and sci-fi gear, creature-building tables with themed feat libraries, and a working memory system.\n\nExample files mark where your world's content goes — characters, creatures, locations, lore, factions, species, and game starts. Duplicate this project, replace the examples with your own world, and play.",
+    "galleryLayout": "filmstrip",
+    "imageStyleInstructions": "Fantasy digital art, lineless, bold flat shapes, high contrast.",
+    "autoImageGeneration": true,
+    "gmToolSettings": {
+      "research": true,
+      "generateNames": true,
+      "askPlayerToRoll": true,
+      "askUserQuestion": false
+    },
+    "rootMapFileReferenceId": "019f05ab-b272-7b34-a024-8705a5362d84",
+    "playerHandbook": {
+      "version": 1,
+      "chapters": [
+        {
+          "id": "welcome",
+          "title": "Welcome to Craft Lite",
+          "content": "Craft Lite is a fast, genre-neutral tabletop RPG. One roll drives everything: **2d6 + a stat**, meet or beat a target. If you can add two dice to a number, you can play.\n\nYour character is built on three stats and three resource pools:\n\n| | Governs |\n|---|---|\n| **Might** | Strength, toughness, heavy weapons |\n| **Wit** | Intellect, perception, magic and tech attacks |\n| **Finesse** | Agility, stealth, ranged and light weapons |\n\n| Pool | Powers |\n|---|---|\n| **Mana** | Magic feats |\n| **Energy** | Tech and device feats |\n| **Stamina** | Physical feats |\n\nAny character can use all three pools — a spell-slinging brawler with a plasma pistol is a legal build. Everything your character learns is a **Feat**, bought with XP. There are no classes and no levels; characters grow along a rank ladder from F to S+ defined by what they've bought.\n\nThis book teaches you to play. Chapter 2 builds your first character; chapters 3 and 4 cover rolling and fighting; chapters 5 and 6 cover growth and gear. For the full letter of the rules, the compendium files are the authority — start with <@019ee34a-9f2b-7d44-8c11-9c165bad7d7a> and the complete walkthrough in <@019f5ca8-0d15-7c00-8939-a463d4f5173e>."
+        },
+        {
+          "id": "making-a-character",
+          "title": "Making a Character",
+          "content": "Character creation walks you through a set of screens. The sheet does the math. You record your raw choices, and it adds every bonus from your species, archetype, feats and gear.\n\n1. **Concept.** Write one line about who your character is.\n2. **Species.** A plain Human has no stat bonus and picks two Human Feats. A Human variant gets +1 to one stat and picks one Human Feat. Each Human Feat is +3 to a skill or save, or +5 to a pool, and costs no XP.\n3. **Power source.** Pick Stamina, Mana or Energy as your main pool. You can still use all three later.\n4. **Rank.** Pick your starting rank, from F to S+. It sets your main pool and your Health. F-Rank starts with 10 of each. One pool stops at 40, so S and S+ put the rest in a second pool.\n5. **Stats.** Take the standard array for your rank (+2 / +1 / +0 at F-Rank), or use point buy (7 points at F-Rank).\n6. **General Feats.** Pick training, trades and skills. F-Rank picks up to 3.\n7. **Archetype.** Pick a genre (Universal, Fantasy, Modern, Cyberpunk or Sci-Fi), then an archetype from it.\n8. **Archetype feats.** Pick feats from your archetype's own branches.\n9. **Branch out.** Pick feats from one other tree. A Stamina, Mana or Energy tree also gives you extra points in that pool.\n10. **Gear.** Pick the world your gear comes from and how well off you are. Then choose torso armor, legs, feet and a main hand weapon.\n11. **Drive.** Write one thing your character wants.\n\nThe full tables for every rank are in <@019ee34a-b8f3-78a0-8333-e21e471be8bf>.\n\n## Species and archetypes\n\nYour species and archetype both show under Origin on your sheet. A species gives a small stat bonus and two Species Powers. An archetype gives bonuses to stats, Health, pools, skills, saves or Defense, plus General Powers that cost no XP. Craft Lite has 95 archetypes in five rarities, from Everyday Common to Legendary. Rarer archetypes give more. Each archetype file says how it plays and which feat branches it uses.\n\n## Experience\n\nYour Experience starts at **0**. Everything you pick during creation is free. An F-Rank character starts with about 40 XP worth of feats.\n\n## What \"rank\" means\n\nYour starting rank is where you begin, not a cap. As you spend XP your stats, pools and feats climb the same F to S+ ladder used for creatures. Nobody rolls rank. It tells the table roughly how much of the world you can take on."
+        },
+        {
+          "id": "rolling-the-dice",
+          "title": "Rolling the Dice",
+          "content": "When the outcome of an action is uncertain and failure would be interesting, roll **2d6 + the relevant number on your sheet** against a Difficulty:\n\n| Difficulty | Target |\n|---|---|\n| Easy | 6 |\n| Normal | 8 |\n| Hard | 10 |\n| Heroic | 12 |\n| Legendary | 14 |\n\nMeet or beat it and you succeed. If an action could fit two stats or skills, **you** choose which to use.\n\n## Advantage and Disadvantage\n\nRoll one extra d6 and keep the highest two dice (Advantage) or the lowest two (Disadvantage). One of each cancels out.\n\n## Doubles\n\n- **Double 6s** — critical success. Attacks deal double damage; other rolls gain an extra benefit.\n- **Double 1s** — fumble. You fail, and something extra goes wrong.\n\n## Skills\n\nEleven skills cover everything: **Exertion**, **Endurance**, and **Influence (Intimidate)** (Might); **Mobility**, **Stealth**, **Precision**, and **Influence (Lie)** (Finesse); **Awareness**, **Knowledge**, **Influence (Persuade)**, and **Resolve** (Wit). A bonus written \"+2 Influence\" applies to all three Influence skills; a bonus naming one applies only to that one. Your sheet's Saves & Skills panel already totals the governing stat plus every bonus from gear and feats — just roll 2d6 and add the printed number. Full skill descriptions are in <@019f61b9-e599-7399-be9b-ce74651d2d00>.\n\n## Saves\n\nA save is a reaction — something is happening *to* you. Roll **2d6 + the named save** against the effect's DC (usually **6 + the attacker's stat**). Sudden force is a **Might Save**, things you dodge are a **Finesse Save**, attacks on the mind are a **Wit Save**.\n\n## Contested rolls\n\nWhen two characters work directly against each other — sneaking versus a guard's Awareness, a lie versus a sharp eye — both roll and the higher total wins. **Ties go to the defender.**"
+        },
+        {
+          "id": "combat",
+          "title": "Combat",
+          "content": "A fight starts with everyone rolling **2d6 + Initiative**, once per fight. Initiative is Finesse plus every Initiative bonus on your sheet. Highest goes first.\n\n## Your turn\n\nYou have **Actions Per Turn** as printed on your sheet. The base is **2**. Any Action may be spent as a Move (30 ft, halved in difficult terrain). So a base turn is 2 Actions, 1 Move + 1 Action, or 2 Moves.\n\n| Action | Effect |\n|---|---|\n| **Attack** | 2d6 + stat vs the target's Defense. On a hit, deal the weapon's damage |\n| **Use a Feat** | Activate a feat and pay its Resource Cost. It takes 1 or 2 Actions, as the feat says |\n| **Dodge** | +2 Defense until your next turn |\n| **Help** | Ally within 5 ft gets +2 on their next roll. Outside combat, each helper gives +1, up to +2 |\n| **Dash** | An extra Move |\n| **Hide** | Your Stealth vs their Awareness |\n| **Use Item / Interact** | Drink, grab, pull the lever |\n\nThere are **no opportunity attacks**. Move freely.\n\n## Defense\n\n**Defense = 7 + the stat your torso armor names + every Defense bonus** from gear, your archetype and General Feats. Torso armor names Might, Finesse or Wit. With no torso armor you use Finesse. Defense caps at 20. Your sheet shows the total.\n\nWhen *your* feat forces someone else to save, your **Save DC = 6 + your relevant stat**. Mana and Energy feats use Wit. Stamina feats use the higher of Might or Finesse.\n\n## Free actions\n\nThe only free-action feats are movement feats, marked **Free Action, Once per turn**. You can use one movement feat per turn, and its movement comes on top of your normal Move. There are **no reactions**.\n\n## Getting hurt\n\nDamage comes off Health. At **0 you are Down**. Resistance halves damage, immunity zeroes it and vulnerability doubles it. Conditions like Prone, Stunned and Bleeding each have one line of rules. The table is in <@019ee34a-c942-7e54-bb9a-78dd85a65393>, and the full combat chapter is <@019ee34a-bedc-7a50-a795-dac70da9c8e5>."
+        },
+        {
+          "id": "feats-and-advancement",
+          "title": "Feats and Advancement",
+          "content": "Everything beyond the basics is a **Feat**, bought with XP. There are four types.\n\n- **General Feats** are training, professions, trades and skills. Most are passive and use no pool. They are the only feats that can raise a core stat, Defense or Actions per turn.\n- **Mana Feats** are magic. They spend Mana.\n- **Energy Feats** are tech. They spend Energy.\n- **Stamina Feats** are physical techniques. They spend Stamina.\n\nEvery feat lists its XP cost, its Resource Cost per use, its action, its effect and its prerequisites. Pools refresh on rest.\n\n## Clear-cut rules\n\n- Every feat is **1 Action**, **2 Actions**, **Passive**, or **Free Action, Once per turn**.\n- Free actions are for movement feats only. You can use one movement feat per turn, and its movement comes on top of your normal Move.\n- There are no reactions.\n- There are no per rest or per day limits. Only the Legendary Feats keep theirs. They need Character Power 14 to buy.\n- Every condition says how long it lasts. The default is until the end of the target's next turn.\n- A passive gives a permanent bonus that the sheet adds for you, such as \"Passive. Permanent +2 Awareness.\" Mana, Energy and Stamina feats can also give permanent bonuses to skills, saves, Initiative and Speed.\n- Feats never change other feats.\n\nThe full text is in <@019ee34a-ce81-7c84-a0b3-22075bdca34d>.\n\n## Branches and chains\n\nThe library has about 1,350 feats. Most sit in branch families such as Pyromancy, Cryomancy, Vitakinesis, Summoning, Weapon Mastery and Enhanced Strength. Your archetype names the branches it uses. Inside a branch, strong feats sit at the end of a chain, and you buy the early steps first. You may skip a prerequisite by paying **+40 XP**, but the whole chain is usually the better deal. The pricing behind every feat is open in <@019ee34a-f075-76e0-86dc-771a38a35651>.\n\n## Spending XP on yourself\n\nXP also raises stats, Health and pools directly. The cost climbs as the number grows. The tables are in <@019ee34a-a908-7154-97d5-a889775efab4> and <@019ee34a-ab99-7c58-acbd-b022b2fd0041>. Early Health costs 1 XP a point. A stat step costs 3 to 20 XP depending on how high it is. Pools cost 2 XP a point while small. Health soft-caps at 50 and a single pool at 40.\n\n## Stat-boosting General Feats\n\nOnly General Feats raise a core stat. Each one gives +1, costs 20 XP or more and ends a chain. You may hold at most **two** per stat."
+        },
+        {
+          "id": "gear",
+          "title": "Gear",
+          "content": "Every item is a **Gear** file. You wear or hold it in a slot, and everything in a slot adds to your sheet automatically.\n\n| Slot | Holds |\n|---|---|\n| Head, Face, Neck, Torso, Back, Hands, Belt, Legs, Feet | One worn item each |\n| Main hand | A weapon |\n| Off hand | A weapon or a shield |\n| Accessory 1, 2 and 3 | Carried items |\n| Pack | Everything else you own |\n\nThere is no limit on equipped items. Fill every slot you can. Items in your pack give nothing until you move them into a slot.\n\n## Weapons\n\nA weapon names the stat it attacks with. Roll 2d6 + that stat, and on a hit deal its damage. Some weapons also give a **Feat Damage Boost** to damaging feats of a matching pool and range. Your sheet uses the higher boost of your two held weapons, plus any boost from accessories. Read the total in the Feat Damage Boost panel.\n\n## Armor and Defense\n\nYour torso armor names Might, Finesse or Wit. Your Defense uses that stat.\n\n**Defense = 7 + that stat + every Defense bonus** from gear, your archetype and General Feats. With no torso armor you use Finesse. Defense caps at 20. Shields go in the off hand and add Defense.\n\n## Effects and uses per day\n\nEach effect opens with a line such as \"While equipped: +2 Precision, +10 Energy.\" Some gear also has an active use. If it heals or restores a pool, hits more than one creature, or lasts longer than one turn, it has uses per day, written like \"1 Action, twice per day\". Uses come back on a long rest.\n\n## Rarity and money\n\nGear runs Common, Uncommon, Rare, Very Rare and Legendary. Only Rare and rarer gear raises a core stat. Fantasy gear is priced in Gold and the rest in Credits. At creation you start Poor (Common only, 200), Comfortable (up to Rare, 2,000) or Wealthy (any rarity, 15,000). The design budget behind every item is in <@019ef148-86c1-7708-b54c-84ebc4104e2b>."
+        },
+        {
+          "id": "at-the-table",
+          "title": "At the Table",
+          "content": "Craft Lite is built to be run by an AI Game Master. A session is a conversation: describe what your character does in plain words, and the GM narrates, calls for rolls when stakes are real, and keeps the world's files up to date.\n\n## What a round of play looks like\n\nYou say what you attempt. If failure would be interesting, the GM names the skill and the Difficulty; you roll 2d6, add the number from your sheet, and the fiction moves. The GM never rolls for you — your dice are yours.\n\n## Resting\n\nA **Short Rest** takes 1 hour, and you can take up to 3 per day. It restores half your maximum Health, rounded up, and refills all three pools. A **Long Rest** takes 6 hours and you can take one per day. It restores everything, including gear uses per day. Healing feats and items restore Health too.\n\n## Getting Downed\n\nAt 0 Health you are **Down**, not dead — the GM instructions govern what happens next, and dying is a story event, not a bookkeeping one. Still: retreat is a legal move, and F-Rank characters who pick fights with A-Rank monsters get exactly what the rank ladder promises.\n\n## Quick reference\n\nTwo files are worth pinning: <@019ef6a1-ee9f-74e0-8fba-9eaab5a37954> for the numbers you'll want mid-scene, and <@019f5ca8-0d15-7c00-8939-a463d4f5173e> for the complete walkthrough of everything this handbook summarized. When this book and a compendium rule disagree, the compendium file wins.\n\n## The spirit of the thing\n\nOnly roll when it matters. Choose the stat that makes the best story when two could fit. Spend your pools — they refresh, and a dramatic *Cryo Burst* beats a cautious basic attack every time the tale is told afterward."
+        }
+      ],
+      "updatedAt": "2026-09-25T18:55:29.055Z"
+    },
+    "builderManual": {
+      "version": 1,
+      "chapters": [
+        {
+          "id": "what-this-is",
+          "title": "What This System Is For",
+          "content": "Craft Lite is a base layer: a complete, playable 2d6 engine with the setting deliberately stripped out. The intended workflow is **clone, replace the examples, play**. The rules, GM instructions, feat catalog, equipment catalog, and creature libraries all ship finished; your job as a builder is world content — characters, creatures, locations, lore, factions, species, and a game start — plus whatever mechanical extensions your setting needs.\n\n## Design commitments\n\nThree decisions shape everything, and extensions should respect them:\n\n- **One resolution mechanic.** 2d6 + stat vs a target, everywhere. New content should never introduce a second dice mechanic; it should introduce new *inputs* to the existing one (feats, gear bonuses, conditions).\n- **Everything is a feat.** There are no classes, levels, or spell lists — progression is a shopping trip priced in XP. This is what keeps the system genre-neutral: a fireball, a grenade, and a leg sweep are the same data shape with different pools and flavor.\n- **Stats are precious.** A whole archetype grants +1 or +2 to a stat. Every budget in the system flows from that scale, at roughly **1 stat point ≈ 10 resource points**. The fastest way to break Craft Lite is to hand out stat bonuses casually.\n\n## The three pools are genre dials\n\nMana, Energy, and Stamina are mechanically parallel on purpose — Stamina content is priced slightly differently, but the shapes match. A pure-fantasy setting can simply not stock Energy feats; a hard sci-fi one can drop Mana. Nothing else needs to change, which is why the equipment catalog spans fantasy, modern, cyberpunk, and sci-fi eras side by side.\n\nThe chapters that follow cover the workspace anatomy, then the three things you'll build most: feats, creatures, and gear, and finally balancing and reskinning."
+        },
+        {
+          "id": "the-workspace",
+          "title": "The Workspace",
+          "content": "The project's file types fall into five groups, and knowing which group a type belongs to tells you how to treat it.\n\n## Rules and references\n\n`rule` files are the system text — the compendium the handbooks summarize. <@019ee34a-9f2b-7d44-8c11-9c165bad7d7a> is the anchor. `reference` holds table-side summaries. Edit rules only when you mean to change the system for every table.\n\n## World content (yours to replace)\n\n`character`, `creature`, `location`, `lore`, `faction`, `species`, `archetype`, `game-start`. The shipped files here are **examples of the format**. Replace them. Do not pile new files next to them.\n\n- A **species** gives +2 in stats total, or +1 to a stat and +5 Health, plus two Species Powers. Humans trade the stat bonus for Human Feats. A plain Human gets two Human Feats, and a Human variant gets +1 to a stat (or +5 Health) and one Human Feat.\n- An **archetype** has a rarity, from Everyday Common to Legendary, and a genre. It gives bonuses plus General Powers that cost no XP. Rarer archetypes get a bigger budget and more powers.\n- A **game start** shows an opening that begins inside a real place.\n\n## Catalog content (extend, rarely replace)\n\nThe feat types (`general-feat`, `mana-feat`, `energy-feat`, `stamina-feat`), the single `gear` type with its `currency` files, and the creature-building libraries (`creature-offensive-feat`, `creature-defensive-feat`, `creature-utility-feat`, `creature-rank`). Every item is one Gear file. Its **kind** (Weapon, Armor, Shield, Worn, Carried, Tool or Consumable) says what it is, and its **slot** says where it goes on the sheet. These catalogs are big on purpose. The feat library alone is about 1,350 entries. Add to them following the pricing chapters, and prune only what your genre excludes.\n\n## GM behavior\n\n`gm-instructions` files tell the AI GM how to run the system. Each is named for the condition that fires it — \"A player character, NPC, or creature takes damage\" — and the body names exact schema fields. Keep that convention: a trigger whose name states its condition is discoverable; a slogan is not.\n\n## Play-state\n\n`encounter-tracker` and `action-card` support play at the table. Ship them empty or with starter shape; never bake world facts into them.\n\nA note on schemas: the file types are already readable in the workspace, so this manual doesn't restate field lists. It states intent — what makes an entry *fit*."
+        },
+        {
+          "id": "designing-feats",
+          "title": "Designing Feats",
+          "content": "Feats are priced by a component system, not by feel. Every Mana, Energy and Stamina feat's XP cost is the **sum of its parts** from the tables in <@019ee34a-f075-76e0-86dc-771a38a35651>. A base effect costs 2 to 4 XP. Damage, conditions, duration, range, targets, area and cost reduction each add more. Use the tables and your homebrew will sit level with the shipped library of about 1,350 feats.\n\n## Clear-cut rules\n\nNew feats follow the same rules as the shipped library.\n\n- **One action type.** Exactly 1 Action, 2 Actions, Passive, or Free Action, Once per turn. Free Action is for movement feats only. The movement comes on top of the normal Move, and a character uses one movement feat per turn.\n- **No reactions.** Nothing fires on another creature's turn.\n- **No rest limits.** No per rest or per day uses. Only the Legendary Feats keep them, as capstones. They need Character Power 14 to buy.\n- **Every condition has a length.** Write it out. The default is until the end of the target's next turn.\n- **One clear effect.** Damage, a condition, movement, a heal, a buff, a summon or a passive. Never write a feat that changes another feat.\n- **Passives go in fields.** Write \"Passive. Permanent +2 Awareness.\" and set the matching Increase field. Do not write situational bonuses such as \"+2 to Stealth at night\".\n\n## Conventions a good feat follows\n\n- **Resource Cost = total damage + 1 per condition**, minimum 1 for any active feat. Utilities default to 3. Passives cost nothing per use.\n- **Tag it Melee, Ranged, or Melee & Ranged, and list the range.** Weapons boost feats by pool and range. An untagged feat breaks the Feat Damage Boost on the character sheet.\n- **Put it in a branch.** Strong feats end a chain inside a branch family such as Pyromancy or Weapon Mastery. Archetypes name the branches they use, so a new feat in a branch reaches every archetype that uses it. Chain rules are in <@019ee34a-ce81-7c84-a0b3-22075bdca34d>.\n\n## General Feats are the guarded gate\n\nOnly General Feats may raise a core stat, Defense or Actions per turn. A stat feat gives +1, costs 20 XP or more and ends a chain. A character holds at most two per stat. Mana, Energy and Stamina feats may carry permanent skill, save, Initiative and Speed bonuses, but never a core stat.\n\n## Professions as General Feats\n\nWhen your setting needs a new competence such as Netrunning or Falconry, write it as a passive General Feat with a permanent skill bonus. Do not add a new skill to the sheet."
+        },
+        {
+          "id": "building-creatures",
+          "title": "Building Creatures",
+          "content": "Creatures are assembled, not authored from scratch: pick a rank (F through S+), take its base stat block, roll the feat-count die, and fill slots from the feat tables — slot one is always Offensive. The procedure, the base stat blocks, and the standard biological tables are in <@019ee704-ef57-79d8-9119-2eeecfe97afe>.\n\n## Three parallel libraries\n\nThe same procedure runs on three themed table sets: the standard biological tables, the augmented and mechanical tables in <@019f5e5f-0039-746e-9412-ce69adca2345>, and the supernatural tables in <@019f5e5f-0039-746e-9412-cb7dba42aa12>. All share the base stat blocks — only the feat flavor changes. A new setting usually needs zero new procedure and at most one new table set, and before writing one, check whether reflavoring an existing library gets you there — the feat entries are mechanics-first, so a \"Bite\" is a \"Hydraulic Clamp\" with no rules change.\n\n## Creature Power is the contract\n\nEvery feat carries a **Feat Rank**, and the creature sheet computes **Creature Power** itself (Health / 5 + stats / 10 + Feat Ranks + extra Actions). That number is also the creature's Threat Points in the Encounter Power & Rank Balancing rule. That single number is what the encounter balancer consumes, and it only works if new creature feats are ranked honestly against their table-mates. When you add a feat to a library, price its Feat Rank by comparison: find the two nearest existing feats in punch and slot between them.\n\n## When to hand-build\n\nThe dice are for speed and surprise; the house rules in the creature rules — themed builds, power targets — are for intent. A boss deserves a hand-picked feat list, but keep the accounting: even a set-piece monster totals its Feat Ranks, because the balancer doesn't care how the creature was made.\n\n## NPCs versus creatures\n\nRival adventurers and important NPCs are built as *characters* using the rank benchmarks in <@019ee34a-b8f3-78a0-8333-e21e471be8bf>, not as creatures — they get real pools and real feats. The creature system is for everything that doesn't need a character sheet's depth."
+        },
+        {
+          "id": "designing-equipment",
+          "title": "Designing Equipment",
+          "content": "Gear design is budget arithmetic plus flavor. The budgets, rarity tables and effect menu are in <@019ef148-86c1-7708-b54c-84ebc4104e2b>. This chapter explains the intent behind them.\n\n## One Gear type\n\nAll gear is one **Gear** file type. Set its **kind** (Weapon, Armor, Shield, Worn, Carried, Tool or Consumable) and its **slot** (Head, Face, Neck, Torso, Back, Hands, Belt, Legs, Feet, Held or Carried). Weapons and shields are Held. Carried items fill the three accessory slots. The catalogue sits in Equipment/ with Fantasy, Modern, Cyberpunk and Sci-Fi folders side by side, one subfolder per slot. Fantasy gear costs Gold and the rest costs Credits. Do not add vehicles as gear.\n\n## Bonuses live in fields\n\nEvery bonus goes in its Increase field, and the sheet adds it while the item sits in a slot. The effect text opens with a matching line, such as \"While equipped: +2 Precision, +10 Energy.\" A character can fill every slot, so there is no item cap to hold power back. Budget each slot on its own.\n\n## The golden rule\n\n**A stat increase is the most expensive thing gear can give.** +1 to a core stat equals +10 to a pool or Health. Only the rarest gear, mostly Very Rare and Legendary, raises a core stat.\n\n## Armor sets the Defense stat\n\nTorso armor names the stat Defense uses in defenseStat (Might, Finesse or Wit), and it may add Defense. Defense is 7 + that stat + every Defense bonus, capped at 20. Without torso armor, Defense uses Finesse.\n\n## Weapons have two damage tracks\n\nA weapon's damage is what its own attacks deal. Its Feat Damage Boost fields, such as manaFeatDamageBonusRanged, add damage to feats of that pool and range. The sheet uses the higher boost of the two held weapons, plus any accessory boost. Both tracks draw from the same budget, so a weapon that does both should be great at neither.\n\n## Active uses\n\nAn active effect states its action. If it heals or restores a pool, hits more than one creature, or lasts longer than one turn, give it uses per day, written \"1 Action, twice per day:\". Uses return on a long rest.\n\n## Rarity controls access\n\nRarity tiers keep stat gear late and scarce. At creation a character buys at one of three wealth levels. Poor allows Common only. Comfortable allows up to Rare. Wealthy allows any rarity. When you stock a shop or a hoard, use the rarity table to pace the party. Keep the best items behind story."
+        },
+        {
+          "id": "balancing-and-reskinning",
+          "title": "Balancing and Reskinning",
+          "content": "## Encounter balance\n\nThe balancing loop is in <@019ee654-af3f-7e34-a69d-f732b4487acb>. Each character sheet shows its **Character Power**. It is built from stats, combined pools and Health, after species, archetype and gear bonuses. Add every member's Character Power for Party Power, multiply by the difficulty you want, and spend the result as Threat Points on monsters. Each rank has a Threat value. Both sides reduce to the same numbers, the hits you can take and the feats you can use. Content that raises those without touching the score, such as free healing or cost-refunding gear, is invisible to the balancer. It will make your fights easier over time. Aim that kind of content at story use, not combat.\n\n## Archetype budgets\n\nArchetypes are priced in XP-equivalents. Use these tables when you write new ones.\n\n| Rarity | Budget | Powers |\n|---|---|---|\n| Everyday Common | about 50 | 2 |\n| Common | about 75 | 2 |\n| Uncommon | about 105 | 3 |\n| Rare | about 150 | 3 to 4 |\n| Legendary | about 200 | 4 to 5 |\n\n| Bonus | Price |\n|---|---|\n| +1 core stat | 20 |\n| +5 Health or pool | 10 |\n| +1 skill, save or Initiative | 4 |\n| +1 Influence (all three) | 12 |\n| +10 ft Speed | 5 |\n| +1 Defense | 10 |\n| One General Power | 8, 12 or 20 |\n\nEach archetype file sets its rarity, genre, playsLike (how it plays and which feat branches it uses), description, archetypeBonus, generalPowers and every Increase field. The full rules are in <@019ee34a-b8f3-78a0-8333-e21e471be8bf>.\n\n## Species pattern\n\nA species gives +2 in stats total, or +1 to a stat and +5 Health. It also gives two Species Powers. Humans are the exception. A plain Human gets no stat bonus and two Human Feats. A Human variant gets +1 to a stat (or +5 Health) and one Human Feat.\n\n## Reskinning to a setting\n\nWork in this order.\n\n1. **Pick your pools.** All three, or drop one. This decides which feat branches and gear folders you keep.\n2. **Write species and archetypes to the patterns above.** Set each archetype's genre and point its playsLike at the feat branches it uses. Rename freely, but re-budget carefully.\n3. **Replace the example world files.** Characters, locations, lore, factions, and a game start that opens inside a real place with real stakes.\n4. **Trim the catalogs** to your genre. Add the few setting feats and gear items your concept needs, priced by the rules in this manual.\n5. **Leave the GM instructions alone** unless your setting changes procedure. They cover dice, damage and XP pacing, and they work in any setting.\n\n## The test\n\nBefore shipping, build one F-Rank character through the creation flow and one encounter at Standard difficulty, all from your content. Where you had to make up a number, a budget chapter above has the answer. Where you had to make up a rule, think again. The system almost certainly covers it already."
+        }
+      ],
+      "updatedAt": "2026-09-25T18:55:29.055Z"
+    },
+    "firstSteps": {
+      "steps": [
+        {
+          "id": "builder-manual",
+          "body": "Ten minutes here saves an afternoon later. It explains what the system already does for you, so you do not rebuild something that is finished.",
+          "kind": "action",
+          "title": "Read the Builder's Manual first",
+          "action": {
+            "book": "builder",
+            "type": "read-handbook",
+            "chapterId": "what-this-is"
+          }
+        },
+        {
+          "id": "world-map",
+          "body": "Make one Location and set it as your root map. Everything else hangs off it — regions, towns, dungeons — and the map is what players see first.",
+          "kind": "action",
+          "title": "Draw your world map",
+          "action": {
+            "type": "create-file",
+            "fileTypeSlug": "location",
+            "setAsRootMap": true
+          }
+        },
+        {
+          "id": "first-lore",
+          "body": "One Lore file about the thing that makes your world yours: a war, a bargain, a disaster nobody talks about. One page is plenty. The GM reads these.",
+          "kind": "action",
+          "title": "Write one page of lore",
+          "action": {
+            "type": "create-file",
+            "fileTypeSlug": "lore"
+          }
+        },
+        {
+          "id": "first-character",
+          "body": "Build one playable character end to end. It is the fastest way to find out whether your feats, gear, and species actually hang together.",
+          "kind": "action",
+          "title": "Make your first character",
+          "action": {
+            "type": "create-file",
+            "fileTypeSlug": "character"
+          }
+        },
+        {
+          "id": "game-start",
+          "body": "A Game Start is where players drop in. Put them somewhere specific with something already going wrong. Without one, the project is a library, not a game.",
+          "kind": "action",
+          "title": "Write the opening scene",
+          "action": {
+            "type": "create-file",
+            "fileTypeSlug": "game-start"
+          }
+        },
+        {
+          "id": "cover-art",
+          "body": "Cover art is the first thing anyone sees. Generate one now, even a rough one — it is easier to replace a cover than to add one later.",
+          "kind": "action",
+          "title": "Give your game a cover",
+          "action": {
+            "type": "set-cover-image"
+          }
+        },
+        {
+          "id": "showcase",
+          "body": "The headline, the pitch, and the gallery. Say what the game is about and who plays it. This is the page that decides whether anyone opens your world.",
+          "kind": "action",
+          "title": "Write your showcase page",
+          "action": {
+            "type": "edit-overview"
+          }
+        },
+        {
+          "id": "assistant",
+          "body": "Ask it for a faction, ten NPCs, a dungeon, a rumor table. It can read every file you just made, so the more of the above you finished, the better it works.",
+          "kind": "action",
+          "title": "Let the assistant fill in the rest",
+          "action": {
+            "type": "open-assistant"
+          }
+        }
+      ],
+      "version": 1,
+      "welcome": "You have all of Craft Lite: 2d6 rolls, feat chains, gear, creatures, and a character sheet that does its own arithmetic. What you do not have yet is a world. These eight steps take an empty project to something you can sit down and play. Do them in order the first time; skip whatever you like after that.",
+      "updatedAt": "2026-09-02T18:44:47.939Z"
+    },
+    "isClonable": true,
+    "hideHeroTitle": false
+  }
+}

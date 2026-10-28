@@ -1,0 +1,56 @@
+{
+  "$craft": {
+    "referenceId": "2ac79f22-9280-4dc3-8fca-cda1308bd946"
+  },
+  "name": "Master Carpenter",
+  "tags": [
+    "crafting",
+    "profession"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/b67a00c2-99d9-4cfb-a658-478be8ec0575",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized carpenter's square and a heavy mallet crossed like a crest, representing the Master Carpenter. Lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist graphic design, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:00:49.550Z"
+    }
+  },
+  "effect": "Passive. Permanent +1 Knowledge, +1 Precision and +1 Awareness. You can build a sound shelter for six people from scrap in 1 hour.",
+  "xpCost": 18,
+  "upgradesTo": [],
+  "description": "Your work is the standard other builders are measured against.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "carpenter",
+      "referenceId": "59ec2ec6-f353-408a-abd7-b41f9c1fd362",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 1,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 1,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 1,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

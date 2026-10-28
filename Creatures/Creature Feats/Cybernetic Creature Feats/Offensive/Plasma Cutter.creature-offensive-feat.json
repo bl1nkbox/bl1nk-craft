@@ -1,0 +1,18 @@
+{
+  "$craft": {
+    "referenceId": "019f5e5f-0039-746e-9410-e8135ff6c689"
+  },
+  "name": "Plasma Cutter",
+  "rank": "A",
+  "effect": "+2 Might",
+  "featRank": 0.3,
+  "upgradesTo": [],
+  "description": "An industrial cutting torch scaled up into a weapon arm. It was designed to open ship hulls; armor is not a meaningful objection.",
+  "witIncrease": 0,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, 1 target within 5 ft, 2d6+Might to hit, 5 Fire damage; ignores Damage Reduction.",
+  "mightIncrease": 2,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "finesseIncrease": 0
+}

@@ -1,0 +1,33 @@
+{
+  "$craft": {
+    "referenceId": "79803098-67fe-4b86-b50a-b6488dd3d3fd"
+  },
+  "name": "Ward",
+  "tags": [
+    "protection"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/3a828a53-2ee9-4e44-8799-5d91f4e59077",
+    "generation": {
+      "prompt": "A flat vector icon of a stylized protective ward symbol. The composition features a bold, geometric shield shape intersecting with a circular mystical sigil, representing a magical barrier for a person or doorway. Lineless design with simple, bold shapes and high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat colors only, no glow, no gradients, no shading. no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "One ally within 30 ft gains +2 Defense for 1 minute.",
+  "xpCost": 10,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "shield",
+      "referenceId": "0e289496-b2b9-4601-b247-0b104a620fac",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You can set a protection on a person or a doorway.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

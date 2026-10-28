@@ -1,0 +1,20 @@
+{
+  "name": "Adaptive Subroutines",
+  "rank": "A",
+  "effect": "After taking damage, it gains Resist against that damage type until it takes a different type",
+  "featRank": 0.5,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "Center's combat firmware learns in real time. The second bullet always does less than the first.",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

@@ -1,0 +1,72 @@
+{
+  "$craft": {
+    "referenceId": "d910f715-404a-4c34-abaa-2aa22fc287cd"
+  },
+  "cost": 1000,
+  "kind": "Weapon",
+  "name": "Monowire",
+  "slot": "Held",
+  "stat": "Finesse",
+  "tags": [
+    "held",
+    "melee",
+    "weapon"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/dff5ac72-c7bf-481c-8054-0253dc07c5ec",
+    "generation": {
+      "prompt": "Anime digital art of a cyberpunk Monowire weapon, dead-center on a plain black background. The object is a sleek, industrial metal handle made of brushed titanium and matte carbon fiber, featuring a mechanical thumb catch and a precision spool. A single, impossibly thin, shimmering silver filament extends from the spool in a sharp, lethal curve, catching the light with a holographic glint. Clean dark ink linework, bold cel shading, and high-contrast flat color blocks. Product-shot framing, focusing on the dimensional form and metallic textures of the high-tech gear. No text, no background elements.",
+      "status": "success",
+      "finishedAt": "2026-09-17T17:19:07.128Z"
+    }
+  },
+  "range": "5 ft",
+  "damage": 2,
+  "effect": "While equipped: +2 Initiative, +1 damage to melee Energy Feats.",
+  "rarity": "Rare",
+  "setting": "Cyberpunk",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "Physical",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "Metal handle spooling a filament almost too fine to see against the hand. A thumb catch releases the spool and it reels back on its own.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 2,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 1,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

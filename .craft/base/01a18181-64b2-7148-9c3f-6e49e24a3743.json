@@ -1,0 +1,38 @@
+{
+  "name": "Shock Burst (25 ft cube)",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/718c4264-cc14-4936-8db2-b8591f4bf1a4",
+    "generation": {
+      "prompt": "A minimalist vector icon representing a \"Shock Burst.\" The composition features a stylized, isometric cube of jagged lightning bolts and electrical fractures, symbolizing a concentrated energy explosion. The design is a flat symbol centered on a near-black background, using only a solid indigo-violet for the lightning. High contrast, no gradients, no glow, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Lightning damage, 25 ft cube, 30 ft range, Finesse Save, half damage on a successful save. Targets that fail are Shocked until the start of your next turn.",
+  "xpCost": 45,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "shock-burst-40-ft-cube",
+      "referenceId": "019edd56-deb8-7c70-803a-d556ed380805",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Shock Burst (25 ft cube): an Energy-powered feat. 2 Lightning damage, 25 ft cube, 30 ft range, Finesse Save, half damage on a successful save. Targets that fail are Shocked until the start of your next turn. Costs 4 Energy per use.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "shock-burst-20-ft-cube",
+      "referenceId": "019edd52-b069-7a9c-931e-d18848bccf5d",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

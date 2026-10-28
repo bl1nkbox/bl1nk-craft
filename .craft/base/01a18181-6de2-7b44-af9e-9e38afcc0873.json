@@ -1,0 +1,27 @@
+{
+  "name": "Wall Run",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/9ec9f440-6b44-4191-85f5-f27e5118431c",
+    "generation": {
+      "prompt": "A dynamic, stylized graphic symbol representing \"Wall Run,\" depicting a sharp, abstract silhouette of a figure sprinting horizontally across a vertical plane, leaving behind a trail of jagged, kinetic speed lines. The composition is centered and symmetrical, encased within a thick, weathered red square border. Below the central icon, a bold Roman numeral \"X\" is positioned. The background is a solid, deep matte black. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:46:00.091Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Run up walls and along sheer surfaces as if they were level ground (counts as a flight Move) for 1 minute.",
+  "xpCost": 15,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "wall-run-sustained",
+      "referenceId": "019edd2c-9a11-71ec-a528-e8d34ee8e8e6",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Wall Run: a Stamina-powered feat. Run up walls and along sheer surfaces as if they were level ground (counts as a flight Move) for 1 minute. Costs 3 Stamina per use.",
+  "resourceCost": 3,
+  "actionEconomy": "Free Action, Once per turn",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

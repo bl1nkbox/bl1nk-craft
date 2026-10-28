@@ -1,0 +1,21 @@
+{
+  "$craft": {
+    "referenceId": "019f5d97-bce6-7eec-9edc-62865d2aa513"
+  },
+  "deck": {
+    "slug": "standard-52-card-deck",
+    "referenceId": "019f5d98-87f0-74ac-be5c-d4c1c5ac3e9e",
+    "fileTypeSlug": "deck"
+  },
+  "name": "5 of Spades",
+  "rank": "5",
+  "suit": "Spades",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/1b5cdb2f-15bd-40c5-bd5a-634933d73569/images/5b71af14-f7e3-42e4-81cc-beb3e816adc0",
+    "generation": {
+      "prompt": "A high-detail fantasy illustration for a playing card representing the 5 of Spades, designed in the style of Mike Schley. The composition features five stylized, ornate spade symbols arranged symmetrically, reimagined as gothic obsidian shards with silver filigree edges. The background is a rich, textured cream parchment with faint, occult geometric patterns etched in light gold ink. Crisp black ink linework defines the shapes, complemented by soft, layered watercolor washes in deep midnight blue and charcoal grey. Elegant flourishes and arcane scrollwork frame the edges of the card. Dramatic soft drop shadows give the obsidian shards a three-dimensional lift from the page. Vibrant yet grounded color palette, professional TTRPG cartography aesthetic, high resolution, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-13T22:48:45.308Z"
+    }
+  }
+}

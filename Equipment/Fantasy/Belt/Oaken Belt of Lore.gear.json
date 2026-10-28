@@ -1,0 +1,70 @@
+{
+  "$craft": {
+    "referenceId": "1d8deaa3-b994-4a6f-ab63-e7496ece6064"
+  },
+  "cost": 750,
+  "kind": "Worn",
+  "name": "Oaken Belt of Lore",
+  "slot": "Belt",
+  "stat": "Might",
+  "tags": [
+    "belt"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/f26e8c06-870b-42c8-8cd0-2b0a649b79d4",
+    "generation": {
+      "prompt": "Anime digital art, clean dark ink linework, cel shading, bold flat colors, high contrast. A product-shot render of the Oaken Belt of Lore centered on a plain black background. The belt is crafted from wide, textured bark-leather with a matte organic finish, featuring deeply carved ancient runes along its length. It is fastened by a prominent, polished bronze buckle shaped like a detailed owl's head. Dimensional form, bold color blocks, sharp edges, and vivid material contrast between the rough brown bark and the gleaming metallic bronze. No background elements, no text.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:56:21.313Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +2 Knowledge.",
+  "rarity": "Rare",
+  "setting": "Fantasy",
+  "costUnit": {
+    "slug": "gold",
+    "referenceId": "01a022d5-5bc7-72cd-bfe9-23b21c54cf5e",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A wide bark-leather belt carved with runes and fastened with a bronze owl-head buckle.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 2,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

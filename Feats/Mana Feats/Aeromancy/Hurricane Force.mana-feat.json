@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "21820ece-4d75-4403-bf42-1e5b6e00317d"
+  },
+  "name": "Hurricane Force",
+  "tags": [
+    "aeromancy",
+    "air",
+    "defence"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/6a39ca0f-e858-4e62-8268-58e67f18e408",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized hurricane vortex, lineless bold simple shapes. A symmetrical spiral of wind swirling upwards around a central vertical axis, conveying defensive power and aeromancy. High contrast, two-tone palette featuring a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist graphic design, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain +2 Defense, +2 on saves and resistance to Physical damage.",
+  "xpCost": 28,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "A standing vortex surrounds you.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "redirecting-winds",
+      "referenceId": "3a736b4a-8c88-41ef-bb98-abed57f384b2",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

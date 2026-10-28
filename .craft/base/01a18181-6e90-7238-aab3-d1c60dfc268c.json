@@ -1,0 +1,42 @@
+{
+  "name": "Arcane Blade II",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/6e2828ae-fc28-4001-bb9a-25e577bc348e",
+    "generation": {
+      "prompt": "A stylized, minimalist vector icon of a sleek sword blade forged from pure magical energy. The blade is depicted in a dynamic diagonal pose, with sharp, clean edges and a crystalline structure, representing a mana-powered weapon. No text, no labels, no watermarks. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:32:11.057Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "3 Magic damage, melee, attack roll.",
+  "xpCost": 5,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "arcane-blade-iii",
+      "referenceId": "019fd804-9420-7236-afbb-6eadf923532b",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "arcane-blade-sweep-2-targets",
+      "referenceId": "019fd804-9421-772e-87d5-1e106681acd3",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Arcane Blade II: a Mana-powered feat. 3 Magic damage, melee, attack roll. Costs 3 Mana per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "arcane-blade-i",
+      "referenceId": "019fd804-9420-7236-afbb-64dc3cdbe640",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

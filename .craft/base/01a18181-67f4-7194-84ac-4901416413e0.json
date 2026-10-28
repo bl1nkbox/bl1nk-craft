@@ -1,0 +1,5 @@
+{
+  "content": "Call for the save and wait for the roll before narrating.\n\n1. The target rolls 2d6 + its save vs the stated DC. Characters use `mightSave`, `finesseSave` or `witSave`. Creatures use the stat. If no DC is stated, use 6 + the caster's `wit`, `might`, or `finesse`, whichever the feat calls for.\n2. Success: the effect is resisted or halved as written. Failure: apply it fully.\n\nexception: if two stats could plausibly apply, let the player choose.\n",
+  "name": "A save is required, resist effect, save vs DC",
+  "description": "Trigger: A save is required, resist effect, save vs DC"
+}

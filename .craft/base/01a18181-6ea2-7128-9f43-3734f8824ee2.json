@@ -1,0 +1,40 @@
+{
+  "name": "Medic Module",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/2e1b685b-9735-4cc2-8c08-07caba793303",
+    "generation": {
+      "prompt": "A graphic symbol representing a \"Medic Module\" centered within a stylized olive green square frame against a solid black background. The symbol is a high-contrast, geometric fusion of a medical cross and a digital circuit board, depicted as a fragmented, explosive burst of shapes. Bold shards of denim blue and red intersect with off-white energy pulses, creating a sense of technological activation. Below the symbol, a bold Roman numeral \"X\" is centered. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T19:11:33.769Z"
+    }
+  },
+  "range": "5 ft",
+  "effect": "Your Utility Drone can heal one adjacent creature for 1 Health when you spend 1 Energy and 1 Action to command it.",
+  "xpCost": 8,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "drone-shield-projector",
+      "referenceId": "019f0052-d1bf-7564-a790-b0addf5334fe",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Limited tech healing.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "utility-drone",
+      "referenceId": "019f0052-9bff-76a0-bb68-efed718efc22",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Energy"
+}

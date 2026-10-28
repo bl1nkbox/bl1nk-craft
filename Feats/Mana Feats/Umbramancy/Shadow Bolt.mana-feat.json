@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "f1dd8fbf-017f-460a-ba9a-2f3c937f7dc6"
+  },
+  "name": "Shadow Bolt",
+  "tags": [
+    "umbramancy",
+    "shadow",
+    "ranged"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/bc38fb67-6a6e-4a85-b804-784a749161e1",
+    "generation": {
+      "prompt": "Flat vector icon of a jagged, stylized bolt of shadow energy streaking forward. The design uses bold simple shapes and lineless geometry to convey fast, destructive movement. High contrast composition featuring a solid indigo-violet symbol centered on a near-black background. Flat colors only, no glow, no gradients, no shading. no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "60 ft",
+  "effect": "2 Magic damage, 60 ft range, attack roll.",
+  "xpCost": 7,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "shadow-blast",
+      "referenceId": "5b0db99b-997e-457a-a3aa-c3e3a4f2a185",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You throw a bolt of shadow at one target.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

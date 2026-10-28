@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "4131abd2-8a69-44a5-8e7f-a32607b32e29"
+  },
+  "cost": 15,
+  "kind": "Worn",
+  "name": "Nano Collar",
+  "slot": "Neck",
+  "stat": "Might",
+  "tags": [
+    "neck",
+    "worn"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/eafe979c-f15b-49ff-8ed3-cc86ccc84db7",
+    "generation": {
+      "prompt": "Anime digital art, product-shot render of a Sci-Fi Nano Collar centered on a plain black background. The item is a sleek, flexible neck seal made of matte charcoal-grey synthetic polymer and reinforced carbon-fiber weave. It features a subtle metallic rim with magnetic locking points and glowing cyan micro-circuitry etched into the surface. Clean dark ink linework, bold flat color blocks, and high-contrast cel shading. The collar is displayed in a three-dimensional floating perspective, showcasing its soft-touch material and industrial precision. No text, no background elements.",
+      "status": "success",
+      "finishedAt": "2026-09-17T17:32:31.603Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "",
+  "rarity": "Common",
+  "setting": "Sci-Fi",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A soft collar that seals to a helmet ring on contact.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

@@ -1,0 +1,43 @@
+{
+  "$craft": {
+    "referenceId": "019f000c-8b62-7884-875a-b58fa0a590f6"
+  },
+  "name": "Barrier Dome",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/10a53da3-036a-42ac-bf06-009492ff99aa",
+    "generation": {
+      "prompt": "A bold graphic symbol representing a \"Barrier Dome,\" depicted as a stylized, shimmering translucent cube of energy with sharp angular edges, centered within a thick denim-blue square frame. The symbol uses dynamic, exploding geometric shards and concentric circular ripples to suggest a protective force field. The background is solid black. Below the symbol, a clean, off-white Roman numeral \"X\" is centered. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:59:07.237Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 2 Mana to create a 10ft cube barrier area centered on a point within 30ft until the start of your next turn. Creatures inside gain +1 Defense against attacks from outside the area.",
+  "xpCost": 8,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "aegis-dome",
+      "referenceId": "019f000c-9d71-786c-86ac-31e38b5c3870",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Area protection with simple targeting.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "personal-barrier",
+      "referenceId": "019f000c-7d92-75c4-996d-4fcc3f14c3df",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Mana"
+}

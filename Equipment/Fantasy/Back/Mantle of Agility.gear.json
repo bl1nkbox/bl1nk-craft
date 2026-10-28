@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "94bf83d2-0ca6-461c-9405-d268e0f95f88"
+  },
+  "cost": 750,
+  "kind": "Worn",
+  "name": "Mantle of Agility",
+  "slot": "Back",
+  "stat": "Might",
+  "tags": [
+    "back",
+    "cloak"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/4e6741d1-53e5-44a2-9312-5d580d40a5db",
+    "generation": {
+      "prompt": "Anime digital art of the Mantle of Agility, a sleek and lightweight fantasy cloak centered on a plain black background. The cloak features a sharp, streamlined drape with a high-collared neckline and an aerodynamic silhouette. Crafted from a shimmering, iridescent midnight-blue fabric with subtle metallic silver trim along the edges. Clean dark ink linework, bold flat color blocks, and crisp cel shading. High contrast product-shot framing, emphasizing the dimensional form and fluid folds of the material. No text, no background elements, only the cloak rendered in a high-contrast anime style.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:56:21.313Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +1 Finesse.",
+  "rarity": "Rare",
+  "setting": "Fantasy",
+  "costUnit": {
+    "slug": "gold",
+    "referenceId": "01a022d5-5bc7-72cd-bfe9-23b21c54cf5e",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A sleek, lightweight cloak with a sharp, streamlined drape.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 1,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

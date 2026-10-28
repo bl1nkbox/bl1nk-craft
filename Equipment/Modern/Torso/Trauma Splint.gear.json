@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "b5741df1-a150-4fa3-a96d-4898d8300d39"
+  },
+  "cost": 4000,
+  "kind": "Worn",
+  "name": "Trauma Splint",
+  "slot": "Torso",
+  "stat": "Might",
+  "tags": [
+    "armor-piece",
+    "torso"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/16832f98-0611-44f0-8725-610b6703585d",
+    "generation": {
+      "prompt": "Anime digital art of a Trauma Splint, a piece of advanced medical exoskeleton gear. The item features a sleek, charcoal-grey composite carbon-fiber frame with industrial-grade nylon straps in high-visibility orange. Small, glowing blue magnetic locks are integrated into the joints of the brace. The design is futuristic and utilitarian, presented as a three-dimensional object centered on a plain black background. Clean dark ink linework, bold cel shading, and high contrast flat color blocks. Product-shot framing, isolated object render.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:43:14.826Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +1 Might. 1 Action, twice per day: restore 2 Health to yourself.",
+  "rarity": "Very Rare",
+  "setting": "Modern",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "An advanced medical splint with a composite exoskeleton frame, adjustable nylon straps, and magnetic locks, built to keep the badly wounded on their feet.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 1,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": true,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

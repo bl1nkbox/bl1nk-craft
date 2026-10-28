@@ -1,0 +1,28 @@
+{
+  "$craft": {
+    "referenceId": "4647bf10-df5c-4bb6-8952-6e84f0189223"
+  },
+  "name": "Speak with Animals",
+  "tags": [
+    "nature",
+    "social"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/7ef2ca9c-9e84-49a4-af59-b723d17b6911",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized human profile facing a stylized bird profile, their silhouettes overlapping to form a single cohesive symbol of communication. Lineless, bold simple shapes, high contrast. A solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Passive. You can speak with animals and understand what they say back.",
+  "xpCost": 4,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Animals understand you and you understand them.",
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

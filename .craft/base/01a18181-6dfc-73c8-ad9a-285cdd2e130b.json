@@ -1,0 +1,43 @@
+{
+  "name": "Plasma Blade III",
+  "tags": [
+    "combat",
+    "melee",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/42cd7ce9-61e0-470d-8f07-967b9af4e548",
+    "generation": {
+      "prompt": "A stylized, minimalist vector icon of a futuristic plasma sword blade, centered and vertical. The design features a sharp, geometric energy blade composed of clean, bold shapes, suggesting intense heat and cutting power. The composition is a stark, two-tone contrast: a solid indigo-violet symbol set against a deep, near-black background. No glow, no gradients, no shading. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "4 Fire damage, melee, attack roll. On hit, Finesse Save or Burning until the end of its next turn.",
+  "xpCost": 11,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "plasma-blade-iv",
+      "referenceId": "019fd804-9420-7236-afbb-20c908978ded",
+      "fileTypeSlug": "energy-feat"
+    },
+    {
+      "slug": "efficient-plasma-blade",
+      "referenceId": "019fd804-9420-7236-afba-e6e7b3f4744f",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Plasma Blade III: an Energy-powered feat. 4 Fire damage, melee, attack roll. On hit, Finesse Save or Burning until the end of its next turn. Costs 4 Energy per use.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "plasma-blade-ii",
+      "referenceId": "019fd804-9420-7236-afbb-1a230b7fddec",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

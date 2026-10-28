@@ -1,0 +1,43 @@
+{
+  "name": "Afterimage",
+  "tags": [
+    "enhanced-speed",
+    "speed",
+    "defence"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/075a44ff-ea6d-4f93-bd66-c6b148d328b9",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized humanoid figure in a dynamic sprinting pose, with two overlapping ghostly silhouettes trailing slightly behind to represent a speed afterimage. Lineless design using bold, simple geometric shapes. High contrast, two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat colors only, no gradients, no glow, no shading. Minimalist composition focusing on the concept of motion and speed. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain +2 Defense.",
+  "xpCost": 15,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "speed-blur",
+      "referenceId": "75ba1768-d833-4137-8e7c-65be82bd3952",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "phase-dodge",
+      "referenceId": "da4fa120-d9d4-4a6b-bc49-9084cbe396e2",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "You move fast enough to leave an image behind.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "reflex-boost",
+      "referenceId": "aecef10a-e1ea-4c5b-bd70-d6f6b1b089f2",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

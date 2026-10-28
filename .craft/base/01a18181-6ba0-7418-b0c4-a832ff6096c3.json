@@ -1,0 +1,36 @@
+{
+  "name": "Sweeping Strike I",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/dd33a319-9c20-43d5-b28f-03ebc2e536d3",
+    "generation": {
+      "prompt": "A stylized, minimalist vector icon representing a sweeping melee attack. The composition features a dynamic, curved blade arc slicing horizontally across the frame, conveying powerful momentum and a wide strike. The image uses a strict two-tone palette: a solid indigo-violet symbol centered on a near-black background. No gradients, no glow, and no shading; only bold, flat shapes and high contrast. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "2 Physical damage, melee, attack roll. On hit, Finesse Save or the target suffers Sunder until the start of your next turn.",
+  "xpCost": 2,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "sweeping-strike-ii",
+      "referenceId": "019edd28-2835-740c-ac62-9c73f255a733",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "sweeping-prone-strike-i",
+      "referenceId": "019edd2a-bdb9-7c4c-b99e-bc5a9b2fe25d",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Sweeping Strike I: a Stamina-powered feat. 2 Physical damage, melee, attack roll. On hit, Finesse Save or the target suffers Sunder until the start of your next turn. Costs 2 Stamina per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

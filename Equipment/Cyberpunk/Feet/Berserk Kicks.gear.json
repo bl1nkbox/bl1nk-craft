@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "38c82eaf-34fa-4b9d-8112-ae815f4a2435"
+  },
+  "cost": 750,
+  "kind": "Worn",
+  "name": "Berserk Kicks",
+  "slot": "Feet",
+  "stat": "Might",
+  "tags": [
+    "feet",
+    "footwear"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/38b37b6b-95c5-4a00-991c-1f2aa72bfd7d",
+    "generation": {
+      "prompt": "Anime digital art of \"Berserk Kicks,\" a pair of chunky cyberpunk street sneakers centered on a plain black background. The shoes feature heavy, oversized silhouettes with reinforced matte-black protective panels over the toes and heels. Integrated into the thick midsole is a network of glowing red industrial cabling and fiber-optic conduits that emit a hot, intense crimson luminescence. Clean dark ink linework, bold cel shading, and high-contrast flat color blocks. Product-shot framing, showing the three-dimensional form of the footwear with a mix of synthetic leather and high-tech polymer textures. No text, logos, or watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:49:54.193Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +1 Might.",
+  "rarity": "Rare",
+  "setting": "Cyberpunk",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "Chunky street sneakers with reinforced panels over the toe and heel. Red cabling runs through the midsole where the cushioning would be. The cabling runs hotter the longer a fight goes on.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 1,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

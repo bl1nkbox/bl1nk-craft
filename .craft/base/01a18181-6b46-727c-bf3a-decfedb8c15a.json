@@ -1,0 +1,31 @@
+{
+  "name": "Charmed Field",
+  "tags": [
+    "combat",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/17418dca-bf6b-43d8-8706-16e9334376b3",
+    "generation": {
+      "prompt": "A minimalist vector icon representing a \"Charmed Field.\" The composition features a central, stylized hypnotic spiral expanding into a symmetrical radial pulse of energy waves, symbolizing a 30ft area of influence. The design is purely geometric and symbolic, evoking mental control and psychic allure. Two-tone palette: solid indigo-violet symbol centered on a near-black background. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Wit Save or Charmed until the end of its next turn, 30 ft range.",
+  "xpCost": 4,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "greater-charmed-field",
+      "referenceId": "019edd55-9120-74d0-b5d9-7a68b4731981",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Charmed Field: an Energy-powered feat. Wit Save or Charmed until the end of its next turn, 30 ft range. Costs 1 Energy per use.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Energy"
+}

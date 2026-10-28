@@ -1,0 +1,20 @@
+{
+  "name": "Camouflage Master",
+  "rank": "C",
+  "effect": "+1 Finesse; may Hide when lightly obscured; advantage on its first attack while Hidden",
+  "featRank": 0.3,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 1,
+  "vulnerabilities": []
+}

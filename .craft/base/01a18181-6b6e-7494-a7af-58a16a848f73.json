@@ -1,0 +1,31 @@
+{
+  "name": "Mass Stunned Field",
+  "tags": [
+    "combat",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/afa3d702-a2e8-418d-9e73-b922a5bcb0b8",
+    "generation": {
+      "prompt": "A minimalist flat vector icon depicting a \"Mass Stunned Field.\" The composition features a central, stylized burst of concentric energy waves radiating outward, symbolizing a kinetic shockwave. Two simplified, humanoid silhouettes are positioned on opposite sides of the burst, frozen in rigid, staggered poses to represent the stunned effect. The design uses bold, simple shapes with high contrast. Two-tone palette: solid indigo-violet symbols on a near-black background, flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Finesse Save or Stunned until the end of their next turn, up to 2 targets, 30 ft range.",
+  "xpCost": 6,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Mass Stunned Field: an Energy-powered feat. Finesse Save or Stunned until the end of their next turn, up to 2 targets, 30 ft range. Costs 1 Energy per use.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "stunned-field",
+      "referenceId": "019edd55-5464-7a44-b487-3e6b0ffdc999",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

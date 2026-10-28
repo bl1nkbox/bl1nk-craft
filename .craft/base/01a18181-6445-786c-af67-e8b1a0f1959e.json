@@ -1,0 +1,32 @@
+{
+  "name": "Evasive Gust",
+  "tags": [
+    "aeromancy",
+    "air",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/2dc8f418-3cad-44a8-bad6-9b58335640f5",
+    "generation": {
+      "prompt": "A flat vector icon depicting a stylized, swirling burst of wind knocking over a simple silhouette of a humanoid figure. The composition features bold, sweeping curves representing a powerful gust of air intersecting with a figure tilting backward at a sharp angle to signify being knocked prone. Lineless design using bold, simple shapes with high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat colors only, no gradients, no glow, no shading. no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "One target, melee, Might Save or Prone until the end of its next turn.",
+  "xpCost": 4,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "vortex-shackle",
+      "referenceId": "37a66572-39e9-4967-be62-dfc85dd690b6",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You knock one thing off its feet with a gust.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

@@ -1,0 +1,57 @@
+{
+  "$craft": {
+    "referenceId": "019edd1c-1193-7d48-8510-b0df3b2830ad"
+  },
+  "name": "Finesse Training I",
+  "tags": [
+    "combat"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/c7fa6c47-1a66-41ac-a313-ad3cd3282bb2",
+    "generation": {
+      "prompt": "A minimalist vector icon representing \"Finesse Training,\" featuring a stylized, elegant rapier blade intersecting with a sweeping, curved motion line to symbolize precision and agility. The composition is centered and symmetrical, using only two colors: a solid indigo-violet symbol set against a stark, near-black background. No gradients, no glow, no shading. Flat color only. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:38:24.815Z"
+    }
+  },
+  "effect": "Passive. Permanent +1 Mobility and +1 Precision.",
+  "xpCost": 8,
+  "upgradesTo": [
+    {
+      "slug": "finesse-training-ii",
+      "referenceId": "019edd1c-18e6-768c-a839-b5afdcb71475",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "description": "Footwork and hand drills that make the body quicker for good.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 1,
+  "persuadeIncrease": 0,
+  "resourceCategory": "None",
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 1,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

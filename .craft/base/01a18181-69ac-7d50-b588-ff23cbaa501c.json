@@ -1,0 +1,32 @@
+{
+  "name": "Dash II",
+  "rank": "D",
+  "effect": "+1 Finesse; its Move covers up to 35 ft instead of 30 ft",
+  "featRank": 0.2,
+  "moveBonus": 5,
+  "immunities": [],
+  "upgradesTo": [
+    {
+      "slug": "dash-iii",
+      "referenceId": "019ee2ce-dde7-7918-a365-87e799810ab9",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "description": "",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "dash-i",
+      "referenceId": "019ee2ce-a01c-7040-99fe-a36c2a6def7b",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 1,
+  "vulnerabilities": []
+}

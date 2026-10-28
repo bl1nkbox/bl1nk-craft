@@ -1,0 +1,32 @@
+{
+  "name": "Arm of Kunhaal",
+  "tags": [
+    "summoning",
+    "summoning",
+    "area"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/f1c7fb43-68f2-4347-831c-7a00fb719ae7",
+    "generation": {
+      "prompt": "Flat vector icon of a colossal, clawed monstrous arm emerging from a stylized circular portal, sweeping forward in a powerful linear strike. Lineless design using bold simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist composition focusing on the silhouette of the sharp claws and the portal's rim. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "3 Magic damage, 30 ft line, placed with its edge within 5 ft of you, Might Save, half damage on a successful save. Targets that fail are also Prone until the end of their next turn.",
+  "xpCost": 17,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "hand-of-thephtos",
+      "referenceId": "0620d9eb-8660-4274-a023-4b7cb624803b",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You open a portal and a huge clawed arm sweeps a long line in front of you.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

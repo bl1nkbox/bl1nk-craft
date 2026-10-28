@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "019edd4a-da22-70d0-81b0-f55f4c4ccbd3"
+  },
+  "name": "Venom Lance",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/07ab5314-d483-438d-a641-8e13fd9ac6d8",
+    "generation": {
+      "prompt": "A minimalist vector icon of a lethal, crystalline lance forged from solidified poison. The weapon is sleek and aerodynamic, trailing a sharp, stylized streak of toxic energy to represent its 90ft range. The composition is centered and symmetrical, focusing on the sharp point and jagged, crystalline textures of the projectile. A solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. Anime digital art, lineless, bold flat shapes, high contrast. no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:32:11.057Z"
+    }
+  },
+  "range": "90 ft",
+  "effect": "2 Poison damage, 90 ft range, attack roll. On hit, Might Save or Poisoned until the end of its next turn.",
+  "xpCost": 11,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Venom Lance: a Mana-powered feat. 2 Poison damage, 90 ft range, attack roll. On hit, Might Save or Poisoned until the end of its next turn. Costs 2 Mana per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "venom-bolt-ii",
+      "referenceId": "019edd4a-9d9e-7de4-baa7-b2dad6757579",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

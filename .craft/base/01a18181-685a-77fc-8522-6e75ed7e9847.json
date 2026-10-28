@@ -1,0 +1,28 @@
+{
+  "name": "Hardy III",
+  "rank": "C",
+  "effect": "+2 to saves vs conditions; immune to Prone",
+  "featRank": 0.4,
+  "upgradesTo": [
+    {
+      "slug": "hardy-iv",
+      "referenceId": "019ee2cc-a322-7c7c-b517-d3c7ba4c929d",
+      "fileTypeSlug": "creature-defensive-feat"
+    }
+  ],
+  "description": "",
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "hardy-ii",
+      "referenceId": "019ee2cb-ae4d-7664-b01c-917095ccc73d",
+      "fileTypeSlug": "creature-defensive-feat"
+    }
+  ],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0
+}

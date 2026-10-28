@@ -1,0 +1,42 @@
+{
+  "$craft": {
+    "referenceId": "019f0010-416f-7334-9d74-68591489c329"
+  },
+  "name": "Fortress Ward",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/3627c8ab-b280-43a2-aed7-dc6ace2425f2",
+    "generation": {
+      "prompt": "A stylized graphic emblem representing \"Fortress Ward,\" featuring a central, glowing geometric core surrounded by intersecting shards of crystalline energy and interlocking shield-like plates that form a protective cubic perimeter. The composition is centered and symmetrical, evoking a sense of absolute defense and magical fortification. The symbol is enclosed within a bold, stylized blue square outline, set against a solid, deep black background. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:59:07.237Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 3 Mana to create a 15ft cube barrier area within 30ft until the start of your next turn. Allies inside gain +2 Defense and resistance to one damage type you choose when you cast it.",
+  "xpCost": 22,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Capstone barrier that combines area defense and typed resistance.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "aegis-dome",
+      "referenceId": "019f000c-9d71-786c-86ac-31e38b5c3870",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "shared-shield",
+      "referenceId": "019f0010-3ae4-7b2c-b8db-7d91fbdf8339",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Mana"
+}

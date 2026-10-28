@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "127e3b78-7401-446b-978f-9a7dd8e74389"
+  },
+  "name": "Arise (Shadow Soldier)",
+  "tags": [
+    "necromancy",
+    "death",
+    "summon"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/c29084d7-6461-4862-af76-a61dd1f78c5b",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized skeletal warrior emerging from a pool of darkness, depicted as a bold, simplified silhouette. The figure is captured in a dynamic rising pose, emerging upward. Lineless design with bold simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist necromancy theme, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Summon 1 Summon Rank I shadow soldier within 30 ft for 1 minute. It uses the Shadow Soldier creature file. It acts on your turn and does what you tell it.",
+  "xpCost": 10,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "arise-shadow-warrior",
+      "referenceId": "3fbaa8a6-da18-408c-ada7-abec4052f923",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You raise a small corpse as a shadow soldier.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "019effd6-745c-77b4-811f-fb4c55ba97ac"
+  },
+  "name": "Unseen Operator",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/78d760d9-dfa7-4a74-a90f-04f9a0b78a2b",
+    "generation": {
+      "prompt": "A minimalist graphic symbol representing \"Unseen Operator,\" featuring a stylized, abstract eye merged with a digital clock gear and a stealthy silhouette of a hooded figure. The icon is centered within a bold, stylized denim blue square frame against a solid black background. Below the symbol, a clean Roman numeral \"X\" is centered. The composition is balanced and symmetrical, using sharp angles and geometric forms. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T19:07:35.451Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Spend 1 Mana to become Hidden until the end of your next turn.",
+  "xpCost": 18,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "A standalone feat that lets you vanish into stealth on your own turn.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "blank-presence",
+      "referenceId": "019effd6-6a45-7ec8-b645-698635cda65f",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "mirror-escape",
+      "referenceId": "019effd6-6d53-7a14-9891-4a09c1665832",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

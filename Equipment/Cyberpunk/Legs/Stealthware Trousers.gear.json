@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "f72f4295-075d-46d9-94cc-b17c2fa87bf4"
+  },
+  "cost": 150,
+  "kind": "Worn",
+  "name": "Stealthware Trousers",
+  "slot": "Legs",
+  "stat": "Might",
+  "tags": [
+    "legs",
+    "worn"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/263ebc93-2f03-4085-a884-0d633e69ee13",
+    "generation": {
+      "prompt": "Anime digital art, high-contrast product shot of Stealthware Trousers centered on a plain black background. The trousers are sleek, cyberpunk-style tactical pants made of an ultra-matte, light-absorbing charcoal black fabric that appears almost void-like. Clean dark ink linework defines the sharp tailoring, reinforced knee pads, and subtle utility pockets. Bold flat color blocks and cel shading emphasize the dimensional form and the non-reflective, light-eating texture of the material. No one is wearing them; they are rendered as a standalone gear item with crisp edges and professional composition. High contrast, bold outlines, vivid cel shading.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:49:03.982Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +1 Stealth.",
+  "rarity": "Uncommon",
+  "setting": "Cyberpunk",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "Matte fabric that eats light and makes almost no sound against itself.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 1,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

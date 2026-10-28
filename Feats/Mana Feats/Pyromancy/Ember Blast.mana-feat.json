@@ -1,0 +1,40 @@
+{
+  "$craft": {
+    "referenceId": "ee3c3944-bfa1-4cfa-84a6-83c175c283ea"
+  },
+  "name": "Ember Blast",
+  "tags": [
+    "pyromancy",
+    "fire",
+    "ranged"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/bf5f0da6-9374-4c4b-bf93-b998979ac066",
+    "generation": {
+      "prompt": "Flat vector icon of a concentrated, tight sphere of flame with sharp, stylized sparks radiating outwards. Bold simple shapes, lineless design, high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist pyromancy symbol. no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "60 ft",
+  "effect": "2 Fire damage, 60 ft range, attack roll. On a hit, Finesse Save or Burning until the end of its next turn.",
+  "xpCost": 9,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "fire-bolt-volley",
+      "referenceId": "36b2d1b9-a21f-4adc-94ee-febff14e14de",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "focused-inferno",
+      "referenceId": "d2ce631d-9f35-423a-9aa6-7a8771f0843f",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You throw a small tight ball of flame at one thing.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

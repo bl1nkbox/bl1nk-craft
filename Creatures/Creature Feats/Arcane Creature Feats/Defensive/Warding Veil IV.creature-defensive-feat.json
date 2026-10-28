@@ -1,0 +1,31 @@
+{
+  "$craft": {
+    "referenceId": "019f5e5f-0039-746e-940f-9d5609888258"
+  },
+  "name": "Warding Veil IV",
+  "rank": "B",
+  "effect": "+2 Defense, +4 HP",
+  "featRank": 0.7,
+  "upgradesTo": [
+    {
+      "slug": "warding-veil-v",
+      "referenceId": "019f5e5f-0039-746e-940f-a030510a1cc3",
+      "fileTypeSlug": "creature-defensive-feat"
+    }
+  ],
+  "description": "A skin of bent light and refusal. Blades slide, bullets curve, and the veil thickens with every rank of the welling that made it.",
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "warding-veil-iii",
+      "referenceId": "019f5e5f-0039-746e-940f-9abe25f4fb40",
+      "fileTypeSlug": "creature-defensive-feat"
+    }
+  ],
+  "healthIncrease": 4,
+  "defenseIncrease": 2,
+  "finesseIncrease": 0
+}

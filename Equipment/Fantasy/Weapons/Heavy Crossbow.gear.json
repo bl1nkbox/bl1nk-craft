@@ -1,0 +1,72 @@
+{
+  "$craft": {
+    "referenceId": "27f236dd-b3c2-4d83-94f3-09bdf7929496"
+  },
+  "cost": 250,
+  "kind": "Weapon",
+  "name": "Heavy Crossbow",
+  "slot": "Held",
+  "stat": "Finesse",
+  "tags": [
+    "held",
+    "ranged",
+    "weapon"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/dfa17dec-d31c-48f8-a9e0-da9a3aa15b9c",
+    "generation": {
+      "prompt": "Anime digital art of a heavy fantasy crossbow, centered on a plain black background. The weapon is crafted from matte dark steel with a thick, tensioned heavy-duty bowstring. Design features clean dark ink linework, bold flat color blocks, and sharp cel shading with high contrast. Product-shot framing showcasing the dimensional form, industrial steel texture, and sturdy mechanical construction. No background, no text, no characters.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:47:23.976Z"
+    }
+  },
+  "range": "60 ft",
+  "damage": 1,
+  "effect": "",
+  "rarity": "Uncommon",
+  "setting": "Fantasy",
+  "costUnit": {
+    "slug": "gold",
+    "referenceId": "01a022d5-5bc7-72cd-bfe9-23b21c54cf5e",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "Physical",
+  "weaponType": "Ranged",
+  "defenseStat": "Finesse",
+  "description": "A heavy crossbow of dark steel with a thick tensioned string.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

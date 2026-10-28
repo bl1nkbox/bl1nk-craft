@@ -1,0 +1,32 @@
+{
+  "name": "Focused Blow",
+  "tags": [
+    "enhanced-strength",
+    "strength",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/c2be1007-4b98-44e2-b63f-3a7b2e056012",
+    "generation": {
+      "prompt": "Flat vector icon of a clenched fist striking downward with immense force, captured at the moment of impact. Lineless design using bold, simple geometric shapes to convey power and precision. A solid indigo-violet symbol centered on a near-black background. High contrast, flat colors only, no gradients, no glow, no shading. Minimalist composition focusing on the silhouette of the strike. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "3 Physical damage, melee, attack roll.",
+  "xpCost": 4,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "seismic-strike",
+      "referenceId": "7b22818a-115b-4a1a-87d8-0b2c177d1bd0",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "You put everything into one measured hit.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

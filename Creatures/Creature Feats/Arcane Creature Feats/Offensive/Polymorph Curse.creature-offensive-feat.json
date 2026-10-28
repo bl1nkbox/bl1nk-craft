@@ -1,0 +1,18 @@
+{
+  "$craft": {
+    "referenceId": "019f5e5f-0039-746e-940f-e7f1fd163aba"
+  },
+  "name": "Polymorph Curse",
+  "rank": "B",
+  "effect": "+2 Wit",
+  "featRank": 0.25,
+  "upgradesTo": [],
+  "description": "Raw magic does not argue with what you are; it simply decides you are something else for a while.",
+  "witIncrease": 2,
+  "actionEconomy": "1 Action (1/encounter)",
+  "activeAbility": "1 Action, 1 target within 30 ft, Wit save vs 10 or it is transformed into a small harmless animal until the end of its next turn (it cannot act; taking damage ends the effect early) (1/encounter).",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "finesseIncrease": 0
+}

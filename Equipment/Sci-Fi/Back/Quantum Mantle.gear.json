@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "34402e23-703f-40b1-8806-d3a69874c2ff"
+  },
+  "cost": 25000,
+  "kind": "Worn",
+  "name": "Quantum Mantle",
+  "slot": "Back",
+  "stat": "Might",
+  "tags": [
+    "back",
+    "worn"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/a3b22611-9484-42fe-aa01-fc333a682361",
+    "generation": {
+      "prompt": "Anime digital art, product-shot of the Quantum Mantle, a futuristic sci-fi cloak centered on a plain black background. The garment is crafted from a sleek, iridescent obsidian-colored synthetic fabric with shimmering holographic highlights. The mantle exhibits a surreal spatial anomaly: the folds of the fabric warp and bend unnaturally, creating a visual distortion effect where the air and space behind the cloth seem stretched and distant. Clean dark ink linework, bold cel shading with high-contrast flat color blocks. Dimensional form showing heavy material weight contrasting with the glitch-like spatial warping of the quantum effect. No text, no background elements, isolated object render.",
+      "status": "success",
+      "finishedAt": "2026-09-17T17:32:24.987Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +2 Finesse. Resistance to Physical damage.",
+  "rarity": "Legendary",
+  "setting": "Sci-Fi",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A mantle that hangs slightly wrong, as though the air behind it is further away than it should be.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 2,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

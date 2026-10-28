@@ -1,0 +1,32 @@
+{
+  "name": "Catastrophic Discharge",
+  "tags": [
+    "electromancy",
+    "lightning",
+    "area"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/3828409f-7014-40da-bc0a-0ca598ee11d4",
+    "generation": {
+      "prompt": "Flat vector icon of a violent electrical explosion, depicted as a central burst of jagged, intersecting lightning bolts radiating outward in a symmetrical, explosive pattern. Bold simple shapes, lineless design, high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "5 Lightning damage, 30 ft cube, placed with its edge within 5 ft of you, Finesse Save, half damage on a successful save. Targets that fail are also Stunned until the end of their next turn.",
+  "xpCost": 50,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You release everything you have at once.",
+  "resourceCost": 6,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "lightning-storm",
+      "referenceId": "4a1208ec-e553-4457-b458-69e6c5ae6806",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

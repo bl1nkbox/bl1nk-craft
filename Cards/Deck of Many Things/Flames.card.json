@@ -1,0 +1,19 @@
+{
+  "$craft": {
+    "referenceId": "019f5dbe-1527-7034-8663-e6576178a793"
+  },
+  "name": "Flames",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/1b5cdb2f-15bd-40c5-bd5a-634933d73569/images/1725a36a-595c-4bc7-8328-b7d5aba3684d",
+    "focalPoint": {
+      "x": 0.5025933213832535,
+      "y": 0.062293110621578135
+    },
+    "generation": {
+      "prompt": "A high-detail character illustration of a powerful, sadistic devil embodying the concept of \"Flames.\" The devil is depicted as a towering, lean figure with skin like cooling magma—deep obsidian cracked with glowing orange veins. It wears ornate, charred brass armor that drips with liquid fire. The devil possesses sweeping, blackened horns and an expression of cruel amusement, holding a jagged blade of solidified lava. It is surrounded by swirling embers and flickering tongues of hellfire that cast dramatic, high-contrast orange light against a dark, smoky void. The art style features crisp black ink linework combined with soft, layered watercolor textures and a vibrant, grounded color palette. Strong focus on materials: the matte texture of volcanic rock, the metallic sheen of brass, and the ethereal glow of fire. Soft drop shadows add depth to the imposing silhouette. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-13T23:15:56.174Z"
+    }
+  },
+  "description": "A powerful devil becomes your enemy. The devil seeks your ruin and torments you, savoring your suffering before attempting to slay you. This enmity lasts until either you or the devil dies."
+}

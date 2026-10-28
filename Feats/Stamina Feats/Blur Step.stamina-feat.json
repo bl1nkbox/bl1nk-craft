@@ -1,0 +1,30 @@
+{
+  "$craft": {
+    "referenceId": "019edd2c-5c2a-7728-9d8e-e3d263242020"
+  },
+  "name": "Blur Step",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/7c656843-5ec6-4dc1-9060-b879ece5763c",
+    "generation": {
+      "prompt": "A bold graphic symbol representing the \"Blur Step\" teleportation ability. The central icon features a stylized, fragmented human silhouette mid-dash, appearing as a series of sharp, echoing motion shards and kinetic streaks that radiate outward, suggesting a sudden jump in space. The symbol is centered within a thick, weathered red square border against a solid black background. Below the central icon, a large, stark Roman numeral \"X\" is positioned. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:48:19.284Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Explode into a burst of footwork too fast to follow, crossing up to 30 ft in a blink. This movement is in addition to your normal Move.",
+  "xpCost": 15,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "blur-step-far",
+      "referenceId": "019edd2c-8314-79a4-bc0c-aab565675ccd",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Blur Step: a Stamina-powered feat. Explode into a burst of footwork too fast to follow, crossing up to 30 ft in a blink. This movement is in addition to your normal Move. Costs 3 Stamina per use.",
+  "resourceCost": 3,
+  "actionEconomy": "Free Action, Once per turn",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

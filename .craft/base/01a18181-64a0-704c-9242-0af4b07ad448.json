@@ -1,0 +1,38 @@
+{
+  "name": "Into the Shadows",
+  "tags": [
+    "umbramancy",
+    "shadow",
+    "stealth"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/27952c79-2bc5-40c5-b9d2-94242d31351a",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized humanoid silhouette merging downward into a swirling, abstract pool of shadow. Lineless design using bold simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients. Minimalist composition evoking stealth and umbramancy. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Become Hidden for 1 minute.",
+  "xpCost": 10,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "shadow-armor",
+      "referenceId": "0abb40a6-143b-4493-8fe5-b92fad2c10d1",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You disappear into your own shadow.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "shadow-step",
+      "referenceId": "5ba99c47-b79a-488c-968d-65b5ca8b5094",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

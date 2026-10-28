@@ -1,0 +1,72 @@
+{
+  "$craft": {
+    "referenceId": "a7720c36-ffab-4c76-95b9-10d3aa39b2b1"
+  },
+  "cost": 25,
+  "kind": "Shield",
+  "name": "Chrome Shield",
+  "slot": "Held",
+  "stat": "Might",
+  "tags": [
+    "held",
+    "melee",
+    "shield"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/98d4e049-b75f-4a77-a865-183973b812d6",
+    "generation": {
+      "prompt": "Anime digital art of a futuristic cyberpunk Chrome Shield, centered as a product shot on a solid black background. The shield is crafted from brushed chrome and matte grey polymer, featuring a prominent recessed hexagonal structural grid across its face. Clean dark ink linework, bold cel shading, and high contrast highlight the metallic sheen and industrial textures. The lighting creates sharp, flat color blocks of silver and deep grey, emphasizing its dimensional, heavy-duty form. No text, no background elements, only the shield.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:49:03.982Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +1 Defense.",
+  "rarity": "Common",
+  "setting": "Cyberpunk",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A brushed chrome and polymer shield with a hexagonal structural grid.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 1,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

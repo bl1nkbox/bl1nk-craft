@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "3fef9ee6-0e2d-4bad-9ad9-4fce17fae2b8"
+  },
+  "name": "Stone Shards",
+  "tags": [
+    "geomancy",
+    "earth",
+    "area"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/fc8d5071-f926-4346-8df4-c583b46eae08",
+    "generation": {
+      "prompt": "A flat vector icon of a stylized cone of erupting stone shards, radiating outward from a single point. The composition uses bold, simple geometric shapes to represent sharp rock fragments flying forward in a sweeping arc. Lineless design with high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat colors only, no gradients, no glow, no shading. Minimalist symbolic representation of geomancy. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "1 Physical damage, 10 ft cone, placed with its edge within 5 ft of you, Finesse Save, half damage on a successful save.",
+  "xpCost": 7,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "rock-shards",
+      "referenceId": "9ae75095-20dd-4c95-9450-4115f44ae11b",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You kick up a cone of stone fragments.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Cryo Restrained Shot II",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/336e50de-4341-480c-8614-16709f262a91",
+    "generation": {
+      "prompt": "A stylized vector icon depicting a sharp, crystalline bolt of ice freezing into a restrictive shackle. The composition is centered and minimalist, focusing on the geometric intersection of a piercing frost projectile and jagged ice chains that symbolize restraint. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Cold damage, 30 ft range, attack roll. On hit applies Restrained until the end of its next turn.",
+  "xpCost": 9,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Cryo Restrained Shot II: an Energy-powered feat. 2 Cold damage, 30 ft range, attack roll. On hit applies Restrained until the end of its next turn. Costs 3 Energy per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "cryo-restrained-shot-i",
+      "referenceId": "019edd54-e0e7-771c-bcd4-6465bb4d09a3",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

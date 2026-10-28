@@ -1,0 +1,27 @@
+{
+  "name": "Piercing Shot VI",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/fe324e57-5846-44b4-9ec8-61ccf941c0b1",
+    "generation": {
+      "prompt": "A bold graphic symbol representing \"Piercing Shot VI,\" featuring a sharp, stylized arrow head or crystalline projectile shattering through a central circular target. The composition is explosive and symmetrical, with jagged shards and kinetic lines radiating outward to convey high-velocity impact and piercing force. The entire emblem is enclosed within a thick, weathered red square border, set against a solid, void-black background. Centered below the symbol is a bold Roman numeral \"VI\". Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-08-06T17:38:08.367Z"
+    }
+  },
+  "range": "45 ft",
+  "effect": "7 Physical damage, 45 ft range, attack roll.",
+  "xpCost": 46,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Piercing Shot VI: a Stamina-powered feat. 7 Physical damage, 45 ft range, attack roll. Costs 7 Stamina per use.",
+  "resourceCost": 7,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "piercing-shot-v",
+      "referenceId": "019fd804-9421-772e-87d5-b4701941bf66",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "019f62b6-b4ae-74bb-98ec-08565e0a50bc"
+  },
+  "name": "Lich King",
+  "rank": {
+    "slug": "summon-rank-iii",
+    "referenceId": "019f2952-1f06-7128-a4d6-4448ce65e66b",
+    "fileTypeSlug": "creature-rank"
+  },
+  "rawWit": 2,
+  "rawMight": -3,
+  "rawFinesse": -2,
+  "description": "The proudest thing the Summon Greater Undead working can raise: a crowned revenant of grave-earth and Current-silt that remembers being obeyed. It drifts above the ground on a cold updraft, hurling hexes and gouts of soulfire from the back line. Brittle as old parchment up close — keep something heavier between it and the enemy.",
+  "utilityFeat": [
+    {
+      "slug": "levitation",
+      "referenceId": "019f5e5f-0039-746e-9410-30f72706701b",
+      "fileTypeSlug": "creature-utility-feat"
+    },
+    {
+      "slug": "toxic-immunity",
+      "referenceId": "019ee2d3-c192-76dc-a70d-579d342a0386",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "rawHealthMax": -2,
+  "currentHealth": 16,
+  "defensiveFeat": [
+    {
+      "slug": "warding-veil-iii",
+      "referenceId": "019f5e5f-0039-746e-940f-9abe25f4fb40",
+      "fileTypeSlug": "creature-defensive-feat"
+    }
+  ],
+  "offensiveFeat": [
+    {
+      "slug": "hex-bolt-v",
+      "referenceId": "019f5e5f-0039-746e-940f-d438855cc560",
+      "fileTypeSlug": "creature-offensive-feat"
+    },
+    {
+      "slug": "soulfire-burst",
+      "referenceId": "019f5e5f-0039-746e-9410-08f8e55a4653",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ]
+}

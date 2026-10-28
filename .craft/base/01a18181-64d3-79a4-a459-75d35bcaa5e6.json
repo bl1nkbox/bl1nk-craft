@@ -1,0 +1,32 @@
+{
+  "name": "Quick Rune",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/89a0fda6-fb23-450e-a670-2c7b74fb83c5",
+    "generation": {
+      "prompt": "A stylized graphic symbol of a \"Quick Rune,\" depicted as a geometric, arcane sigil radiating sharp energy spikes and shattered shards of light. The symbol is centered within a thick, weathered olive-green square border. Below the symbol, a bold Roman numeral \"X\" is integrated into the bottom edge of the frame. The background is a solid, deep black, creating a stark contrast with the glowing runes. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T19:11:33.769Z"
+    }
+  },
+  "range": "5 ft",
+  "effect": "Spend 1 Energy to place a rune on a surface within 5ft. It lasts 1 minute. The next ally who touches it gains +3 on their next roll before the end of their next turn, then the rune vanishes.",
+  "xpCost": 4,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "trap-rune",
+      "referenceId": "019f006b-f7e2-72e8-9650-ae2d25c566f9",
+      "fileTypeSlug": "energy-feat"
+    },
+    {
+      "slug": "armor-rune",
+      "referenceId": "019f006b-f5fd-72b0-bb9c-049fc3b39b46",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Deployable support boost.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Energy"
+}

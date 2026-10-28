@@ -1,0 +1,18 @@
+{
+  "$craft": {
+    "referenceId": "019f5e5f-0039-746e-9411-a53dc9b90659"
+  },
+  "name": "Executioner's Strike",
+  "rank": "A",
+  "effect": "+2 Might",
+  "featRank": 0.3,
+  "upgradesTo": [],
+  "description": "It watches for the stagger, then commits everything. Wounded prey does not get a second stagger.",
+  "witIncrease": 0,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, 1 target within 5 ft, 2d6+Might to hit, 5 Physical damage; +2 damage if the target is below half its HP.",
+  "mightIncrease": 2,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "finesseIncrease": 0
+}

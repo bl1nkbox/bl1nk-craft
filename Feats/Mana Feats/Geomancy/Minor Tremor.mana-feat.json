@@ -1,0 +1,29 @@
+{
+  "$craft": {
+    "referenceId": "211a9a77-aade-431f-9333-0ba016be75e4"
+  },
+  "name": "Minor Tremor",
+  "tags": [
+    "geomancy",
+    "earth",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/17b6bdba-de89-4deb-acca-1d69b658ee20",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized seismic rupture, depicting jagged, sharp geometric cracks splitting a solid ground plane, lineless bold simple shapes, high contrast. A single centered symbol of earth shattering. Two-tone palette: solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "1 Physical damage, 10 ft cube, placed with its edge within 5 ft of you, Finesse Save, half damage on a successful save. Targets that fail are also Prone until the end of their next turn.",
+  "xpCost": 9,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You shake the ground under your own feet.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

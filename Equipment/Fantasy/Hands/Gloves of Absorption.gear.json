@@ -1,0 +1,70 @@
+{
+  "$craft": {
+    "referenceId": "d205396e-5e7f-4b63-9733-f9efbbe6b117"
+  },
+  "cost": 150,
+  "kind": "Worn",
+  "name": "Gloves of Absorption",
+  "slot": "Hands",
+  "stat": "Might",
+  "tags": [
+    "hands"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/33c8a11d-34d5-426c-8d9b-5f738a441524",
+    "generation": {
+      "prompt": "Anime digital art, product-shot of a pair of Gloves of Absorption centered on a plain black background. The gloves are crafted from heavy-duty forest green canvas and rugged brown leather, featuring oversized, reinforced padding across the knuckles and palms for impact absorption. Clean dark ink linework, bold cel shading, and high-contrast flat color blocks. The design is dimensional and tactile, showcasing the coarse texture of the canvas and the matte finish of the leather. No text, no background elements, high-contrast studio lighting.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:56:21.313Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +1 Endurance.",
+  "rarity": "Uncommon",
+  "setting": "Fantasy",
+  "costUnit": {
+    "slug": "gold",
+    "referenceId": "01a022d5-5bc7-72cd-bfe9-23b21c54cf5e",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "Thick green canvas and leather gloves with padded knuckles and palms. The padding soaks up the first hard hit of a fight.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 1,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

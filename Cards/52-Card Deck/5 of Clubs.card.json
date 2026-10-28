@@ -1,0 +1,21 @@
+{
+  "$craft": {
+    "referenceId": "019f5d97-83d9-72fc-8226-dbc6bab32753"
+  },
+  "deck": {
+    "slug": "standard-52-card-deck",
+    "referenceId": "019f5d98-87f0-74ac-be5c-d4c1c5ac3e9e",
+    "fileTypeSlug": "deck"
+  },
+  "name": "5 of Clubs",
+  "rank": "5",
+  "suit": "Clubs",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/1b5cdb2f-15bd-40c5-bd5a-634933d73569/images/28ecc9dc-c48a-4bee-b29a-a9909f022e11",
+    "generation": {
+      "prompt": "A high-detail fantasy illustration for a playing card, featuring a thematic interpretation of the 5 of Clubs. The central artwork depicts a rugged woodland scout or druid leaning on a gnarled wooden staff, surrounded by five stylized, obsidian-black clover leaves that float magically in the air. The character wears leather armor with leaf-patterned embossing and deep forest-green cloaks. The art style is a blend of a traditional fantasy playing card and high-end TTRPG art, featuring crisp ink linework and rich, layered watercolor textures. Soft drop shadows create a sense of depth against a weathered parchment background. The color palette is dominated by earthy greens, deep browns, and shimmering gold accents. Elegant filigree borders frame the scene. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-13T22:40:43.006Z"
+    }
+  }
+}

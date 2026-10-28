@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "3fa82b86-14f1-45ed-a611-0dc37d2827b9"
+  },
+  "cost": 15,
+  "kind": "Worn",
+  "name": "Plasteel Cowl",
+  "slot": "Head",
+  "stat": "Might",
+  "tags": [
+    "head",
+    "headwear"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/5a643d09-caab-4e53-971d-c3380059d26b",
+    "generation": {
+      "prompt": "Anime digital art of a sci-fi Plasteel Cowl, centered as a product shot on a plain black background. The headgear is constructed from heavy, matte-grey plasteel with reinforced industrial plating guarding the jawline and forehead. Clean dark ink linework, bold cel shading, and high-contrast flat color blocks define the metallic surfaces. The design is utilitarian and rugged, featuring subtle scuffs and seams in the plating to suggest durability. Dimensional form with sharp edges, presented as a standalone object with no wearer, isolated against the void.",
+      "status": "success",
+      "finishedAt": "2026-09-17T17:32:31.603Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "",
+  "rarity": "Common",
+  "setting": "Sci-Fi",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A matte plasteel cowl with reinforced plating around the jaw and forehead.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

@@ -1,0 +1,45 @@
+{
+  "$craft": {
+    "referenceId": "019edd27-c51e-77e8-8327-249eee238cd8"
+  },
+  "name": "Power Strike III",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/5c23bb38-c483-4e93-a1d2-4b531cdfa689",
+    "generation": {
+      "prompt": "A powerful, stylized silhouette of a clenched gauntlet delivering a devastating punch, captured at the moment of impact. The composition is a centered, symmetrical icon emphasizing raw force and kinetic energy, with sharp geometric shards erupting from the point of contact to symbolize the knockback effect. No text, no labels, no watermarks. Flat vector icon, lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "4 Physical damage, melee, attack roll. On hit, Might Save or the target is knocked back 5 ft.",
+  "xpCost": 8,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "power-strike-iv",
+      "referenceId": "019edd27-c77d-72ac-bb98-ad9f79e4ac22",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "efficient-power-strike",
+      "referenceId": "019edd2d-038e-7530-b1bc-b3b03f73e622",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Power Strike III: a Stamina-powered feat. 4 Physical damage, melee, attack roll. On hit, Might Save or the target is knocked back 5 ft. Costs 4 Stamina per use.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "power-strike-ii",
+      "referenceId": "019edd27-be63-704c-af78-63bb9a915d5a",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

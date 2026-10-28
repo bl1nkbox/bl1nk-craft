@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "235662a2-fda9-48f0-8d7f-dd953f8e4975"
+  },
+  "cost": 40,
+  "kind": "Armor",
+  "name": "Field Armor",
+  "slot": "Torso",
+  "stat": "Might",
+  "tags": [
+    "armor",
+    "torso"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/a2e69f6d-bf46-494f-9426-7d1f2295d6c9",
+    "generation": {
+      "prompt": "Anime digital art of a modern tactical ballistic vest, dead-center on a plain black background. The gear includes reinforced hardshell knee and elbow pads and multiple nylon utility pouches. The material is a matte charcoal grey weave with subtle scuffs and light field wear. Clean dark ink linework, bold cel shading, and high-contrast flat color blocks. Product-shot framing, dimensional 3D form, professional object render.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:43:14.826Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +1 Defense, Defense uses Wit.",
+  "rarity": "Common",
+  "setting": "Modern",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Wit",
+  "description": "A ballistic vest with reinforced knee and elbow pads and utility pouches, showing light field wear.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": true,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 1,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

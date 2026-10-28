@@ -1,0 +1,42 @@
+{
+  "name": "Piercing Burst (20 ft cube)",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/ed7ba550-1ee8-4a20-abc1-3c9268b0e91d",
+    "generation": {
+      "prompt": "A minimalist vector icon representing a \"Piercing Burst\" attack. The composition features a centralized, sharp crystalline explosion of jagged shards and intersecting needles radiating outward to form a stylized cube shape. The imagery conveys sudden physical impact and piercing force. Flat vector icon, lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "15 ft",
+  "effect": "3 Physical damage, 20 ft cube, 15 ft range, Might Save, half damage on a successful save.",
+  "xpCost": 34,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "piercing-shockwave-30-ft-cube",
+      "referenceId": "019edd2b-0de8-71d8-8a05-67ebbeeede70",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "piercing-burst-25-ft-cube",
+      "referenceId": "019edd2d-42f7-7180-a049-f95ab313d443",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Piercing Burst (20 ft cube): a Stamina-powered feat. 3 Physical damage, 20 ft cube, 15 ft range, Might Save, half damage on a successful save. Costs 3 Stamina per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "piercing-burst-10-ft-cube",
+      "referenceId": "019edd2a-0be6-76d8-933e-49254c0d819c",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

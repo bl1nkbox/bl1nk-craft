@@ -1,0 +1,32 @@
+{
+  "name": "Fire Bolt Volley",
+  "tags": [
+    "pyromancy",
+    "fire",
+    "ranged"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/0a7d9552-5960-4a6a-9dce-90bde0cced90",
+    "generation": {
+      "prompt": "Flat vector icon of three stylized fire bolts radiating outward in a volley, depicted as bold, sharp aerodynamic flames. Lineless design with simple, geometric shapes. High contrast composition featuring a solid indigo-violet symbol centered on a near-black background. Flat colors only, no glow, no gradients, no shading. Minimalist graphic symbol representing pyromancy and ranged magic. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "60 ft",
+  "effect": "1 Fire damage, up to 3 targets, 60 ft range, attack roll.",
+  "xpCost": 10,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You throw several bolts of fire at once at different things.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "ember-blast",
+      "referenceId": "ee3c3944-bfa1-4cfa-84a6-83c175c283ea",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

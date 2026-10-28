@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "01a0dcfe-ee31-73c9-8911-617c378fdec9"
+  },
+  "name": "Shadow Warrior",
+  "rank": {
+    "slug": "summon-rank-i",
+    "referenceId": "019f2949-064e-7b34-8612-d9f762110406",
+    "fileTypeSlug": "creature-rank"
+  },
+  "tags": [
+    "summoned"
+  ],
+  "rawWit": 0,
+  "rawMight": -1,
+  "rawFinesse": 0,
+  "description": "A shadow raised from a fresher corpse. It fights with a plain weapon and shrugs off conditions better than a shadow soldier. It is summoned by the Arise (Shadow Warrior) feat.",
+  "utilityFeat": [],
+  "rawHealthMax": 0,
+  "currentHealth": 3,
+  "defensiveFeat": [
+    {
+      "slug": "hardy-i",
+      "referenceId": "019ee2cb-716a-7c9c-be4a-29bf407ca770",
+      "fileTypeSlug": "creature-defensive-feat"
+    }
+  ],
+  "offensiveFeat": [
+    {
+      "slug": "weapon-strike-i",
+      "referenceId": "019f5e5f-0039-746e-9411-d5a932b467a0",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ]
+}

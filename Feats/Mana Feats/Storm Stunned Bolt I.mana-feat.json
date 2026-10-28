@@ -1,0 +1,36 @@
+{
+  "$craft": {
+    "referenceId": "019edd4c-7f93-7ab4-80b4-dcaa8c42b48b"
+  },
+  "name": "Storm Stunned Bolt I",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/fcb4cf54-7195-4e9c-b9e0-cce4d09087dd",
+    "generation": {
+      "prompt": "A graphic, stylized symbol of a jagged lightning bolt striking a central sphere, representing a \"Storm Stunned Bolt.\" The composition is centered and symmetrical, featuring sharp, radiating energy spikes and concentric circular shockwaves that evoke a sense of electrical impact. The entire symbol is framed within a clean, stylized blue square outline, all set against a solid, void-black background. Beneath the symbol, a clean Roman numeral \"I\" is positioned centrally. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:57:05.605Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "1 Lightning damage, 30 ft range, attack roll. On hit applies Stunned until the end of its next turn.",
+  "xpCost": 4,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "storm-stunned-bolt-ii",
+      "referenceId": "019edd4c-889e-7168-8d4c-da89a3983fcd",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Storm Stunned Bolt I: a Mana-powered feat. 1 Lightning damage, 30 ft range, attack roll. On hit applies Stunned until the end of its next turn. Costs 2 Mana per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "storm-bolt-i",
+      "referenceId": "019edd4a-3e93-7d70-b59e-bd5a2fc3d79c",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

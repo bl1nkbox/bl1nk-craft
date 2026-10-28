@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "5984fe60-cb93-45b1-b388-fbb79c4cb924"
+  },
+  "name": "Revitalizing Touch",
+  "tags": [
+    "vitakinesis",
+    "life",
+    "healing"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/6c2c52d4-81df-48ec-9461-bd4103f40a67",
+    "generation": {
+      "prompt": "A flat vector icon of a stylized open hand gently touching a sparking heart symbol, representing healing and vitakinesis. Bold, simple lineless shapes with high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist composition, clean geometric edges. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "Touch",
+  "effect": "Restore 4 Health to one creature you touch. The target is no longer Poisoned, Stunned and Frightened.",
+  "xpCost": 29,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Your touch ends what is wrong with someone.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "suppress-poison",
+      "referenceId": "1cb88f4c-f0c1-4b37-b424-abc4f95114cd",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

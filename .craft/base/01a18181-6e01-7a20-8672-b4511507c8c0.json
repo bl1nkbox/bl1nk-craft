@@ -1,0 +1,45 @@
+{
+  "name": "Bard",
+  "genre": "Fantasy",
+  "rarity": "Common",
+  "playsLike": "You sing, tell stories and talk your way in and out of trouble. Your music carries magic that lifts your friends.\n\nStarting feats: Inspiring Verse and Tavern Tales.\n\nThis archetype uses the Resonance Singer, Charmed Hex and Illusion Architect branches.",
+  "description": "Bards are traveling singers, poets and storytellers. They carry news and songs from town to town, and they hear every rumor on the way. Their music holds a quiet magic that most people never notice.",
+  "lieIncrease": 1,
+  "witIncrease": 1,
+  "manaIncrease": 10,
+  "starterFeats": [
+    {
+      "slug": "inspiring-verse",
+      "referenceId": "01a0dcf4-8db3-70e6-abd3-c66cc3a3feae",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "tavern-tales",
+      "referenceId": "01a0dcf4-8db3-70e6-abd3-cb6b14dce191",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Wit, +10 Mana, +1 Influence (Lie), +2 Influence (Persuade)",
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 2,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

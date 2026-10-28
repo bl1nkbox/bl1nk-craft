@@ -1,0 +1,29 @@
+{
+  "$craft": {
+    "referenceId": "83a1ded3-df89-481b-8b23-99410893264d"
+  },
+  "name": "Deeper Darkness",
+  "tags": [
+    "umbramancy",
+    "shadow",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/e6f2dc5e-8075-4de4-a986-76bb2c3a8008",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized, expanding void. A bold, simple geometric shape representing a collapsing sphere of shadow, consuming smaller surrounding fragments. Lineless design with bold simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist symbolic representation of umbramancy and total darkness. no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "60 ft",
+  "effect": "Fill a 20 ft cube within 60 ft with total darkness for 1 minute. Nothing can see into, out of or inside it.",
+  "xpCost": 16,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You deepen shadow into total darkness.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

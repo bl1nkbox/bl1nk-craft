@@ -1,0 +1,38 @@
+{
+  "name": "Boulder Toss",
+  "tags": [
+    "geomancy",
+    "earth",
+    "ranged"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/6158bb54-2b8b-463b-937a-6fc93f0dc027",
+    "generation": {
+      "prompt": "Flat vector icon of a massive, jagged boulder frozen in mid-flight, depicted as a bold simple shape with sharp edges to convey impact and weight. The composition is a centered, stylized silhouette focusing on the rock's rugged form. Lineless design, high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no shading. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "60 ft",
+  "effect": "4 Physical damage, 60 ft range, attack roll. On a hit, Might Save or Prone until the end of its next turn.",
+  "xpCost": 27,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "stone-barrage",
+      "referenceId": "d955b1be-ec95-4388-a3d8-6e88df064cae",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You hurl a boulder that knocks its target flat.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "pebble-dart",
+      "referenceId": "f507bdf1-6263-493b-8b94-6ad17e1fb441",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

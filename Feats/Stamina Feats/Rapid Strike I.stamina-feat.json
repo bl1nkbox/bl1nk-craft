@@ -1,0 +1,39 @@
+{
+  "$craft": {
+    "referenceId": "019edd28-675a-703c-8cf7-118d4400d2a8"
+  },
+  "name": "Rapid Strike I",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/d45526f7-fec7-48d5-be23-5320e0595396",
+    "generation": {
+      "prompt": "A minimalist vector icon representing a \"Rapid Strike,\" featuring a stylized blade or a sharp lightning-bolt strike cutting through the frame. The composition emphasizes speed and kinetic energy with a dynamic diagonal slash and trailing motion lines to signify a quick repositioning movement. The image uses a strict two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat colors only, no gradients, no glow, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "2 Physical damage, melee, attack roll. After the attack you may immediately move 5 ft for free.",
+  "xpCost": 2,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "rapid-strike-ii",
+      "referenceId": "019edd28-6fe1-72b0-96cd-edeeec14233b",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "rapid-prone-strike-i",
+      "referenceId": "019edd2a-e16a-7e58-a408-dee775d8bfe3",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Rapid Strike I: a Stamina-powered feat. 2 Physical damage, melee, attack roll. After the attack you may immediately move 5 ft for free. Costs 2 Stamina per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

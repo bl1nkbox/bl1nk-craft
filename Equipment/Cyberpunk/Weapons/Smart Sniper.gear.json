@@ -1,0 +1,72 @@
+{
+  "$craft": {
+    "referenceId": "bb93096e-9a2f-40a0-86ea-297e8e1491a4"
+  },
+  "cost": 5000,
+  "kind": "Weapon",
+  "name": "Smart Sniper",
+  "slot": "Held",
+  "stat": "Finesse",
+  "tags": [
+    "held",
+    "ranged",
+    "weapon"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/e547b27b-58c2-4a81-875e-0ed294ccabb9",
+    "generation": {
+      "prompt": "Anime digital art, product render of a high-tech modular cyberpunk sniper rifle centered on a plain black background. The rifle features a sleek matte-black carbon fiber chassis with integrated glowing red circuitry tracing the frame and barrel. A complex, oversized optic sensor scope is mounted on top, featuring digital holographic lens elements. Bold flat color blocks, clean dark ink linework, and sharp cel shading. High contrast lighting emphasizing the industrial edges and mechanical detail. Dimensional form, professional gear illustration, no text, no background elements.",
+      "status": "success",
+      "finishedAt": "2026-09-17T17:21:52.868Z"
+    }
+  },
+  "range": "90 ft",
+  "damage": 3,
+  "effect": "While equipped: +2 damage to ranged Energy Feats.",
+  "rarity": "Very Rare",
+  "setting": "Cyberpunk",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "Physical",
+  "weaponType": "Ranged",
+  "defenseStat": "Finesse",
+  "description": "A modular sniper rifle with integrated optic sensors and red circuitry tracing the frame.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 2,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

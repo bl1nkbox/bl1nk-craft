@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "a64ff2bf-8c35-44d0-9abd-8d81de5eb0fa"
+  },
+  "name": "Acidic Spit",
+  "tags": [
+    "shapeshift",
+    "shapeshift",
+    "ranged"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/cf0ad799-67f0-44ec-82c4-86f6aa578e4b",
+    "generation": {
+      "prompt": "A flat vector icon of a stylized biological projectile of corrosive acid being spat forward. The design features bold, simple shapes and clean lines depicting a singular, viscous droplet of liquid trailing a sharp, aerodynamic arc. Lineless composition with high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat colors only, no gradients, no glow, no shading. Minimalist silhouette emphasizing fluid motion and chemical potency. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Acid damage, 30 ft range, attack roll.",
+  "xpCost": 4,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "corrosive-form",
+      "referenceId": "fed25f37-5b16-44fb-ac40-f4c3833fe907",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "You project corrosive bio matter.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

@@ -1,0 +1,1059 @@
+{
+  "fileTypeId": "01a18184-96b0-73c8-86fc-5fb20755cb7c",
+  "slug": "game-table",
+  "name": "Game Table",
+  "contentType": "json",
+  "designation": null,
+  "schemaHash": "9931afa1-7296-439e-6bc4-280c0bc312cc",
+  "schema": {
+    "type": "object",
+    "required": [
+      "name"
+    ],
+    "properties": {
+      "pot": {
+        "type": "number",
+        "title": "Pot",
+        "minimum": 0
+      },
+      "bets": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "amount": {
+              "type": "number",
+              "minimum": 0
+            },
+            "player": {
+              "type": "string",
+              "referencedFileTypeSlug": "character"
+            },
+            "betType": {
+              "type": "string"
+            },
+            "placement": {
+              "type": "string"
+            }
+          }
+        },
+        "title": "Bets"
+      },
+      "game": {
+        "type": "string",
+        "title": "Game",
+        "referencedFileTypeSlug": "game"
+      },
+      "name": {
+        "type": "string",
+        "title": "Name",
+        "minLength": 1
+      },
+      "shoe": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "title": "Shoe (Remaining Cards)"
+      },
+      "image": {
+        "type": "object",
+        "title": "Image",
+        "format": "image",
+        "properties": {
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "focalPoint": {
+            "type": "object",
+            "properties": {
+              "x": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              },
+              "y": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              }
+            }
+          },
+          "generation": {
+            "type": "object",
+            "properties": {
+              "error": {
+                "type": "string"
+              },
+              "prompt": {
+                "type": "string"
+              },
+              "status": {
+                "enum": [
+                  "generating",
+                  "success",
+                  "error"
+                ],
+                "type": "string"
+              },
+              "startedAt": {
+                "type": "string"
+              },
+              "finishedAt": {
+                "type": "string"
+              }
+            }
+          },
+          "overlayUrl": {
+            "type": "string",
+            "format": "uri"
+          }
+        }
+      },
+      "point": {
+        "type": "number",
+        "title": "Point"
+      },
+      "dealer": {
+        "type": "object",
+        "title": "Dealer",
+        "properties": {
+          "hand": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "title": "Hand"
+          },
+          "status": {
+            "enum": [
+              "active",
+              "folded",
+              "busted",
+              "out",
+              "sitting-out"
+            ],
+            "type": "string"
+          },
+          "character": {
+            "type": "string",
+            "referencedFileTypeSlug": "character"
+          },
+          "handTotal": {
+            "type": "number",
+            "title": "Hand Total"
+          },
+          "hiddenCard": {
+            "type": "string",
+            "title": "Hidden Card"
+          }
+        }
+      },
+      "players": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "bet": {
+              "type": "number",
+              "title": "Bet",
+              "minimum": 0
+            },
+            "bid": {
+              "type": "number",
+              "title": "Bid",
+              "minimum": 0
+            },
+            "dice": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "title": "Dice",
+              "default": []
+            },
+            "hand": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "title": "Hand",
+              "default": []
+            },
+            "chips": {
+              "type": "number",
+              "title": "Chips",
+              "default": 100,
+              "minimum": 0
+            },
+            "status": {
+              "enum": [
+                "active",
+                "folded",
+                "busted",
+                "out",
+                "sitting-out"
+              ],
+              "type": "string",
+              "default": "active"
+            },
+            "character": {
+              "type": "string",
+              "referencedFileTypeSlug": "character"
+            },
+            "diceCount": {
+              "type": "number",
+              "title": "Dice Remaining",
+              "default": 5,
+              "minimum": 0
+            },
+            "handTotal": {
+              "type": "number",
+              "title": "Hand Total"
+            }
+          }
+        },
+        "title": "Players"
+      },
+      "lastRoll": {
+        "type": "string",
+        "title": "Last Roll"
+      },
+      "shoeSize": {
+        "type": "number",
+        "title": "Total Shoe Size",
+        "expression": "$self.numberOfDecks * 52"
+      },
+      "gamePhase": {
+        "type": "string",
+        "title": "Game Phase"
+      },
+      "cardsDealt": {
+        "type": "number",
+        "title": "Cards Dealt",
+        "default": 0,
+        "minimum": 0
+      },
+      "lastResult": {
+        "type": "string",
+        "title": "Last Result"
+      },
+      "currentTurn": {
+        "type": "string",
+        "title": "Current Turn",
+        "referencedFileTypeSlug": "character"
+      },
+      "description": {
+        "type": "string",
+        "title": "Description",
+        "format": "textarea"
+      },
+      "discardPile": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "title": "Discard Pile"
+      },
+      "tableLayout": {
+        "type": "string",
+        "expression": "load($self.game)?.tableLayout"
+      },
+      "bettingRound": {
+        "enum": [
+          "Preflop",
+          "Flop",
+          "Turn",
+          "River"
+        ],
+        "type": "string",
+        "title": "Betting Round"
+      },
+      "runningCount": {
+        "type": "number",
+        "title": "Running Count (Hi-Lo)",
+        "expression": "$self.lowCardsDealt - $self.highCardsDealt"
+      },
+      "lowCardsDealt": {
+        "type": "number",
+        "title": "Low Cards Dealt (2-6)",
+        "default": 0,
+        "minimum": 0
+      },
+      "numberOfDecks": {
+        "type": "number",
+        "title": "Number of Decks",
+        "default": 1,
+        "maximum": 8,
+        "minimum": 1
+      },
+      "cardsRemaining": {
+        "type": "number",
+        "title": "Cards Remaining",
+        "expression": "$self.shoeSize - $self.cardsDealt"
+      },
+      "communityCards": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "card"
+        },
+        "title": "Community Cards"
+      },
+      "highCardsDealt": {
+        "type": "number",
+        "title": "High Cards Dealt (10, J, Q, K)",
+        "default": 0,
+        "minimum": 0
+      },
+      "shoePercentage": {
+        "type": "number",
+        "title": "Shoe Percentage",
+        "expression": "floor(100 * ($self.cardsRemaining / ($self.numberOfDecks * 52)))"
+      }
+    }
+  },
+  "layout": {
+    "root": "page",
+    "elements": {
+      "body": {
+        "type": "Card",
+        "props": {
+          "centered": false,
+          "maxWidth": "full"
+        },
+        "children": [
+          "body-stack"
+        ]
+      },
+      "hero": {
+        "type": "ImageHeader",
+        "props": {
+          "src": {
+            "$state": "/image"
+          },
+          "title": {
+            "$state": "/name"
+          },
+          "subtitle": {
+            "$state": "/description"
+          },
+          "aspectRatio": "ultrawide"
+        },
+        "children": []
+      },
+      "page": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "direction": "vertical"
+        },
+        "children": [
+          "hero",
+          "description-text",
+          "body"
+        ]
+      },
+      "shoe-bar": {
+        "type": "Progress",
+        "props": {
+          "max": {
+            "$state": "/shoeSize"
+          },
+          "value": {
+            "$state": "/cardsRemaining"
+          },
+          "showValue": true
+        },
+        "children": []
+      },
+      "bets-list": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "sm",
+          "items": {
+            "$state": "/bets"
+          },
+          "columns": 2,
+          "emptyState": "No bets placed",
+          "fileTypeSlug": "character",
+          "metadataFields": [
+            {
+              "name": "amount",
+              "type": "number"
+            },
+            {
+              "name": "betType",
+              "type": "string"
+            },
+            {
+              "name": "placement",
+              "type": "string"
+            }
+          ],
+          "referenceField": "player"
+        },
+        "children": []
+      },
+      "game-info": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 2,
+          "items": [
+            [
+              "Phase",
+              {
+                "$state": "/gamePhase"
+              }
+            ],
+            [
+              "Pot",
+              {
+                "$state": "/pot"
+              }
+            ]
+          ]
+        },
+        "visible": {
+          "neq": "Blackjack",
+          "$state": "/tableLayout"
+        },
+        "children": []
+      },
+      "shoe-grid": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 3,
+          "items": [
+            [
+              "Decks",
+              {
+                "$state": "/numberOfDecks"
+              }
+            ],
+            [
+              "Cards Left",
+              {
+                "$state": "/cardsRemaining"
+              }
+            ],
+            [
+              "Shoe %",
+              {
+                "$state": "/shoePercentage"
+              }
+            ]
+          ]
+        },
+        "children": []
+      },
+      "body-stack": {
+        "type": "Stack",
+        "props": {
+          "gap": "lg",
+          "direction": "vertical"
+        },
+        "children": [
+          "game-select",
+          "dealer-section",
+          "shoe-section",
+          "players-section",
+          "liars-dice-section",
+          "community-section",
+          "betting-round-section",
+          "bets-section",
+          "results-section",
+          "currentturn-select",
+          "game-info",
+          "shoesize-stat",
+          "cardsdealt-stat",
+          "highcardsdealt-stat",
+          "lowcardsdealt-stat",
+          "runningcount-stat"
+        ]
+      },
+      "dealer-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "lg",
+          "items": [
+            {
+              "$state": "/dealer"
+            }
+          ],
+          "columns": 1,
+          "fileTypeSlug": "character",
+          "metadataFields": [
+            {
+              "name": "hand",
+              "type": "string"
+            },
+            {
+              "name": "hiddenCard",
+              "type": "string"
+            },
+            {
+              "name": "handTotal",
+              "type": "number"
+            },
+            {
+              "enum": [
+                "active",
+                "folded",
+                "busted",
+                "out",
+                "sitting-out"
+              ],
+              "name": "status",
+              "type": "string"
+            }
+          ],
+          "referenceField": "character",
+          "imageAspectRatio": "ultrawide"
+        },
+        "children": []
+      },
+      "game-select": {
+        "type": "Select",
+        "props": {
+          "label": "Game",
+          "value": {
+            "$state": "/game"
+          },
+          "fileTypeSlug": "game"
+        },
+        "children": []
+      },
+      "bets-heading": {
+        "type": "Heading",
+        "props": {
+          "text": "Bets",
+          "level": "h2"
+        },
+        "children": []
+      },
+      "bets-section": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "direction": "vertical"
+        },
+        "visible": {
+          "$or": [
+            {
+              "eq": "Roulette",
+              "$state": "/tableLayout"
+            },
+            {
+              "eq": "Craps",
+              "$state": "/tableLayout"
+            },
+            {
+              "eq": "Custom",
+              "$state": "/tableLayout"
+            }
+          ]
+        },
+        "children": [
+          "bets-heading",
+          "bets-list"
+        ]
+      },
+      "players-list": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "lg",
+          "items": {
+            "$state": "/players"
+          },
+          "columns": 1,
+          "emptyText": "No players at the table",
+          "fileTypeSlug": "character",
+          "metadataFields": [
+            {
+              "name": "chips",
+              "type": "number"
+            },
+            {
+              "name": "hand",
+              "type": "string"
+            },
+            {
+              "name": "handTotal",
+              "type": "number"
+            },
+            {
+              "name": "bet",
+              "type": "number"
+            },
+            {
+              "enum": [
+                "active",
+                "folded",
+                "busted",
+                "out",
+                "sitting-out"
+              ],
+              "name": "status",
+              "type": "string"
+            }
+          ],
+          "referenceField": "character",
+          "imageAspectRatio": "ultrawide"
+        },
+        "children": []
+      },
+      "shoe-heading": {
+        "type": "Heading",
+        "props": {
+          "text": "Shoe",
+          "level": "h2"
+        },
+        "children": []
+      },
+      "shoe-section": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "direction": "vertical"
+        },
+        "visible": {
+          "$or": [
+            {
+              "eq": "Blackjack",
+              "$state": "/tableLayout"
+            },
+            {
+              "eq": "Poker",
+              "$state": "/tableLayout"
+            },
+            {
+              "eq": "Custom",
+              "$state": "/tableLayout"
+            }
+          ]
+        },
+        "children": [
+          "shoe-heading",
+          "shoe-grid",
+          "shoe-bar"
+        ]
+      },
+      "shoesize-stat": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 1,
+          "color": null,
+          "items": [
+            [
+              "Total Shoe Size",
+              {
+                "$state": "/shoeSize"
+              }
+            ]
+          ],
+          "bgColor": null
+        },
+        "visible": {
+          "$state": "/shoeSize"
+        },
+        "children": []
+      },
+      "dealer-heading": {
+        "type": "Heading",
+        "props": {
+          "text": "Dealer",
+          "level": "h2"
+        },
+        "children": []
+      },
+      "dealer-section": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "direction": "vertical"
+        },
+        "visible": {
+          "$or": [
+            {
+              "eq": "Blackjack",
+              "$state": "/tableLayout"
+            },
+            {
+              "eq": "Poker",
+              "$state": "/tableLayout"
+            },
+            {
+              "eq": "Custom",
+              "$state": "/tableLayout"
+            }
+          ]
+        },
+        "children": [
+          "dealer-heading",
+          "dealer-grid"
+        ]
+      },
+      "results-fields": {
+        "type": "FieldList",
+        "props": {
+          "items": [
+            [
+              "Last Result",
+              {
+                "$state": "/lastResult"
+              }
+            ],
+            [
+              "Last Roll",
+              {
+                "$state": "/lastRoll"
+              }
+            ],
+            [
+              "Point",
+              {
+                "$state": "/point"
+              }
+            ]
+          ]
+        },
+        "children": []
+      },
+      "cardsdealt-stat": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 1,
+          "color": null,
+          "items": [
+            [
+              "Cards Dealt",
+              {
+                "$state": "/cardsDealt"
+              }
+            ]
+          ],
+          "bgColor": null
+        },
+        "visible": {
+          "$state": "/cardsDealt"
+        },
+        "children": []
+      },
+      "community-cards": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "sm",
+          "items": {
+            "$state": "/communityCards"
+          },
+          "columns": 5,
+          "fileTypeSlug": "card"
+        },
+        "children": []
+      },
+      "liars-dice-list": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "lg",
+          "items": {
+            "$state": "/players"
+          },
+          "columns": 1,
+          "emptyText": "No players at the table",
+          "fileTypeSlug": "character",
+          "metadataFields": [
+            {
+              "name": "diceCount",
+              "type": "number"
+            },
+            {
+              "name": "bid",
+              "type": "number"
+            },
+            {
+              "enum": [
+                "active",
+                "out"
+              ],
+              "name": "status",
+              "type": "string"
+            }
+          ],
+          "referenceField": "character",
+          "imageAspectRatio": "ultrawide"
+        },
+        "children": []
+      },
+      "players-heading": {
+        "type": "Heading",
+        "props": {
+          "text": "Players",
+          "level": "h2"
+        },
+        "children": []
+      },
+      "players-section": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "direction": "vertical"
+        },
+        "visible": {
+          "$and": [
+            {
+              "$state": "/players"
+            },
+            {
+              "$or": [
+                {
+                  "eq": "Blackjack",
+                  "$state": "/tableLayout"
+                },
+                {
+                  "eq": "Poker",
+                  "$state": "/tableLayout"
+                },
+                {
+                  "eq": "Roulette",
+                  "$state": "/tableLayout"
+                },
+                {
+                  "eq": "Craps",
+                  "$state": "/tableLayout"
+                },
+                {
+                  "eq": "Custom",
+                  "$state": "/tableLayout"
+                }
+              ]
+            }
+          ]
+        },
+        "children": [
+          "players-heading",
+          "players-list"
+        ]
+      },
+      "results-heading": {
+        "type": "Heading",
+        "props": {
+          "text": "Results",
+          "level": "h2"
+        },
+        "children": []
+      },
+      "results-section": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "direction": "vertical"
+        },
+        "visible": {
+          "$or": [
+            {
+              "$state": "/lastResult"
+            },
+            {
+              "$state": "/lastRoll"
+            },
+            {
+              "$state": "/point"
+            }
+          ]
+        },
+        "children": [
+          "results-heading",
+          "results-fields"
+        ]
+      },
+      "description-text": {
+        "type": "Markdown",
+        "props": {
+          "color": null,
+          "content": {
+            "$state": "/description"
+          }
+        },
+        "visible": {
+          "$state": "/description"
+        },
+        "children": []
+      },
+      "community-heading": {
+        "type": "Heading",
+        "props": {
+          "text": "Community Cards",
+          "level": "h2"
+        },
+        "children": []
+      },
+      "community-section": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "direction": "vertical"
+        },
+        "visible": {
+          "$or": [
+            {
+              "eq": "Poker",
+              "$state": "/tableLayout"
+            },
+            {
+              "eq": "Custom",
+              "$state": "/tableLayout"
+            }
+          ]
+        },
+        "children": [
+          "community-heading",
+          "community-cards"
+        ]
+      },
+      "runningcount-stat": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 1,
+          "color": null,
+          "items": [
+            [
+              "Running Count (Hi-Lo)",
+              {
+                "$state": "/runningCount"
+              }
+            ]
+          ],
+          "bgColor": null
+        },
+        "visible": {
+          "$state": "/runningCount"
+        },
+        "children": []
+      },
+      "currentturn-select": {
+        "type": "Select",
+        "props": {
+          "label": "Current Turn",
+          "value": {
+            "$state": "/currentTurn"
+          },
+          "fileTypeSlug": "character"
+        },
+        "visible": {
+          "neq": "Blackjack",
+          "$state": "/tableLayout"
+        },
+        "children": []
+      },
+      "liars-dice-heading": {
+        "type": "Heading",
+        "props": {
+          "text": "Players",
+          "level": "h2"
+        },
+        "children": []
+      },
+      "liars-dice-section": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "direction": "vertical"
+        },
+        "visible": {
+          "eq": "Liar's Dice",
+          "$state": "/tableLayout"
+        },
+        "children": [
+          "liars-dice-heading",
+          "liars-dice-list"
+        ]
+      },
+      "lowcardsdealt-stat": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 1,
+          "color": null,
+          "items": [
+            [
+              "Low Cards Dealt (2-6)",
+              {
+                "$state": "/lowCardsDealt"
+              }
+            ]
+          ],
+          "bgColor": null
+        },
+        "visible": {
+          "$state": "/lowCardsDealt"
+        },
+        "children": []
+      },
+      "betting-round-badge": {
+        "type": "Badge",
+        "props": {
+          "text": {
+            "$state": "/bettingRound"
+          },
+          "variant": "secondary"
+        },
+        "children": []
+      },
+      "highcardsdealt-stat": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 1,
+          "color": null,
+          "items": [
+            [
+              "High Cards Dealt (10, J, Q, K)",
+              {
+                "$state": "/highCardsDealt"
+              }
+            ]
+          ],
+          "bgColor": null
+        },
+        "visible": {
+          "$state": "/highCardsDealt"
+        },
+        "children": []
+      },
+      "betting-round-heading": {
+        "type": "Heading",
+        "props": {
+          "text": "Betting Round",
+          "level": "h3"
+        },
+        "children": []
+      },
+      "betting-round-section": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "direction": "vertical"
+        },
+        "visible": {
+          "$or": [
+            {
+              "eq": "Poker",
+              "$state": "/tableLayout"
+            },
+            {
+              "eq": "Custom",
+              "$state": "/tableLayout"
+            }
+          ]
+        },
+        "children": [
+          "betting-round-heading",
+          "betting-round-badge"
+        ]
+      }
+    }
+  },
+  "imageStyleInstructions": null,
+  "showCoverImage": true,
+  "creationFlow": null
+}

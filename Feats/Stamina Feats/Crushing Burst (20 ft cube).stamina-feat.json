@@ -1,0 +1,45 @@
+{
+  "$craft": {
+    "referenceId": "019edd2a-0057-7e50-bf0b-fe11b5c7b9bd"
+  },
+  "name": "Crushing Burst (20 ft cube)",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/fed7c4c5-e513-469d-841f-da8495acf9cf",
+    "generation": {
+      "prompt": "A flat vector icon depicting a powerful, explosive shockwave emanating from a central point, represented by sharp, expanding geometric shards and heavy radiating lines to convey a crushing physical burst. The composition is centered and symmetrical, symbolizing an area-of-effect impact. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "3 Physical damage, 20 ft cube, melee range, Might Save, half damage on a successful save. Targets that fail have their movement halved until the end of their next turn.",
+  "xpCost": 34,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "crushing-shockwave-30-ft-cube",
+      "referenceId": "019edd2b-0536-7d20-b612-d9620f1cfd54",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "crushing-burst-25-ft-cube",
+      "referenceId": "019edd2d-3b25-7674-a0b7-fdcd468f7b37",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Crushing Burst (20 ft cube): a Stamina-powered feat. 3 Physical damage, 20 ft cube, melee range, Might Save, half damage on a successful save. Targets that fail have their movement halved until the end of their next turn. Costs 3 Stamina per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "crushing-burst-10-ft-cube",
+      "referenceId": "019edd29-f404-74ac-afef-d2621fa960f5",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

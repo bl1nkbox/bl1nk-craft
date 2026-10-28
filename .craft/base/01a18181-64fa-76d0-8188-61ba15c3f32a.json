@@ -1,0 +1,26 @@
+{
+  "name": "Targeted Sonic Disruptor",
+  "tags": [
+    "tactical-equipment",
+    "equipment",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/1ddc8798-5e82-444e-8ed1-e4523b59f712",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized sonic blast, depicting a series of expanding, bold concentric arcs and jagged sound-wave ripples emanating from a single point of impact. Lineless design using bold simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist composition focusing on the geometric representation of a kinetic sound burst. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:19:57.344Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "2 Energy damage, 15 ft cube, placed with its edge within 5 ft of you, Wit Save, half damage on a successful save. Targets that fail are also Prone until the end of their next turn.",
+  "xpCost": 26,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You fire a burst of sound that leaves the target disoriented.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Energy"
+}

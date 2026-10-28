@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "00f7e212-caa7-4f0b-a9e4-61993db3f3d2"
+  },
+  "cost": 5000,
+  "kind": "Armor",
+  "name": "Heavy Chrome Armor",
+  "slot": "Torso",
+  "stat": "Might",
+  "tags": [
+    "armor",
+    "torso"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/889002dc-43eb-4671-adc6-33091782e054",
+    "generation": {
+      "prompt": "Anime digital art, product shot of a full suit of Heavy Chrome Armor centered on a plain black background. The armor consists of thick, mirror-polished chrome plating with a high-gloss reflective finish and heavy industrial reinforced joints. The design is bulky and imposing, blending cyberpunk aesthetics with heavy plating. Clean dark ink linework, bold cel shading, high contrast, and flat color blocks highlighting the metallic luster. Dimensional form with detailed mechanical rivets and hydraulic seams. No background, no character, no text.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:47:19.383Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +2 Defense, Defense uses Might.",
+  "rarity": "Very Rare",
+  "setting": "Cyberpunk",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Might",
+  "description": "A full suit of thick, mirror-polished chrome plate with heavy industrial joints.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": true,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 2,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

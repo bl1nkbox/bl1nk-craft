@@ -1,0 +1,45 @@
+{
+  "name": "Arc Jump",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/07ac1c51-7b21-433d-b36c-133d734a8230",
+    "generation": {
+      "prompt": "A minimalist symbolic representation of a lightning bolt jumping between two stylized, geometric silhouettes of enemies. The composition focuses on a single, sharp jagged arc of electricity connecting the two figures, signifying a chain reaction. The design is centered and symmetrical, utilizing only two colors: a deep indigo-violet for the bolt and figures against a solid, near-black void. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 2 Energy and make a Wit attack against one creature within 30ft. On hit, deal 1 Lightning damage to the target and 1 Lightning damage to one different creature within 10ft of the target.",
+  "xpCost": 10,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "system-shock",
+      "referenceId": "019f0053-5e80-74b0-ab52-82d4606e20c4",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Chain damage with one bounce.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "spark-shot",
+      "referenceId": "019f0053-3954-759c-8c26-5f11e8c42722",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Energy"
+}

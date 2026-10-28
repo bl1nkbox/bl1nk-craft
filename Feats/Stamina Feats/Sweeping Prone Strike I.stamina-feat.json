@@ -1,0 +1,40 @@
+{
+  "$craft": {
+    "referenceId": "019edd2a-bdb9-7c4c-b99e-bc5a9b2fe25d"
+  },
+  "name": "Sweeping Prone Strike I",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/91902a77-d4c3-46d2-aeaf-7606869d9142",
+    "generation": {
+      "prompt": "A minimalist vector icon depicting a stylized warrior's leg performing a powerful, low-angle sweeping kick. The composition captures the kinetic energy of a circular strike meant to trip an opponent, focusing on the arc of the movement. A solid indigo-violet silhouette against a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "2 Physical damage, melee, attack roll. On hit applies Prone until the end of its next turn.",
+  "xpCost": 10,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "sweeping-prone-strike-ii",
+      "referenceId": "019edd2a-caa3-7ce0-b0a1-aeacce730b05",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Sweeping Prone Strike I: a Stamina-powered feat. 2 Physical damage, melee, attack roll. On hit applies Prone until the end of its next turn. Costs 3 Stamina per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "sweeping-strike-i",
+      "referenceId": "019edd28-2396-728c-b84a-346634c8a2d5",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

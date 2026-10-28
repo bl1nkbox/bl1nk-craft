@@ -1,0 +1,34 @@
+{
+  "$craft": {
+    "referenceId": "019edd55-5464-7a44-b487-3e6b0ffdc999"
+  },
+  "name": "Stunned Field",
+  "tags": [
+    "combat",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/c30b3448-b27b-4e09-8393-6fa6d4a2868b",
+    "generation": {
+      "prompt": "A minimalist vector icon depicting a \"Stunned Field\" energy ability. The composition features a central, stylized burst of electric energy radiating outward in sharp, symmetrical geometric shards, representing a 30ft shockwave of control. The design is purely symbolic and abstract, using only two colors: a vibrant indigo-violet for the energy symbol against a solid, near-black background. No glow, no gradients, and no shading. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Finesse Save or Stunned until the end of its next turn, 30 ft range.",
+  "xpCost": 4,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "mass-stunned-field",
+      "referenceId": "019edd55-9af0-7f04-86ef-f554366704f8",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Stunned Field: an Energy-powered feat. Finesse Save or Stunned until the end of its next turn, 30 ft range. Costs 1 Energy per use.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Energy"
+}

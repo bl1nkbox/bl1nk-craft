@@ -1,0 +1,34 @@
+{
+  "$craft": {
+    "referenceId": "cd0ffb52-32f8-488d-9806-af8f4899b0b3"
+  },
+  "name": "Ultimate Specimen",
+  "tags": [
+    "specimen",
+    "transformation"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/6398ad92-11f1-4e25-9342-ea6feb42ad17",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized, powerful humanoid silhouette in a dynamic state of metamorphosis, muscles rippling and expanding to represent a peak physical evolution. The composition uses bold, simple shapes and high contrast to convey strength and transformation. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, lineless, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain +2 Defense, +2 on attack rolls, +2 damage on attacks and damaging feats, +15 ft Speed, resistance to Physical damage and you regain 2 Health at the start of each of your turns.",
+  "xpCost": 57,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You take on the form your body has been building toward.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "enhanced-physique",
+      "referenceId": "2b09bc14-d76c-485d-8aa6-95ab6e0fbc23",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

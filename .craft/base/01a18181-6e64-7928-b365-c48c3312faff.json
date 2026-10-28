@@ -1,0 +1,30 @@
+{
+  "name": "Drone Swarm Operator",
+  "tags": [
+    "drones"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/07ff6f25-25fe-4aa4-9d22-896298254415",
+    "generation": {
+      "prompt": "Flat vector icon of a drone swarm operator, represented by a stylized cluster of three geometric drones flying in a synchronized triangular formation. Lineless, bold simple shapes, high contrast. The composition features a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist tech aesthetic. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:19:57.344Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Summon 3 Summon Rank I drones within 30 ft for 1 minute. Each one uses the Swarm Drone creature file. They act on your turn and do what you tell them.",
+  "xpCost": 22,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You run many machines at once and think of them as one thing.",
+  "resourceCost": 7,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "drone-operator",
+      "referenceId": "3768b697-22bf-4ad9-81ab-1de07861a643",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Arc Coil V",
+  "rank": "A",
+  "effect": "+2 Wit",
+  "featRank": 0.3,
+  "upgradesTo": [
+    {
+      "slug": "arc-coil-vi",
+      "referenceId": "019f5e5f-0039-746e-9410-bed14561fbf0",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ],
+  "description": "A capacitor bank grafted along the spine discharges through a shoulder-mounted coil. High-mark coils hit hard enough to lock a human body rigid.",
+  "witIncrease": 2,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, 1 target within 40 ft, 2d6+Wit to hit, 5 Lightning damage; on hit, target is Stunned until the end of its next turn (Might save vs 11 negates).",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "arc-coil-iv",
+      "referenceId": "019f5e5f-0039-746e-9410-b5ad3eda440d",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ],
+  "healthIncrease": 0,
+  "finesseIncrease": 0
+}

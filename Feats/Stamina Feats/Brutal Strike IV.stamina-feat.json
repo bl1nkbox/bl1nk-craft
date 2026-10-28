@@ -1,0 +1,40 @@
+{
+  "$craft": {
+    "referenceId": "019edd28-5dd6-7754-a97b-a136fb0ff82a"
+  },
+  "name": "Brutal Strike IV",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/05b3a7cd-cd8c-41c3-8f62-c141a6e4b3c7",
+    "generation": {
+      "prompt": "A stylized vector icon representing a \"Brutal Strike,\" featuring a heavy armored gauntlet delivering a crushing downward blow. The composition is a centered, minimalist symbol of a clenched fist meeting a fragmented surface, conveying immense physical power and impact. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "5 Physical damage, melee, attack roll. On hit, Might Save or the target has Disadvantage on its next attack before the end of its next turn.",
+  "xpCost": 16,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "brutal-strike-v",
+      "referenceId": "019edd28-60b3-7c60-8939-0eb0a2cf1632",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Brutal Strike IV: a Stamina-powered feat. 5 Physical damage, melee, attack roll. On hit, Might Save or the target has Disadvantage on its next attack before the end of its next turn. Costs 5 Stamina per use.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "brutal-strike-iii",
+      "referenceId": "019edd28-5377-7264-a801-db4fc736ffb4",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

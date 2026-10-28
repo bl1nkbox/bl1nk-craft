@@ -1,0 +1,32 @@
+{
+  "name": "Unstable Shift",
+  "tags": [
+    "reality-warping",
+    "reality",
+    "defence"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/3985a4ce-fe69-4758-b81a-a9abc3d24b13",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized human silhouette fracturing into geometric shards, representing a teleportation blink. The figure is partially displaced, with sharp, offset sections creating a sense of reality-warping motion. Lineless design using bold simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Teleport up to 120 ft to a space you can see. You arrive in the nearest open space within 10 ft of the spot you chose.",
+  "xpCost": 20,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You blink out of existence briefly.",
+  "resourceCost": 3,
+  "actionEconomy": "Free Action, Once per turn",
+  "prerequisites": [
+    {
+      "slug": "out-of-phase",
+      "referenceId": "bccaada0-d377-4d25-9b21-5bb9c909d99d",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

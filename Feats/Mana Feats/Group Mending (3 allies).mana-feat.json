@@ -1,0 +1,30 @@
+{
+  "$craft": {
+    "referenceId": "019edd4d-c691-74b0-9fcd-37ff188ee05c"
+  },
+  "name": "Group Mending (3 allies)",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/9a877b1c-b663-4b43-8349-62c374af7998",
+    "generation": {
+      "prompt": "A stylized, graphic symbol representing \"Group Mending,\" centered within a bold blue square outline against a solid black background. The symbol consists of three interlocking, radiating shards of warm off-white light that merge into a central circular core, evoking a sense of healing energy and unity. Sharp, geometric spikes in red and olive green burst outward from the center, creating a dynamic, explosive composition. Below the symbol, a bold Roman numeral \"X\" is positioned centrally. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:54:49.838Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Restore 6 Health, up to 3 targets, 30 ft range.",
+  "xpCost": 17,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Group Mending (3 allies): a Mana-powered feat. Restore 6 Health, up to 3 targets, 30 ft range. Costs 3 Mana per use.",
+  "resourceCost": 3,
+  "actionEconomy": "2 Actions",
+  "prerequisites": [
+    {
+      "slug": "mending-iii",
+      "referenceId": "019edd4d-3dd6-767c-a1d4-d3c034cff6c9",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

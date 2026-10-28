@@ -1,0 +1,19 @@
+{
+  "$craft": {
+    "referenceId": "019ee2cc-ff1e-7488-ab52-23c04a1a81cc"
+  },
+  "name": "Stoneform",
+  "rank": "A",
+  "effect": "+6 HP, +1 Defense",
+  "featRank": 0.6,
+  "upgradesTo": [],
+  "description": "",
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 6,
+  "defenseIncrease": 1,
+  "finesseIncrease": 0
+}

@@ -1,0 +1,5 @@
+{
+  "content": "When combat begins, create an Encounter Tracker named for the fight and run the whole encounter from it.\n\n1. Add every combatant — characters via `page`, creatures via `statBlockPage` — with `hp`/`maxHp`, `ac` (Defense), `speed`, and rolled initiative, sorted highest first.\n2. Set `round` to 1 and `currentTurnIndex` to 0.\n3. Use `statColumns` HP (bar), Def, Init, Speed.\n4. Scene setup goes in `description`; `notes` holds what changes mid-fight.\n5. Delete the tracker when combat ends.\n",
+  "name": "Encounter starts.",
+  "description": "Trigger: combat begins, fight starts, ambush, initiative rolled"
+}

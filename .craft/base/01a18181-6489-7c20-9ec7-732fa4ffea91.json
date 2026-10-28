@@ -1,0 +1,32 @@
+{
+  "name": "Fire Stream",
+  "tags": [
+    "pyromancy",
+    "fire",
+    "area"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/07153e0c-a376-4107-a8e7-4845a427ea1c",
+    "generation": {
+      "prompt": "Flat vector icon of a narrow, concentrated stream of fire blasting forward in a sharp linear trajectory. The composition features a bold, minimalist silhouette of a flame jet cutting across the frame. Lineless style with bold simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no shading. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "3 Fire damage, 30 ft line, placed with its edge within 5 ft of you, Finesse Save, half damage on a successful save.",
+  "xpCost": 15,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You send fire out in a narrow line.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "fire-burst",
+      "referenceId": "c83c2bd0-b829-43d1-8e93-fb014611e5de",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

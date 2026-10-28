@@ -1,0 +1,43 @@
+{
+  "$craft": {
+    "referenceId": "019f006d-d144-7f48-ab46-32f39db55037"
+  },
+  "name": "Radiant Bolt",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/a1f63048-3849-456b-b604-644b92b98e7a",
+    "generation": {
+      "prompt": "A bold graphic symbol representing \"Radiant Bolt\" centered within a stylized denim-blue square outline against a solid black background. The symbol features a brilliant, off-white central orb of energy erupting into sharp, jagged lightning bolts and radial shards of light that pierce outward. High-contrast accents of red and olive green flare from the edges of the energy blast. Below the symbol, a clean, off-white Roman numeral \"X\" is positioned. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:57:05.605Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 1 Mana and make a Wit attack against one creature within 30ft. On hit, deal 1 Magic damage. If the target is undead, a spirit, or a summoned creature, deal +1 Magic damage.",
+  "xpCost": 8,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "blinding-flash",
+      "referenceId": "019f006d-ddfb-731c-9428-9507d31e35e1",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Damage branch with creature-type bonus.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "revealing-light",
+      "referenceId": "019f006d-c4c2-7a18-bd4d-20b81d2decd5",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Mana"
+}

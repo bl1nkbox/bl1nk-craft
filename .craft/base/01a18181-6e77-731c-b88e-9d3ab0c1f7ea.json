@@ -1,0 +1,50 @@
+{
+  "name": "Elementalist",
+  "genre": "Fantasy",
+  "rarity": "Uncommon",
+  "playsLike": "You command fire, frost, lightning and acid. You pick the element that hurts your enemy most.\n\nStarting feats, pick two: Fourfold Bolt, Elemental Wave or Kindle and Quench.\n\nThis archetype uses the Element Shaper, Pyromancy, Cryomancy and Electromancy branches.",
+  "description": "Elementalists are wizards who study the raw forces of the world. They train for years in towers and colleges to call each element by name. A skilled one can clear a battlefield alone.",
+  "lieIncrease": 0,
+  "witIncrease": 1,
+  "manaIncrease": 15,
+  "starterFeats": [
+    {
+      "slug": "fourfold-bolt",
+      "referenceId": "01a0dcf4-8db3-70e6-abd4-0fc6e36faf47",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "elemental-wave",
+      "referenceId": "01a0dcf4-8db3-70e6-abd4-0906cc329b5d",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "kindle-and-quench",
+      "referenceId": "01a0dcf4-8db3-70e6-abd4-1303c2c0355a",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Wit, +15 Mana, +1 Finesse Save, +1 Knowledge",
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 1,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 1
+}

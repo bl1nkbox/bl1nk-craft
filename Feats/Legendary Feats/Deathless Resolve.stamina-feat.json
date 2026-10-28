@@ -1,0 +1,24 @@
+{
+  "$craft": {
+    "referenceId": "019f629a-73a4-770d-b56a-986ee4e9ff93"
+  },
+  "name": "Deathless Resolve",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/05ef0382-c059-470e-b951-a8e2cc64ef12",
+    "generation": {
+      "prompt": "A minimalist graphic icon representing \"Deathless Resolve,\" centered on a solid black background. The composition features a sharp, aggressive abstract symbol resembling a fragmented sunburst or a shattering crystalline star, with jagged shards of denim blue, olive green, and asphalt gray radiating from a glowing, intense red core. This symbol is encased within a thin, stylized red square outline. Below the symbol, a clean Roman numeral \"L\" is rendered in warm off-white. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-14T21:57:34.094Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "When you would drop to 0 Health, you drop to 1 Health instead and immediately make one melee attack with Advantage against the creature that struck you, if it is within reach.",
+  "xpCost": 75,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "To purchase this feat you must have a Character Power of 14. Deathless Resolve: a Stamina-powered feat. When you would drop to 0 Health, you drop to 1 Health instead and immediately make one melee attack with Advantage against the creature that struck you, if it is within reach. Costs 10 Stamina per use, usable once per rest.",
+  "resourceCost": 10,
+  "actionEconomy": "1/Rest, activates automatically on 1st down per day",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

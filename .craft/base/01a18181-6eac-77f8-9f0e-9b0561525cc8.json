@@ -1,0 +1,40 @@
+{
+  "name": "Running Strike",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/fa6bebac-5524-4960-b88e-c4a91e750d80",
+    "generation": {
+      "prompt": "A bold, graphic symbol representing \"Running Strike,\" depicting a stylized, sharp-edged kinetic burst of energy and motion lines converging into a central focal point, suggesting a high-velocity impact. The composition is centered and aggressive, framed within a thick, weathered red square outline against a solid black background. Below the central symbol, a large, stark Roman numeral \"X\" is rendered in a distressed off-white tone. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:46:00.091Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "Free Action, Once per turn: before a Finesse melee attack made after moving at least 20ft this turn, spend 1 Stamina. On hit, deal +1 Physical damage.",
+  "xpCost": 6,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "line-break",
+      "referenceId": "019f000e-c4f4-7dbc-8b7e-2366692ea8a0",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Movement-gated attack modifier.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 1,
+  "actionEconomy": "Free Action, Once per turn",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "burst-step",
+      "referenceId": "019f000e-a598-72c4-8ccc-5e84d4530abc",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Stamina"
+}

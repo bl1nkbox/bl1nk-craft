@@ -1,0 +1,43 @@
+{
+  "$craft": {
+    "referenceId": "019f0052-834d-7b10-b25f-73b2007602d8"
+  },
+  "name": "Piercing Beam",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/5c278a2d-c002-4338-b957-09d5770794bf",
+    "generation": {
+      "prompt": "A bold graphic symbol for the \"Piercing Beam\" energy feat, centered on a solid black background. The symbol features a powerful, concentrated beam of energy erupting from a central point, splitting into sharp, aggressive shards and linear streaks that pierce outward in a direct line. The design is encased within a stylized, weathered olive green square frame. At the bottom center of the frame, a bold Roman numeral \"X\" is integrated. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T19:11:33.769Z"
+    }
+  },
+  "range": "30 ft line",
+  "effect": "Spend 2 Energy and make a Wit attack against each creature in a 30ft line. On hit, deal 2 Energy damage. A creature can be hit once by this feat per use.",
+  "xpCost": 14,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "execution-protocol",
+      "referenceId": "019f0052-9455-73d0-abff-5acfd877734a",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Line AoE matching energy progression.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "charged-shot",
+      "referenceId": "019f0052-766c-7264-ac09-4cace0a41d15",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Energy"
+}

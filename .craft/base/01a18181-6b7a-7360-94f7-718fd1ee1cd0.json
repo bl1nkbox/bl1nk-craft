@@ -1,0 +1,37 @@
+{
+  "name": "Arcane Rally",
+  "tags": [
+    "combat",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/a76ef790-9f4b-40e1-8b51-8d272bb481d3",
+    "generation": {
+      "prompt": "A stylized symbolic representation of a protective magical barrier. A central interlocking series of three geometric shields forming a triangular formation, symbolizing a coordinated defense. A single spark of arcane energy binds the shields together at the center. Symmetrical composition, centered, minimalist iconography. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:32:11.057Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 1 Mana to give up to two allies within 30ft +1 Defense until the start of your next turn.",
+  "xpCost": 6,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "shared-momentum",
+      "referenceId": "019effdc-a47f-7034-ba87-270a76207eef",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Small group defense buff.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "tactical-spark",
+      "referenceId": "019effdc-9484-7ad8-9470-1481e997fb29",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

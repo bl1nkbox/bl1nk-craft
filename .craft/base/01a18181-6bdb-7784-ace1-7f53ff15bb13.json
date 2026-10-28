@@ -1,0 +1,43 @@
+{
+  "name": "Titan Break",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/d3e81b10-850c-4386-8432-f0e74e65d78d",
+    "generation": {
+      "prompt": "A powerful, stylized silhouette of a massive warrior delivering a devastating overhead smash with a giant warhammer. The point of impact creates a violent shockwave of energy that sends a defeated enemy flying backward and crashing into the ground. The composition is dynamic and diagonal, emphasizing raw power and kinetic force. Only two colors are used: a solid indigo-violet for the figures and impact effects, set against a stark, near-black background. No glow, no gradients, no shading. Flat vector icon, lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. Anime digital art, lineless, bold flat shapes, high contrast. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "Spend 3 Stamina and make a Might melee attack. On hit, deal weapon damage +2 Physical damage, push the target 15ft, and knock it Prone until the end of its next turn.",
+  "xpCost": 22,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Capstone brute hit with damage plus two clear control effects.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "wrecking-swing",
+      "referenceId": "019f000e-3b03-7e64-a753-96854e3a43d4",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "endure-punishment",
+      "referenceId": "019f000e-44e1-7de0-a8a2-01354335f697",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Stamina"
+}

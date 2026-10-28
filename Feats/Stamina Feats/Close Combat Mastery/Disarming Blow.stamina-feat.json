@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "d9ef5306-2628-4ea3-b0f1-67df9b92c50c"
+  },
+  "name": "Disarming Blow",
+  "tags": [
+    "close-combat-mastery",
+    "technique",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/f16ebbc9-30cd-4e87-a944-c5978f61de17",
+    "generation": {
+      "prompt": "Flat vector icon of a disarming blow, featuring a bold, stylized silhouette of a hand striking a wrist, causing a sword to fly outward from a grip. Lineless, simple geometric shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "4 Physical damage, melee, attack roll. On a hit, Finesse Save or Sunder for 1 minute.",
+  "xpCost": 55,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You strike the weapon arm and the target's grip and guard come apart.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "joint-lock",
+      "referenceId": "545fdec1-a3ae-4730-827e-3e134a1a9eb4",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

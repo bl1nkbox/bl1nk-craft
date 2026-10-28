@@ -1,0 +1,32 @@
+{
+  "name": "Erase",
+  "tags": [
+    "reality-warping",
+    "reality",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/e12142ae-cc02-4a5a-9a44-1c486d8391bd",
+    "generation": {
+      "prompt": "A flat vector icon of a geometric shape being violently torn apart or fragmented into void-like shards, symbolizing the erasure of reality. A bold, simple silhouette of a circle or cube with a jagged, missing chunk ripped from its center. Lineless design with high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat colors only, no glow, no gradients, no shading. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "5 Magic damage, 30 ft range, attack roll. On a hit, Might Save or Sunder until the end of its next turn.",
+  "xpCost": 49,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You tear away something's connection to reality, leaving it broken and reeling.",
+  "resourceCost": 6,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "unmake",
+      "referenceId": "501dd376-7ce6-4b36-b9ef-c6b3bdf7831a",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

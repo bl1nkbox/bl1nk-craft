@@ -1,0 +1,12 @@
+{
+  "name": "Knight (Deck of Many Things)",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/1b5cdb2f-15bd-40c5-bd5a-634933d73569/images/85590c2a-0fa3-4577-9c24-5ec39b1bdec9",
+    "generation": {
+      "prompt": "A full-body character illustration of a noble Knight, emerging from a swirling vortex of gold and arcane ether. The knight wears intricately detailed plate armor with polished steel surfaces and gold filigree, holding a shimmering longsword and a heavy kite shield. Their posture is one of absolute loyalty and readiness, kneeling in a vow of service. The background is a minimalist, atmospheric void with floating tarot card fragments. \n\nExecuted as high-detail hand-drawn art in the style of Mike Schley: crisp black ink linework paired with soft, layered watercolor textures. A vibrant yet grounded palette of royal blue, polished silver, and deep crimson. Subtle drop shadows provide depth and volume. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-13T23:15:56.174Z"
+    }
+  },
+  "description": "You gain the service of a Knight, who magically appears in an unoccupied space you choose within 30 feet of yourself. The knight has the same alignment as you and serves you loyally until death, believing the two of you have been drawn together by fate."
+}

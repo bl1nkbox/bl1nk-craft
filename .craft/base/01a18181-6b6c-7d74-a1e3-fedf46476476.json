@@ -1,0 +1,38 @@
+{
+  "name": "Kinetic Prone Shot I",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/d3df02d1-862d-409c-80e2-22c8343b417f",
+    "generation": {
+      "prompt": "A minimalist vector icon depicting a stylized, high-velocity energy projectile striking a silhouette from above, forcing the figure downward into a prone position. The composition is centered and symbolic, focusing on the trajectory of the shot and the resulting impact. A solid indigo-violet symbol set against a near-black background. No glow, no gradients, flat color only. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "1 Physical damage, 30 ft range, attack roll. On hit applies Prone until the end of its next turn.",
+  "xpCost": 6,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "kinetic-prone-shot-ii",
+      "referenceId": "019edd55-1b82-7028-80db-7c9920b14380",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Kinetic Prone Shot I: an Energy-powered feat. 1 Physical damage, 30 ft range, attack roll. On hit applies Prone until the end of its next turn. Costs 2 Energy per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "kinetic-shot-i",
+      "referenceId": "019edd53-1d87-75dc-bd3a-fbb122d75d74",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

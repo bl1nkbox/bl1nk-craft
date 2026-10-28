@@ -1,0 +1,29 @@
+{
+  "$craft": {
+    "referenceId": "95d6a63a-c132-4d06-9248-35b92d62e518"
+  },
+  "name": "Hard to Knock Down",
+  "tags": [
+    "toughness"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/579d4e65-e0c8-443f-acd7-853f6fdf1770",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized, sturdy humanoid silhouette in a wide, low-centered power stance, legs firmly planted and braced for impact. Lineless design using bold simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Passive. Permanent +1 Might Save and +1 Mobility.",
+  "xpCost": 8,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You have a low centre of gravity and a good sense of where your feet are.",
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "prerequisites": [],
+  "mobilityIncrease": 1,
+  "resourceCategory": "Stamina",
+  "mightSaveIncrease": 1
+}

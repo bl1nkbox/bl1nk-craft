@@ -1,0 +1,21 @@
+{
+  "name": "Zenith Lance",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/02f2faab-4e7a-433f-ae2e-987dc1f5efd2",
+    "generation": {
+      "prompt": "A bold graphic symbol representing the \"Zenith Lance\" feat: a stylized orbital designator target overlaid with a sharp, vertical piercing bolt of energy, centered within a thick, weathered olive green square border. The composition is set against a solid, deep black background. Below the central symbol, a clean Roman numeral \"L\" is rendered in warm off-white. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-14T21:59:12.830Z"
+    }
+  },
+  "range": "120 ft",
+  "effect": "Paint a target point within 120 ft with a designator. An orbital platform answers. At the start of your next turn a lance of light strikes the point. It deals 15 Energy damage, 15 ft cube, Finesse Save, half damage on a successful save. Only works under open sky.",
+  "xpCost": 140,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "To purchase this feat you must have a Character Power of 14. Zenith Lance: an Energy-powered feat. Paint a target point within 120 ft with a designator. An orbital platform answers. At the start of your next turn a lance of light strikes the point. It deals 15 Energy damage, 15 ft cube, Finesse Save, half damage on a successful save. Only works under open sky. Costs 20 Energy per use, usable once per rest.",
+  "resourceCost": 20,
+  "actionEconomy": "1 Action, 1/Rest",
+  "prerequisites": [],
+  "resourceCategory": "Energy"
+}

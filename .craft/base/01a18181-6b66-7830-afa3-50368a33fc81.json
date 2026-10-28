@@ -1,0 +1,38 @@
+{
+  "name": "Cryo Shot V",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/49545a47-54ae-40b8-8dd1-5c9d8c85c0ec",
+    "generation": {
+      "prompt": "A minimalist vector icon depicting a stylized, sharp ice crystal projectile frozen in mid-flight, surrounded by geometric frost shards. The composition is centered and symmetrical, emphasizing speed and freezing energy. The image uses only a two-tone palette: a solid indigo-violet symbol set against a near-black background. No gradients, no glows, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "5 Cold damage, 30 ft range, attack roll. On hit, Might Save or the target is Restrained until the start of your next turn.",
+  "xpCost": 47,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "cryo-shot-vi",
+      "referenceId": "019edd52-1a97-75fc-be3e-26796fbd4a18",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Cryo Shot V: an Energy-powered feat. 5 Cold damage, 30 ft range, attack roll. On hit, Might Save or the target is Restrained until the start of your next turn. Costs 7 Energy per use.",
+  "resourceCost": 7,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "cryo-shot-iv",
+      "referenceId": "019edd52-0ddf-7b5c-9750-48fc33c9f4b3",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

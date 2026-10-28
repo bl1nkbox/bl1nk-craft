@@ -1,0 +1,21 @@
+{
+  "name": "Finishing Strike",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/276ef372-46ac-4741-a62b-8da3920056b9",
+    "generation": {
+      "prompt": "A graphic emblem representing \"Finishing Strike,\" centered on a solid black background. The symbol consists of a sharp, aggressive explosion of jagged, crystalline shards and splintered geometric spikes radiating from a central red core, evoking a powerful, decisive melee impact. The composition is enclosed within a distressed, stylized red square border. Below the central emblem, a clean Roman numeral \"L\" is rendered in a warm off-white tone. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-14T21:57:34.094Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "20 Physical damage, melee, attack roll. If this attack reduces the target to 0 Health, you regain 5 Stamina.",
+  "xpCost": 120,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "To purchase this feat you must have a Character Power of 14. Finishing Strike: a Stamina-powered feat. 20 Physical damage, melee, attack roll. If this attack reduces the target to 0 Health, you regain 5 Stamina. Costs 20 Stamina per use, usable once per rest.",
+  "resourceCost": 20,
+  "actionEconomy": "1 Action, 1/Rest",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

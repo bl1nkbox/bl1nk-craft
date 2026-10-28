@@ -1,0 +1,24 @@
+{
+  "name": "Physical Immunity",
+  "rank": "S+",
+  "effect": "Immune to Physical damage; Vulnerable to Magic; +15 HP",
+  "featRank": 0.75,
+  "moveBonus": 0,
+  "immunities": [
+    "Physical"
+  ],
+  "upgradesTo": [],
+  "description": "",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 15,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": [
+    "Magic"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "$craft": {
+    "referenceId": "0f002de5-cc3b-4c62-b6c8-7ea1f06bcc7e"
+  },
+  "name": "Resist Decay",
+  "tags": [
+    "vitakinesis",
+    "life",
+    "defence"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/8f46825f-e81d-455e-adca-d543735464a6",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized human heart encased within a geometric, crystalline shield, symbolizing hardened life force and protection. Lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Passive. You have resistance to Acid damage.",
+  "xpCost": 8,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You harden your life force against withering.",
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

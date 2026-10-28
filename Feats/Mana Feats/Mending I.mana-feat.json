@@ -1,0 +1,30 @@
+{
+  "$craft": {
+    "referenceId": "019edd4d-30dd-704c-a589-0c62aa78affc"
+  },
+  "name": "Mending I",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/44a057eb-e3da-4107-956b-f9e14d53dc46",
+    "generation": {
+      "prompt": "A graphic symbol representing \"Mending,\" depicting a stylized, glowing crystalline heart entwined with shimmering mana tendrils, centered within a bold blue square outline. Below the symbol, a clean Roman numeral \"I\" is centered. The entire composition is set against a solid, void-black background, creating a sharp, iconic emblem. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:54:49.838Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Restore 2 Health, 30 ft range.",
+  "xpCost": 2,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "mending-ii",
+      "referenceId": "019edd4d-3b6e-7e58-9828-3b12d7dd2f3d",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Mending I: a Mana-powered feat. Restore 2 Health, 30 ft range. Costs 1 Mana per use.",
+  "resourceCost": 1,
+  "actionEconomy": "2 Actions",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

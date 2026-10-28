@@ -1,0 +1,59 @@
+{
+  "name": "Influencer",
+  "tags": [
+    "social",
+    "renown"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/9c9d4937-cfe8-4c97-a9c8-7bd5acdde733",
+    "generation": {
+      "prompt": "A flat vector icon of a stylized megaphone radiating sound waves, symbolizing a powerful voice and public influence. The design uses bold, simple, lineless shapes with high contrast. The composition is centered and minimalist. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat colors only, no glow, no gradients, no shading. no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:00:49.550Z"
+    }
+  },
+  "effect": "Passive. Permanent +2 Influence (Persuade) and +1 Influence (Lie). You can put a message in front of a city-sized audience within an hour.",
+  "xpCost": 18,
+  "upgradesTo": [
+    {
+      "slug": "famous",
+      "referenceId": "f44837c0-54b5-4620-94ba-5982b6c45351",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "description": "A lot of people pay attention to what you say.",
+  "lieIncrease": 1,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "popular",
+      "referenceId": "9a87726f-7aad-4490-ae69-edcfb3487870",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 2,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

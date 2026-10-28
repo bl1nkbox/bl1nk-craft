@@ -1,0 +1,24 @@
+{
+  "$craft": {
+    "referenceId": "019edd4c-f853-7e90-8b3a-eed99f12e4fa"
+  },
+  "name": "Poisoned Hex",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/ef59c3d2-ee50-4eee-81a5-d7e5c5f7d225",
+    "generation": {
+      "prompt": "A bold graphic illustration of a \"Poisoned Hex\" symbol: a stylized, jagged skull entwined with dripping caustic vines and sharp crystalline shards, centered within a thick, minimalist blue square outline. The symbol is composed of sharp, intersecting geometric shapes and aggressive angles, radiating energy outward. Set against a solid black background, with a Roman numeral \"X\" positioned cleanly below the symbol. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:54:49.838Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Finesse Save or Poisoned until the end of its next turn, 30 ft range.",
+  "xpCost": 4,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Poisoned Hex: a Mana-powered feat. Finesse Save or Poisoned until the end of its next turn, 30 ft range. Costs 1 Mana per use.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

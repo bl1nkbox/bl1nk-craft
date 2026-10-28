@@ -1,0 +1,58 @@
+{
+  "name": "Corrosion Bolt II",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/849f3df8-6336-4422-b083-19a8d2a4a17e",
+    "generation": {
+      "prompt": "A stylized flat vector icon of a jagged, corrosive bolt of magical energy. The bolt is shaped like a sharp, dripping projectile, with caustic droplets falling from its underside to represent acid erosion. The composition is centered and symmetrical, featuring a bold, singular symbol of a dissolving metal plate being pierced by the bolt. Two-tone palette: solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:34:50.492Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Acid damage, 30 ft range, attack roll. On hit, Finesse Save or the target suffers Sunder until the start of your next turn.",
+  "xpCost": 5,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "corrosion-bolt-iii",
+      "referenceId": "019edd4a-76a5-7690-9f4e-650ae3d894d7",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "corrosion-lance",
+      "referenceId": "019edd4a-d034-7a58-8b98-fc7104b00817",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "corrosion-spread-2-targets",
+      "referenceId": "019edd4b-65de-7a10-ba4c-605a800e836c",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "corrosion-burst-10-ft-cube",
+      "referenceId": "019edd4b-da62-7af0-8575-fa7a938d9729",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "corrosion-beam-30-ft-line",
+      "referenceId": "019edd4c-285e-7654-8bc8-7b057a61e5ff",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Corrosion Bolt II: a Mana-powered feat. 2 Acid damage, 30 ft range, attack roll. On hit, Finesse Save or the target suffers Sunder until the start of your next turn. Costs 2 Mana per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "corrosion-bolt-i",
+      "referenceId": "019edd4a-6709-7c54-a3e9-256ff769d027",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

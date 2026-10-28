@@ -1,0 +1,70 @@
+{
+  "$craft": {
+    "referenceId": "e049cf2d-77e5-48e4-aa94-a35d286dd46b"
+  },
+  "cost": 150,
+  "kind": "Worn",
+  "name": "Gauntlets of Sure Footing",
+  "slot": "Hands",
+  "stat": "Might",
+  "tags": [
+    "hands"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/af0931b3-f794-460a-8682-825d65e86871",
+    "generation": {
+      "prompt": "Anime digital art, product render of the Gauntlets of Sure Footing centered on a solid black background. The gauntlets are crafted from heavy-duty forest green canvas with matte gray metal plating reinforcing the knuckles. Thick, weathered brown leather straps wrap securely around the wrists. Clean dark ink linework, bold cel shading, and high-contrast flat color blocks. Dimensional form with tactile material detail on the fabric weave and metallic surfaces. No background elements, no text, high-impact anime style.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:56:21.313Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +1 Mobility.",
+  "rarity": "Uncommon",
+  "setting": "Fantasy",
+  "costUnit": {
+    "slug": "gold",
+    "referenceId": "01a022d5-5bc7-72cd-bfe9-23b21c54cf5e",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "Green canvas gauntlets with gray knuckle plating and leather wrist straps.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 1,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

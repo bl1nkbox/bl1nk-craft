@@ -1,0 +1,20 @@
+{
+  "name": "Servo Legs",
+  "rank": "D",
+  "effect": "+1 Finesse; its Move covers up to 40 ft instead of 30 ft",
+  "featRank": 0.2,
+  "moveBonus": 10,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "Reverse-jointed piston legs built for pursuit. Fleeing subjects rarely understand how fast they are until the distance is gone.",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 1,
+  "vulnerabilities": []
+}

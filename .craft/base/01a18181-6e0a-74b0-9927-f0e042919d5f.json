@@ -1,0 +1,5 @@
+{
+  "content": "When a condition lands, apply it and keep the player informed.\n\n1. Apply the condition's listed effect immediately.\n2. Tell the player how it changes their options.\n3. State clearly how it ends, by a save, an action, or a duration.\n4. Shocked gives -1 to attack rolls and checks. Poison cures do not end it.\n\nexception: ongoing conditions (Bleeding, Burning) resolve on the affected creature's turn, not when applied.\n",
+  "name": "Condition applied — prone, stunned, restrained, bleeding, burning, frightened, charmed, poisoned, sunder, hidden",
+  "description": "Trigger: Condition applied (prone, stunned, restrained, bleeding, burning, frightened, charmed, poisoned, shocked, sunder, hidden)"
+}

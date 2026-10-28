@@ -1,0 +1,23 @@
+{
+  "$craft": {
+    "referenceId": "019f5e5f-0039-746e-9411-35a9d32bc511"
+  },
+  "name": "Network Avatar",
+  "rank": "S+",
+  "effect": "Backup consciousness",
+  "featRank": 0.75,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "The mind piloting this frame is not in this frame. Kill the body and Center simply routes the pattern into the spare it hid before the fight began.",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "Passive (1/encounter)",
+  "activeAbility": "Once per encounter, when reduced to 0 HP, a backup frame activates: it returns with 10 HP at the start of the next round, emerging from concealment nearby.",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

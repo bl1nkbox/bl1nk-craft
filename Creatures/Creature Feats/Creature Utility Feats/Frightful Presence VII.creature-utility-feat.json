@@ -1,0 +1,29 @@
+{
+  "$craft": {
+    "referenceId": "019ee2d0-6053-75d8-aaa1-c18b77c2b6b8"
+  },
+  "name": "Frightful Presence VII",
+  "rank": "S+",
+  "effect": "Fear aura",
+  "featRank": 0.75,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, enemies within 30 ft save vs 13 or Frightened (1 min).",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "frightful-presence-vi",
+      "referenceId": "019ee2d0-325c-75bc-9bf6-c6a028396825",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

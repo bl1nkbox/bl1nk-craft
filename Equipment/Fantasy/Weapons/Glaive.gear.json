@@ -1,0 +1,72 @@
+{
+  "$craft": {
+    "referenceId": "3b5d1028-c6f3-4877-a7a9-9b027337a1be"
+  },
+  "cost": 50,
+  "kind": "Weapon",
+  "name": "Glaive",
+  "slot": "Held",
+  "stat": "Might",
+  "tags": [
+    "held",
+    "melee",
+    "weapon"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/8d11c658-d2cf-40cd-93b8-0b2620113ad1",
+    "generation": {
+      "prompt": "Anime digital art, product-shot render of a Glaive centered on a plain black background. The weapon features a long, straight ash wood shaft with a natural grain texture, topped with a curved, single-edged steel blade. Clean dark ink linework, bold flat color blocks, and high-contrast cel shading. The steel has a cold metallic sheen with sharp highlights. Dimensional form, high-quality material detail, no background elements, no text.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:47:23.976Z"
+    }
+  },
+  "range": "5 ft",
+  "damage": 1,
+  "effect": "",
+  "rarity": "Common",
+  "setting": "Fantasy",
+  "costUnit": {
+    "slug": "gold",
+    "referenceId": "01a022d5-5bc7-72cd-bfe9-23b21c54cf5e",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "Physical",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A curved single-edged steel blade atop a long ash shaft.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

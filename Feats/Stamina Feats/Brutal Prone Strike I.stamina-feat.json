@@ -1,0 +1,40 @@
+{
+  "$craft": {
+    "referenceId": "019edd2a-d071-77e0-a741-92e78ab6a1db"
+  },
+  "name": "Brutal Prone Strike I",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/c2a06032-0a87-4f8d-b05a-df913b52a35d",
+    "generation": {
+      "prompt": "A dynamic, minimalist silhouette of a powerful warrior launching a devastating low-angle strike from a prone position, capturing the moment of impact as an opponent is knocked backward. The composition is a high-impact action pose emphasizing strength and momentum. Flat vector icon, lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "2 Physical damage, melee, attack roll. On hit applies Prone until the end of its next turn.",
+  "xpCost": 10,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "brutal-prone-strike-ii",
+      "referenceId": "019edd2a-d913-74d8-a8c0-78c615ddd619",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Brutal Prone Strike I: a Stamina-powered feat. 2 Physical damage, melee, attack roll. On hit applies Prone until the end of its next turn. Costs 3 Stamina per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "brutal-strike-i",
+      "referenceId": "019edd28-44a2-7354-b7d5-aae062cabd3d",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

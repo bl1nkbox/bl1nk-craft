@@ -1,0 +1,28 @@
+{
+  "name": "Tough Hide II",
+  "rank": "D",
+  "effect": "+1 Defense",
+  "featRank": 0.25,
+  "upgradesTo": [
+    {
+      "slug": "natural-armor-iii",
+      "referenceId": "019ee2cb-e097-7ec4-838e-2cf201115c12",
+      "fileTypeSlug": "creature-defensive-feat"
+    }
+  ],
+  "description": "",
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "tough-hide-i",
+      "referenceId": "019ee2cb-6ad9-74a8-aaf5-216a4df83778",
+      "fileTypeSlug": "creature-defensive-feat"
+    }
+  ],
+  "healthIncrease": 0,
+  "defenseIncrease": 1,
+  "finesseIncrease": 0
+}

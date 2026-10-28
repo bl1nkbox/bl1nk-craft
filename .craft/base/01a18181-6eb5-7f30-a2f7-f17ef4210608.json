@@ -1,0 +1,21 @@
+{
+  "name": "Ghost Protocol",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/25f39cea-4514-4e3f-ba29-762af12aa169",
+    "generation": {
+      "prompt": "A bold, graphic symbol representing \"Ghost Protocol\" centered on a solid black background. The symbol is a stylized, abstract fusion of a ghostly silhouette and a hardlight shard, rendered in a striking composition of denim blue and vibrant red geometric fragments. The entire emblem is enclosed within a weathered, olive green square border. Below the central symbol, a clean Roman numeral \"L\" is rendered in a warm off-white tone. High contrast shadow blocks and a flat, poster-like composition. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-14T21:59:12.830Z"
+    }
+  },
+  "range": "10 ft",
+  "effect": "You and up to 3 allies within 10 ft become Hidden for 1 minute or until one of you attacks. A hardlight decoy of you and up to 3 allies remains behind, acting convincingly until one is struck.",
+  "xpCost": 80,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "To purchase this feat you must have a Character Power of 14. Ghost Protocol: an Energy-powered feat. You and up to 3 allies within 10 ft become Hidden for 1 minute or until one of you attacks. A hardlight decoy of you and up to 3 allies remains behind, acting convincingly until one is struck. Costs 10 Energy per use, usable once per rest.",
+  "resourceCost": 10,
+  "actionEconomy": "1 Action, 1/Rest",
+  "prerequisites": [],
+  "resourceCategory": "Energy"
+}

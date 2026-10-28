@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "019effdc-d2f4-72c8-adef-6d1f58ae4d55"
+  },
+  "name": "Apex Bond",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/176b7715-a4e1-4935-83c1-cb1646b16ddf",
+    "generation": {
+      "prompt": "A powerful, stylized symbol representing the \"Apex Bond,\" featuring a sharp, geometric fusion of a human hand and a beast's claw interlocking in a centered, radial burst of shards. The symbol is encased within a bold, weathered red square frame set against a solid black background. Below the central icon, a large, stark Roman numeral \"X\" is positioned. The composition is symmetrical and aggressive, emphasizing a symbiotic connection. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:48:19.284Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Call your apex beast companion to a space within 30ft for 1 minute. It replaces your bonded beast. Its stat block is Apex Beast in Creatures/Summons. It has 16 Health, Defense 10, Might +3, Finesse +2, Wit 0, 40ft move, and a bite or claw attack for 2 Physical damage. It acts on your turn and does what you tell it. You can only have one apex beast or bonded beast at a time.",
+  "xpCost": 22,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Capstone companion scaling without changing turn structure.",
+  "resourceCost": 10,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "coordinated-pounce",
+      "referenceId": "019effdc-c546-7b78-bd24-cf00986b5386",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "intercept-training",
+      "referenceId": "019effdc-c96b-7d7c-9dbb-b9b94d74b595",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

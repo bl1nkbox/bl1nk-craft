@@ -1,0 +1,43 @@
+{
+  "name": "Shock Shot III",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/a34d256b-2845-4d72-b78b-09d819d5c40b",
+    "generation": {
+      "prompt": "A minimalist, high-contrast vector icon representing a lethal bolt of lightning. The composition features a sharp, stylized zigzag electricity symbol striking diagonally across the frame, evoking a precise \"Shock Shot\" attack. No text, no labels, no watermarks. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "3 Lightning damage, 30 ft range, attack roll. On hit, Might Save or the target is Shocked until the start of your next turn.",
+  "xpCost": 11,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "shock-shot-iv",
+      "referenceId": "019edd52-7c8c-747c-a75f-1603f51f0c91",
+      "fileTypeSlug": "energy-feat"
+    },
+    {
+      "slug": "efficient-shock-shot",
+      "referenceId": "019edd56-7824-7620-8edb-da178bdfbe62",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Shock Shot III: an Energy-powered feat. 3 Lightning damage, 30 ft range, attack roll. On hit, Might Save or the target is Shocked until the start of your next turn. Costs 3 Energy per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "shock-shot-ii",
+      "referenceId": "019edd52-7021-7384-aaf5-d4683884372c",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

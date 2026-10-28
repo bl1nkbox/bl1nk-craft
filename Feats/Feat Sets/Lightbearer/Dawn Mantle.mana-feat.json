@@ -1,0 +1,42 @@
+{
+  "$craft": {
+    "referenceId": "019f006d-e955-7e00-b637-322676397654"
+  },
+  "name": "Dawn Mantle",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/bb7d3746-830d-469b-8a23-5ce329ae66a1",
+    "generation": {
+      "prompt": "A bold graphic illustration of the \"Dawn Mantle\" symbol: a radiant, stylized sunburst of sharp, angular light shards erupting from a central circular core, evoking a protective and revealing aura. The symbol is contained within a clean, stylized blue square frame, set against a solid black void background. A Roman numeral \"X\" is positioned centrally beneath the symbol. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:57:05.605Z"
+    }
+  },
+  "range": "15 ft cube",
+  "effect": "Spend 3 Mana to create a 15ft cube aura centered on yourself for 1 minute. Allies inside gain +1 Defense, and Hidden or invisible enemies inside must win a Wit contest against your Wit at the start of their turn or be revealed until the start of their next turn.",
+  "xpCost": 24,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Capstone protective reveal aura.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "sanctuary-glow",
+      "referenceId": "019f006d-d93f-7e58-bb34-0886b14c6a8f",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "blinding-flash",
+      "referenceId": "019f006d-ddfb-731c-9428-9507d31e35e1",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Mana"
+}

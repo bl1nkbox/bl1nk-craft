@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "217e07b9-ea62-486a-b66d-75b2c2a0b276"
+  },
+  "cost": 40,
+  "kind": "Armor",
+  "name": "Wired Vest",
+  "slot": "Torso",
+  "stat": "Might",
+  "tags": [
+    "armor",
+    "torso"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/9dd21fd3-3c32-458b-a9b4-b69db20e81a1",
+    "generation": {
+      "prompt": "Anime digital art, clean dark ink linework, cel shading, bold flat color blocks. A cyberpunk Wired Vest centered on a plain black background. The vest is crafted from heavy-duty matte black ballistic nylon, featuring integrated grey composite armor plates on the chest and abdomen. Glowing neon fiber-optic filaments are intricately woven into the fabric, tracing circuit-like patterns across the torso in a high-contrast electric blue. Product-shot framing, high contrast, dimensional form with detailed material texture. No text, no logos, no background elements.",
+      "status": "success",
+      "finishedAt": "2026-09-17T17:19:07.128Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +1 Defense, Defense uses Finesse.",
+  "rarity": "Common",
+  "setting": "Cyberpunk",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A ballistic nylon vest with composite plates and fiber-optic filaments woven into the fabric.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 1,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": true,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

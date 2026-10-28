@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "939eabbf-761e-40bd-b4e0-fa11b8853eda"
+  },
+  "name": "Wall of Water",
+  "tags": [
+    "hydromancy",
+    "water",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/e2489414-ca7f-454f-9e06-515430116c52",
+    "generation": {
+      "prompt": "A flat vector icon of a vertical wall of water, depicted as a series of bold, stylized crashing waves and flowing currents forming a solid rectangular barrier. Lineless design with simple, high-contrast geometric shapes. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist hydromancy symbol. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Raise a wall of water 30 ft long and 10 ft high within 30 ft for 1 minute. It blocks line of sight and ranged attacks through it.",
+  "xpCost": 16,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "tsunami-strike",
+      "referenceId": "74554b88-01de-4add-9b6b-79f2b849c068",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You raise a standing wall of water.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

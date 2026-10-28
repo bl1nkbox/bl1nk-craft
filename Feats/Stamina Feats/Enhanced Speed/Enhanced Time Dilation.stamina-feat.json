@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "719c2f99-8473-45e2-b15c-65f66eeb45b5"
+  },
+  "name": "Enhanced Time Dilation",
+  "tags": [
+    "enhanced-speed",
+    "speed",
+    "transformation"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/5c1bcdd7-d799-4772-bb39-e24039f25b1b",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized hourglass shattering into sharp, fragmented shards that orbit a central, frozen point of impact, representing time fracturing and slowing. Lineless, bold simple shapes with high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background. Flat color only, no glow, no gradients. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain +2 Defense, +15 ft Speed and two extra Actions on each of your turns. You can use this feat once per long rest.",
+  "xpCost": 100,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "The world nearly stops around you.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action, once per long rest",
+  "prerequisites": [
+    {
+      "slug": "perceived-slowdown",
+      "referenceId": "ef3c7d8a-23ff-44be-8381-e69445874d77",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

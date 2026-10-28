@@ -1,0 +1,32 @@
+{
+  "name": "Dimensional Timeout",
+  "tags": [
+    "spatial-manipulation",
+    "space",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/5886e0b2-856d-4703-8152-e58d216b81eb",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized humanoid silhouette suspended inside a fractured geometric cube, representing aDimensional Timeout. The figure is frozen in a static pose, separated from the world by sharp, clean lines of a spatial rift. Lineless design, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "60 ft",
+  "effect": "One target, 60 ft range, Wit Save or Stunned for 1 minute.",
+  "xpCost": 26,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You hold a target out of the world so it cannot act.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "dislocate",
+      "referenceId": "d1760231-a7e8-48ff-93fb-2412203b7fc8",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

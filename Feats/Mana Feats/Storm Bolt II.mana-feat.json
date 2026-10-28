@@ -1,0 +1,56 @@
+{
+  "$craft": {
+    "referenceId": "019edd4a-42ba-71cc-93f9-ef607a135ca5"
+  },
+  "name": "Storm Bolt II",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/d32f1378-4df6-408a-9816-64da30e22746",
+    "generation": {
+      "prompt": "A graphic icon representing the \"Storm Bolt II\" mana feat. Centered in the composition is a stylized, abstract symbol of a concentrated lightning strike, consisting of sharp, angular bolts radiating from a central glowing orb of energy. The symbol is enclosed within a bold, stylized denim-blue square outline. Below the symbol, the Roman numeral \"II\" is written in a clean, off-white serif font. The entire composition is set against a solid, deep black background. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:57:05.605Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Lightning damage, 30 ft range, attack roll. On hit, Might Save or the target is jolted, suffering Disadvantage on its next attack before the end of its next turn.",
+  "xpCost": 5,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "storm-bolt-iii",
+      "referenceId": "019edd4a-4c6a-73cc-b186-da0bdad42c45",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "storm-lance",
+      "referenceId": "019edd4a-c806-7c5c-a5f9-c79a8da5e119",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "storm-spread-2-targets",
+      "referenceId": "019edd4b-5772-70f8-a5e5-9b36d28db338",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "storm-burst-10-ft-cube",
+      "referenceId": "019edd4b-c8c4-7198-b8d1-e8986eb84164",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "storm-beam-30-ft-line",
+      "referenceId": "019edd4c-2669-7988-938b-8b7b6074d438",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Storm Bolt II: a Mana-powered feat. 2 Lightning damage, 30 ft range, attack roll. On hit, Might Save or the target is jolted, suffering Disadvantage on its next attack before the end of its next turn. Costs 2 Mana per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "storm-bolt-i",
+      "referenceId": "019edd4a-3e93-7d70-b59e-bd5a2fc3d79c",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

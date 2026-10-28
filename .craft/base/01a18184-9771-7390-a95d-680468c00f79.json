@@ -1,0 +1,16 @@
+{
+  "name": "Euryale",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/1b5cdb2f-15bd-40c5-bd5a-634933d73569/images/52e258bf-3b39-4cc4-945f-b9aef1742adb",
+    "focalPoint": {
+      "x": 0.5544605404792795,
+      "y": 0.245314904425203
+    },
+    "generation": {
+      "prompt": "A haunting, high-detail portrait of Euryale, a Medusa-like gorgon, rendered as a hand-drawn TTRPG character illustration. She possesses a terrifyingly beautiful but cold visage, her hair a writhing mass of detailed, iridescent vipers with glistening scales and flicking tongues. Her eyes glow with a faint, predatory light, suggesting a petrifying gaze. She is draped in heavy, ancient Greek silks and weathered bronze armor with intricate engravings. The art style features crisp black ink linework with soft, layered watercolor textures in a palette of deep emerald greens, tarnished golds, and muted stone greys. Soft drop shadows provide depth against a parchment-textured background. The composition is a focused bust shot with a mood of ancient dread and divine curse. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-13T23:15:56.174Z"
+    }
+  },
+  "description": "The card's medusa-like visage curses you. You take a -2 penalty to saving throws while cursed in this way. Only a god or the magic of the Fates card can end this curse."
+}

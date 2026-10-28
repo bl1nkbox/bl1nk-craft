@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "b477ab03-4334-4c81-ac99-e2bf1376f0dd"
+  },
+  "name": "Water Orb Volley",
+  "tags": [
+    "hydromancy",
+    "water",
+    "ranged"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/b2b04bf6-99a0-4357-b526-10b945849b2d",
+    "generation": {
+      "prompt": "Flat vector icon of three spherical water orbs flying in a coordinated volley, depicted as bold simple shapes with clean edges. Lineless composition. High contrast two-tone palette: a solid indigo-violet symbol on a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist graphic design, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "1 Cold damage, up to 3 targets, 30 ft range, attack roll.",
+  "xpCost": 8,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You throw several orbs of dense water at once.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "water-jet",
+      "referenceId": "e4551d1b-b2d6-4425-a4d6-b5ac0c50e3c3",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

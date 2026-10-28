@@ -1,0 +1,40 @@
+{
+  "$craft": {
+    "referenceId": "019fd804-9421-772e-87d5-2f41192045ae"
+  },
+  "name": "Arcane Frightened Blade I",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/8298d49b-31d5-4e8e-8e06-6a2fca8ac153",
+    "generation": {
+      "prompt": "A minimalist vector icon of a slender sword blade infused with arcane energy. The blade is stylized with sharp, jagged edges evoking a sense of dread and psychological terror. The composition is centered and symmetrical, focusing on the weapon as a symbolic emblem of magical intimidation. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:32:11.057Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "1 Magic damage, melee, attack roll. On hit applies Frightened until the end of its next turn.",
+  "xpCost": 4,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "arcane-frightened-blade-ii",
+      "referenceId": "019fd804-9421-772e-87d5-30a39228c8f7",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Arcane Frightened Blade I: a Mana-powered feat. 1 Magic damage, melee, attack roll. On hit applies Frightened until the end of its next turn. Costs 2 Mana per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "arcane-blade-i",
+      "referenceId": "019fd804-9420-7236-afbb-64dc3cdbe640",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

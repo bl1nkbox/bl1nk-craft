@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "10fdd386-2f0c-4c0d-9795-22268c74a3d2"
+  },
+  "name": "Student",
+  "genre": "Modern",
+  "rarity": "Everyday Common",
+  "playsLike": "You are still in school, and you are good at finding things out. You learn fast and you know your way around the internet.\n\nStarting feats: Web Digging and Cram Session.\n\nThis archetype uses the Wit Training and Monster Scholar branches.",
+  "description": "Students fill the colleges and high schools of every city. They have little money and a lot of free time. They are often the first to notice when something strange is going on.",
+  "lieIncrease": 0,
+  "witIncrease": 1,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "web-digging",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-0ce85a5dfd21",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "cram-session",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-09008461b6e5",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Wit, +5 Health, +1 Knowledge",
+  "energyIncrease": 0,
+  "healthIncrease": 5,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 1,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

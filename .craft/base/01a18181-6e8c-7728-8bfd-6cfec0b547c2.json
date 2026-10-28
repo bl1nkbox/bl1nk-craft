@@ -1,0 +1,50 @@
+{
+  "name": "Technopath",
+  "genre": "Modern",
+  "rarity": "Uncommon",
+  "playsLike": "Machines listen to you. You give orders to electronics with a thought and throw current out of wall sockets.\n\nStarting feats, pick two: Machine Whisper, Signal Sense or Socket Arc.\n\nThis archetype uses the Overclock, Storm Channeler, Drone Handler and Repair branches.",
+  "description": "Technopaths feel electricity and data the way other people feel heat. They never need a password and they never get lost with a phone nearby. Tech companies pay them fortunes to keep quiet.",
+  "lieIncrease": 0,
+  "witIncrease": 2,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "machine-whisper",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-1cf6515297fd",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "signal-sense",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-2035922abd1b",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "socket-arc",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-243090a367d2",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "archetypeBonus": "+2 Wit, +10 Energy, +1 Knowledge",
+  "energyIncrease": 10,
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 1,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

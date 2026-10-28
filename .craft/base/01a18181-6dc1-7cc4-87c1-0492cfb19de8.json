@@ -1,0 +1,20 @@
+{
+  "name": "EMP Pulse",
+  "rank": "B",
+  "effect": "Electromagnetic burst",
+  "featRank": 0.4,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "A directional electromagnetic dump that blacks out implants, optics, and fire-control for one crucial breath.",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "1 Action (1/encounter)",
+  "activeAbility": "1 Action, 20-ft radius, each enemy saves vs 10; cybernetic and mechanical creatures that fail are Stunned until the end of their next turn, others have -1 to attack rolls until the end of their next turn (1/encounter).",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

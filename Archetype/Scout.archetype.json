@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "9958ec2d-41ab-4617-b4ac-d2cafa407d5e"
+  },
+  "name": "Scout",
+  "genre": "Sci-Fi",
+  "rarity": "Common",
+  "playsLike": "You go down to a new world first and come back with a map. You move quietly and shoot straight.\n\nStarting feats: Survey Sweep and Needle Round.\n\nThis archetype uses the Camouflage, Rapid Shot and Sprint branches.",
+  "description": "Scouts survey new planets before anyone settles them. They are trained to live off strange land for weeks and to stay out of sight of whatever lives there.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "survey-sweep",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-e0f75868adc7",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "needle-round",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-dc9825937bcf",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Finesse, +10 Stamina, +2 Stealth, +2 Awareness",
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 1,
+  "resolveIncrease": 0,
+  "staminaIncrease": 10,
+  "stealthIncrease": 2,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 2,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

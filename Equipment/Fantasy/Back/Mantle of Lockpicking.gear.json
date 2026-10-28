@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "95895cc3-1891-48fa-8733-ed52d3738bbb"
+  },
+  "cost": 150,
+  "kind": "Worn",
+  "name": "Mantle of Lockpicking",
+  "slot": "Back",
+  "stat": "Might",
+  "tags": [
+    "back",
+    "cloak"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/2f92103d-d6fb-4818-adb3-1165eaa684ca",
+    "generation": {
+      "prompt": "Anime digital art, product shot of a Mantle of Lockpicking. A hooded cloak made of heavy, charcoal-grey canvas fabric, floating dead-center against a solid black background. The garment features intricate utility details: several discreet hidden pockets, reinforced leather loops, and small pouches containing thin metal lockpicks and delicate clockwork tools. Clean dark ink linework, bold cel shading, and high contrast flat color blocks. Dimensional form with visible fabric texture and metallic sheen on the tools. No background elements, no text.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:56:21.313Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "+1 on Precision rolls to pick locks or disarm devices.",
+  "rarity": "Uncommon",
+  "setting": "Fantasy",
+  "costUnit": {
+    "slug": "gold",
+    "referenceId": "01a022d5-5bc7-72cd-bfe9-23b21c54cf5e",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A charcoal canvas cloak with hidden pockets and loops for picks and tools.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

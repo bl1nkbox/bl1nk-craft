@@ -1,0 +1,30 @@
+{
+  "$craft": {
+    "referenceId": "019f5e5f-0039-746e-9411-b564ef56a966"
+  },
+  "name": "Marksman IV",
+  "rank": "B",
+  "effect": "+2 Finesse",
+  "featRank": 0.25,
+  "upgradesTo": [
+    {
+      "slug": "marksman-v",
+      "referenceId": "019f5e5f-0039-746e-9411-b937bef6655a",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ],
+  "description": "Bow, crossbow, or rifle — a shooter who hits what they aim at. The best of them stop treating cover as a real thing.",
+  "witIncrease": 0,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, 1 target within 60 ft, 2d6+Finesse to hit, 4 Physical damage.",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "marksman-iii",
+      "referenceId": "019f5e5f-0039-746e-9411-b1acd798ccea",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ],
+  "healthIncrease": 0,
+  "finesseIncrease": 2
+}

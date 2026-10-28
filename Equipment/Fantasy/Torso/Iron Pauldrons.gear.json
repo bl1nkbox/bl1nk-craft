@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "5d06f38a-fee4-4087-b9e5-9cdb68d5a984"
+  },
+  "cost": 15,
+  "kind": "Worn",
+  "name": "Iron Pauldrons",
+  "slot": "Torso",
+  "stat": "Might",
+  "tags": [
+    "armor-piece",
+    "torso"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/abfbe6f8-0c47-498f-9f2d-0f87d039f879",
+    "generation": {
+      "prompt": "Anime digital art of a pair of heavy iron pauldrons, centered on a plain black background. The shoulder guards are crafted from thick, matte-grey iron plates with visible hammered textures and oversized industrial rivets. Clean, bold dark ink linework defines the sharp edges and overlapping plates. High-contrast cel shading and flat color blocks emphasize the metallic weight and industrial fantasy design. Product-shot framing, showing the dimensional form of the armor pieces with no wearer, no text, and no background elements.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:47:19.383Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "",
+  "rarity": "Common",
+  "setting": "Fantasy",
+  "costUnit": {
+    "slug": "gold",
+    "referenceId": "01a022d5-5bc7-72cd-bfe9-23b21c54cf5e",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "Heavy riveted iron shoulder guards.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": true,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

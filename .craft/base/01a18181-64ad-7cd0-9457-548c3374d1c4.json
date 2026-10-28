@@ -1,0 +1,24 @@
+{
+  "name": "Water Breathing",
+  "tags": [
+    "water"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/921242fc-66ff-4f4a-a0b1-08d039ea9e27",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized human lung silhouette merged with flowing water currents and small oxygen bubbles. Bold, simple lineless shapes. High contrast composition featuring a solid indigo-violet symbol centered on a near-black background. Flat colors only, no gradients, no glow, no shadows. Minimalist graphic design, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Passive. You can breathe underwater.",
+  "xpCost": 4,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You can breathe underwater.",
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

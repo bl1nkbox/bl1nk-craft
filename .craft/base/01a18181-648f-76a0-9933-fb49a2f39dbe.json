@@ -1,0 +1,26 @@
+{
+  "name": "Probability Shift",
+  "tags": [
+    "reality-warping",
+    "reality",
+    "utility"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/8627ad3e-409b-40e7-a223-343ba1059b06",
+    "generation": {
+      "prompt": "A flat vector icon of a stylized six-sided die fractured into multiple overlapping echoes, representing shifting realities and probability. The composition uses bold, simple shapes with a high-contrast two-tone palette: a solid indigo-violet symbol centered on a near-black background. Lineless design, flat colors only, no gradients, no glow. The imagery evokes a sense of warping space and calculated chance. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain +1 on attack rolls.",
+  "xpCost": 10,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You lean on chance so your attacks land more often for a short while.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

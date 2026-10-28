@@ -1,0 +1,47 @@
+{
+  "name": "Night Eyes",
+  "tags": [
+    "perception",
+    "observation"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/e206af85-4924-4095-9200-7d39ddaa088e",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized, wide-open feline eye with a vertical slit pupil, symbolizing supernatural night vision. Lineless design using bold simple shapes and high contrast. A two-tone palette featuring a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist geometric composition. no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-21T00:31:42.503Z"
+    }
+  },
+  "effect": "Passive. You see in full darkness out to 60 ft, in colour. Sudden bright light does not blind you.",
+  "xpCost": 6,
+  "upgradesTo": [],
+  "description": "Your eyes were not built for daylight and work best without it.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

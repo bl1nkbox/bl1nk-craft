@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "019effdc-8a93-7298-92d9-8a558cc8b308"
+  },
+  "name": "Bone Champion",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/b7919e55-426e-41c4-a06c-b2b8c49fa4b6",
+    "generation": {
+      "prompt": "A bold graphic illustration of a Bone Champion, a towering skeletal warrior clad in shattered ancient armor, standing in a commanding pose. The skeleton is composed of stylized, sharp geometric shapes, holding a massive rusted blade. The background is a solid, void-like black, framing the character within a thick, stylized denim-blue square border. Below the warrior, a clean, off-white Roman numeral \"X\" is centered. High contrast lighting creates deep, flat shadow blocks across the bone and metal, with sharp, clean edges and no gradients. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red accents, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:59:07.237Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 15 Mana to raise a bone champion instead of a bone servitor or Bone Guard, for 1 minute. Its stat block is Bone Champion in Creatures/Summons. It has 15 Health, Defense 12, Might +4, Finesse +2, Wit +1, 30ft move, immunity to Poison, and a melee attack for 3 Physical damage. It acts on your turn and does what you tell it. You can have one Bone Champion at a time.",
+  "xpCost": 24,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Capstone that expands minion count while preserving action economy.",
+  "resourceCost": 15,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "hollow-command",
+      "referenceId": "019effdc-8143-7d6c-b444-beb92a2586e3",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "hardened-bones",
+      "referenceId": "019effdc-8414-7a44-aa3e-548b2226cba8",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

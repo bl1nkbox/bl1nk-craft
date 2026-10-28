@@ -1,0 +1,30 @@
+{
+  "$craft": {
+    "referenceId": "019ee2b5-2197-7b78-8d84-aae626ba4aed"
+  },
+  "name": "Bite III",
+  "rank": "C",
+  "effect": "+1 Might",
+  "featRank": 0.2,
+  "upgradesTo": [
+    {
+      "slug": "bite-iv",
+      "referenceId": "019ee2b5-6581-7f98-980b-312e336e089c",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ],
+  "description": "",
+  "witIncrease": 0,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, 1 target within 5 ft, 2d6+Might to hit, 3 Physical damage; on hit, target is Bleeding (Might save vs 9 ends).",
+  "mightIncrease": 1,
+  "prerequisites": [
+    {
+      "slug": "bite-ii",
+      "referenceId": "019ee2b4-e43e-7a08-bd2e-f5d27ff20207",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ],
+  "healthIncrease": 0,
+  "finesseIncrease": 0
+}

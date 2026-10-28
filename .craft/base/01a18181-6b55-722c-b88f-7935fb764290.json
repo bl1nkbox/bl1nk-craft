@@ -1,0 +1,30 @@
+{
+  "name": "Illusion",
+  "tags": [
+    "illusion"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/375af058-37b3-4a70-9cac-906f5dceeca1",
+    "generation": {
+      "prompt": "A flat vector icon representing the concept of Illusion. The design features a bold, simple symbol of a stylized eye overlapping a shimmering, fragmented mirror shard, creating a sense of duality and deception. Lineless composition with high contrast, utilizing only two tones: a solid indigo-violet symbol set against a near-black background. Flat colors only, no gradients, no glow, no shading. Minimalist geometric shapes, clean edges, centered composition. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Create an image or a sound of something no larger than a person at a point within 30 ft for 1 minute. It has no substance.",
+  "xpCost": 10,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "greater-illusion",
+      "referenceId": "56143d95-8d8a-42e4-9077-3a38f85b6514",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You can make people see and hear something that is not there.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

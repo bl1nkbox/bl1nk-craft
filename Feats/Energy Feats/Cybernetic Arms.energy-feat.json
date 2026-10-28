@@ -1,0 +1,29 @@
+{
+  "$craft": {
+    "referenceId": "15a41874-c107-4412-949e-9f9c1b37312f"
+  },
+  "name": "Cybernetic Arms",
+  "tags": [
+    "implant",
+    "strength"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/10091ec3-e1e1-48ff-aa90-7a6b1e857665",
+    "generation": {
+      "prompt": "A flat vector icon of a powerful cybernetic forearm and hand, shown in a dynamic side-profile silhouette. The design emphasizes bold, simple geometric shapes and engineered mechanical plating to convey strength and augmentation. Lineless style with high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:19:57.344Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Passive. Permanent +2 Exertion.",
+  "xpCost": 8,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Your arms have been replaced with engineered ones.",
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "prerequisites": [],
+  "exertionIncrease": 2,
+  "resourceCategory": "Energy"
+}

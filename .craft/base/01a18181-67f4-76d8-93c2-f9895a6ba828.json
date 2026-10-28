@@ -1,0 +1,28 @@
+{
+  "name": "Bone Servitor",
+  "rank": {
+    "slug": "summon-rank-i",
+    "referenceId": "019f2949-064e-7b34-8612-d9f762110406",
+    "fileTypeSlug": "creature-rank"
+  },
+  "rawWit": -1,
+  "rawMight": -1,
+  "rawFinesse": -1,
+  "description": "Summoned skeleton servant about the size of a human. ",
+  "utilityFeat": [
+    {
+      "slug": "toxic-immunity",
+      "referenceId": "019ee2d3-c192-76dc-a70d-579d342a0386",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "rawHealthMax": 0,
+  "currentHealth": 3,
+  "offensiveFeat": [
+    {
+      "slug": "rend-i",
+      "referenceId": "019ee2b0-109e-70b0-bfc9-bcf7dcb3b244",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ]
+}

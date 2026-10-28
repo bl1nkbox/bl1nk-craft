@@ -1,0 +1,34 @@
+{
+  "$craft": {
+    "referenceId": "c9a125fb-ccd5-4fd7-9726-c5d470f2caf6"
+  },
+  "name": "Domination",
+  "tags": [
+    "social",
+    "psychic"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/629b870e-4a4f-49d5-bac5-92690b06e669",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized eye with radiating psychic waves extending outwards to grip three small, simplified human silhouettes by the head, symbolizing mental control and domination. Lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "60 ft",
+  "effect": "Up to 3 targets, 60 ft range, Wit Save or Charmed for 1 minute.",
+  "xpCost": 32,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You can take the decisions of several people away from them at once.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "suggestion",
+      "referenceId": "bb84b53f-c394-4919-b6c3-14d0b19136c2",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

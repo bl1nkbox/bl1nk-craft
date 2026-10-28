@@ -1,0 +1,37 @@
+{
+  "name": "Shatter Note",
+  "tags": [
+    "control",
+    "social"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/f19ea453-f657-4558-9b15-3f3284afaafc",
+    "generation": {
+      "prompt": "A minimalist conceptual symbol representing a \"Shatter Note\" sonic burst. The composition features a central, stylized musical note exploding outward into sharp, geometric shards and radiating concentric shockwaves. The design is a flat vector icon centered on a near-black background, utilizing a strict two-tone palette of solid indigo-violet. The imagery emphasizes the violent vibration and fragmentation of an object being struck by sound. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:32:11.057Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 2 Mana and make a Wit attack against one creature or unattended object within 30 ft. On a hit, deal 2 Magic damage. Unattended objects take double damage from this attack.",
+  "xpCost": 12,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "resonant-dominion",
+      "referenceId": "019f006b-b824-77b8-b42e-b447a9c6439e",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Sonic burst that shatters objects.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "silence-tone",
+      "referenceId": "019f006b-a62e-79c0-82ea-d512e57f9cb4",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

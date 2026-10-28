@@ -1,0 +1,44 @@
+{
+  "name": "Deep Cut",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/aa03bd36-847f-4c2e-b050-ab58e58ef6cf",
+    "generation": {
+      "prompt": "A minimalist graphic icon representing a \"Deep Cut\" combat ability. The composition features a stylized, sharp blade or surgical edge slicing diagonally through a thick, geometric blood drop, creating a clean split. The imagery is abstract and symbolic, emphasizing a precise, lethal strike. No text, no labels, no watermarks. Only purple and black, no other colors. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "Spend 3 Stamina and make a melee attack. On hit, deal weapon damage +2 Physical damage and the target becomes Bleeding until the end of its next turn.",
+  "xpCost": 14,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "blood-ascendant",
+      "referenceId": "019f006e-1962-7274-818a-4cbab6c0c786",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "A deep cut that keeps bleeding.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "wounding-line",
+      "referenceId": "019f006e-05ca-773c-aa1e-b72da3fe623f",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Stamina"
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Sanctuary Glow",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/e7db038a-2118-4eb0-af42-ae0636b3601c",
+    "generation": {
+      "prompt": "A bold graphic symbol representing \"Sanctuary Glow,\" depicting a stylized radiant sunburst or protective aegis pulsing with energy, centered within a sharp, stylized denim blue square outline. The composition is symmetrical and iconic, set against a solid, deep black background. Below the central symbol, a clean Roman numeral \"X\" is centered. The image utilizes high-contrast shadow blocks and sharp, geometric edges to convey a sense of protective magic and emergency healing. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:57:05.605Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 2 Mana to give one ally within 30ft +2 Defense until the start of your next turn. If the ally is below half Health, also heal them for 1 Health.",
+  "xpCost": 12,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "dawn-mantle",
+      "referenceId": "019f006d-e955-7e00-b637-322676397654",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Protection plus minor emergency healing.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "purifying-touch",
+      "referenceId": "019f006d-c6ec-73e0-86ae-b56606b9b667",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Mana"
+}

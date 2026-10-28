@@ -1,0 +1,15 @@
+{
+  "$craft": {
+    "referenceId": "019f5dbe-55c5-7b14-b244-9e15beb92250"
+  },
+  "name": "Star",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/1b5cdb2f-15bd-40c5-bd5a-634933d73569/images/3878b905-91cb-4740-9f96-71a9f634f48b",
+    "generation": {
+      "prompt": "A single, luminous celestial star rendered as a mystical artifact, floating in a void of deep cosmic indigo. The star is a multifaceted crystalline geometric shape, radiating shimmering gold and iridescent white light that pulses outward in soft, ethereal waves. Tiny glimmering stardust particles and faint nebular swirls orbit the center, suggesting immense power and transcendence. High-detail hand-drawn illustration with crisp black ink linework, soft layered watercolor textures, and a vibrant, grounded palette of deep blues, brilliant golds, and pearlescent whites. Soft drop shadows create a sense of three-dimensional depth against the cosmic backdrop. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-13T23:15:56.174Z"
+    }
+  },
+  "description": "Increase one of your ability scores by 2, to a maximum of 24."
+}

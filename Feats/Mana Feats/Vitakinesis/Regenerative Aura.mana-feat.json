@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "9667f3cf-096b-4008-b528-8b914414bbf7"
+  },
+  "name": "Regenerative Aura",
+  "tags": [
+    "vitakinesis",
+    "life",
+    "support"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/e19d0c67-defb-4067-a060-cd97eb6f32d4",
+    "generation": {
+      "prompt": "Flat vector icon of a Regenerative Aura, depicting a stylized central silhouette of a person surrounded by radiating, concentric expanding rings of healing energy. Bold simple shapes, lineless design, high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "You and every ally within 30 ft gain 1 Health at the start of each of their turns for 1 minute.",
+  "xpCost": 26,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Healing flows off you to everyone standing near you.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "healing-burst",
+      "referenceId": "e29c6d03-e75e-49e0-bd01-c192ade071d2",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

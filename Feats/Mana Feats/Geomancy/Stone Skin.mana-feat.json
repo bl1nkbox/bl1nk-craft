@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "a3d520d1-b94e-41ba-b503-c3ee4f81acd2"
+  },
+  "name": "Stone Skin",
+  "tags": [
+    "geomancy",
+    "earth",
+    "defence"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/2e68e8cd-20df-45d4-9b15-886f8c0a8a16",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized humanoid forearm and hand transforming into cracked, geometric stone. Bold simple shapes, lineless design, high contrast. A solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain +2 Defense.",
+  "xpCost": 10,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "earthen-armor",
+      "referenceId": "5404fa8e-4421-4ca2-9f74-05241207d82e",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Your skin hardens to stone.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

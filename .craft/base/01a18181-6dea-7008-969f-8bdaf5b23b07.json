@@ -1,0 +1,5 @@
+{
+  "content": "Run combat with initiative (2d6 + `initiative`), turns (Actions equal to the character's `actionsPerTurn`, base 2; any Action may be spent as a Move), and the conditions list. Creatures get their movement plus the number of actions listed on their creature file.\n\nexception: once combat ends, drop the action economy — players move and act freely.\n",
+  "name": "Combat",
+  "description": "Balancing and handling Combat, Social, and Narrative elements"
+}

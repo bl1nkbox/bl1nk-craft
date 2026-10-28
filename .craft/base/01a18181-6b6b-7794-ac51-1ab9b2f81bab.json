@@ -1,0 +1,27 @@
+{
+  "name": "Holo-Decoy",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/a299f48e-1086-4b6c-b93b-dcb391505220",
+    "generation": {
+      "prompt": "A graphic symbol representing a \"Holo-Decoy\" ability, featuring a stylized human silhouette splitting into three shimmering, fragmented duplicates. The forms are composed of sharp, geometric shards and digital glitches, conveying a flickering holographic illusion. The entire symbol is centered within a weathered, olive-green square border. Below the symbol, a bold Roman numeral \"X\" is integrated into the bottom edge of the frame. The entire composition is set against a solid, void-black background. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T19:10:34.291Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Create a minor illusion (disguise self or a 5 ft cube) for 1 minute.",
+  "xpCost": 10,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "holo-decoy-sustained",
+      "referenceId": "019edd56-54f8-7524-a590-29cc20660e26",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Holo-Decoy: an Energy-powered feat. Create a minor illusion (disguise self or a 5 ft cube) for 1 minute. Costs 3 Energy per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Energy"
+}

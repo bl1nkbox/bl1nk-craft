@@ -1,0 +1,22 @@
+{
+  "name": "Natural Armor VII",
+  "rank": "S+",
+  "effect": "+3 Defense",
+  "featRank": 0.8,
+  "upgradesTo": [],
+  "description": "",
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "natural-armor-vi",
+      "referenceId": "019ee2cd-132c-7884-bfc4-e24571593688",
+      "fileTypeSlug": "creature-defensive-feat"
+    }
+  ],
+  "healthIncrease": 0,
+  "defenseIncrease": 3,
+  "finesseIncrease": 0
+}

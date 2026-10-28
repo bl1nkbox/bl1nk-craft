@@ -1,0 +1,16 @@
+{
+  "name": "Shield Wall",
+  "rank": "C",
+  "effect": "While an ally is within 5 ft, it gains +1 Defense; adjacent allies with Shield Wall grant each other the bonus",
+  "featRank": 0.4,
+  "upgradesTo": [],
+  "description": "Shoulder to shoulder, shields locked. One fighter is a target; a wall is a problem.",
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0
+}

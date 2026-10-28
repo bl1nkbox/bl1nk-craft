@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "4854b4c9-8011-4598-a300-d42044bec89f"
+  },
+  "name": "Shadow Form",
+  "tags": [
+    "umbramancy",
+    "shadow",
+    "transformation"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/ee84c41f-59cc-4b79-a410-5d491865ee8f",
+    "generation": {
+      "prompt": "Flat vector icon of a humanoid silhouette transforming into a fluid, shifting shadow. The figure is composed of bold, simple shapes, appearing to melt or dissolve at the edges into a pool of darkness. Lineless design with high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain +2 Defense, resistance to Physical damage and you can pass through any gap at least 1 inch wide.",
+  "xpCost": 28,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You become living shadow.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "shadow-armor",
+      "referenceId": "0abb40a6-143b-4493-8fe5-b92fad2c10d1",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

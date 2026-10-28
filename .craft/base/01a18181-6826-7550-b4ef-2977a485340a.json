@@ -1,0 +1,27 @@
+{
+  "name": "Riftclaw III",
+  "rank": "C",
+  "effect": "+1 Might",
+  "featRank": 0.2,
+  "upgradesTo": [
+    {
+      "slug": "riftclaw-iv",
+      "referenceId": "019f5e5f-0039-746e-940f-fa0138ab422b",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ],
+  "description": "Claws that cut the world as well as the flesh. Where they pass, the air keeps a thin bright seam that takes minutes to heal.",
+  "witIncrease": 0,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, 1 target within 5 ft, 2d6+Might to hit, 3 Magic damage.",
+  "mightIncrease": 1,
+  "prerequisites": [
+    {
+      "slug": "riftclaw-ii",
+      "referenceId": "019f5e5f-0039-746e-940f-f32ffd46ae0f",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ],
+  "healthIncrease": 0,
+  "finesseIncrease": 0
+}

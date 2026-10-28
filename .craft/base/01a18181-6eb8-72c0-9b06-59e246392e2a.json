@@ -1,0 +1,27 @@
+{
+  "name": "Camouflage (Sustained)",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/d95152e1-5d50-4426-9700-3f069285598f",
+    "generation": {
+      "prompt": "A graphic composition depicting the concept of invisibility and stealth. A central abstract symbol representing a shimmering, refracted void, surrounded by jagged, explosive shards of light and shadow that suggest a cloaking field activating. The composition is centered within a thick, weathered red square frame against a solid black background. Below the central symbol, a bold Roman numeral \"X\" is positioned. The mood is tactical and mysterious. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:46:00.091Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Blend into your surroundings with cover, shadow, and total stillness. You are Hidden for 1 hour.",
+  "xpCost": 60,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Camouflage (Sustained): a Stamina-powered feat. Blend into your surroundings with cover, shadow, and total stillness. You are Hidden for 1 hour. Costs 7 Stamina per use.",
+  "resourceCost": 7,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "camouflage",
+      "referenceId": "019edd2c-5442-791c-8f80-1b84ece2f7d3",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

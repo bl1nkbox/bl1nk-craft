@@ -1,0 +1,32 @@
+{
+  "name": "Shock Lance",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/291dfa63-bc5e-4319-b3cd-009a424c300b",
+    "generation": {
+      "prompt": "A minimalist vector icon depicting a stylized \"Shock Lance,\" consisting of a sharp, streamlined bolt of electricity forming a lethal spearhead. The composition is centered and symmetrical, utilizing bold geometric shapes to convey speed and piercing energy. No text, no labels, no watermarks. Two-tone palette: solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "90 ft",
+  "effect": "2 Lightning damage, 90 ft range, attack roll. On hit, Might Save or the target is Shocked until the start of your next turn.",
+  "xpCost": 11,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Shock Lance: an Energy-powered feat. 2 Lightning damage, 90 ft range, attack roll. On hit, Might Save or the target is Shocked until the start of your next turn. Costs 2 Energy per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "shock-shot-ii",
+      "referenceId": "019edd52-7021-7384-aaf5-d4683884372c",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

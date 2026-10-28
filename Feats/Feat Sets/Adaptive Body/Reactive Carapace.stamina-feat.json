@@ -1,0 +1,49 @@
+{
+  "$craft": {
+    "referenceId": "019f000e-0669-7e50-b3d1-60f59e851ff5"
+  },
+  "name": "Reactive Carapace",
+  "tags": [
+    "combat",
+    "toughness"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/6452b953-6cd3-4d2b-9c5d-8af81ae1e5c0",
+    "generation": {
+      "prompt": "A stylized, symbolic representation of a \"Reactive Carapace,\" featuring a geometric, segmented exoskeleton or chitinous plating that curves defensively. The design is a singular, bold icon centered in the frame, evoking themes of toughness, biological armor, and physical resilience. The composition is a flat vector icon using a two-tone palette: a solid indigo-violet symbol set against a near-black background. No glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Passive. Permanent +2 Might Save and +1 Endurance.",
+  "xpCost": 12,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "perfect-adaptation",
+      "referenceId": "019f000e-1298-72a4-84fe-b944a923809a",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Your skin has set into a hard shell that stays with you.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "armored-flesh",
+      "referenceId": "019f000d-f66e-737c-9749-d83cdffe55a6",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Stamina",
+  "enduranceIncrease": 1,
+  "mightSaveIncrease": 2
+}

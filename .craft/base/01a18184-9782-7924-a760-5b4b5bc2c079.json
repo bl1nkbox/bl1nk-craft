@@ -1,0 +1,18 @@
+{
+  "deck": {
+    "slug": "standard-52-card-deck",
+    "referenceId": "019f5d98-87f0-74ac-be5c-d4c1c5ac3e9e",
+    "fileTypeSlug": "deck"
+  },
+  "name": "Ace of Hearts",
+  "rank": "Ace",
+  "suit": "Hearts",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/1b5cdb2f-15bd-40c5-bd5a-634933d73569/images/ed2d4565-9069-42c1-8f48-77a06022dbab",
+    "generation": {
+      "prompt": "A high-detail fantasy playing card illustration for the Ace of Hearts, designed in the style of hand-drawn TTRPG cartography. The center of the card features a singular, ornate heart symbol reimagined as a glowing, crystalline gemstone entwined with delicate gold filigree and crimson rose vines. Surrounding the central heart is a lavish, symmetrical border of gothic archways and celestial motifs. The art style features crisp black ink linework with soft, layered watercolor textures and a vibrant palette of deep scarlet, gold, and cream. Soft drop shadows provide depth to the ornate decorations, giving them a tactile, embossed feel. The composition is centered and balanced, evoking a sense of royal elegance and arcane magic. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-13T22:40:43.006Z"
+    }
+  }
+}

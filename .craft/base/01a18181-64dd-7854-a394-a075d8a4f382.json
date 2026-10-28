@@ -1,0 +1,47 @@
+{
+  "name": "Acrobat",
+  "tags": [
+    "movement"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/48f3101d-bbe8-452b-a7f7-f729720a4fc1",
+    "generation": {
+      "prompt": "A flat vector icon of a stylized acrobatic silhouette in mid-leap, captured in a dynamic, arched pose representing peak flexibility and balance. The composition uses bold, simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Lineless design, flat colors only, no gradients, no glow, no shading. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "effect": "Passive. Permanent +1 Mobility. You take no damage from falls of 20 ft or less.",
+  "xpCost": 10,
+  "upgradesTo": [],
+  "description": "You are balanced, flexible and good in the air.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 1,
+  "persuadeIncrease": 0,
+  "resourceCategory": "None",
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

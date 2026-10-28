@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "019ee1ad-de83-7420-922f-29b2d6738d42"
+  },
+  "name": "Tactician",
+  "genre": "Universal",
+  "rarity": "Common",
+  "playsLike": "You see the whole fight at once. You move your allies to the right place at the right time.\n\nStarting feats: Flank Signal and Battlefield Survey.\n\nThis archetype uses the Commander Tactician and Weapon Mastery branches.",
+  "description": "Tacticians plan before they act and adjust while they fight. Teams with a tactician waste fewer moves.",
+  "lieIncrease": 0,
+  "witIncrease": 1,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "flank-signal",
+      "referenceId": "01a0dcf4-8db3-70e6-abd6-62de38b3635a",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "battlefield-survey",
+      "referenceId": "01a0dcf4-8db3-70e6-abd6-5dc777ec6c0f",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Finesse, +1 Wit, +10 Stamina, +1 Initiative",
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 1,
+  "resolveIncrease": 0,
+  "staminaIncrease": 10,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 1,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

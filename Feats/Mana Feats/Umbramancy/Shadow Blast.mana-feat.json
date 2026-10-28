@@ -1,0 +1,41 @@
+{
+  "$craft": {
+    "referenceId": "5b0db99b-997e-457a-a3aa-c3e3a4f2a185"
+  },
+  "name": "Shadow Blast",
+  "tags": [
+    "umbramancy",
+    "shadow",
+    "ranged"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/eb260e40-ac23-47e8-afa7-3906d3271175",
+    "generation": {
+      "prompt": "Flat vector icon of a \"Shadow Blast\" magic ability. A stylized, concentrated burst of void energy depicted as a sharp, jagged bolt of shadow striking a circular target. Bold simple shapes, lineless design, high contrast composition. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no gradients, no glow, no shading. Minimalist geometric aesthetic, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "60 ft",
+  "effect": "4 Magic damage, 60 ft range, attack roll. On a hit, Wit Save or Frightened until the end of its next turn.",
+  "xpCost": 27,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "void-strike",
+      "referenceId": "56d90450-523f-4d99-85ff-dfc554ff15db",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You put a concentrated blast of shadow into one target.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "shadow-bolt",
+      "referenceId": "f1dd8fbf-017f-460a-ba9a-2f3c937f7dc6",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

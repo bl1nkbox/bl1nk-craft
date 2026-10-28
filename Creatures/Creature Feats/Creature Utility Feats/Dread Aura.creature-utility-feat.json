@@ -1,0 +1,23 @@
+{
+  "$craft": {
+    "referenceId": "019ee2d4-a23a-7678-889d-201a02d16831"
+  },
+  "name": "Dread Aura",
+  "rank": "S",
+  "effect": "Enemies within 20 ft have -1 to attack rolls and saves",
+  "featRank": 0.65,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

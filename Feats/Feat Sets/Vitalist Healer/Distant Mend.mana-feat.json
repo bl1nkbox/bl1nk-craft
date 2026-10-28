@@ -1,0 +1,43 @@
+{
+  "$craft": {
+    "referenceId": "019f000d-be59-7bdc-a5e1-9cf7a8b19880"
+  },
+  "name": "Distant Mend",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/5c91a17e-8103-4064-926c-5b5ef4dd25ec",
+    "generation": {
+      "prompt": "A bold graphic symbol representing \"Distant Mend,\" depicted as a stylized, abstract geometric configuration of radiating shards and concentric circles suggesting a long-range healing pulse. The design is centered within a thick, stylized denim blue square outline, set against a solid black background. Below the central symbol, a clean Roman numeral \"X\" is centered. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no accidental text, no logo, no watermark, no labels, no typography.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:57:05.605Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 1 Mana to heal one creature within 30ft for 2 Health.",
+  "xpCost": 6,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "life-thread",
+      "referenceId": "019f000d-cd16-7afc-adb2-e6d78e5ab680",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "A standalone ranged healing feat.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "close-wounds",
+      "referenceId": "019f000d-a984-7e24-8de5-2f1af76353b5",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Mana"
+}

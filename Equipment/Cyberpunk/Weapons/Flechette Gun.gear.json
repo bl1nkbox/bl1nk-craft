@@ -1,0 +1,72 @@
+{
+  "$craft": {
+    "referenceId": "64782070-323c-4522-b88d-4c74d6c4a49c"
+  },
+  "cost": 250,
+  "kind": "Weapon",
+  "name": "Flechette Gun",
+  "slot": "Held",
+  "stat": "Finesse",
+  "tags": [
+    "held",
+    "ranged",
+    "weapon"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/73835300-4448-40db-9dcc-dd1ed7296213",
+    "generation": {
+      "prompt": "Anime digital art of a cyberpunk Flechette Gun, centered on a solid black background. The weapon features a slim, elongated matte-black barrel and a sleek, industrial frame. A transparent polymer magazine is visible, filled with a row of needle-like steel darts. High-contrast cel shading, clean dark ink linework, and bold flat color blocks. Product-shot framing, showcasing the dimensional form and metallic textures of the futuristic firearm. No text, logos, or background elements.",
+      "status": "success",
+      "finishedAt": "2026-09-17T17:19:07.128Z"
+    }
+  },
+  "range": "60 ft",
+  "damage": 1,
+  "effect": "",
+  "rarity": "Uncommon",
+  "setting": "Cyberpunk",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "Physical",
+  "weaponType": "Ranged",
+  "defenseStat": "Finesse",
+  "description": "A slim-barreled gun with a visible magazine of needle-like steel darts.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

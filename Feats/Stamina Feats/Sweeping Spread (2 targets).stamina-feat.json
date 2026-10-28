@@ -1,0 +1,40 @@
+{
+  "$craft": {
+    "referenceId": "019edd29-a795-7630-84c4-afd7cc52d4e3"
+  },
+  "name": "Sweeping Spread (2 targets)",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/7643d952-0e72-40cb-a423-8ea5ca7f3d18",
+    "generation": {
+      "prompt": "A minimalist vector icon depicting a stylized silhouette of a warrior performing a wide, sweeping horizontal slash with a curved blade. The composition focuses on the dynamic arc of the weapon's trajectory, cutting through two simplified enemy silhouettes positioned side-by-side. The image is a flat graphic using only a two-tone palette: a solid indigo-violet symbol set against a near-black background. No glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "3 Physical damage, up to 2 targets, melee, attack roll. Targets hit must pass a Finesse Save or suffer Sunder until the start of your next turn.",
+  "xpCost": 6,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "sweeping-spread-3-targets",
+      "referenceId": "019edd29-b055-774c-8c75-a525165725e4",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Sweeping Spread (2 targets): a Stamina-powered feat. 3 Physical damage, up to 2 targets, melee, attack roll. Targets hit must pass a Finesse Save or suffer Sunder until the start of your next turn. Costs 3 Stamina per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "sweeping-strike-ii",
+      "referenceId": "019edd28-2835-740c-ac62-9c73f255a733",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

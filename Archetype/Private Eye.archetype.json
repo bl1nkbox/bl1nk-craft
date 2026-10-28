@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "88ee8399-1952-4d4b-a939-68fd821fb4f8"
+  },
+  "name": "Private Eye",
+  "genre": "Modern",
+  "rarity": "Common",
+  "playsLike": "You solve cases. You read a crime scene, catch people in lies and follow the trail to the truth.\n\nStarting feats: Scene Reading and Hard Question.\n\nThis archetype uses the Wit Training branch.",
+  "description": "Private eyes work for law firms, insurance companies and anyone who can pay. They spend their days asking questions nobody wants to answer. A good one can tell what happened in a room just by walking through it.",
+  "lieIncrease": 0,
+  "witIncrease": 1,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "scene-reading",
+      "referenceId": "01a0dcf4-8db3-70e6-abd4-cc9b96d05509",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "hard-question",
+      "referenceId": "01a0dcf4-8db3-70e6-abd4-cb0543f62a2b",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Wit, +10 Health, +3 Awareness, +1 Knowledge, +1 Influence (Persuade)",
+  "energyIncrease": 0,
+  "healthIncrease": 10,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 1,
+  "awarenessIncrease": 3,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 1,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

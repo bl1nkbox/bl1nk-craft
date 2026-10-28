@@ -1,0 +1,15 @@
+{
+  "name": "Laser Shot",
+  "rank": "D",
+  "effect": "+1 Wit",
+  "featRank": 0.15,
+  "upgradesTo": [],
+  "description": "A mounted laser that fires a short burst of light.",
+  "witIncrease": 1,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, 1 target within 60 ft, 2d6+Wit to hit, 2 Energy damage.",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "finesseIncrease": 0
+}

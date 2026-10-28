@@ -1,0 +1,43 @@
+{
+  "$craft": {
+    "referenceId": "019f62b6-b4ae-74bb-98ec-057dc209487d"
+  },
+  "name": "Hollowcrown (Named Contract)",
+  "rank": {
+    "slug": "summon-rank-iii",
+    "referenceId": "019f2952-1f06-7128-a4d6-4448ce65e66b",
+    "fileTypeSlug": "creature-rank"
+  },
+  "rawWit": 1,
+  "rawMight": -1,
+  "rawFinesse": -1,
+  "description": "A king with no face beneath the circlet, only a held shape of court manners and old war. Hollowcrown is the contract you call for a battle, not a brawl: its silent standard steadies every ally near it while its hollow gaze picks an enemy apart, hex by hex, before the blade ever falls.",
+  "utilityFeat": [
+    {
+      "slug": "commander",
+      "referenceId": "019ee2d3-9cad-780c-ae54-46030467e1c9",
+      "fileTypeSlug": "creature-utility-feat"
+    },
+    {
+      "slug": "hexing-eye",
+      "referenceId": "019f5e5f-0039-746e-9410-2e0407228541",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "rawHealthMax": -2,
+  "currentHealth": 16,
+  "defensiveFeat": [
+    {
+      "slug": "warding-veil-iii",
+      "referenceId": "019f5e5f-0039-746e-940f-9abe25f4fb40",
+      "fileTypeSlug": "creature-defensive-feat"
+    }
+  ],
+  "offensiveFeat": [
+    {
+      "slug": "weapon-strike-iv",
+      "referenceId": "019f5e5f-0039-746e-9411-e38ca7a317c3",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ]
+}

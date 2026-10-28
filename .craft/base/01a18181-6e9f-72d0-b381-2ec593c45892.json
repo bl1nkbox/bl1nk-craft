@@ -1,0 +1,33 @@
+{
+  "name": "Coordinated Pounce",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/ce1ed650-f8de-4eaf-ae08-4da3971bc093",
+    "generation": {
+      "prompt": "A graphic symbol representing \"Coordinated Pounce,\" featuring a stylized, aggressive predatory claw and a jagged lightning bolt intersecting in a dynamic explosion of shapes, centered within a thick, weathered red square border. Below the symbol, a bold Roman numeral \"X\" is centered. The entire composition is set against a solid, deep black background. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:48:19.284Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Spend 2 Stamina to command your Bonded Beast to move up to 20ft and attack. On hit, it deals 3 Physical damage. The target must pass a Might Save or be knocked Prone until the end of its next turn.",
+  "xpCost": 14,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "apex-bond",
+      "referenceId": "019effdc-d2f4-72c8-adef-6d1f58ae4d55",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Active control command with a clear save.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "pack-flank",
+      "referenceId": "019effdc-bcfb-7018-ae3b-2cd9ebde5a42",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

@@ -1,0 +1,24 @@
+{
+  "$craft": {
+    "referenceId": "019f629a-73a5-7078-b014-e97ffe8afb5b"
+  },
+  "name": "Shapeshift",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/70542559-a2d2-479b-b0da-9b4f4b12a525",
+    "generation": {
+      "prompt": "A bold graphic symbol representing the \"Shapeshift\" feat, centered within a stylized denim blue square outline against a solid black background. The symbol is a dynamic, abstract composition of sharp, interlocking shards and concentric circular arcs that suggest a cellular or molecular transformation in progress. Jagged, lightning-like fragments in warm off-white, red, and olive green explode outward from a central circular core. Below the symbol, a clean, bold Roman numeral \"L\" is centered. The composition is flat and symmetrical, evocative of a modern urban occult icon. No text, no labels, no watermarks. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no accidental text, no logo, watermark, label, or typography.",
+      "status": "success",
+      "finishedAt": "2026-07-14T21:56:08.033Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Transform into any creature of rank A or lower that you have seen, for 10 minutes. You use its Health, Defense, movement, and physical feats, but keep your own Wit and your own mind. If its Health reaches 0 you revert to your true form with the Health you had before transforming.",
+  "xpCost": 120,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "To purchase this feat you must have a Character Power of 14. Shapeshift: a Mana-powered feat. Transform into any creature of rank A or lower that you have seen, for 10 minutes. You use its Health, Defense, movement, and physical feats, but keep your own Wit and your own mind. If its Health reaches 0 you revert to your true form with the Health you had before transforming. Costs 16 Mana per use, usable once per rest.",
+  "resourceCost": 16,
+  "actionEconomy": "1 Action, 1/Rest",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

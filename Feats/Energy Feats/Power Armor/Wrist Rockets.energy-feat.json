@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "baee55da-8754-4203-9004-0d3d93b319d1"
+  },
+  "name": "Wrist Rockets",
+  "tags": [
+    "power-armor",
+    "armor",
+    "ranged"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/1e2cfdfb-f467-4e33-9d5a-c67eb7231d27",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized power-armor gauntlet seen from a three-quarter perspective, with several small, sleek rockets launching forward in a synchronized volley. Lineless design utilizing bold simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:19:57.344Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "3 Fire damage, 15 ft cube, 30 ft range, Finesse Save, half damage on a successful save.",
+  "xpCost": 31,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "fusion-cannon",
+      "referenceId": "ae05c6fe-759f-4621-8c76-49e6f315456b",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Your wrists launch a volley of small rockets.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Energy"
+}

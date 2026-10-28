@@ -1,0 +1,16 @@
+{
+  "name": "Titanic Vigor",
+  "rank": "S+",
+  "effect": "+15 HP, +2 Defense",
+  "featRank": 1,
+  "upgradesTo": [],
+  "description": "",
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 15,
+  "defenseIncrease": 2,
+  "finesseIncrease": 0
+}

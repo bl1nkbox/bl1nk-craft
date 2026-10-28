@@ -1,0 +1,16 @@
+{
+  "name": "Mirror Images",
+  "rank": "C",
+  "effect": "Illusory duplicates",
+  "featRank": 0.4,
+  "upgradesTo": [],
+  "description": "Copies peel away from it like reflections leaving a mirror. Only one of them is bleeding — eventually.",
+  "witIncrease": 0,
+  "actionEconomy": "1 Action (1/encounter)",
+  "activeAbility": "1 Action, conjure 2 duplicates of itself; the next 2 attacks that would hit it strike an image instead and destroy it (1/encounter).",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0
+}

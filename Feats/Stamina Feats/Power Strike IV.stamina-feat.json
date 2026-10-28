@@ -1,0 +1,40 @@
+{
+  "$craft": {
+    "referenceId": "019edd27-c77d-72ac-bb98-ad9f79e4ac22"
+  },
+  "name": "Power Strike IV",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/114006e0-a548-4086-833a-efdc854b4cf1",
+    "generation": {
+      "prompt": "A minimalist graphic icon representing a crushing physical blow. A stylized, clenched fist striking downward with immense force, accompanied by sharp, geometric shockwave lines radiating outward to signify a powerful impact and knockback. The composition is centered and symmetrical, using only a solid indigo-violet symbol set against a deep near-black background. Flat vector style, no gradients, no glows, no shading, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "5 Physical damage, melee, attack roll. On hit, Might Save or the target is knocked back 5 ft.",
+  "xpCost": 16,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "power-strike-v",
+      "referenceId": "019edd27-d181-71e4-b481-1a350af2c7c7",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Power Strike IV: a Stamina-powered feat. 5 Physical damage, melee, attack roll. On hit, Might Save or the target is knocked back 5 ft. Costs 5 Stamina per use.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "power-strike-iii",
+      "referenceId": "019edd27-c51e-77e8-8327-249eee238cd8",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

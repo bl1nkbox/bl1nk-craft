@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "4395da0f-452a-4fe4-955f-57c98f021031"
+  },
+  "name": "Broker",
+  "genre": "Cyberpunk",
+  "rarity": "Common",
+  "playsLike": "You know who sells what, who needs what and who owes you. Every job in the city passes through someone like you.\n\nStarting feats: Black Market and Call a Favor.\n\nThis archetype uses the Wit Training branch.",
+  "description": "Brokers connect buyers, sellers and hired hands in the city's gray market. They take a cut of every deal and keep a long list of favors owed.",
+  "lieIncrease": 0,
+  "witIncrease": 1,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "black-market",
+      "referenceId": "01a0dcf4-8db3-70e6-abd3-23e0257f8867",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "call-a-favor",
+      "referenceId": "01a0dcf4-8db3-70e6-abd3-27ddcbc18901",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Wit, +1 Awareness, +1 Knowledge, +2 Influence",
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 1,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 2,
+  "knowledgeIncrease": 1,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

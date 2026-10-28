@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "da7e9fd3-79d7-4343-9516-36ab479183b6"
+  },
+  "name": "Temporal Acceleration",
+  "tags": [
+    "chronokinesis",
+    "time",
+    "support"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/4ed92b6b-96b1-4330-9519-bb1e0cc5adc0",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized hourglass shattering into forward-moving shards, representing Temporal Acceleration. The composition uses bold simple shapes and lineless design to depict a silhouette of a figure blurred by speed lines trailing behind them. High contrast, two-tone palette consisting of a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "One ally within 30 ft gains +2 Defense, +1 on attack rolls and +30 ft Speed for 1 minute.",
+  "xpCost": 28,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You accelerate somebody else's timeline.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "personal-time-warp",
+      "referenceId": "e20276a8-e870-4841-9af5-d663afb01851",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

@@ -1,0 +1,72 @@
+{
+  "$craft": {
+    "referenceId": "27eea60a-9dad-41da-8b91-72d68e361b60"
+  },
+  "cost": 250,
+  "kind": "Weapon",
+  "name": "Gauss Rifle",
+  "slot": "Held",
+  "stat": "Finesse",
+  "tags": [
+    "held",
+    "ranged",
+    "weapon"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/4dc57570-6788-49c2-b943-5279a72a30dc",
+    "generation": {
+      "prompt": "Anime digital art, clean dark ink linework, cel shading. A high-tech Gauss Rifle centered on a plain black background. The weapon features a chassis of matte carbon fiber and polished copper accents. The centerpiece is an exposed electromagnetic rail barrel with glowing cyan circuitry humming between the rails. A sleek digital scope with a glowing holographic display is mounted on top. Bold flat color blocks, high contrast, product-shot framing, dimensional form. No text, no logos.",
+      "status": "success",
+      "finishedAt": "2026-09-17T17:19:07.128Z"
+    }
+  },
+  "range": "60 ft",
+  "damage": 1,
+  "effect": "While equipped: +1 Initiative.",
+  "rarity": "Uncommon",
+  "setting": "Sci-Fi",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "Physical",
+  "weaponType": "Ranged",
+  "defenseStat": "Finesse",
+  "description": "A carbon-and-copper rifle with an exposed electromagnetic rail barrel and a digital scope.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 1,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

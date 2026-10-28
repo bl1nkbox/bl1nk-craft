@@ -1,0 +1,23 @@
+{
+  "$craft": {
+    "referenceId": "019ee2d3-1df2-77a8-ba89-d5d6d1dbe3e9"
+  },
+  "name": "Web Spinner",
+  "rank": "C",
+  "effect": "Restrain + difficult terrain",
+  "featRank": 0.3,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, 1 target within 20 ft saves vs 9 or Restrained until the end of its next turn; area becomes difficult terrain.",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

@@ -1,0 +1,70 @@
+{
+  "$craft": {
+    "referenceId": "7f550154-6a62-4835-b9cd-4e40df31c0b2"
+  },
+  "cost": 750,
+  "kind": "Worn",
+  "name": "Agile Bracers",
+  "slot": "Hands",
+  "stat": "Might",
+  "tags": [
+    "hands"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/67cc4a2d-d126-47a6-b531-902edbd3cb40",
+    "generation": {
+      "prompt": "Anime digital art, product-shot render of a pair of Agile Bracers centered on a solid black background. The bracers are sleek sci-fi forearm guards made of matte composite plating with articulated, segmented sections for mobility. Fine, glowing micro-circuitry lines are etched into the surface, emitting a soft neon light. Clean dark ink linework, cel shading with bold flat color blocks, and high contrast. Dimensional form with realistic material textures of carbon fiber and reinforced polymer. No background elements, no text, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T17:32:24.987Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +1 Finesse.",
+  "rarity": "Rare",
+  "setting": "Sci-Fi",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A pair of sleek composite bracers with segmented plating and micro-circuitry.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 1,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

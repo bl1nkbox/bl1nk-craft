@@ -1,0 +1,43 @@
+{
+  "$craft": {
+    "referenceId": "019f0052-8d3f-7230-87bc-e973c4398522"
+  },
+  "name": "Pinning Fire",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/1ddbc58a-58fd-4351-867d-9462f950ca4d",
+    "generation": {
+      "prompt": "A bold graphic symbol representing \"Pinning Fire\" centered on a solid black background, enclosed within a weathered olive green square frame. The central icon features a stylized, abstract convergence of two sharp, intersecting projectiles or energy bolts striking a central target point, evoking a sense of multi-target control and impact. Below the symbol, a bold Roman numeral \"X\" is centered within the bottom edge of the frame. The composition is highly geometric and fragmented, using sharp angles and explosive shards to convey kinetic energy. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, and dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T19:11:33.769Z"
+    }
+  },
+  "range": "60 ft",
+  "effect": "Spend 2 Energy and choose up to two creatures within 60ft. Make a Wit attack against each. On hit, deal 1 Energy damage. A target that is hit must pass a Might Save or be knocked Prone until the end of its next turn.",
+  "xpCost": 14,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "execution-protocol",
+      "referenceId": "019f0052-9455-73d0-abff-5acfd877734a",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Multi-target control shot.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "suppressive-tag",
+      "referenceId": "019f0052-804d-7004-ae25-dfdb20195896",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Energy"
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Radiant Teleport",
+  "tags": [
+    "photomancy",
+    "light",
+    "movement"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/e129f66a-fdab-46cb-b6e7-f22fee0a7979",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized humanoid silhouette dissolving into a burst of geometric light shards, transitioning from one point to another via a sharp, diagonal streak of energy. Lineless design using bold simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat colors only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Teleport up to 90 ft to a space you can see, including a space you can only see through glass or in a reflection.",
+  "xpCost": 20,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You become light and reappear elsewhere.",
+  "resourceCost": 3,
+  "actionEconomy": "Free Action, Once per turn",
+  "prerequisites": [
+    {
+      "slug": "flash-step",
+      "referenceId": "7ca424b5-0489-4d49-8795-8fc2feba975d",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

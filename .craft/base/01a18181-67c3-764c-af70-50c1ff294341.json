@@ -1,0 +1,37 @@
+{
+  "name": "Piercing Strike V",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/0c4fcf16-a7b4-4c2e-864f-62307928d058",
+    "generation": {
+      "prompt": "A minimalist vector icon of a stylized spearhead or rapier blade lunging forward with aggressive, sharp momentum. The composition focuses on a single, piercing silhouette that conveys speed and precision. A solid indigo-violet symbol set against a stark, near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "10 ft Reach",
+  "effect": "6 Physical damage, melee (lunging 10 ft reach), attack roll.",
+  "xpCost": 28,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "piercing-strike-vi",
+      "referenceId": "019edd28-9c50-7850-99df-2bbc496f9d94",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Piercing Strike V: a Stamina-powered feat. 6 Physical damage, melee (lunging 10 ft reach), attack roll. Costs 6 Stamina per use.",
+  "resourceCost": 6,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "piercing-strike-iv",
+      "referenceId": "019edd28-1709-71b8-89d7-8817228e4390",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

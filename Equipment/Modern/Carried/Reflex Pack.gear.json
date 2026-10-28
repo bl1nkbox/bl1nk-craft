@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "99c255fa-cffd-4beb-8666-3d73f446a2b5"
+  },
+  "cost": 150,
+  "kind": "Carried",
+  "name": "Reflex Pack",
+  "slot": "Carried",
+  "stat": "Might",
+  "tags": [
+    "carried",
+    "gear"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/41c6004b-a892-4ea1-9004-006e51772b4e",
+    "generation": {
+      "prompt": "Anime digital art, product-shot render of a Reflex Pack: a high-tech lightweight harness and belt system. The gear is composed of matte black reinforced nylon webbing and sleek, polished carbon-fiber buckles. Streamlined, aerodynamic utility pouches are integrated into the belt and shoulder straps. Clean dark ink linework, bold flat color blocks, and sharp cel shading. The object is positioned dead-center on a plain, solid black background to emphasize its dimensional form and industrial material detail. High contrast, professional gear illustration, no background elements.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:45:54.016Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +1 Mobility.",
+  "rarity": "Uncommon",
+  "setting": "Modern",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A lightweight harness and belt system of nylon webbing and carbon-fiber buckles with streamlined pouches.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 1,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

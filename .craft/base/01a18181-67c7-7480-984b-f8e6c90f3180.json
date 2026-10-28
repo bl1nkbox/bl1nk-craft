@@ -1,0 +1,27 @@
+{
+  "name": "Quicken",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/08685bc9-2647-436a-861d-7a119e8df6f0",
+    "generation": {
+      "prompt": "A bold graphic symbol representing the \"Quicken\" ability: a central luminous orb of energy emitting sharp, jagged lightning bolts and kinetic streaks that burst outward in a radial explosion of speed. The symbol is centered within a stylized, thick denim-blue square border against a solid black background. Below the symbol, a clean Roman numeral \"X\" is centered. The composition is symmetrical and explosive, conveying sudden acceleration and arcane power. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:54:49.838Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Double your speed (extra Move each turn) for 1 minute.",
+  "xpCost": 10,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "quicken-sustained",
+      "referenceId": "019edd4e-2ef5-75cc-bea2-f95c09208352",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Quicken: a Mana-powered feat. Double your speed (extra Move each turn) for 1 minute. Costs 3 Mana per use.",
+  "resourceCost": 3,
+  "actionEconomy": "Free Action, Once per turn",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

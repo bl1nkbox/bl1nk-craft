@@ -1,0 +1,21 @@
+{
+  "name": "Graviton Well",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/54a57a50-603a-4327-a6af-9b9195389698",
+    "generation": {
+      "prompt": "A graphic symbol representing a \"Graviton Well,\" depicting a collapsing singularity of energy. The central icon features a dense, swirling vortex of distorted geometric shards and concentric rings being pulled inward toward a crushing center point, conveying intense gravitational force. The symbol is centered within a stylized olive green square border on a solid black background. Below the symbol, a clean Roman numeral \"L\" is rendered in warm off-white. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-14T21:59:12.830Z"
+    }
+  },
+  "range": "60 ft",
+  "effect": "Fire a collapsing gravity charge at a point within 60 ft. Every creature within 20 ft of the point is dragged to it and takes 10 Energy damage, Might Save for half damage and no pull.",
+  "xpCost": 130,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "To purchase this feat you must have a Character Power of 14. Graviton Well: an Energy-powered feat. Fire a collapsing gravity charge at a point within 60 ft. Every creature within 20 ft of the point is dragged to it and takes 10 Energy damage, Might Save for half damage and no pull. Costs 18 Energy per use, usable once per rest.",
+  "resourceCost": 18,
+  "actionEconomy": "1 Action, 1/Rest",
+  "prerequisites": [],
+  "resourceCategory": "Energy"
+}

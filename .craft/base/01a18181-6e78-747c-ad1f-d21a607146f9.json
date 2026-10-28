@@ -1,0 +1,50 @@
+{
+  "name": "Full Cyborg",
+  "genre": "Cyberpunk",
+  "rarity": "Uncommon",
+  "playsLike": "Almost nothing of your old body is left. Your metal frame hits hard and shrugs off bullets.\n\nStarting feats, pick two: Alloy Frame, Hydraulic Slam or Sealed Body.\n\nThis archetype uses the Enhanced Durability and Enhanced Strength branches.",
+  "description": "Full cyborgs have replaced nearly every part of their bodies with machines. Most were soldiers or accident victims, and most still owe a corporation for the parts.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "alloy-frame",
+      "referenceId": "01a0dcf4-8db3-70e6-abd3-62e8d1614ae2",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "hydraulic-slam",
+      "referenceId": "01a0dcf4-8db3-70e6-abd3-642a1b8192cf",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "sealed-body",
+      "referenceId": "01a0dcf4-8db3-70e6-abd3-6b43b53ec5d3",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 1,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Might, +5 Health, +10 Stamina, +1 Defense",
+  "energyIncrease": 0,
+  "healthIncrease": 5,
+  "defenseIncrease": 1,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 10,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

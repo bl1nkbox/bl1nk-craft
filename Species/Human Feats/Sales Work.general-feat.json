@@ -1,0 +1,50 @@
+{
+  "$craft": {
+    "referenceId": "6e971781-27cb-4824-b118-55d0921269e8"
+  },
+  "name": "Sales Work",
+  "tags": [
+    "human-feat",
+    "social",
+    "deception"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a09d79-b778-7cb8-ba10-166780ab3a4f/images/42134c45-b7b4-440b-9cf3-66a89f41eb94",
+    "generation": {
+      "prompt": "A flat vector icon for the ability \"Sales Work\": a handshake with a price tag hanging between the hands. No text, no labels, no watermarks.",
+      "status": "success",
+      "startedAt": "2026-09-21T05:21:34.993Z",
+      "finishedAt": "2026-09-21T05:21:45.996Z"
+    }
+  },
+  "effect": "Passive. Permanent +3 Influence (Lie).",
+  "xpCost": 6,
+  "description": "You made your living buying and selling. You can keep a straight face and say what people want to hear. A Human Feat. Humans choose two Human Feats free when they build the character, and can learn more later for 6 XP each. Other species cannot take it.",
+  "lieIncrease": 3,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

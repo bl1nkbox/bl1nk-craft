@@ -1,0 +1,32 @@
+{
+  "name": "Total Regeneration",
+  "tags": [
+    "vitakinesis",
+    "life",
+    "healing"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/7393f29e-9971-40cd-88ae-5ae5c881730f",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized human heart entwined with a sprouting seed and a single rising leaf, symbolizing resurrection and life. Lineless design with bold, simple geometric shapes and high contrast. Two-tone color palette: a solid indigo-violet symbol centered on a near-black background. Flat colors only, no gradients, no glow, no shading. Minimalist composition, centered, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Touch a creature that died within the last hour. It returns to life with 6 Health.",
+  "xpCost": 51,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You bring back somebody who has recently died.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "greater-mend",
+      "referenceId": "26480d53-70c5-4e12-a208-6ee0e2305f84",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

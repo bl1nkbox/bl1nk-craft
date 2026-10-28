@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "019ee1ad-d431-7380-b29c-c7e9856104da"
+  },
+  "name": "Athlete",
+  "genre": "Universal",
+  "rarity": "Common",
+  "playsLike": "You run, jump and climb better than anyone around you. You get where you need to be first.\n\nStarting feats: Vaulting Sprint and Tireless Stride.\n\nThis archetype uses the Enhanced Speed, Sprint, Wall Run and Speedster branches.",
+  "description": "Athletes have trained their bodies for speed and balance. They cross rough ground, walls and gaps that stop other people.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "vaulting-sprint",
+      "referenceId": "01a0dcf4-8db3-70e6-abd6-027a394b5d85",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "tireless-stride",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-ff40b42f90c2",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 1,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Might, +1 Finesse, +10 Stamina, +1 Mobility",
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 1,
+  "resolveIncrease": 0,
+  "staminaIncrease": 10,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 1,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

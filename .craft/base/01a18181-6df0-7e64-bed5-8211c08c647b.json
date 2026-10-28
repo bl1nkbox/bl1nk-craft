@@ -1,0 +1,5 @@
+{
+  "content": "When combat starts, set initiative and run structured turns.\n\n1. Every combatant rolls 2d6 + `initiative` once (creatures use `finesse`). Act highest to lowest.\n2. On each character turn: Actions equal to their `actionsPerTurn` (base 2; more if above 2); any Action may be spent as a Move.\n3. Track `currentHealth`, resource pools, and conditions for everyone.\n\nexception: opportunity attacks do not exist — never grant one.\n",
+  "name": "Combat or initiative begins",
+  "description": "Trigger: Combat begins, fight starts, initiative, ambush"
+}

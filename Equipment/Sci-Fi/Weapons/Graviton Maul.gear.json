@@ -1,0 +1,72 @@
+{
+  "$craft": {
+    "referenceId": "843c3038-f372-44dd-9eb6-6b614f0dacc8"
+  },
+  "cost": 1000,
+  "kind": "Weapon",
+  "name": "Graviton Maul",
+  "slot": "Held",
+  "stat": "Might",
+  "tags": [
+    "held",
+    "melee",
+    "weapon"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/11351b4f-159e-4d31-adc5-b52c606a4b03",
+    "generation": {
+      "prompt": "Anime digital art of a Graviton Maul, a massive sci-fi heavy weapon centered on a plain black background. The maul features a large, rectangular alloy head made of brushed gunmetal steel, integrated with glowing red thermal exhaust ports that emit a faint crimson haze. The long, reinforced industrial handle is wrapped in black textured grip tape for a two-handed hold. Clean dark ink linework, bold cel shading, and high-contrast flat color blocks. Product-shot framing, dimensional form with realistic metallic textures and mechanical detailing. No text, logos, or watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T17:19:07.128Z"
+    }
+  },
+  "range": "5 ft",
+  "damage": 2,
+  "effect": "While equipped: +1 damage to melee Energy Feats. On a hit, Might Save or Prone until the end of its next turn.",
+  "rarity": "Rare",
+  "setting": "Sci-Fi",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "Physical",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "Maul with a rectangular alloy head vented by red thermal ports. It takes both hands and a wide stance to swing.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 1,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

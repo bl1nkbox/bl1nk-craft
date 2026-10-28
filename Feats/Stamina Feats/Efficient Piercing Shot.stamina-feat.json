@@ -1,0 +1,30 @@
+{
+  "$craft": {
+    "referenceId": "019fd804-9421-772e-87d5-93326af26250"
+  },
+  "name": "Efficient Piercing Shot",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/5fd9c0f9-d3fd-48e8-a569-9ed62c121ab4",
+    "generation": {
+      "prompt": "A bold graphic symbol representing a lethal, high-velocity piercing projectile. The central icon features a sharp, stylized arrowhead or bolt slicing through a circular target, with explosive, jagged shards of kinetic energy radiating outward in a symmetrical, starburst pattern. Below the symbol, a prominent Roman numeral \"X\" is centered. The entire composition is enclosed within a thick, weathered red square border, set against a solid black background. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-08-06T17:38:08.367Z"
+    }
+  },
+  "range": "45 ft",
+  "effect": "4 Physical damage, 45 ft range, attack roll.",
+  "xpCost": 16,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Efficient Piercing Shot: a Stamina-powered feat. 4 Physical damage, 45 ft range, attack roll. Costs 1 Stamina per use.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "piercing-shot-iii",
+      "referenceId": "019fd804-9421-772e-87d5-a77f54148372",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

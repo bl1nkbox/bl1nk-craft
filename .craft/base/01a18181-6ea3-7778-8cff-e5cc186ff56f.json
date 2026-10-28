@@ -1,0 +1,40 @@
+{
+  "name": "Element Lance",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/19d5308d-5df3-499b-92d7-4f3bb17f5c46",
+    "generation": {
+      "prompt": "A graphic illustration of the \"Element Lance\" mana feat. The central subject is a powerful, stylized lance of pure energy piercing through the center of the frame, fracturing into four distinct elemental shards: scorching red fire, frost-white cold, jagged yellow lightning, and caustic green acid. The composition is explosive and linear, with sharp, aggressive shards radiating outward from a central core of blinding light. The image is enclosed within a bold, stylized denim blue square outline against a solid, deep black background. Below the central symbol, a sharp, cream-colored Roman numeral \"X\" is centered. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:57:05.605Z"
+    }
+  },
+  "range": "30 ft line",
+  "effect": "Spend 2 Mana and make a Wit attack against each creature in a 30ft line. On hit, deal 2 Fire, Cold, Lightning, or Acid damage. Choose the type when you use the feat.",
+  "xpCost": 14,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "element-sovereign",
+      "referenceId": "019f0053-011e-7314-b1be-ca791cac0516",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Line upgrade.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "element-burst",
+      "referenceId": "019f0052-ee2e-7e4c-b4cb-66b741e46847",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Mana"
+}

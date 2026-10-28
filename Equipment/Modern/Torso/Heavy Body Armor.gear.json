@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "d1882bb2-ca2a-4813-a314-7115611d369f"
+  },
+  "cost": 5000,
+  "kind": "Armor",
+  "name": "Heavy Body Armor",
+  "slot": "Torso",
+  "stat": "Might",
+  "tags": [
+    "armor",
+    "torso"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/413407f3-d3fa-4d99-85ae-a2758d864432",
+    "generation": {
+      "prompt": "Anime digital art of a heavy tactical ballistic vest, centered on a solid black background. The armor is constructed from thick, matte black reinforced kevlar with visible heavy ceramic plating inserts. Detailed nylon webbing and modular utility pouches are attached to the chest and sides. Clean dark ink linework, bold cel shading, and high-contrast flat color blocks. Product-shot framing, dimensional form showing material texture and depth. No text, logos, or watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:43:14.826Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +2 Defense, Defense uses Might.",
+  "rarity": "Very Rare",
+  "setting": "Modern",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Might",
+  "description": "A thick ballistic vest of reinforced kevlar and heavy ceramic plating with utility pouches and nylon webbing.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": true,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 2,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

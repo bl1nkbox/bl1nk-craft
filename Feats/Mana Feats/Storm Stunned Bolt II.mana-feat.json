@@ -1,0 +1,30 @@
+{
+  "$craft": {
+    "referenceId": "019edd4c-889e-7168-8d4c-da89a3983fcd"
+  },
+  "name": "Storm Stunned Bolt II",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/a3dbb62c-5047-41bc-828a-64d98a46acd6",
+    "generation": {
+      "prompt": "A minimalist graphic symbol representing a \"Storm Stunned Bolt,\" featuring a central glowing orb of energy with sharp, jagged lightning bolts radiating outward in a dynamic, explosive burst. The composition is centered and symmetrical, enclosed within a bold, stylized denim blue square outline. Below the symbol, a clean Roman numeral \"II\" is centered. The entire emblem is set against a solid, deep black background for maximum contrast. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:54:49.838Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Lightning damage, 30 ft range, attack roll. On hit applies Stunned until the end of its next turn.",
+  "xpCost": 7,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Storm Stunned Bolt II: a Mana-powered feat. 2 Lightning damage, 30 ft range, attack roll. On hit applies Stunned until the end of its next turn. Costs 3 Mana per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "storm-stunned-bolt-i",
+      "referenceId": "019edd4c-7f93-7ab4-80b4-dcaa8c42b48b",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

@@ -1,0 +1,72 @@
+{
+  "$craft": {
+    "referenceId": "36ff79b7-9650-47a7-8418-242934d0523b"
+  },
+  "cost": 50,
+  "kind": "Weapon",
+  "name": "Burst Pistol",
+  "slot": "Held",
+  "stat": "Finesse",
+  "tags": [
+    "held",
+    "ranged",
+    "weapon"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/1053da99-4cd8-4871-bed8-27275f3d95b9",
+    "generation": {
+      "prompt": "Anime digital art of a cyberpunk Burst Pistol, centered on a plain black background. The compact firearm features a matte gray industrial chassis with olive-green accents on the grip and slide. A single, glowing red indicator light emits a sharp, high-contrast flare on the side of the frame. Clean dark ink linework, bold cel shading, and flat color blocks. Product-shot framing, showcasing the dimensional mechanical form and metallic textures. High contrast, professional object render.",
+      "status": "success",
+      "finishedAt": "2026-09-17T17:19:07.128Z"
+    }
+  },
+  "range": "60 ft",
+  "damage": 1,
+  "effect": "",
+  "rarity": "Common",
+  "setting": "Cyberpunk",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "Physical",
+  "weaponType": "Ranged",
+  "defenseStat": "Finesse",
+  "description": "A compact gray pistol with olive accents and a red indicator light.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

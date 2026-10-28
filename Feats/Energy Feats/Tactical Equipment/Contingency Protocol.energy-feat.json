@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "e35286df-7f49-4224-aa9d-b00d50428b45"
+  },
+  "name": "Contingency Protocol",
+  "tags": [
+    "tactical-equipment",
+    "equipment",
+    "defence"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/60ba3160-ca7b-4331-bd06-961083c82164",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized hexagonal energy shield intersecting with a tactical gear cog, representing a \"Contingency Protocol\" defense system. Bold simple shapes, lineless design, high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shadows. Minimalist geometric composition. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:19:57.344Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 hour, you gain +2 Defense, +1 on saves and resistance to Energy damage.",
+  "xpCost": 52,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You arm your gear's contingency systems and they shield you for an hour.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "predictive-analysis",
+      "referenceId": "c3317242-b0f8-45ca-8ff4-ece74eae3ba9",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

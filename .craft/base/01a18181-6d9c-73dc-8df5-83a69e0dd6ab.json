@@ -1,0 +1,26 @@
+{
+  "name": "Frightful Presence I",
+  "rank": "F",
+  "effect": "Fear aura",
+  "featRank": 0.1,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [
+    {
+      "slug": "frightful-presence-ii",
+      "referenceId": "019ee2ce-cdcc-76e0-9695-a2e6b82bdc1a",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "description": "",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, enemies within 10 ft save vs 8 or Frightened (1 min).",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

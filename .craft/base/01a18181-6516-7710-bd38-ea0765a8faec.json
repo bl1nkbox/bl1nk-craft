@@ -1,0 +1,38 @@
+{
+  "name": "Focused Flurry",
+  "tags": [
+    "close-combat-mastery",
+    "technique",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/c3fca465-6957-4413-99bf-174318366136",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized martial arts silhouette performing a whirlwind of strikes. The composition features a central figure in a dynamic combat pose, surrounded by sweeping, sharp circular arcs and slashing lines that represent a rapid flurry of precision blows. Lineless design using bold, simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "4 Physical damage, up to 2 targets, melee, attack roll.",
+  "xpCost": 14,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "kinetic-annihilation",
+      "referenceId": "658b4fd5-d19f-45e6-9cdc-4b07a25fc0ab",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "You unleash a whirlwind of precise strikes.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "kinetic-onslaught",
+      "referenceId": "b5be8a82-ebb7-4e4d-8048-d50d7e759ba9",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

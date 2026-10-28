@@ -1,0 +1,33 @@
+{
+  "name": "Storm Burst (20 ft cube)",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/98112ac2-6325-44a8-98c0-ea774d3326d3",
+    "generation": {
+      "prompt": "A bold graphic symbol representing \"Storm Burst,\" featuring a central stylized orb emitting sharp, jagged lightning bolts that explode outward in a radial, cubic symmetry. The symbol is encased within a thick, stylized denim-blue square outline, set against a solid, deep black background. Centered beneath the symbol, inside the blue frame, is a clean Roman numeral \"X\". Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, and dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:54:49.838Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Lightning damage, 20 ft cube, 30 ft range, Might Save, half damage on a successful save. Targets that fail are jolted, suffering Disadvantage on their next attack before the end of their next turn.",
+  "xpCost": 20,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "storm-burst-25-ft-cube",
+      "referenceId": "019edd4e-a601-72ac-883d-50d8f48e8fe5",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Storm Burst (20 ft cube): a Mana-powered feat. 2 Lightning damage, 20 ft cube, 30 ft range, Might Save, half damage on a successful save. Targets that fail are jolted, suffering Disadvantage on their next attack before the end of their next turn. Costs 2 Mana per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "storm-burst-10-ft-cube",
+      "referenceId": "019edd4b-c8c4-7198-b8d1-e8986eb84164",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

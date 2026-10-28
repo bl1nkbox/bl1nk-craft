@@ -1,0 +1,53 @@
+{
+  "name": "Master Manipulator",
+  "tags": [
+    "deception",
+    "social"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/1b3745c5-828b-4b19-b35a-216286f75f82",
+    "generation": {
+      "prompt": "Flat vector icon of a hand subtly pulling invisible puppet strings that lead downward into a silhouette of a human head, representing psychological control and manipulation. Lineless design, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:00:49.550Z"
+    }
+  },
+  "effect": "Passive. Permanent +3 Influence (Lie), +2 Awareness and +1 Wit Save.",
+  "xpCost": 25,
+  "upgradesTo": [],
+  "description": "You arrange the situation so that people choose what you wanted.",
+  "lieIncrease": 3,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "con-artist",
+      "referenceId": "d935727a-0261-44ea-95d3-1d9fc425b310",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 1,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 2,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

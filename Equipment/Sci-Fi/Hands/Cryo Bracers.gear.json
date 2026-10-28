@@ -1,0 +1,70 @@
+{
+  "$craft": {
+    "referenceId": "7b28d3d9-2306-4158-97bc-f13b8faf7406"
+  },
+  "cost": 25000,
+  "kind": "Worn",
+  "name": "Cryo Bracers",
+  "slot": "Hands",
+  "stat": "Might",
+  "tags": [
+    "hands"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/b9cbc45d-827b-418e-8092-0a15a76d46b7",
+    "generation": {
+      "prompt": "Anime digital art of a pair of legendary Cryo Bracers, centered on a plain black background. The bracers are crafted from heavy, brushed sci-fi plating with clean dark ink linework and bold cel shading. Intricate, glowing neon-blue coolant lines vein across the surface of the metal. Thick, crystalline frost and shimmering ice shards cling to the rim of the openings, with a faint cold mist emanating from the armor. High contrast, flat color blocks of steel grey and electric blue. Product-shot framing, dimensional form, professional object render.",
+      "status": "success",
+      "finishedAt": "2026-09-17T17:32:24.987Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +2 Might. Resistance to Cold damage.",
+  "rarity": "Legendary",
+  "setting": "Sci-Fi",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "Plated bracers veined with coolant lines and rimmed in frost around the openings. They chill the skin straight through the lining.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 2,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

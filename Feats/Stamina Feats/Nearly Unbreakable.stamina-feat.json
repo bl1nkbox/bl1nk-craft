@@ -1,0 +1,36 @@
+{
+  "$craft": {
+    "referenceId": "0ed4003e-f730-441c-8472-eea1d4776f01"
+  },
+  "name": "Nearly Unbreakable",
+  "tags": [
+    "toughness",
+    "superhuman"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/5ea34903-9f16-43f3-ad44-d37fb5f0a471",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized, unbreakable human torso or a clenched fist integrated with a diamond-shaped geometric core, symbolizing superhuman toughness and structural integrity. Lineless design using bold simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat colors only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Passive. Permanent +2 Might Save and +1 Endurance. You take no damage from falls of any height.",
+  "xpCost": 18,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Something about you refuses to come apart. Doctors who see the scans do not have an explanation.",
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "prerequisites": [
+    {
+      "slug": "hardy",
+      "referenceId": "f0d16b3a-39bc-4854-9769-4091efe3750e",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina",
+  "enduranceIncrease": 1,
+  "mightSaveIncrease": 2
+}

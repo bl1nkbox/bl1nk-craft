@@ -1,0 +1,40 @@
+{
+  "name": "Weapon Bind",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/c4d5ab7f-4339-4868-91ca-9cd663c1826b",
+    "generation": {
+      "prompt": "A graphic symbol representing a \"Weapon Bind\" feat, depicting two stylized, interlocking metallic shackles or binding chains snapping shut around a central weapon blade, creating a sharp, explosive burst of geometric shards and jagged energy lines radiating outward. The symbol is centered within a weathered, stylized red square frame against a solid black background. A bold, off-white Roman numeral \"X\" is positioned centered below the symbol. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no accidental text, no logo, watermark, label, or typography.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:46:00.091Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "Spend 1 Stamina and make a Finesse melee attack. On hit, deal weapon damage and the target has -1 on its next melee attack before the start of your next turn.",
+  "xpCost": 6,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "disarming-line",
+      "referenceId": "019f0052-608c-7518-b2be-d0f394101221",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Precise debuff attack.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "measured-cut",
+      "referenceId": "019f0052-4c02-7650-b1b2-798663b99e92",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Stamina"
+}

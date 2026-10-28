@@ -1,0 +1,32 @@
+{
+  "name": "Tornado",
+  "tags": [
+    "aeromancy",
+    "air",
+    "area"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/1bd9e2a0-b01b-4fb7-97f5-ebb25ebbe526",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized tornado, composed of bold simple shapes and sweeping curved lines to represent a powerful swirling vortex of wind. Lineless design, high contrast. Two-tone palette featuring a solid indigo-violet symbol centered on a near-black background. Flat colors only, no glow, no gradients, no shading. Minimalist geometric composition. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "4 Physical damage, 25 ft cube, 30 ft range, Might Save, half damage on a successful save. Targets that fail are also Prone until the end of their next turn.",
+  "xpCost": 45,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You put down a full tornado where you choose.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "wind-wall",
+      "referenceId": "e4f04f5e-4391-49d7-b970-588eb62b30ee",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

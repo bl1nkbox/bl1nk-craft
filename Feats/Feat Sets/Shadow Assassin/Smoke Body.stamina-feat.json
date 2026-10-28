@@ -1,0 +1,40 @@
+{
+  "$craft": {
+    "referenceId": "019effd6-3971-7080-b64e-ebe627c648ef"
+  },
+  "name": "Smoke Body",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/aec47881-e456-4bf7-9ab1-f4ef9d058b98",
+    "generation": {
+      "prompt": "A minimalist vector icon representing the \"Smoke Body\" ability. The composition features a stylized silhouette of a humanoid figure partially dissolving into swirling, thick plumes of smoke that expand into a perfect cube shape. The imagery is a singular, solid indigo-violet symbol centered on a deep near-black background. No gradients, no glow, and no shading; only flat, bold shapes creating a stark, high-contrast silhouette of a figure vanishing into a cloud. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "10 ft cube",
+  "effect": "Spend 1 Stamina to fill a 10 ft cube centered on yourself with smoke until the start of your next turn. Attacks made from outside the smoke against creatures inside it take -2 on the attack roll.",
+  "xpCost": 6,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "empty-corner",
+      "referenceId": "019effd6-4b66-7290-9f9a-83738f65de75",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "A nonmagical concealment cloud that penalizes attacks made into it.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "shadow-entry",
+      "referenceId": "019effd6-2e6d-789c-9140-df85866c35f5",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

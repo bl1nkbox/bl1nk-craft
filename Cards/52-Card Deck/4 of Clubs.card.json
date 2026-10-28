@@ -1,0 +1,21 @@
+{
+  "$craft": {
+    "referenceId": "019f5d97-83ec-7864-858f-f0c07e7a8450"
+  },
+  "deck": {
+    "slug": "standard-52-card-deck",
+    "referenceId": "019f5d98-87f0-74ac-be5c-d4c1c5ac3e9e",
+    "fileTypeSlug": "deck"
+  },
+  "name": "4 of Clubs",
+  "rank": "4",
+  "suit": "Clubs",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/1b5cdb2f-15bd-40c5-bd5a-634933d73569/images/5f4f8299-5615-4d29-b271-1899553517dd",
+    "generation": {
+      "prompt": "A high-fantasy playing card illustration for the 4 of Clubs. The central artwork features four ornate, stylized clover-shaped emblems reimagined as mystical druidic runes, carved from polished emerald stone and entwined with living ivy and twisting roots. In the center, a forest guardian or woodland spirit emerges from the foliage, blending nature and magic. The style is high-detail hand-drawn cartography with crisp black ink linework and soft, layered watercolor textures. The color palette is a vibrant mix of deep forest greens, earthy browns, and shimmering gold accents. Soft drop shadows provide a three-dimensional feel to the organic elements. The composition is centered and symmetrical, framed as a luxury fantasy game card. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-13T22:40:43.006Z"
+    }
+  }
+}

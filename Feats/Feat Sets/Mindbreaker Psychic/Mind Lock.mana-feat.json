@@ -1,0 +1,36 @@
+{
+  "$craft": {
+    "referenceId": "019effdc-2af7-77a8-872e-7f3f4aa06744"
+  },
+  "name": "Mind Lock",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/c4f4d42f-9301-439f-8f57-6ea2ac3da3c5",
+    "generation": {
+      "prompt": "A bold graphic symbol representing \"Mind Lock,\" featuring a stylized human silhouette's head in profile, centered within a series of concentric, interlocking geometric rings that resemble a mechanical vault or a psychic seal. Sharp, jagged psychic energy shards radiate outward from the center. The composition is centered inside a thick, stylized denim blue square outline, set against a solid black background. Below the central symbol, a bold, off-white Roman numeral \"X\" is placed. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:54:49.838Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 2 Mana and contest your Wit vs one creature's Wit within 30ft. On a win, the target is Stunned until the end of its next turn. On a loss, the target is immune to your Mind Lock for 1 minute.",
+  "xpCost": 14,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "psychic-overwrite",
+      "referenceId": "019effdc-2ce6-7dd0-8a6d-f6185bb07ee0",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Strong control with a miss limiter.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "panic-spike",
+      "referenceId": "019effdc-1fa3-7588-8151-12d552e24cce",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

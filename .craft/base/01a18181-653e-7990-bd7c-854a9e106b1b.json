@@ -1,0 +1,32 @@
+{
+  "name": "Indomitable Will",
+  "tags": [
+    "ultimate-specimen",
+    "specimen",
+    "defence"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/7ba288d2-8d43-4acd-b535-b1c3aa24d6f6",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized human profile silhouette in profile view, with a bold, solid geometric diamond or shield shape embedded firmly within the center of the brain/forehead area to symbolize mental fortitude and resistance. Lineless design with bold, simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist composition focusing on the concept of an unbreakable mind. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain +2 on saves and you cannot be Stunned, Frightened or Charmed.",
+  "xpCost": 33,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You harden your mind against everything meant to stop it.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "adaptive-healing-factor",
+      "referenceId": "7e1bddb0-fccf-4249-a690-4e5223fb528d",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

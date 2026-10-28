@@ -1,0 +1,16 @@
+{
+  "name": "Adamant",
+  "rank": "S",
+  "effect": "+10 HP, +1 Defense",
+  "featRank": 0.7,
+  "upgradesTo": [],
+  "description": "",
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 10,
+  "defenseIncrease": 1,
+  "finesseIncrease": 0
+}

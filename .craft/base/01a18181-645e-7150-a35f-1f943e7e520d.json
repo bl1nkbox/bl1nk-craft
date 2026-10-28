@@ -1,0 +1,38 @@
+{
+  "name": "Charged Blow",
+  "tags": [
+    "electromancy",
+    "lightning",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/9dd0ad2b-e9ec-446c-83f7-d152d107de45",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized clenched fist impacting a jagged bolt of lightning, symbolizing a charged melee strike. Lineless, bold simple shapes, high contrast. The design features a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist graphic composition, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "3 Lightning damage, melee, attack roll. On a hit, Might Save or Stunned until the end of its next turn.",
+  "xpCost": 7,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "overload-strike",
+      "referenceId": "2556f30a-ea10-452a-a748-2102e9b403f4",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Your strike disrupts the target's nerves.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "spark-strike",
+      "referenceId": "35c45a0b-6506-405e-8534-e565d6bdf3b1",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

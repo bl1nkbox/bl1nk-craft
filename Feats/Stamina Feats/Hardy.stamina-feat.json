@@ -1,0 +1,33 @@
+{
+  "$craft": {
+    "referenceId": "f0d16b3a-39bc-4854-9769-4091efe3750e"
+  },
+  "name": "Hardy",
+  "tags": [
+    "toughness"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/41300d9f-d12e-4efc-ba57-bc40e4cb6ea0",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized, muscular clenched fist or a reinforced shield, symbolizing toughness and physical endurance. Lineless design with bold, simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat colors only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Passive. You have resistance to Physical damage.",
+  "xpCost": 8,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "nearly-unbreakable",
+      "referenceId": "0ed4003e-f730-441c-8472-eea1d4776f01",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "You have been badly hurt before and it did not stop you. Your body has learned the lesson.",
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Living Fortress",
+  "rank": "S+",
+  "effect": "Reduce each instance of damage taken by 1 (min 0); cannot be knocked Prone or moved against its will; +10 HP",
+  "featRank": 1,
+  "upgradesTo": [],
+  "description": "Siege equipment with a heartbeat. Doctrine says do not engage it head-on; doctrine is correct.",
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 10,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0
+}

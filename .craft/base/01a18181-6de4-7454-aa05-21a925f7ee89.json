@@ -1,0 +1,39 @@
+{
+  "name": "Measured Cut",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/1d32072f-62d7-4788-aeb8-2d0dbc57dfe6",
+    "generation": {
+      "prompt": "A bold graphic symbol representing a \"Measured Cut,\" featuring a sharp, stylized blade strike intersecting a circular focal point, evoking precision and impact. The central motif consists of aggressive, jagged shards and sharp geometric lines radiating outward like a shattered impact. Below the symbol is a large, clean Roman numeral \"X\". The entire composition is enclosed within a weathered, stylized red square border, set against a solid, deep black background. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:46:00.091Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "Free Action, Once per turn: before making a Finesse melee weapon attack, spend 1 Stamina. On hit, deal +1 Physical damage.",
+  "xpCost": 2,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "weapon-bind",
+      "referenceId": "019f0052-554e-7070-b8ac-14c117a459a0",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "guarded-footwork",
+      "referenceId": "019f0052-56ff-7d24-89a2-fbd83f9c8d1a",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Entry attack modifier.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 1,
+  "actionEconomy": "Free Action, Once per turn",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Stamina"
+}

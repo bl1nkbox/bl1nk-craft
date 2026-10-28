@@ -1,0 +1,36 @@
+{
+  "$craft": {
+    "referenceId": "019effdc-bcfb-7018-ae3b-2cd9ebde5a42"
+  },
+  "name": "Pack Flank",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/1cda59bd-0afc-4c0f-b8c2-6321a6719993",
+    "generation": {
+      "prompt": "A high-contrast graphic illustration of a coordinated attack between a human warrior and a large predatory beast. The pair are positioned on opposite sides of a terrified enemy, their weapons and claws converging in a synchronized strike. The composition is a dynamic, poster-like arrangement with sharp angles and a strong sense of momentum. The background is a solid, deep black, framing the action within a stylized red square border. Centered at the bottom, a bold off-white Roman numeral \"X\" serves as a tier marker. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:46:00.091Z"
+    }
+  },
+  "range": "5 ft",
+  "effect": "Free Action, Once per turn: when you and your Bonded Beast are both within 5ft of the same enemy, spend 1 Stamina before your attack roll. On hit, your attack deals +1 Physical damage.",
+  "xpCost": 8,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "coordinated-pounce",
+      "referenceId": "019effdc-c546-7b78-bd24-cf00986b5386",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Simple flanking damage modifier.",
+  "resourceCost": 1,
+  "actionEconomy": "Free Action, Once per turn",
+  "prerequisites": [
+    {
+      "slug": "bonded-beast",
+      "referenceId": "019effdc-b204-78bc-b86f-f70c93cd7c75",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

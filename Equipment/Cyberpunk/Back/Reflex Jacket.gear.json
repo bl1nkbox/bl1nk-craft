@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "66e8be73-cde5-44a9-be93-0dbd360ecdce"
+  },
+  "cost": 750,
+  "kind": "Worn",
+  "name": "Reflex Jacket",
+  "slot": "Back",
+  "stat": "Might",
+  "tags": [
+    "back",
+    "cloak"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/906e35fc-f80a-4338-8dfe-adbf0b3ed471",
+    "generation": {
+      "prompt": "Anime digital art, product-shot render of a cyberpunk Reflex Jacket centered on a plain black background. The jacket is constructed from a blend of heavy, dark indigo denim and matte black synthetic tactical weave. Glowing neon circuit tracery runs in intricate lines down the length of the sleeves. The design features asymmetrical, off-center tactical pockets. Clean dark ink linework, bold cel shading, high contrast, and flat color blocks. Dimensional form showing fabric texture and technical hardware, no wearer, isolated object.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:49:03.982Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +2 Initiative.",
+  "rarity": "Rare",
+  "setting": "Cyberpunk",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "Heavy denim and synthetic weave make up this tactical jacket. Circuit tracery runs the length of the sleeves and the pockets sit off-center so the hands fall straight onto them.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 2,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

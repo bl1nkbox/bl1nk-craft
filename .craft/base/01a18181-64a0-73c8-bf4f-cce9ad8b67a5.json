@@ -1,0 +1,32 @@
+{
+  "name": "Obscuring Shroud",
+  "tags": [
+    "umbramancy",
+    "shadow",
+    "area"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/69bb4839-a6c4-4cc3-a19a-6b81181b3af2",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized cone of expanding shadows, emanating from a single point to represent a magical area-of-effect blast. Bold simple shapes, lineless design, high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist geometric representation of umbramancy. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "2 Magic damage, 15 ft cone, placed with its edge within 5 ft of you, Finesse Save, half damage on a successful save.",
+  "xpCost": 12,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "shadow-eruption",
+      "referenceId": "6944aede-fbbb-4560-82d0-19a5fd1efc51",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You fire a cone of shadow close in.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

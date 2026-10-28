@@ -1,0 +1,32 @@
+{
+  "name": "Veil Step",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/16cd17a6-bbcf-45d1-84d0-2297422c0362",
+    "generation": {
+      "prompt": "A bold graphic symbol representing \"Veil Step\" centered within a stylized denim-blue square frame against a solid black background. The symbol depicts a shimmering, ethereal footprint or a stepping silhouette, partially fractured and fading into geometric shards to represent magical invisibility and concealment. Below the symbol, a clean Roman numeral \"X\" is centered. The composition uses sharp, angular shapes and high-contrast layouts. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T19:05:12.446Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Spend 1 Mana to become invisible until the start of your next turn. The invisibility ends early if you attack, use a damaging feat, or force a contest.",
+  "xpCost": 4,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "quiet-aura",
+      "referenceId": "019effd6-59c5-79c8-b4c3-5902bdcab830",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "decoy-silhouette",
+      "referenceId": "019effd6-63d9-7cb8-8d11-364f42f0d6a2",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Base magical concealment with a clear end condition.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

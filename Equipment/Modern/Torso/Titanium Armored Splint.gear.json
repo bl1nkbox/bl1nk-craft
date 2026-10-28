@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "8cf80476-cca1-4198-878b-cf1d3e9ab147"
+  },
+  "cost": 750,
+  "kind": "Worn",
+  "name": "Titanium Armored Splint",
+  "slot": "Torso",
+  "stat": "Might",
+  "tags": [
+    "armor-piece",
+    "torso"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/334aa08f-2647-4787-ac84-5319cefbd4d5",
+    "generation": {
+      "prompt": "Anime digital art of a Titanium Armored Splint, a piece of futuristic forearm armor centered on a solid black background. The splint is crafted from brushed titanium with a matte metallic sheen, featuring heavy reinforced plating and industrial mechanical fasteners. Thick, rugged black tactical straps wrap around the device. Clean dark ink linework, bold flat color blocks, and sharp cel shading create high contrast. Product-shot framing, dimensional form with detailed metallic textures, no background elements.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:43:14.826Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +1 Might.",
+  "rarity": "Rare",
+  "setting": "Modern",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A brushed titanium forearm splint with reinforced plating, heavy straps, and mechanical fasteners.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 1,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": true,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

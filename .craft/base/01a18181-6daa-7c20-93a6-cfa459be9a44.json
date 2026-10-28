@@ -1,0 +1,20 @@
+{
+  "name": "Rally",
+  "rank": "D",
+  "effect": "Buff an ally",
+  "featRank": 0.2,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, give one ally within 30 ft +2 to its next roll.",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

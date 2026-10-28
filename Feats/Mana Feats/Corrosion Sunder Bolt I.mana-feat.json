@@ -1,0 +1,41 @@
+{
+  "$craft": {
+    "referenceId": "019edd4c-8ed8-79ac-8e2d-f6b82e72dc34"
+  },
+  "name": "Corrosion Sunder Bolt I",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/75d8b690-8386-4cd7-af0e-d69adfe06103",
+    "generation": {
+      "prompt": "A stylized, abstract symbol of a jagged, corrosive bolt of magical energy striking downward. The design features sharp, aggressive angles and dissolving fragments to represent the \"Sunder\" effect, evoking a sense of corrosive acid eating through armor. Central composition, symmetrical balance, minimal and iconic. No text, no labels, no watermarks. Two-tone palette: solid indigo-violet on a near-black background, flat color only, no glow, no gradients. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:33:55.824Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "1 Acid damage, 30 ft range, attack roll. On hit applies Sunder until the end of its next turn.",
+  "xpCost": 4,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "corrosion-sunder-bolt-ii",
+      "referenceId": "019edd4c-978f-7744-ae78-c585d35b0f5a",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Corrosion Sunder Bolt I: a Mana-powered feat. 1 Acid damage, 30 ft range, attack roll. On hit applies Sunder until the end of its next turn. Costs 2 Mana per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "corrosion-bolt-i",
+      "referenceId": "019edd4a-6709-7c54-a3e9-256ff769d027",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

@@ -1,0 +1,53 @@
+{
+  "name": "Flame Bolt II",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/338d9ef0-ab93-4ac6-9a43-30772b62380b",
+    "generation": {
+      "prompt": "A bold graphic symbol representing \"Flame Bolt II,\" featuring a stylized, explosive burst of jagged fire shards and concentric energy rings radiating from a central glowing core. The composition is centered within a minimalist blue square frame against a solid black background. Below the symbol, a clean Roman numeral \"II\" is placed centrally. The design uses sharp, aggressive geometric shapes to convey speed and heat. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, and dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:54:49.838Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Fire damage, 30 ft range, attack roll. On hit, Finesse Save or Burning for up to 3 turns.",
+  "xpCost": 5,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "flame-bolt-iii",
+      "referenceId": "019edd48-30c2-7734-864d-54f818e9844a",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "flame-lance",
+      "referenceId": "019edd48-488b-7e8c-9329-f24117e03bf3",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "flame-spread-2-targets",
+      "referenceId": "019edd4b-3633-7ccc-940f-f8f439d383f0",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "flame-burst-10-ft-cube",
+      "referenceId": "019edd4b-a60a-73c0-bc3b-b0bbde8854ad",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "flame-beam-30-ft-line",
+      "referenceId": "019edd4c-136d-7650-a7f9-d198428cefca",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Flame Bolt II: a Mana-powered feat. 2 Fire damage, 30 ft range, attack roll. On hit, Finesse Save or Burning for up to 3 turns. Costs 2 Mana per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "flame-bolt-i",
+      "referenceId": "019edd48-2a0d-7b64-aaa2-409a0ccc047d",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

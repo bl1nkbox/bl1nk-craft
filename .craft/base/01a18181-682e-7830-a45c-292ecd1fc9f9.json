@@ -1,0 +1,20 @@
+{
+  "name": "Veil Breach",
+  "rank": "S+",
+  "effect": "Reality runs thin within 30 ft: enemies there have -1 to saves, and allied Current-touched creatures gain +1 to attack rolls",
+  "featRank": 0.75,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "Where it stands, the membrane between here and elsewhere is worn to tissue. Everything impossible gets easier.",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

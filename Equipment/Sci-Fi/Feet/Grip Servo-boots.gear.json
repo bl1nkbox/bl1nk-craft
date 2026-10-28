@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "aa600a66-770f-4683-b830-5426cb01fafe"
+  },
+  "cost": 150,
+  "kind": "Worn",
+  "name": "Grip Servo-boots",
+  "slot": "Feet",
+  "stat": "Might",
+  "tags": [
+    "feet",
+    "footwear"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/4b7e1d8e-2ebc-4fa9-8686-5e863ac71bb1",
+    "generation": {
+      "prompt": "Anime digital art, product-shot of a pair of Grip Servo-boots centered on a plain black background. The boots are heavy-duty sci-fi footwear made of matte industrial grey plating and reinforced black synthetic leather. Visible pneumatic pistons and hydraulic actuators are integrated into the ankles and heels, featuring polished chrome finishes. The soles are wide, thick, and rugged with high-traction magnetic treads. Clean dark ink linework, bold flat color blocks, and sharp cel shading. High contrast lighting emphasizing the dimensional form and metallic textures. No text, no background elements.",
+      "status": "success",
+      "finishedAt": "2026-09-17T17:32:24.987Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +1 Might Save.",
+  "rarity": "Uncommon",
+  "setting": "Sci-Fi",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A pair of heavy-duty boots with pneumatic pistons and wide high-traction magnetic soles.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 1,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

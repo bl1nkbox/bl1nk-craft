@@ -1,0 +1,36 @@
+{
+  "$craft": {
+    "referenceId": "019fd804-9421-772e-87d5-cb07e7a97082"
+  },
+  "name": "Power Shot IV",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/3aaaf1a3-f45f-4286-9548-2b8421eb15b5",
+    "generation": {
+      "prompt": "A bold graphic symbol representing a \"Power Shot,\" featuring a stylized, high-impact projectile or explosive shockwave radiating outward from a central focal point. The composition is centered and symmetrical, evoking a sense of raw kinetic energy and physical force. The symbol is enclosed within a stark, stylized red square border, set against a solid, deep black background. Below the central icon, the Roman numeral \"IV\" is rendered in a sharp, matching graphic style. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-08-06T17:38:08.367Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "5 Physical damage, 30 ft range, attack roll. On hit, Might Save or the target is knocked back 5 ft.",
+  "xpCost": 18,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "power-shot-v",
+      "referenceId": "019fd804-9421-772e-87d5-d7dc3ecb0b5a",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Power Shot IV: a Stamina-powered feat. 5 Physical damage, 30 ft range, attack roll. On hit, Might Save or the target is knocked back 5 ft. Costs 5 Stamina per use.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "power-shot-iii",
+      "referenceId": "019fd804-9421-772e-87d5-c5e569c8df95",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

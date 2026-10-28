@@ -1,0 +1,36 @@
+{
+  "name": "Power Strike I",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/2dfcb50c-570f-4537-8db4-04cff789a678",
+    "generation": {
+      "prompt": "A stylized, high-impact vector icon representing a \"Power Strike.\" The composition features a powerful, clenched fist striking forward with explosive force, accompanied by sharp, angular shockwave lines radiating outward to signify a heavy knockback. The design uses only two colors: a solid indigo-violet symbol centered on a deep, near-black background. Flat color only, no gradients, no glows, no shading. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "2 Physical damage, melee, attack roll. On hit, Might Save or the target is knocked back 5 ft.",
+  "xpCost": 2,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "power-strike-ii",
+      "referenceId": "019edd27-be63-704c-af78-63bb9a915d5a",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "power-prone-strike-i",
+      "referenceId": "019edd2a-89c2-7840-b95e-f1b13caf4b74",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Power Strike I: a Stamina-powered feat. 2 Physical damage, melee, attack roll. On hit, Might Save or the target is knocked back 5 ft. Costs 2 Stamina per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

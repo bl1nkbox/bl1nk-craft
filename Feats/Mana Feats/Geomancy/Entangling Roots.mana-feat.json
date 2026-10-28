@@ -1,0 +1,29 @@
+{
+  "$craft": {
+    "referenceId": "22ed2cf7-fc7b-45e5-b1e1-c93eab64d1f7"
+  },
+  "name": "Entangling Roots",
+  "tags": [
+    "geomancy",
+    "earth",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/23a364f0-7a73-44a8-8d28-a9ee2f1ff53f",
+    "generation": {
+      "prompt": "Flat vector icon of thick, twisting tree roots erupting from the ground and curling tightly around three stylized silhouettes of figures. Lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Up to 3 targets, 30 ft range, Might Save or Restrained for 1 minute.",
+  "xpCost": 30,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Roots come up and grab up to three creatures.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

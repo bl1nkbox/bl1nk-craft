@@ -1,0 +1,70 @@
+{
+  "$craft": {
+    "referenceId": "07130892-847d-401a-bd09-66958a3eddcc"
+  },
+  "cost": 4000,
+  "kind": "Worn",
+  "name": "Filtered Harness",
+  "slot": "Belt",
+  "stat": "Might",
+  "tags": [
+    "belt"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/fb1f86c8-1b71-48b0-8785-44f337b64a49",
+    "generation": {
+      "prompt": "Anime digital art, product render of a tactical Filtered Harness centered on a plain black background. The gear consists of heavy-duty olive drab and charcoal gray nylon webbing straps forming a chest harness. Integrated into the harness are two rugged, metallic filtration canisters with matte industrial finishes and intake vents. Clean dark ink linework, bold cel shading, and high-contrast flat color blocks. Detailed material textures of woven fabric and cold steel. Dimensional form, professional prop shot, high contrast, no background elements.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:47:23.976Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "Resistance to Poison damage. +2 on Wit Saves against Frightened.",
+  "rarity": "Very Rare",
+  "setting": "Modern",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A chest harness of olive and charcoal nylon webbing fitted with integrated filtration canisters, built to keep hostile air out.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

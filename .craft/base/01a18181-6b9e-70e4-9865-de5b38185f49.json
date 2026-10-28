@@ -1,0 +1,37 @@
+{
+  "name": "Sweeping Burst (10 ft cube)",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/8aa7fa8d-8106-4284-a7ce-166506049f49",
+    "generation": {
+      "prompt": "A minimalist vector icon depicting a powerful radial shockwave erupting from a central point, representing a \"Sweeping Burst.\" The composition features stylized, explosive geometric shards and curved arcs expanding outward to form a cubic boundary. The design is a stark, two-tone composition with a solid indigo-violet symbol set against a near-black background. No gradients, no glow, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "3 Physical damage, 10 ft cube, melee range, Might Save, half damage on a successful save. Targets that fail suffer Sunder until the start of your next turn.",
+  "xpCost": 14,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "sweeping-burst-20-ft-cube",
+      "referenceId": "019edd2a-272e-79b8-9310-51137ce094a9",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Sweeping Burst (10 ft cube): a Stamina-powered feat. 3 Physical damage, 10 ft cube, melee range, Might Save, half damage on a successful save. Targets that fail suffer Sunder until the start of your next turn. Costs 3 Stamina per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "sweeping-strike-ii",
+      "referenceId": "019edd28-2835-740c-ac62-9c73f255a733",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

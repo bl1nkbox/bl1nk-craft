@@ -1,0 +1,41 @@
+{
+  "$craft": {
+    "referenceId": "f415c5fc-0edc-4d7a-b61b-a475839f4ee4"
+  },
+  "name": "Lingering Flames",
+  "tags": [
+    "pyromancy",
+    "fire",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/b1a0582d-8a5e-4843-8e43-7cd0da16153a",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized sword blade piercing through a silhouette, with sharp, jagged flame shapes erupting from the point of impact. Lineless design using bold simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "3 Fire damage, melee, attack roll. On a hit, Finesse Save or Burning until the end of its next turn.",
+  "xpCost": 7,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "blazing-strike",
+      "referenceId": "c6b52b63-d0e6-406e-990c-eceadd5bb12b",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Your strike leaves fire behind in the wound.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "searing-touch",
+      "referenceId": "4d53bf6b-f58b-4d56-a505-2994128faaa1",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

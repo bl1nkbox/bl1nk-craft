@@ -1,0 +1,27 @@
+{
+  "$craft": {
+    "referenceId": "ebabde05-4172-4c20-a2a7-42e323c291cb"
+  },
+  "name": "Locksmith",
+  "tags": [
+    "intrusion"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/65769c50-62f7-499d-a266-13a4d37f29ac",
+    "generation": {
+      "prompt": "Flat vector icon of a sophisticated lock-picking tool and a digital circuit-key intersecting, forming a symbolic representation of both mechanical and electronic intrusion. Lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no shadows. Minimalist composition, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:19:57.344Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Open one mechanical or electronic lock you can touch. It takes 1 minute and makes no noise.",
+  "xpCost": 10,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You open locks, mechanical and electronic.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Energy"
+}

@@ -1,0 +1,56 @@
+{
+  "$craft": {
+    "referenceId": "29146d6c-e81e-4fd2-af26-db04b3524fa8"
+  },
+  "name": "Master Detective",
+  "tags": [
+    "investigation",
+    "renown"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/8844160d-ec5f-450c-830b-970c0b9f723d",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized magnifying glass overlapping a silhouette of a classic detective's deerstalker hat. Lineless design using bold, simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:00:49.550Z"
+    }
+  },
+  "effect": "Passive. Permanent +1 Wit and +1 Awareness.",
+  "xpCost": 25,
+  "upgradesTo": [],
+  "description": "Your record is the sort people write about.",
+  "lieIncrease": 0,
+  "witIncrease": 1,
+  "manaIncrease": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "detective",
+      "referenceId": "a85912e8-474d-484d-9e96-1103c9cb7bc3",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 1,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

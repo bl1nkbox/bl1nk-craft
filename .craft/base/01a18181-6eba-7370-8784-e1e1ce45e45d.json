@@ -1,0 +1,37 @@
+{
+  "name": "Crushing Spread (2 targets)",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/2670f5d3-82e4-4138-b344-d3febee2e294",
+    "generation": {
+      "prompt": "A powerful, stylized silhouette of a warrior performing a wide, sweeping melee strike that impacts two enemies simultaneously. The composition captures the moment of impact, with sharp, geometric shockwaves radiating outward from the point of contact to represent the staggering force. The imagery is a minimalist symbol of strength and impact, centered and balanced. Two-tone palette: solid indigo-violet imagery on a near-black background, flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "3 Physical damage, up to 2 targets, melee, attack roll. Targets hit must pass a Might Save or have their movement halved until the end of their next turn.",
+  "xpCost": 6,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "crushing-spread-3-targets",
+      "referenceId": "019edd29-8f87-774c-9241-1206af240f2c",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Crushing Spread (2 targets): a Stamina-powered feat. 3 Physical damage, up to 2 targets, melee, attack roll. Targets hit must pass a Might Save or have their movement halved until the end of their next turn. Costs 3 Stamina per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "crushing-strike-ii",
+      "referenceId": "019edd27-e147-7a0c-b3bd-61db27cb720b",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

@@ -1,0 +1,29 @@
+{
+  "$craft": {
+    "referenceId": "ba0829f3-15e4-4ae6-b869-3fc9721962d6"
+  },
+  "name": "Phantom Step",
+  "tags": [
+    "perfect-soldier",
+    "soldier",
+    "movement"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/6300cac4-1a7b-4c5f-b576-1e37db6492cd",
+    "generation": {
+      "prompt": "A flat vector icon representing \"Phantom Step.\" The composition features a stylized, bold silhouette of a soldier in mid-dash, leaving behind three echoing, staggered silhouettes of the same pose to visualize a blurring teleportation effect. Lineless, bold simple shapes with high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Move up to 60 ft in a straight line. You can move through spaces occupied by enemies, and the movement makes no sound. This movement is in addition to your normal Move.",
+  "xpCost": 11,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You blur between positions as you move.",
+  "resourceCost": 2,
+  "actionEconomy": "Free Action, Once per turn",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

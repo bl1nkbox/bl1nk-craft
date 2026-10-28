@@ -1,0 +1,30 @@
+{
+  "$craft": {
+    "referenceId": "019fd804-9421-772e-87d5-f3b4ab71ff45"
+  },
+  "name": "Rapid Shot Spread (3 targets)",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/925a8409-7465-4b84-bbc6-612a9c5472f6",
+    "generation": {
+      "prompt": "A bold graphic symbol representing \"Rapid Shot Spread,\" featuring three sharp, stylized kinetic projectiles radiating outward in a fan-like burst from a central focal point. The composition is centered within a thick, weathered red square frame against a solid black background. Below the central symbol, a prominent Roman numeral \"X\" is rendered in a distressed off-white tone. The imagery emphasizes speed and impact with jagged, explosive shards and sharp geometric angles. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-08-06T17:38:08.367Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "3 Physical damage, up to 3 targets, 30 ft range, attack roll. After the attack you may immediately move 5 ft for free.",
+  "xpCost": 12,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Rapid Shot Spread (3 targets): a Stamina-powered feat. 3 Physical damage, up to 3 targets, 30 ft range, attack roll. After the attack you may immediately move 5 ft for free. Costs 3 Stamina per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "rapid-shot-spread-2-targets",
+      "referenceId": "019fd804-9421-772e-87d5-ed9918560f9d",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

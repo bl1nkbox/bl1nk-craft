@@ -1,0 +1,72 @@
+{
+  "$craft": {
+    "referenceId": "42b18493-3c5d-4092-ae34-f3952cef9b02"
+  },
+  "cost": 1000,
+  "kind": "Weapon",
+  "name": "Wraith SMG",
+  "slot": "Held",
+  "stat": "Finesse",
+  "tags": [
+    "held",
+    "ranged",
+    "weapon"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/fc664193-3d24-470f-95e9-ed05cde7c8a1",
+    "generation": {
+      "prompt": "Anime digital art of a Wraith SMG, a sleek cyberpunk submachine gun centered on a solid black background. The weapon is constructed from matte black carbon-fiber with a visible woven texture and a compact, integrated suppressed barrel. Product-shot framing showcasing a lightweight, tactical design with sharp edges and industrial bolts. Clean dark ink linework, bold cel shading, and high-contrast flat color blocks. Dimensional form with realistic material detail, featuring a minimal holographic sight. No text, no background elements, high-contrast lighting.",
+      "status": "success",
+      "finishedAt": "2026-09-17T17:19:07.128Z"
+    }
+  },
+  "range": "60 ft",
+  "damage": 2,
+  "effect": "While equipped: +1 damage to ranged Energy Feats.",
+  "rarity": "Rare",
+  "setting": "Cyberpunk",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "Physical",
+  "weaponType": "Ranged",
+  "defenseStat": "Finesse",
+  "description": "A lightweight carbon-fiber submachine gun with a compact suppressed barrel.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 1,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

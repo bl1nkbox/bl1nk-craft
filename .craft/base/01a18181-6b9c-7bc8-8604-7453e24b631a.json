@@ -1,0 +1,32 @@
+{
+  "name": "Searing Weapon I",
+  "tags": [
+    "combat",
+    "melee",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/40b02e63-024e-4c56-9244-618f9722f111",
+    "generation": {
+      "prompt": "A stylized silhouette of a broadsword engulfed in jagged, stylized flames, representing an incendiary coating. The composition is a centered, minimalist icon focusing on the sharp geometry of the blade and the aggressive flickers of fire. Flat vector icon, lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "Coat your weapon in an incendiary compound, 2 Fire damage, melee, attack roll.",
+  "xpCost": 4,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "searing-weapon-ii",
+      "referenceId": "019edd2c-c92a-72d0-bee1-a00ac02b1220",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Searing Weapon I: a Stamina-powered feat. Coat your weapon in an incendiary compound, 2 Fire damage, melee, attack roll. Costs 2 Stamina per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

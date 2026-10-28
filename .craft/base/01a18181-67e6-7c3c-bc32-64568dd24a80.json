@@ -1,0 +1,20 @@
+{
+  "name": "Master Tactician",
+  "rank": "S",
+  "effect": "Allies within 30 ft gain +1 to attack rolls and saves; it always acts first in the first round",
+  "featRank": 0.65,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "It reads a battlefield the way scholars read a page — and it writes in it.",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

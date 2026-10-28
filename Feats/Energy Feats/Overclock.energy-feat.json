@@ -1,0 +1,30 @@
+{
+  "$craft": {
+    "referenceId": "019edd56-2512-7f0c-bc72-fc7a49a404dd"
+  },
+  "name": "Overclock",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/53b39cd9-5837-4250-896a-b8784e2a87c4",
+    "generation": {
+      "prompt": "A bold graphic symbol representing \"Overclock,\" depicting a stylized, high-voltage electric bolt shattering through a circular gear or clock face, conveying extreme speed and mechanical acceleration. The symbol is centered within a weathered, olive green square outline. Below the symbol, a Roman numeral \"X\" is centered at the bottom of the frame. The background is a solid, deep black. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T19:10:34.291Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Double your speed (extra Move each turn) for 1 minute.",
+  "xpCost": 10,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "overclock-sustained",
+      "referenceId": "019edd56-5033-7aa0-9e7c-cab3105b8c25",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Overclock: an Energy-powered feat. Double your speed (extra Move each turn) for 1 minute. Costs 3 Energy per use.",
+  "resourceCost": 3,
+  "actionEconomy": "Free Action, Once per turn",
+  "prerequisites": [],
+  "resourceCategory": "Energy"
+}

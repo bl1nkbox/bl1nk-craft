@@ -1,0 +1,53 @@
+{
+  "$craft": {
+    "referenceId": "377e3a33-59f5-4de5-a727-63d074e7d4f7"
+  },
+  "name": "Telekinetic",
+  "genre": "Modern",
+  "rarity": "Rare",
+  "playsLike": "You move things with your mind. You throw cars, hold people in place and lift yourself into the air.\n\nStarting feats, pick two: Mind Throw, Kinetic Hold or Mind Lift.\n\nThis archetype uses the Telekinetic, Reality Warping and Levitate branches.",
+  "description": "Telekinetics push and pull the world without touching it. The strongest can stop a bus or tear a door off its hinges from across a street. Governments track every one they find.",
+  "lieIncrease": 0,
+  "witIncrease": 1,
+  "manaIncrease": 10,
+  "starterFeats": [
+    {
+      "slug": "mind-throw",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-330c7dfefa7e",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "kinetic-hold",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-2b4b38c017be",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "mind-lift",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-2f1e42896a45",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Wit, +5 Health, +10 Mana, +1 Finesse Save, +1 Exertion, +1 Precision",
+  "energyIncrease": 0,
+  "healthIncrease": 5,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 1,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 1,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 1
+}

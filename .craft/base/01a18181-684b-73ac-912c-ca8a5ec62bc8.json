@@ -1,0 +1,22 @@
+{
+  "name": "Warding Veil VII",
+  "rank": "S+",
+  "effect": "+2 Defense, +12 HP",
+  "featRank": 1,
+  "upgradesTo": [],
+  "description": "A skin of bent light and refusal. Blades slide, bullets curve, and the veil thickens with every rank of the welling that made it.",
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "warding-veil-vi",
+      "referenceId": "019f5e5f-0039-746e-940f-a43e5aaf56b7",
+      "fileTypeSlug": "creature-defensive-feat"
+    }
+  ],
+  "healthIncrease": 12,
+  "defenseIncrease": 2,
+  "finesseIncrease": 0
+}

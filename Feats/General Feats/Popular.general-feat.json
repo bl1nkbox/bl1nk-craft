@@ -1,0 +1,55 @@
+{
+  "$craft": {
+    "referenceId": "9a87726f-7aad-4490-ae69-edcfb3487870"
+  },
+  "name": "Popular",
+  "tags": [
+    "social"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/cea9fade-4ccb-40e9-88cc-440c91ff9a4c",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized, smiling human face surrounded by radiating sunburst lines to symbolize charisma and social magnetism. Lineless design with bold, simple geometric shapes. High contrast composition featuring a solid indigo-violet symbol centered on a near-black background. Flat color only, no gradients, no glow, no shading. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:00:49.550Z"
+    }
+  },
+  "effect": "Passive. Permanent +1 Influence (Persuade). You can find someone to vouch for you in any town you have spent a night in.",
+  "xpCost": 10,
+  "upgradesTo": [
+    {
+      "slug": "influencer",
+      "referenceId": "26995a4a-4dbd-41a3-a7ec-7244ac71aeee",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "description": "People like you and it is not an accident.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 1,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

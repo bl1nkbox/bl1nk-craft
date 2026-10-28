@@ -1,0 +1,11 @@
+{
+  "name": "Balance",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/1b5cdb2f-15bd-40c5-bd5a-634933d73569/images/941d447f-1529-4545-ac44-d60bc211c741",
+    "focalPoint": {
+      "x": 0.5025933213832535,
+      "y": 0.15769808824261664
+    }
+  },
+  "description": "You can increase one of your ability scores by 2, to a maximum of 22, provided you also decrease another one of your ability scores by 2. You can't decrease an ability that has a score of 5 or lower. Alternatively, you can choose not to adjust your ability scores, in which case this card has no effect."
+}

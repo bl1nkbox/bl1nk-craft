@@ -1,0 +1,34 @@
+{
+  "$craft": {
+    "referenceId": "aa43a29c-e7a3-4f3d-9bb3-96bfed6b5b12"
+  },
+  "name": "Master Fighter",
+  "tags": [
+    "combat",
+    "renown"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/b98fafdb-0284-4017-9151-0cc640d6c352",
+    "generation": {
+      "prompt": "A flat vector icon of a stylized, crossed pair of master-crafted longswords, arranged in a symmetrical X-shape. The design features bold, simple shapes and clean lineless silhouettes to represent combat mastery and renown. High contrast composition with a two-tone palette: the sword symbol is a solid indigo-violet, set against a solid near-black background. Flat colors only, no glow, no gradients, no shading. no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "6 Physical damage, up to 2 targets, melee, attack roll. On a hit, Might Save or Prone until the end of its next turn.",
+  "xpCost": 38,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You are one of the best fighters anyone in the region has heard of.",
+  "resourceCost": 7,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "skilled-fighter",
+      "referenceId": "67a02653-f3e1-4da3-880f-e7ae8aa5a598",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

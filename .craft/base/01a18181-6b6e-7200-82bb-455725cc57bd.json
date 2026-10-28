@@ -1,0 +1,31 @@
+{
+  "name": "Mass Restrained Field",
+  "tags": [
+    "combat",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/ed0160eb-1860-4514-8e0b-a1c1fabb3957",
+    "generation": {
+      "prompt": "A minimalist symbolic illustration of a \"Mass Restrained Field,\" featuring two stylized humanoid silhouettes trapped within a singular, interlocking geometric energy lattice. The composition is centered and symmetrical, depicting the figures frozen in place by bold, intersecting beams of force. Only two colors: a solid indigo-violet for the energy field and symbols, and a deep near-black for the background. No glow, no gradients, no shading. Flat vector icon, lineless, bold simple shapes, high contrast, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Might Save or Restrained until the end of their next turn, up to 2 targets, 30 ft range.",
+  "xpCost": 6,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Mass Restrained Field: an Energy-powered feat. Might Save or Restrained until the end of their next turn, up to 2 targets, 30 ft range. Costs 1 Energy per use.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "restrained-field",
+      "referenceId": "019edd55-65b6-758c-82d9-fec9b260f3d6",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

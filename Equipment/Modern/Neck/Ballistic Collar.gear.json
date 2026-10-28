@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "0b2bc653-324e-4da3-804a-088570addf23"
+  },
+  "cost": 150,
+  "kind": "Worn",
+  "name": "Ballistic Collar",
+  "slot": "Neck",
+  "stat": "Might",
+  "tags": [
+    "neck",
+    "worn"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/b778ebbe-6d9f-46d8-a2a1-f62ed91e38a4",
+    "generation": {
+      "prompt": "Anime digital art, clean dark ink linework, cel shading. A high-contrast product shot of a Ballistic Collar, dead-center on a plain black background. The item is a stiff, tactical neck guard made of heavy-duty aramid fiber weave in a muted charcoal grey. It features a reinforced industrial buckle and strap securing at the side of the throat. Bold flat color blocks, sharp edges, and dimensional form showing the rigid, protective texture of the ballistic fabric. No background, no character, just the standalone piece of gear.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:45:54.016Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +5 Health.",
+  "rarity": "Uncommon",
+  "setting": "Modern",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A stiff aramid collar that buckles at the side of the throat.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 5,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

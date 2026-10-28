@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "343cce18-0cd4-479b-8e3f-b1e80d9b22e9"
+  },
+  "cost": 750,
+  "kind": "Worn",
+  "name": "Plasteel Neural Visor",
+  "slot": "Face",
+  "stat": "Might",
+  "tags": [
+    "eyewear",
+    "face"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/ec867557-18a9-4bdb-b525-04dde60661ee",
+    "generation": {
+      "prompt": "Anime digital art of a Plasteel Neural Visor, centered as a product render on a plain black background. The visor features a rugged, industrial design with a thick, reinforced plasteel shell in matte gray and olive drab. A single, seamless holographic lens curves continuously around the entire face area. Clean dark ink linework, bold cel shading, and high-contrast flat color blocks. The material shows a heavy-duty, sci-fi metallic texture with slight wear on the edges. Dimensional form, high-tech eyewear, professional product-shot framing, no background elements.",
+      "status": "success",
+      "finishedAt": "2026-09-17T17:32:24.987Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +2 Wit Save.",
+  "rarity": "Rare",
+  "setting": "Sci-Fi",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "Gray and olive plasteel visor with a single lens curving around the whole face. The shell is thick enough to take a knock without cracking.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 2,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

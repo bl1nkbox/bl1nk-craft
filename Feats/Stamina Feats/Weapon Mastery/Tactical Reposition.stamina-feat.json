@@ -1,0 +1,51 @@
+{
+  "$craft": {
+    "referenceId": "09147295-6fb8-4ecd-b710-6d8a5a04c822"
+  },
+  "name": "Tactical Reposition",
+  "tags": [
+    "weapon-mastery",
+    "movement"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/a406d0cd-6861-4551-a49c-2fdb33fe3cf8",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized silhouette of a figure mid-teleport, depicting a fragmented body shifting from one position to another via two offset, overlapping geometric shapes. The design uses bold simple shapes and a lineless aesthetic to symbolize rapid movement and conjuration. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, high contrast, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Move up to 30 ft, climbing or vaulting low obstacles without slowing down. Alternatively move up to 15 ft and pick up a weapon you threw or dropped. This movement is in addition to your normal Move.",
+  "xpCost": 10,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You break from the line and take a better position.",
+  "lieIncrease": 0,
+  "resourceCost": 3,
+  "actionEconomy": "Free Action, Once per turn",
+  "prerequisites": [
+    {
+      "slug": "quick-reaction",
+      "referenceId": "f82e628c-67cd-4d3d-a049-623baf2d6067",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "speedIncrease": 0,
+  "resolveIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "resourceCategory": "Stamina",
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

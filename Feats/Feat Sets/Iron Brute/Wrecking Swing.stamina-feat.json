@@ -1,0 +1,52 @@
+{
+  "$craft": {
+    "referenceId": "019f000e-3b03-7e64-a753-96854e3a43d4"
+  },
+  "name": "Wrecking Swing",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/fc38444d-e91d-4733-b1ce-dfc6d761ad75",
+    "generation": {
+      "prompt": "A stylized graphic icon representing a \"Wrecking Swing.\" The composition features a massive, heavy greatsword frozen in a powerful, sweeping horizontal cleave arc. The silhouette of the blade is sharp and imposing, cutting through the center of the frame to evoke a sense of destructive force and momentum. No text, no labels, no watermarks. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "Spend 2 Stamina and make a Might melee attack against up to two adjacent creatures. Roll separately for each target. On hit, deal weapon damage.",
+  "xpCost": 12,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "titan-break",
+      "referenceId": "019f000e-4944-748c-8ff9-21aafa5d9bdf",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "A wide swing that catches two enemies.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "sunder-blow",
+      "referenceId": "019edd2b-413e-7088-8981-de7bbccd09a1",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "shattering-strike",
+      "referenceId": "019f000e-84dd-7250-818e-4c367da6b087",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Stamina"
+}

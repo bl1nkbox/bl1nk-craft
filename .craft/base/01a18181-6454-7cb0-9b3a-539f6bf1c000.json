@@ -1,0 +1,32 @@
+{
+  "name": "Freezing Aura",
+  "tags": [
+    "cryomancy",
+    "ice",
+    "defence"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/4ecd29a8-d407-42e2-8369-cd500e025ec3",
+    "generation": {
+      "prompt": "Flat vector icon of a \"Freezing Aura,\" featuring a stylized central silhouette of a human figure surrounded by sharp, radiating crystalline shards and jagged ice spikes bursting outward in a circular wave. Lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "3 Cold damage, 15 ft cube, placed with its edge within 5 ft of you, Finesse Save, half damage on a successful save. Targets that fail are also Restrained until the end of their next turn.",
+  "xpCost": 17,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "A burst of killing cold rolls off you in every direction.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "ice-armor",
+      "referenceId": "019f0053-0f0e-75d4-ac60-8785324ba420",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

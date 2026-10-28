@@ -1,0 +1,51 @@
+{
+  "$craft": {
+    "referenceId": "8accbce3-4da6-4e02-8786-a9467fbbba12"
+  },
+  "name": "Devastating Blow",
+  "tags": [
+    "weapon-mastery",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/2cb6b9c7-f678-4ed9-9680-c8be4c00af4d",
+    "generation": {
+      "prompt": "Flat vector icon of a colossal, stylized sword descending in a powerful downward strike, slicing through the center of the frame. Lineless design using bold, simple geometric shapes to convey massive scale and impact. High contrast composition featuring a solid indigo-violet symbol set against a stark, near-black background. Flat colors only, no gradients, no glow, and no shading. Professional game asset iconography.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "6 Physical damage, melee, attack roll. On a hit, Might Save or Prone and Sunder until the end of its next turn.",
+  "xpCost": 51,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You put your whole body into one swing of a heavy weapon.",
+  "lieIncrease": 0,
+  "resourceCost": 8,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "fighting-rhythm",
+      "referenceId": "2eee8856-dce8-4c3f-a47d-b14cb729a3b9",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "speedIncrease": 0,
+  "resolveIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "resourceCategory": "Stamina",
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Line Break",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/c19ccaa8-39aa-46df-9ead-c5ccbf2d2932",
+    "generation": {
+      "prompt": "A bold graphic symbol representing a high-speed \"Line Break\" dash attack. The composition features a central circular core erupting into sharp, aggressive shards and jagged kinetic streaks that slice horizontally across the frame, evoking the feeling of a sonic boom or a sudden rupture. The entire symbol is contained within a weathered, stylized red square border, set against a solid black background. Below the symbol, a large, stark Roman numeral \"X\" is centered. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:46:00.091Z"
+    }
+  },
+  "range": "5 ft",
+  "effect": "Spend 2 Stamina and move up to 30ft in a straight line. Make one Finesse attack against one creature you pass within 5ft of. On hit, deal weapon damage and push the target 10ft sideways.",
+  "xpCost": 12,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "hundred-step-finish",
+      "referenceId": "019f000e-cc07-7ad4-b316-258e9f322c90",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Dash attack with one target.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "running-strike",
+      "referenceId": "019f000e-b4bb-73e0-a9e4-8fe78bccae3b",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Stamina"
+}

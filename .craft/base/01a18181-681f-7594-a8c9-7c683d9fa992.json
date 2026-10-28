@@ -1,0 +1,20 @@
+{
+  "name": "Hexing Eye",
+  "rank": "C",
+  "effect": "Evil eye",
+  "featRank": 0.3,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "One long look, and misfortune settles on the target like dust. Weapons foul; footing fails; luck files for divorce.",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, 1 target within 30 ft, Wit save vs 9 or Hexed: -1 to its attack rolls and saves (Wit save vs 9 ends).",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

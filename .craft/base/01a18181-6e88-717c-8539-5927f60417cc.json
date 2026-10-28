@@ -1,0 +1,50 @@
+{
+  "name": "Speedster",
+  "genre": "Modern",
+  "rarity": "Uncommon",
+  "playsLike": "You move faster than anyone can follow. You cross a street in a blink and hit people before they see you.\n\nStarting feats, pick two: Streak, Blur Jabs or Fast Living.\n\nThis archetype uses the Speedster, Enhanced Speed and Sprint branches.",
+  "description": "Speedsters have bodies that work much faster than anyone else's. They eat constantly and get bored easily. To them the rest of the world seems to move in slow motion.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "streak",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-07c2422e0272",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "blur-jabs",
+      "referenceId": "01a0dcf4-8db3-70e6-abd4-fffec3352e69",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "fast-living",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-0217cbc8ab5e",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 0,
+  "speedIncrease": 10,
+  "archetypeBonus": "+1 Finesse, +10 Stamina, +10 ft Speed, +2 Initiative, +2 Mobility",
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 1,
+  "resolveIncrease": 0,
+  "staminaIncrease": 10,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 2,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 2,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

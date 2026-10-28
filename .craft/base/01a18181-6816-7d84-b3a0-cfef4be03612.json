@@ -1,0 +1,16 @@
+{
+  "name": "Paradox Shell",
+  "rank": "S+",
+  "effect": "The first instance of damage against it each round is undone entirely",
+  "featRank": 1,
+  "upgradesTo": [],
+  "description": "The wound happens; then it never happened. Operatives are advised not to think about it and to keep shooting.",
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0
+}

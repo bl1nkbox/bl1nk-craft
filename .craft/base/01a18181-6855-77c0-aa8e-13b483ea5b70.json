@@ -1,0 +1,28 @@
+{
+  "name": "Damage Reduction II",
+  "rank": "B",
+  "effect": "Reduce each instance of damage taken by 1 (min 0), Health +5",
+  "featRank": 0.7,
+  "upgradesTo": [
+    {
+      "slug": "damage-reduction-iii",
+      "referenceId": "019ee2cc-f7f3-7b78-9815-6e0d057ad37c",
+      "fileTypeSlug": "creature-defensive-feat"
+    }
+  ],
+  "description": "",
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "damage-reduction-i",
+      "referenceId": "019ee2cb-fd6c-75b8-abcd-6c56ca6ec0c7",
+      "fileTypeSlug": "creature-defensive-feat"
+    }
+  ],
+  "healthIncrease": 5,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0
+}

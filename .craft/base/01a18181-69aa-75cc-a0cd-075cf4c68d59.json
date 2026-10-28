@@ -1,0 +1,26 @@
+{
+  "name": "Climber I",
+  "rank": "F",
+  "effect": "+1 Finesse; climb speed equal to its Move; ignores climbing penalties",
+  "featRank": 0.1,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [
+    {
+      "slug": "climber-ii",
+      "referenceId": "019ee2ce-c6c5-7560-bc7c-ac80690b6a0a",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "description": "",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 1,
+  "vulnerabilities": []
+}

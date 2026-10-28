@@ -1,0 +1,525 @@
+{
+  "fileTypeId": "01a18181-6034-7968-927f-305aca08b436",
+  "slug": "creature-rank",
+  "name": "Creature Rank",
+  "contentType": "json",
+  "designation": null,
+  "schemaHash": "a6e48ba2-4b7b-8bc8-bb64-cb9e4bd0bc8f",
+  "schema": {
+    "type": "object",
+    "required": [
+      "name"
+    ],
+    "properties": {
+      "code": {
+        "enum": [
+          "F",
+          "D",
+          "C",
+          "B",
+          "A",
+          "S",
+          "S+"
+        ],
+        "type": "string",
+        "default": "F"
+      },
+      "name": {
+        "type": "string",
+        "title": "Name",
+        "minLength": 1
+      },
+      "image": {
+        "type": "object",
+        "title": "Image",
+        "format": "image",
+        "properties": {
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "focalPoint": {
+            "type": "object",
+            "properties": {
+              "x": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              },
+              "y": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              }
+            }
+          },
+          "generation": {
+            "type": "object",
+            "properties": {
+              "error": {
+                "type": "string"
+              },
+              "prompt": {
+                "type": "string"
+              },
+              "status": {
+                "enum": [
+                  "generating",
+                  "success",
+                  "error"
+                ],
+                "type": "string"
+              },
+              "startedAt": {
+                "type": "string"
+              },
+              "finishedAt": {
+                "type": "string"
+              }
+            }
+          },
+          "overlayUrl": {
+            "type": "string",
+            "format": "uri"
+          }
+        }
+      },
+      "baseWit": {
+        "type": "number",
+        "default": 0
+      },
+      "featMax": {
+        "type": "number",
+        "default": 5
+      },
+      "featMin": {
+        "type": "number",
+        "default": 3
+      },
+      "baseMove": {
+        "type": "number",
+        "default": 30
+      },
+      "baseMight": {
+        "type": "number",
+        "default": 0
+      },
+      "baseHealth": {
+        "type": "number",
+        "default": 1
+      },
+      "baseActions": {
+        "type": "number",
+        "default": 1
+      },
+      "baseFinesse": {
+        "type": "number",
+        "default": 0
+      },
+      "description": {
+        "type": "string",
+        "title": "Description",
+        "format": "textarea"
+      },
+      "threatValue": {
+        "type": "number",
+        "default": 1
+      }
+    }
+  },
+  "layout": {
+    "root": "page",
+    "elements": {
+      "body": {
+        "type": "Card",
+        "props": {
+          "title": null,
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "2xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-6 md:p-8 border shadow-xl",
+          "borderColor": "#E8A33D",
+          "description": null
+        },
+        "children": [
+          "body-stack"
+        ]
+      },
+      "hero": {
+        "type": "ImageHeader",
+        "props": {
+          "src": {
+            "$state": "/image"
+          },
+          "title": {
+            "$state": "/name"
+          },
+          "subtitle": {
+            "$state": "/description"
+          },
+          "className": null,
+          "aspectRatio": "video"
+        },
+        "visible": {
+          "$state": "/image"
+        },
+        "children": []
+      },
+      "page": {
+        "type": "Stack",
+        "props": {
+          "gap": "lg",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": "rgba(8,11,20,.5)",
+          "justify": "start",
+          "rounded": "xl",
+          "className": "min-h-screen p-4 md:p-8",
+          "direction": "vertical"
+        },
+        "children": [
+          "hero",
+          "body"
+        ]
+      },
+      "body-stack": {
+        "type": "Stack",
+        "props": {
+          "gap": "lg",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": null,
+          "justify": "start",
+          "rounded": null,
+          "className": null,
+          "direction": "vertical"
+        },
+        "children": [
+          "title-section",
+          "rank-profile-card",
+          "description-card",
+          "primary-stats-card",
+          "combat-baseline-card",
+          "feat-range-card",
+          "metadata-card"
+        ]
+      },
+      "code-badge": {
+        "type": "Badge",
+        "props": {
+          "text": {
+            "$state": "/code"
+          },
+          "color": "#E8A33D",
+          "variant": "default",
+          "className": null
+        },
+        "visible": {
+          "$state": "/code"
+        },
+        "children": []
+      },
+      "code-field": {
+        "type": "FieldList",
+        "props": {
+          "items": [
+            [
+              "Code",
+              {
+                "$state": "/code"
+              }
+            ]
+          ],
+          "className": null,
+          "labelColor": "#9CA3AF",
+          "valueColor": "#F8F8FC"
+        },
+        "visible": {
+          "$state": "/code"
+        },
+        "children": []
+      },
+      "type-badge": {
+        "type": "Badge",
+        "props": {
+          "text": "Creature Rank",
+          "color": "#E8A33D",
+          "variant": "outline",
+          "className": null
+        },
+        "children": []
+      },
+      "name-heading": {
+        "type": "Heading",
+        "props": {
+          "text": {
+            "$state": "/name"
+          },
+          "color": "#E8A33D",
+          "level": "h1",
+          "className": null
+        },
+        "children": []
+      },
+      "metadata-card": {
+        "type": "Card",
+        "props": {
+          "title": "Rank Metadata",
+          "bgColor": "#252833",
+          "rounded": "xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#E8A33D",
+          "description": "Reference code for this rank entry."
+        },
+        "visible": {
+          "$state": "/code"
+        },
+        "children": [
+          "code-field"
+        ]
+      },
+      "title-section": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "wrap": false,
+          "align": "center",
+          "bgColor": "rgba(8,11,20,.5)",
+          "justify": "center",
+          "rounded": "xl",
+          "className": "p-5 border text-center",
+          "direction": "vertical"
+        },
+        "children": [
+          "name-heading",
+          "type-badge"
+        ]
+      },
+      "feat-range-card": {
+        "type": "Card",
+        "props": {
+          "title": "Feat Range",
+          "bgColor": "#252833",
+          "rounded": "xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#E8A33D",
+          "description": "Minimum and maximum feat counts for this creature rank."
+        },
+        "children": [
+          "feat-range-grid"
+        ]
+      },
+      "feat-range-grid": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 2,
+          "color": "#E8A33D",
+          "items": [
+            [
+              "Feat Min",
+              {
+                "$state": "/featMin"
+              }
+            ],
+            [
+              "Feat Max",
+              {
+                "$state": "/featMax"
+              }
+            ]
+          ],
+          "bgColor": "rgba(8,11,20,.5)",
+          "className": null
+        },
+        "children": []
+      },
+      "description-card": {
+        "type": "Card",
+        "props": {
+          "title": "Description",
+          "bgColor": "#252833",
+          "rounded": "xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#E8A33D",
+          "description": null
+        },
+        "visible": {
+          "$state": "/description"
+        },
+        "children": [
+          "description-text"
+        ]
+      },
+      "description-text": {
+        "type": "Markdown",
+        "props": {
+          "color": "#F8F8FC",
+          "content": {
+            "$state": "/description"
+          },
+          "className": null
+        },
+        "visible": {
+          "$state": "/description"
+        },
+        "children": []
+      },
+      "rank-profile-card": {
+        "type": "Card",
+        "props": {
+          "title": "Rank Profile",
+          "bgColor": "#252833",
+          "rounded": "2xl",
+          "centered": true,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#E8A33D",
+          "description": "Core rank code and overall threat value."
+        },
+        "children": [
+          "rank-profile-stack"
+        ]
+      },
+      "threatvalue-badge": {
+        "type": "Badge",
+        "props": {
+          "text": {
+            "$state": "/threatValue"
+          },
+          "color": "#E8A33D",
+          "variant": "outline",
+          "className": null
+        },
+        "visible": {
+          "$state": "/threatValue"
+        },
+        "children": []
+      },
+      "primary-stats-card": {
+        "type": "Card",
+        "props": {
+          "title": "Primary Stats",
+          "bgColor": "#252833",
+          "rounded": "xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#E8A33D",
+          "description": "Base attribute values for creatures of this rank."
+        },
+        "children": [
+          "primary-stats-grid"
+        ]
+      },
+      "primary-stats-grid": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 3,
+          "color": "#E8A33D",
+          "items": [
+            [
+              "Might",
+              {
+                "$state": "/baseMight"
+              }
+            ],
+            [
+              "Finesse",
+              {
+                "$state": "/baseFinesse"
+              }
+            ],
+            [
+              "Wit",
+              {
+                "$state": "/baseWit"
+              }
+            ]
+          ],
+          "bgColor": "rgba(8,11,20,.5)",
+          "className": null
+        },
+        "children": []
+      },
+      "rank-profile-stack": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "wrap": true,
+          "align": "center",
+          "bgColor": null,
+          "justify": "center",
+          "rounded": null,
+          "className": "py-6",
+          "direction": "horizontal"
+        },
+        "children": [
+          "code-badge",
+          "threatvalue-badge"
+        ]
+      },
+      "combat-baseline-card": {
+        "type": "Card",
+        "props": {
+          "title": "Combat Baseline",
+          "bgColor": "#252833",
+          "rounded": "xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#E8A33D",
+          "description": "Default health, movement, and action economy."
+        },
+        "children": [
+          "combat-baseline-grid"
+        ]
+      },
+      "combat-baseline-grid": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 4,
+          "color": "#E8A33D",
+          "items": [
+            [
+              "Health",
+              {
+                "$state": "/baseHealth"
+              }
+            ],
+            [
+              "Move",
+              {
+                "$state": "/baseMove"
+              }
+            ],
+            [
+              "Actions",
+              {
+                "$state": "/baseActions"
+              }
+            ],
+            [
+              "Threat Value",
+              {
+                "$state": "/threatValue"
+              }
+            ]
+          ],
+          "bgColor": "rgba(8,11,20,.5)",
+          "className": null
+        },
+        "children": []
+      }
+    }
+  },
+  "imageStyleInstructions": "Fantasy digital art, lineless, bold flat shapes, high contrast. Rank icon: a single bold tier insignia symbol, centered on a plain flat background. Two-tone palette, these exact colors only: a solid #6366F1 indigo symbol on a flat #0F1115 near-black background. Flat color only, no gradients, no glow, no rim light, no third color.",
+  "showCoverImage": true,
+  "creationFlow": null
+}

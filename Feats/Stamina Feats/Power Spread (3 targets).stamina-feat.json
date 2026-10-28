@@ -1,0 +1,34 @@
+{
+  "$craft": {
+    "referenceId": "019edd29-786b-7868-96b2-7511887cc7b0"
+  },
+  "name": "Power Spread (3 targets)",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/259e5998-633e-4728-8154-b1a3015ca83f",
+    "generation": {
+      "prompt": "A powerful stylized silhouette of a warrior performing a wide, sweeping melee strike that radiates outward in three distinct directions. The composition is a dynamic action shot from a low angle, showing the physical force knocking back three unseen enemies. The imagery is simplified into a bold, graphic icon. Two-tone palette: solid indigo-violet shapes on a near-black background. Flat vector style, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "3 Physical damage, up to 3 targets, melee, attack roll. Targets hit must pass a Might Save or be knocked back 5 ft.",
+  "xpCost": 10,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Power Spread (3 targets): a Stamina-powered feat. 3 Physical damage, up to 3 targets, melee, attack roll. Targets hit must pass a Might Save or be knocked back 5 ft. Costs 3 Stamina per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "power-spread-2-targets",
+      "referenceId": "019edd29-73d1-70c8-a2be-848e82e5e099",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "01a0dcfe-ee31-73c9-8911-46b2efd169c7"
+  },
+  "name": "Lesser Fiend",
+  "rank": {
+    "slug": "summon-rank-ii",
+    "referenceId": "019f294a-6e81-700c-ae4e-c0ecdbd45706",
+    "fileTypeSlug": "creature-rank"
+  },
+  "tags": [
+    "summoned"
+  ],
+  "rawWit": 0,
+  "rawMight": -1,
+  "rawFinesse": 2,
+  "description": "A small fiend with burning claws. Fire does it little harm but cold hurts it more. It is summoned by the Summon Fiend feat.",
+  "utilityFeat": [
+    {
+      "slug": "insulated-hide",
+      "referenceId": "019ee2d1-d30e-73c0-917f-2a9d5eedcfe0",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "rawHealthMax": -4,
+  "currentHealth": 8,
+  "defensiveFeat": [],
+  "offensiveFeat": [
+    {
+      "slug": "fire-claw",
+      "referenceId": "01a0dcfe-ee31-73c9-8911-2878fc75ad27",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ]
+}

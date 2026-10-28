@@ -1,0 +1,61 @@
+{
+  "name": "Wit Training III",
+  "tags": [
+    "combat",
+    "knowledge"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/2a310857-d6ac-4465-94b4-b32455dc8f01",
+    "generation": {
+      "prompt": "A minimalist vector icon representing intellectual mastery and wit, featuring a stylized, geometric open book merged with a sparking lightning bolt or a sharp diamond shape to symbolize quick thinking and knowledge. Centered composition, flat design, no text, no labels, no watermarks. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:38:24.815Z"
+    }
+  },
+  "effect": "Passive. Permanent +1 Awareness, +1 Knowledge, +1 Resolve and +1 Wit Save.",
+  "xpCost": 16,
+  "upgradesTo": [
+    {
+      "slug": "wit-mastery",
+      "referenceId": "019edd1c-09e4-7c28-b7c0-c3957630c564",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "description": "Study and drills that make the mind sharper for good.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "wit-training-ii",
+      "referenceId": "019edd1b-fa92-7768-8296-b9e117dd5c12",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 1,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 1,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "resourceCategory": "None",
+  "awarenessIncrease": 1,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 1,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

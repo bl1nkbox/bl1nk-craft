@@ -1,0 +1,64 @@
+{
+  "$craft": {
+    "referenceId": "019edd1b-54e9-7a8c-91af-5b4f9c0cecb1"
+  },
+  "name": "Scholar",
+  "tags": [
+    "knowledge",
+    "profession"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/e38c9573-4896-4e68-851c-a1d8c003b0e6",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized open hardcover book with a single quill pen resting beside it, representing a scholar. Lineless design using bold, simple geometric shapes and high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist composition, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:00:49.550Z"
+    }
+  },
+  "effect": "Passive. Permanent +3 Knowledge. You read academic and technical writing in your chosen field with ease and know which sources to trust.",
+  "xpCost": 18,
+  "upgradesTo": [
+    {
+      "slug": "renowned-scholar",
+      "referenceId": "bfa144b3-2d09-4e0b-ac29-c6c853412b77",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "description": "You studied a field seriously and you know its literature.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "avid-reader",
+      "referenceId": "fc84d078-cc02-458e-afde-71393a1c98bf",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "resourceCategory": "None",
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 3,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

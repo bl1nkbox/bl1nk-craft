@@ -1,0 +1,25 @@
+{
+  "name": "Sharp Eyes",
+  "tags": [
+    "senses"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/0696b0e0-8bbc-48e9-84a5-cb90a8dfa375",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized, wide-open human eye centered in the frame. The design uses bold simple shapes and a lineless aesthetic to emphasize a sharp, focused pupil and an arched brow, symbolizing heightened perception and clarity. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, high contrast, no glow, no gradients, no shading. Minimalist geometric composition. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Passive. Permanent +1 Awareness. You see in dim light as clearly as in daylight.",
+  "xpCost": 10,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You notice things at a distance and in poor light.",
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "prerequisites": [],
+  "resourceCategory": "Stamina",
+  "awarenessIncrease": 1
+}

@@ -1,0 +1,41 @@
+{
+  "$craft": {
+    "referenceId": "545fdec1-a3ae-4730-827e-3e134a1a9eb4"
+  },
+  "name": "Joint Lock",
+  "tags": [
+    "close-combat-mastery",
+    "technique",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/ea5a5312-b5bd-4b2f-839c-55e2a07006d1",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized joint lock, depicting two simplified hands gripping a forearm and wrist in a restrictive, controlling hold. Lineless, bold simple shapes with high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist graphic design, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "3 Physical damage, melee, attack roll. On a hit, Might Save or Restrained for 1 minute.",
+  "xpCost": 51,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "disarming-blow",
+      "referenceId": "d9ef5306-2628-4ea3-b0f1-67df9b92c50c",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "You take a hold that ends the fight.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "crippling-blow",
+      "referenceId": "70323fe7-b45a-416c-a43d-fe94e7641a65",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

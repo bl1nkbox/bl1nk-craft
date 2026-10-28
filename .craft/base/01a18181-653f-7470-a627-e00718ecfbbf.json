@@ -1,0 +1,42 @@
+{
+  "name": "Blade Flurry",
+  "tags": [
+    "weapon-mastery",
+    "area"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/d5de4e67-aa56-4a7d-8617-00fc9bb8bc0b",
+    "generation": {
+      "prompt": "A flat vector icon of a \"Bladestorm\" magic ability. The composition features a stylized silhouette of a central figure surrounded by a symmetrical, swirling vortex of sharp, geometric sword blades. Bold simple shapes, lineless design, high contrast. Two-tone color palette: a solid indigo-violet symbol set against a near-black background. Flat colors only, no gradients, no glow, no shading. Minimalist graphic design, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "4 Physical damage, 15 ft cube, placed with its edge within 5 ft of you, Finesse Save, half damage on a successful save.",
+  "xpCost": 21,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You spin through everyone close with a blade in each hand.",
+  "lieIncrease": 0,
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "speedIncrease": 0,
+  "resolveIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "resourceCategory": "Stamina",
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "019f006b-3d61-713c-869a-8c53815f9e5d"
+  },
+  "name": "False Face",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/480275ab-ec6c-4e7b-8d44-cd68dfaf8d73",
+    "generation": {
+      "prompt": "A stylized graphic symbol representing a shifting identity: a minimalist human mask split down the center, with one half morphing into a series of geometric shards and digital fragments. The symbol is centered within a thick, weathered denim blue square frame, set against a solid, void-black background. Below the symbol, a bold Roman numeral \"X\" is centered. The composition is flat and iconic, evoking a clandestine intelligence dossier. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:57:05.605Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Spend 1 Mana to change your visible face, clothing, voice, and aura presentation for 1 minute. The disguise cannot change your size category. A creature inspecting you may contest Wit vs your Wit to notice the illusion.",
+  "xpCost": 4,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "silent-image",
+      "referenceId": "019f006b-43ac-72a4-8b65-bcd098e18114",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "borrowed-voice",
+      "referenceId": "019f006b-4311-74fc-878b-86a4fb1001cb",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Social and infiltration illusion with clear limits.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "c2ca33dc-2538-42d7-b67e-96f423c31555"
+  },
+  "cost": 5000,
+  "kind": "Armor",
+  "name": "Royal Plate",
+  "slot": "Torso",
+  "stat": "Might",
+  "tags": [
+    "armor",
+    "torso"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/3426a569-9afe-4115-91b1-f412e3655f3b",
+    "generation": {
+      "prompt": "Anime digital art of a full suit of Royal Plate armor, centered as a product shot on a solid black background. The armor is crafted from polished heavy steel with ornate gold filigree engravings, featuring a massive reinforced chestplate and intricate articulated joint guards at the elbows and knees. High contrast cel shading with bold flat color blocks and clean, dark ink linework. The metal has a mirror-like sheen with sharp highlights, emphasizing its dimensional form and impenetrable weight. No character inside, just the empty, standing suit of armor. Professional object render, high-quality fantasy gear illustration.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:47:19.383Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +1 Might, +2 Defense, Defense uses Might.",
+  "rarity": "Very Rare",
+  "setting": "Fantasy",
+  "costUnit": {
+    "slug": "gold",
+    "referenceId": "01a022d5-5bc7-72cd-bfe9-23b21c54cf5e",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Might",
+  "description": "A heavy suit of plate armor with a reinforced chest and articulated joint guards. It is at its best in a shield wall.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 1,
+  "speedIncrease": 0,
+  "armorStatMight": true,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 2,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

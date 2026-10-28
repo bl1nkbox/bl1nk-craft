@@ -1,0 +1,40 @@
+{
+  "name": "Bone Champion",
+  "rank": {
+    "slug": "summon-rank-iii",
+    "referenceId": "019f2952-1f06-7128-a4d6-4448ce65e66b",
+    "fileTypeSlug": "creature-rank"
+  },
+  "rawWit": 1,
+  "rawMight": -1,
+  "rawFinesse": -1,
+  "description": "Summoned armored skeleton champion about the size of a human. The pinnacle of summoned skeleton warriors, a shadowy aura surrounds it. ",
+  "utilityFeat": [
+    {
+      "slug": "toxic-immunity",
+      "referenceId": "019ee2d3-c192-76dc-a70d-579d342a0386",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "rawHealthMax": -2,
+  "currentHealth": 15,
+  "defensiveFeat": [
+    {
+      "slug": "natural-armor-iv",
+      "referenceId": "019ee2cc-9c46-7748-86ec-47b5c84f84ac",
+      "fileTypeSlug": "creature-defensive-feat"
+    },
+    {
+      "slug": "bulk-i",
+      "referenceId": "019ee2cb-5e43-70fc-a5c8-545a2667c34a",
+      "fileTypeSlug": "creature-defensive-feat"
+    }
+  ],
+  "offensiveFeat": [
+    {
+      "slug": "slam-iv",
+      "referenceId": "019ee2b5-7d69-7514-9665-23aa844baf88",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ]
+}

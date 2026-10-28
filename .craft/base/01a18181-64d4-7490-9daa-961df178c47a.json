@@ -1,0 +1,45 @@
+{
+  "name": "Static Step",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/356c3943-5a9c-43f7-8f33-88ace2f272fa",
+    "generation": {
+      "prompt": "A minimalist vector icon representing \"Static Step.\" The composition features a stylized silhouette of a foot in mid-stride, captured in a dynamic blur of motion. Jagged, geometric lightning bolts erupt from the heel and toes, symbolizing sudden kinetic displacement and electrical energy. The image is a flat, two-tone graphic: a solid indigo-violet symbol centered on a near-black background. No gradients, no glow, and no shading. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Spend 1 Energy to move up to 30ft in a straight line. You can run up walls and across ceilings as part of it. This movement is in addition to your normal Move.",
+  "xpCost": 6,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "charged-reflexes",
+      "referenceId": "019f0053-55bb-7d54-b3ed-cbe00aa2791a",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "A short run on a static charge that holds you to any surface.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 1,
+  "actionEconomy": "Free Action, Once per turn",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "spark-shot",
+      "referenceId": "019f0053-3954-759c-8c26-5f11e8c42722",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Energy"
+}

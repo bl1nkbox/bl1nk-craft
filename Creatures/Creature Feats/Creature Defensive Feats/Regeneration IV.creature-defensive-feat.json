@@ -1,0 +1,25 @@
+{
+  "$craft": {
+    "referenceId": "019ee2cd-68aa-7794-9614-29093c905261"
+  },
+  "name": "Regeneration IV",
+  "rank": "S+",
+  "effect": "Heal 8 HP at the start of its turn",
+  "featRank": 3.2,
+  "upgradesTo": [],
+  "description": "",
+  "witIncrease": 0,
+  "actionEconomy": "Passive (start of turn)",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "regeneration-iii",
+      "referenceId": "019ee2cd-2c9f-7c6c-a936-9edf2ecf1492",
+      "fileTypeSlug": "creature-defensive-feat"
+    }
+  ],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0
+}

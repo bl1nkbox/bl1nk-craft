@@ -1,0 +1,33 @@
+{
+  "name": "Silent Image",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/94b8e799-1cb2-4b6c-a8e5-f86dbe98f491",
+    "generation": {
+      "prompt": "A stylized, abstract symbol representing \"Silent Image\" centered within a blue square outline against a solid black background. The symbol is a geometric composition of concentric circles and sharp, radiating shards that suggest a shimmering, fractured visual projection. Below the symbol, a bold Roman numeral \"X\" is centered. The composition is flat and graphic, utilizing a palette of denim blue, asphalt gray, warm off-white, deep red, olive green, and tan beige. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:57:05.605Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 1 Mana to create a silent illusion fitting inside a 10ft cube within 30ft for 1 minute. It cannot deal damage, block movement, or create real light or sound.",
+  "xpCost": 6,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "wall-of-lies",
+      "referenceId": "019f006b-502f-7a74-abcb-476f636ac1bb",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Basic visual illusion.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "false-face",
+      "referenceId": "019f006b-3d61-713c-869a-8c53815f9e5d",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Shadow Soldier",
+  "rank": {
+    "slug": "summon-rank-i",
+    "referenceId": "019f2949-064e-7b34-8612-d9f762110406",
+    "fileTypeSlug": "creature-rank"
+  },
+  "tags": [
+    "summoned"
+  ],
+  "rawWit": 0,
+  "rawMight": -1,
+  "rawFinesse": 0,
+  "description": "A small shadow raised from a corpse. It fights with a plain weapon and follows orders. It is summoned by the Arise (Shadow Soldier) feat.",
+  "utilityFeat": [],
+  "rawHealthMax": 0,
+  "currentHealth": 3,
+  "defensiveFeat": [],
+  "offensiveFeat": [
+    {
+      "slug": "weapon-strike-i",
+      "referenceId": "019f5e5f-0039-746e-9411-d5a932b467a0",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ]
+}

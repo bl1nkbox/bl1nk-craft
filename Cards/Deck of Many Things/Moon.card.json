@@ -1,0 +1,19 @@
+{
+  "$craft": {
+    "referenceId": "019f5dbe-4283-789c-af3c-f88220ea7434"
+  },
+  "name": "Moon",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/1b5cdb2f-15bd-40c5-bd5a-634933d73569/images/6ce8b24b-7816-407b-a4d7-c5fa3bfe2b57",
+    "focalPoint": {
+      "x": 0.5129667652024588,
+      "y": 0.009723020912026313
+    },
+    "generation": {
+      "prompt": "A striking full-body character portrait of a celestial being embodying the essence of the Moon, floating in a void of stardust. The figure is draped in flowing, iridescent silver robes that shimmer like moonlight on water, with skin of pale alabaster and eyes like glowing white supernovas. They hold a shimmering, translucent orb of lunar energy between their hands, radiating a soft, divine light that illuminates the scene. \n\nHigh-detail hand-drawn illustration in the style of Mike Schley. Crisp black ink linework paired with soft, layered watercolor textures. A vibrant yet grounded palette of deep midnight blues, shimmering silvers, and pale violets. Elegant composition with soft drop shadows for depth and a mystical, ethereal mood. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-13T23:15:56.174Z"
+    }
+  },
+  "description": "You gain the ability to cast Wish 1d3 times."
+}

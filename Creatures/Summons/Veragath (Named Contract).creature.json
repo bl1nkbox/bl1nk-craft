@@ -1,0 +1,42 @@
+{
+  "$craft": {
+    "referenceId": "019f297a-94de-74f4-b580-ebd3506889e9"
+  },
+  "name": "Veragath (Named Contract)",
+  "rank": {
+    "slug": "summon-rank-iii",
+    "referenceId": "019f2952-1f06-7128-a4d6-4448ce65e66b",
+    "fileTypeSlug": "creature-rank"
+  },
+  "rawWit": 3,
+  "rawMight": -2,
+  "rawFinesse": -2,
+  "description": "A summoned black dragon spirit that protects its summoner. It is roughly 15 feet long and covered in black and green scales. ",
+  "utilityFeat": [
+    {
+      "slug": "flight",
+      "referenceId": "019ee2d2-753e-71cc-82cb-2a31922c4f2b",
+      "fileTypeSlug": "creature-utility-feat"
+    },
+    {
+      "slug": "keen-senses-iii",
+      "referenceId": "019ee2cf-3a27-7904-97b7-ee0b1f196a29",
+      "fileTypeSlug": "creature-utility-feat"
+    },
+    {
+      "slug": "large",
+      "referenceId": "019ee2d2-690a-79fc-b709-62dc5a97f6cb",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "rawHealthMax": -2,
+  "currentHealth": 16,
+  "defensiveFeat": [],
+  "offensiveFeat": [
+    {
+      "slug": "spit-iii",
+      "referenceId": "019ee2b5-2c91-7d70-8d2a-95d0cf9018b3",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ]
+}

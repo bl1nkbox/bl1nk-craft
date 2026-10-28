@@ -1,0 +1,51 @@
+{
+  "$craft": {
+    "referenceId": "019edd1a-cf15-7c24-9d82-0aa3c0134efe"
+  },
+  "name": "Athlete",
+  "tags": [
+    "fitness",
+    "sport"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/9f671162-0e73-4faf-a1fd-5559c69d9644",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized human silhouette in a powerful, dynamic sprinting pose, capturing a sense of explosive momentum and peak physical fitness. Lineless design using bold, simple geometric shapes. High contrast two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "effect": "Passive. Permanent +1 Exertion and +1 Mobility.",
+  "xpCost": 8,
+  "upgradesTo": [],
+  "description": "You trained seriously at something physical and never entirely stopped.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 1,
+  "mobilityIncrease": 1,
+  "persuadeIncrease": 0,
+  "resourceCategory": "None",
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

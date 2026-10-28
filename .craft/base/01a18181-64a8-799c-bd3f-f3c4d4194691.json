@@ -1,0 +1,38 @@
+{
+  "name": "Greater Mend",
+  "tags": [
+    "vitakinesis",
+    "life",
+    "healing"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/927bf9ac-d601-47e4-96e4-97ca162616e7",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized open hand cradling a bursting heart or a sparkling seed of life, symbolizing a surge of healing energy. Lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:02:25.311Z"
+    }
+  },
+  "range": "Touch",
+  "effect": "Restore 5 Health to one creature you touch. The target is no longer Bleeding.",
+  "xpCost": 49,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "total-regeneration",
+      "referenceId": "badb616b-0d1a-40a5-9585-ff2c84505a96",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You put a large burst of healing into one person.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "focused-mend",
+      "referenceId": "6823cdf7-46ec-44aa-82d9-383de9649e57",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "b44a5ab6-5b01-445f-9c4f-e32c4fe80ac3"
+  },
+  "cost": 150,
+  "kind": "Carried",
+  "name": "Chrome Reflex Neuralware",
+  "slot": "Carried",
+  "stat": "Might",
+  "tags": [
+    "carried",
+    "gear"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/290b5d20-12e8-4e53-be69-17aa3abc4bdd",
+    "generation": {
+      "prompt": "Anime digital art of a Chrome Reflex Neuralware spinal interface, centered on a plain black background. The device is a complex mechanical spine crafted from polished, mirrored chrome plating with sharp, angular edges. Intricate bundles of glowing fiber-optic filaments in neon cyan weave through the metallic vertebrae like synthetic nerves. High-contrast cel shading, clean dark ink linework, and bold flat color blocks. Product-shot framing, focusing on the dimensional form and reflective metallic textures of the cyberpunk hardware. High contrast, vivid lighting, no text.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:49:03.982Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +5 ft Speed.",
+  "rarity": "Uncommon",
+  "setting": "Cyberpunk",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A polished chrome spinal interface with fiber-optic filaments and mirrored plating.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 5,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

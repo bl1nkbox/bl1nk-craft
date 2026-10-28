@@ -1,0 +1,50 @@
+{
+  "name": "Stormgunner",
+  "genre": "Cyberpunk",
+  "rarity": "Uncommon",
+  "playsLike": "You carry a heavy shock cannon wired into your arm. You fire lightning down hallways.\n\nStarting feats, pick two: Arc Cannon, Hail of Rounds or Gyro Brace.\n\nThis archetype uses the Shock Shot, Pulse Shot and Plasma Shot branches.",
+  "description": "Stormgunners are heavy weapons troops with power cells built into their bodies. Corporate security fields them when a problem needs to end loudly.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "arc-cannon",
+      "referenceId": "01a0dcf4-8db3-70e6-abd3-8e4a48df4268",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "hail-of-rounds",
+      "referenceId": "01a0dcf4-8db3-70e6-abd3-94640d6dc6d1",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "gyro-brace",
+      "referenceId": "01a0dcf4-8db3-70e6-abd3-93533449be2e",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 1,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Might, +15 Energy, +1 Endurance, +2 Precision",
+  "energyIncrease": 15,
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 1,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 2,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

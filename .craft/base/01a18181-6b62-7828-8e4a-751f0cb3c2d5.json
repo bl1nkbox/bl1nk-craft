@@ -1,0 +1,38 @@
+{
+  "name": "Corrosive Shot V",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/915d0d2d-a7c3-48f9-87b7-3376aa66ca3f",
+    "generation": {
+      "prompt": "A stylized vector icon of a high-tech projectile or energy bolt dissolving a piece of heavy metallic armor. The composition features a sharp, aggressive bolt of energy striking a thick plate of armor, causing it to bubble and erode into droplets of acid. The imagery is centered and symmetrical, focusing on the moment of impact and the chemical decay of the metal. No text, no labels, no watermarks. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "5 Acid damage, 30 ft range, attack roll. On hit, Finesse Save or the target suffers Sunder until the start of your next turn.",
+  "xpCost": 47,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "corrosive-shot-vi",
+      "referenceId": "019edd52-e79e-78cc-9e8c-708874d70ad8",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Corrosive Shot V: an Energy-powered feat. 5 Acid damage, 30 ft range, attack roll. On hit, Finesse Save or the target suffers Sunder until the start of your next turn. Costs 7 Energy per use.",
+  "resourceCost": 7,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "corrosive-shot-iv",
+      "referenceId": "019edd52-d380-7f00-bc5f-5ee49671685c",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

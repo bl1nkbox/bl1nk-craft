@@ -1,0 +1,34 @@
+{
+  "$craft": {
+    "referenceId": "019edd2d-038e-7530-b1bc-b3b03f73e622"
+  },
+  "name": "Efficient Power Strike",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/e4289951-6b4e-4173-b8dc-7b10e1b5c970",
+    "generation": {
+      "prompt": "A minimalist vector icon depicting a stylized, heavy fist striking downward with immense force, creating a sharp, geometric shockwave of impact beneath it to symbolize a knock-back effect. The composition is centered and symmetrical, focusing on the raw energy of a physical blow. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "4 Physical damage, melee, attack roll. On hit, Might Save or the target is knocked Prone until the end of its next turn.",
+  "xpCost": 14,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Efficient Power Strike: a Stamina-powered feat. 4 Physical damage, melee, attack roll. On hit, Might Save or the target is knocked Prone until the end of its next turn. Costs 1 Stamina per use.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "power-strike-iii",
+      "referenceId": "019edd27-c51e-77e8-8327-249eee238cd8",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

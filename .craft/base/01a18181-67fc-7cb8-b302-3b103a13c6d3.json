@@ -1,0 +1,5 @@
+{
+  "content": "At 0 Health the character is Down: unconscious and unable to act.\n\n1. Stabilizing (an ally's action or any healing) restores them at 1 Health.\n2. If the fiction is lethal and they go untended, escalate toward death — but give allies a chance to intervene first.\n\nexception: avoid sudden, unavoidable death.\n",
+  "name": "Player at 0 Health, a character is down or dying",
+  "description": "Trigger: Player at 0 Health, character down, dying"
+}

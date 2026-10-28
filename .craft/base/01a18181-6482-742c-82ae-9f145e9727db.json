@@ -1,0 +1,32 @@
+{
+  "name": "Solar Beam",
+  "tags": [
+    "photomancy",
+    "light",
+    "ranged"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/25d35ed2-0319-4651-8ab7-4128f1ff0479",
+    "generation": {
+      "prompt": "A flat vector icon representing a \"Solar Beam\" magic ability. The composition features a bold, stylized sun symbol at the top, emitting a single, thick, perfectly straight vertical beam of light extending downward. Lineless, simple geometric shapes with high contrast. Two-tone palette: the sun and beam are a solid indigo-violet, set against a near-black background. Flat colors only, no gradients, no glow, no shading. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "90 ft",
+  "effect": "4 Fire damage, 90 ft range, attack roll. On a hit, Finesse Save or Burning until the end of its next turn.",
+  "xpCost": 31,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You put a sustained beam of intense light into one target.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "searing-ray",
+      "referenceId": "97d0cea7-df5e-42bc-86a5-9e91acce636c",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

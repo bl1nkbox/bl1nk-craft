@@ -1,0 +1,40 @@
+{
+  "$craft": {
+    "referenceId": "019f006b-9045-7c6c-a8aa-37a3548b280c"
+  },
+  "name": "Living Veil",
+  "tags": [
+    "nature",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/e0e09780-4dba-4549-84cc-e34a0f0ffd54",
+    "generation": {
+      "prompt": "A minimalist vector icon representing the \"Living Veil\" magic ability. The composition features a stylized humanoid silhouette centered in the frame, partially obscured and wrapped in a swirling, organic vortex of tiny insectoid shapes and fluttering wings. The swarm forms a protective, cloak-like shroud around the figure, evoking stealth and nature-based defense. The imagery is a flat vector symbol: a solid indigo-violet silhouette and swarm against a stark, near-black background. No text, no labels, no watermarks, no glow, no gradients. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:32:11.057Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Spend 2 Mana to wrap yourself in a swarm for 1 minute. While active, gain +1 Defense and +2 on Stealth rolls.",
+  "xpCost": 12,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "devouring-host",
+      "referenceId": "019f006b-9a34-7954-a3d7-6ae82ffc5630",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Defensive stealth utility.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "swarm-scout",
+      "referenceId": "019f006b-842f-75b8-bdb7-60e716319bcb",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

@@ -1,0 +1,30 @@
+{
+  "$craft": {
+    "referenceId": "019edd4e-ce1b-7350-942a-5b2fea1fc949"
+  },
+  "name": "Frost Burst (40 ft cube)",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/d5811f30-24e8-463b-9cb5-e1a73d6397e9",
+    "generation": {
+      "prompt": "A graphic symbol representing \"Frost Burst,\" featuring a stylized, exploding crystalline ice cube shattering outward in sharp, jagged geometric shards. The composition is centered and symmetrical, evoking a sudden blast of freezing energy. The symbol is enclosed within a clean, stylized blue square outline, with a bold Roman numeral \"X\" positioned centered below the square. The entire emblem is set against a solid, deep black background. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:54:49.838Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Cold damage, 40 ft cube, 30 ft range, Might Save, half damage on a successful save. Targets that fail are chilled, losing half their movement until the start of your next turn.",
+  "xpCost": 35,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Frost Burst (40 ft cube): a Mana-powered feat. 2 Cold damage, 40 ft cube, 30 ft range, Might Save, half damage on a successful save. Targets that fail are chilled, losing half their movement until the start of your next turn. Costs 2 Mana per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "frost-burst-25-ft-cube",
+      "referenceId": "019edd4e-9be2-7840-a448-9dbfaf0c3eb8",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

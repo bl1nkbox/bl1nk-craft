@@ -1,0 +1,53 @@
+{
+  "name": "Carpenter",
+  "tags": [
+    "crafting",
+    "profession"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/d14506ce-7cda-4364-9739-bf1202e69567",
+    "generation": {
+      "prompt": "A flat vector icon of a crossed carpenter's square and a heavy woodworking mallet. The composition is centered and symmetrical, utilizing bold simple shapes and a lineless design to create a clean silhouette. Two-tone palette: the symbol is rendered in a solid indigo-violet on a near-black background. High contrast, flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:00:49.550Z"
+    }
+  },
+  "effect": "Passive. Permanent +1 Knowledge and +1 Precision.",
+  "xpCost": 8,
+  "upgradesTo": [
+    {
+      "slug": "master-carpenter",
+      "referenceId": "2ac79f22-9280-4dc3-8fca-cda1308bd946",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "description": "You build in wood and you build well.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 1,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 1,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

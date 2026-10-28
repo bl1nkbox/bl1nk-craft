@@ -1,0 +1,53 @@
+{
+  "$craft": {
+    "referenceId": "0b8ab650-16e6-4171-994c-841536737005"
+  },
+  "name": "Druid",
+  "genre": "Fantasy",
+  "rarity": "Uncommon",
+  "playsLike": "You draw magic from the wild. Roots hold your enemies, herbs heal your friends and animals tell you what they saw.\n\nStarting feats, pick two: Binding Roots, Greenwood Balm or Speak with Beasts.\n\nThis archetype uses the Geomancy, Vitakinesis and Swarm Host branches.",
+  "description": "Druids are priests of the old forests and standing stones. They keep the balance between towns and the wild and have little patience for either side breaking it. Villages near the deep woods leave offerings for them.",
+  "lieIncrease": 0,
+  "witIncrease": 1,
+  "manaIncrease": 10,
+  "starterFeats": [
+    {
+      "slug": "binding-roots",
+      "referenceId": "01a0dcf4-8db3-70e6-abd3-feaed43a0781",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "greenwood-balm",
+      "referenceId": "01a0dcf4-8db3-70e6-abd4-01320a8f463d",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "speak-with-beasts",
+      "referenceId": "01a0dcf4-8db3-70e6-abd4-0761d8320379",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Wit, +5 Health, +10 Mana, +1 Awareness, +1 Knowledge",
+  "energyIncrease": 0,
+  "healthIncrease": 5,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 1,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 1,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

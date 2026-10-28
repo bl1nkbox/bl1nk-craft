@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "1fd605f9-b6b9-47d0-ab38-d32a8fc9b833"
+  },
+  "name": "Ice Shard Volley",
+  "tags": [
+    "cryomancy",
+    "ice",
+    "ranged"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/b5256709-f6de-409a-9284-7691807cfe82",
+    "generation": {
+      "prompt": "Flat vector icon of a magical \"Ice Shard Volley.\" The composition features three sharp, crystalline ice shards flying outward in a radial spread, captured in mid-flight. Lineless design using bold, simple geometric shapes and high contrast. Two-tone palette: the ice shards are a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist silhouette style. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "1 Cold damage, up to 3 targets, 30 ft range, attack roll.",
+  "xpCost": 8,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You throw ice at several targets at once.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "frost-dart",
+      "referenceId": "3bc3801f-7e06-4ecc-b336-732ca13dde2c",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

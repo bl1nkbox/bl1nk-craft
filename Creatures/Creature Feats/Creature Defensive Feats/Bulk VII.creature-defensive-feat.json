@@ -1,0 +1,25 @@
+{
+  "$craft": {
+    "referenceId": "019ee2cd-46e1-7550-8f07-c0f71a9c4c29"
+  },
+  "name": "Bulk VII",
+  "rank": "S+",
+  "effect": "+20 HP",
+  "featRank": 1,
+  "upgradesTo": [],
+  "description": "",
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "bulk-vi",
+      "referenceId": "019ee2cd-0e2c-7530-88e8-804f208840fc",
+      "fileTypeSlug": "creature-defensive-feat"
+    }
+  ],
+  "healthIncrease": 20,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0
+}

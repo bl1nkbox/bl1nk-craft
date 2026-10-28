@@ -1,0 +1,47 @@
+{
+  "$craft": {
+    "referenceId": "019f006e-0fc7-7144-a172-f84d784a3f2d"
+  },
+  "name": "Red Momentum",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/f1b47048-697f-4a81-9713-2b1478996d48",
+    "generation": {
+      "prompt": "A minimalist, symbolic representation of \"Red Momentum.\" The composition features a stylized, aggressive silhouette of a warrior in mid-dash, leaning forward with a weapon poised for a strike. The figure is trailing sharp, angular streaks of motion that converge toward a fractured, bleeding heart symbol. High-impact composition focusing on speed and predatory intent. Two-tone palette: solid indigo-violet symbols on a near-black background, flat color only, no glow, no gradients. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "Spend 2 Stamina to move up to 30ft and make a melee attack with +3 to hit. On hit, deal weapon damage.",
+  "xpCost": 12,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "blood-ascendant",
+      "referenceId": "019f006e-1962-7274-818a-4cbab6c0c786",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "A fast rush that ends in a strike.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "crimson-recovery",
+      "referenceId": "019f006d-fec9-78bc-9641-6bee2022c40f",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Stamina"
+}

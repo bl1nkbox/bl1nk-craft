@@ -1,0 +1,62 @@
+{
+  "$craft": {
+    "referenceId": "a534914b-17cd-443e-aeed-5b9c856fb7d6"
+  },
+  "name": "Doctor",
+  "tags": [
+    "medicine",
+    "profession"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/d8549e2b-a83b-4fab-9360-54a7a5c047ed",
+    "generation": {
+      "prompt": "A flat vector icon of a medical caduceus symbol entwined with a minimalist stethoscope, designed with bold simple shapes and a lineless aesthetic. The composition is centered and high-contrast, featuring a solid indigo-violet symbol set against a stark near-black background. Flat colors only, no gradients, no glow, no shading. Professional and clean graphic design, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:00:49.550Z"
+    }
+  },
+  "effect": "Passive. Permanent +2 Knowledge and +1 Awareness. A patient you spend 1 hour treating recovers 3 Health.",
+  "xpCost": 18,
+  "upgradesTo": [
+    {
+      "slug": "surgeon",
+      "referenceId": "19e815f2-55ee-4102-9329-3402ee9d80e4",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "description": "You are a trained physician.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "field-medic",
+      "referenceId": "c307389b-e3a3-4059-83c3-da6fa21cebd2",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 1,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 2,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

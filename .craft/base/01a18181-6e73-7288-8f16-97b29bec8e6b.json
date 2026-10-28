@@ -1,0 +1,45 @@
+{
+  "name": "Colonist",
+  "genre": "Sci-Fi",
+  "rarity": "Everyday Common",
+  "playsLike": "You grew up on a frontier world and you know how to keep a settlement running. You are tough and handy, not a soldier.\n\nStarting feats: Frontier Hands and Hab Lungs.\n\nThis archetype uses the Hardy and Might Training branches.",
+  "description": "Colonists live in the domes, farms and mining camps on the edge of settled space. They fix what breaks, grow what they eat and rarely wait for help from anyone.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "frontier-hands",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-698aab52fcb6",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "hab-lungs",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-6c10cf3f35fe",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "archetypeBonus": "+10 Health, +1 Endurance, +1 Knowledge",
+  "energyIncrease": 0,
+  "healthIncrease": 10,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 1,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 1,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

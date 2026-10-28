@@ -1,0 +1,34 @@
+{
+  "$craft": {
+    "referenceId": "019edd4c-cf73-78bc-8bff-5336b803c2b3"
+  },
+  "name": "Stunned Hex",
+  "tags": [
+    "combat",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/a57ab509-b4cc-4128-977f-211cea120334",
+    "generation": {
+      "prompt": "A conceptual graphic symbol for a \"Stunned Hex\" magic ability. The composition features a stylized, fractured eye encased within a jagged, geometric crystalline shard, symbolizing a mental shock and sudden paralysis. The design is centered and symmetrical, representing a focused burst of mana. Flat vector icon, lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:32:11.057Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Wit Save or Stunned until the end of its next turn, 30 ft range.",
+  "xpCost": 4,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "mass-stunned-hex",
+      "referenceId": "019edd4d-2722-7bd8-815d-1f36f36bb0bc",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Stunned Hex: a Mana-powered feat. Wit Save or Stunned until the end of its next turn, 30 ft range. Costs 1 Mana per use.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

@@ -1,0 +1,41 @@
+{
+  "$craft": {
+    "referenceId": "019edd52-7c8c-747c-a75f-1603f51f0c91"
+  },
+  "name": "Shock Shot IV",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/3e7a6b3d-0975-4d24-9f78-cffb8dde7135",
+    "generation": {
+      "prompt": "A minimalist vector icon representing a powerful electrical discharge. The composition features a sharp, stylized lightning bolt striking downward with jagged, aggressive angles, symbolizing a precise energy attack. The image is a two-tone composition consisting only of a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "4 Lightning damage, 30 ft range, attack roll. On hit, Might Save or the target is Shocked until the start of your next turn.",
+  "xpCost": 23,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "shock-shot-v",
+      "referenceId": "019edd52-85e2-7168-843c-ff97604b67ac",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Shock Shot IV: an Energy-powered feat. 4 Lightning damage, 30 ft range, attack roll. On hit, Might Save or the target is Shocked until the start of your next turn. Costs 4 Energy per use.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "shock-shot-iii",
+      "referenceId": "019edd52-77db-717c-a59b-6c29010050f1",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

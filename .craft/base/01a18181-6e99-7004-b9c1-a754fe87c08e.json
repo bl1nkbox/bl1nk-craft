@@ -1,0 +1,27 @@
+{
+  "name": "Frost Grasp VI",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/041ca77b-c43d-4d9d-9012-6cf0764685e6",
+    "generation": {
+      "prompt": "A bold graphic symbol representing \"Frost Grasp VI,\" featuring a stylized, crystalline hand or claw clutching a frozen core, emitting sharp, jagged ice shards that radiate outward like a frozen explosion. The symbol is centered within a thick, stylized denim blue square outline against a solid black background. Below the symbol, a clean Roman numeral \"VI\" is positioned. The composition is flat and geometric with high-contrast shadow blocks and a limited palette of denim blue, warm off-white, and deep asphalt gray. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette- denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-08-06T17:33:40.539Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "7 Cold damage, melee, attack roll. On hit, Might Save or the target is chilled, losing half its movement until the start of your next turn.",
+  "xpCost": 83,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Frost Grasp VI: a Mana-powered feat. 7 Cold damage, melee, attack roll. On hit, Might Save or the target is chilled, losing half its movement until the start of your next turn. Costs 9 Mana per use.",
+  "resourceCost": 9,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "frost-grasp-v",
+      "referenceId": "019fd804-9421-772e-87d5-831b847df9fa",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

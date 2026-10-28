@@ -1,0 +1,32 @@
+{
+  "name": "Psychic Overwrite",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/dfd5c589-a24a-40fd-b727-0f866fbd7eab",
+    "generation": {
+      "prompt": "A high-contrast graphic illustration of \"Psychic Overwrite.\" The central focus is a stylized, abstract symbol of a human mind being rewritten, depicted as a cerebral silhouette shattered by sharp, jagged energy bolts and geometric shards. The composition is centered within a thick, stylized denim blue square frame. Below the symbol, a bold Roman numeral \"X\" is centered. The entire scene is set against a void-like, solid black background. The lighting is harsh and directional, creating deep shadow blocks and striking highlights. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:54:49.838Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 3 Mana and contest your Wit vs one creature's Wit within 30ft. On a win, choose one: the target is Charmed by you until the end of its next turn, or it is Frightened of you for 1 minute. The effect ends early if you damage it.",
+  "xpCost": 20,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Capstone mental control with clear choices and early-ending clause.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "predictive-guard",
+      "referenceId": "019effdc-2182-7e34-a181-d1ddcf66d21b",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "mind-lock",
+      "referenceId": "019effdc-2af7-77a8-872e-7f3f4aa06744",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

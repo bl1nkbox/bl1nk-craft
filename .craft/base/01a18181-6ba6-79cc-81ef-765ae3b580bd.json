@@ -1,0 +1,38 @@
+{
+  "name": "Frost Grasp III",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/4c45db72-6232-41f3-83f6-2a4fe8176605",
+    "generation": {
+      "prompt": "A graphic, stylized symbol representing \"Frost Grasp III,\" centered within a thin, weathered denim-blue square border against a solid black background. The symbol depicts a stylized, crystalline hand or claw reaching inward, composed of sharp, jagged shards of ice and frozen energy. The composition is explosive and radial, with crystalline splinters and frozen shards radiating outward from a central circular core. Below the symbol, the Roman numeral \"III\" is rendered in a bold, off-white serif font. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-08-06T17:33:40.539Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "4 Cold damage, melee, attack roll. On hit, Might Save or the target is chilled, losing half its movement until the start of your next turn.",
+  "xpCost": 11,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "frost-grasp-iv",
+      "referenceId": "019fd804-9421-772e-87d5-761c99a3252c",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "efficient-frost-grasp",
+      "referenceId": "019fd804-9421-772e-87d5-3c56f2c3bd58",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Frost Grasp III: a Mana-powered feat. 4 Cold damage, melee, attack roll. On hit, Might Save or the target is chilled, losing half its movement until the start of your next turn. Costs 4 Mana per use.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "frost-grasp-ii",
+      "referenceId": "019fd804-9421-772e-87d5-6e1a8d5db0b3",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

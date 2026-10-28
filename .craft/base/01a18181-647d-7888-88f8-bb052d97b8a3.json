@@ -1,0 +1,32 @@
+{
+  "name": "Flash Step",
+  "tags": [
+    "photomancy",
+    "light",
+    "movement"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/cb69964a-7b1e-41c1-9165-167544a31730",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized silhouette of a human figure in mid-dash, dissolving into sharp, geometric shards of light to represent teleportation. The composition uses bold, simple shapes to convey rapid movement and displacement. Lineless design with high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Teleport up to 30 ft to a space you can see, including a space you can only see through glass.",
+  "xpCost": 10,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "radiant-teleport",
+      "referenceId": "b47c08b0-fd68-4efb-b5a3-de1222eaeee3",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You flash and reappear a short way off.",
+  "resourceCost": 3,
+  "actionEconomy": "Free Action, Once per turn",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

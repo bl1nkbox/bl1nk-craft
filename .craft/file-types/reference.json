@@ -1,0 +1,1774 @@
+{
+  "fileTypeId": "01a18181-6036-7230-99eb-9082a94b740f",
+  "slug": "reference",
+  "name": "Reference",
+  "contentType": "json",
+  "designation": null,
+  "schemaHash": "c23b0084-d89e-f8b2-551b-c88c99cc8242",
+  "schema": {
+    "type": "object",
+    "required": [
+      "name"
+    ],
+    "properties": {
+      "name": {
+        "type": "string",
+        "title": "Name",
+        "minLength": 1
+      },
+      "image": {
+        "type": "object",
+        "title": "Image",
+        "format": "image",
+        "properties": {
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "focalPoint": {
+            "type": "object",
+            "properties": {
+              "x": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              },
+              "y": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              }
+            }
+          },
+          "generation": {
+            "type": "object",
+            "properties": {
+              "error": {
+                "type": "string"
+              },
+              "prompt": {
+                "type": "string"
+              },
+              "status": {
+                "enum": [
+                  "generating",
+                  "success",
+                  "error"
+                ],
+                "type": "string"
+              },
+              "startedAt": {
+                "type": "string"
+              },
+              "finishedAt": {
+                "type": "string"
+              }
+            }
+          },
+          "overlayUrl": {
+            "type": "string",
+            "format": "uri"
+          }
+        }
+      },
+      "species": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "species"
+        }
+      },
+      "armorRare": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "gear"
+        }
+      },
+      "itemsRare": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "gear"
+        }
+      },
+      "archetypes": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "archetype"
+        }
+      },
+      "armorCommon": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "gear"
+        }
+      },
+      "description": {
+        "type": "string",
+        "title": "Description",
+        "format": "textarea"
+      },
+      "itemsCommon": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "gear"
+        }
+      },
+      "shieldsRare": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "gear"
+        }
+      },
+      "weaponsRare": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "gear"
+        }
+      },
+      "armorUncommon": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "gear"
+        }
+      },
+      "armorVeryRare": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "gear"
+        }
+      },
+      "itemsUncommon": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "gear"
+        }
+      },
+      "itemsVeryRare": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "gear"
+        }
+      },
+      "shieldsCommon": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "gear"
+        }
+      },
+      "weaponsCommon": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "gear"
+        }
+      },
+      "armorLegendary": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "gear"
+        }
+      },
+      "generalFeats30": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "general-feat"
+        }
+      },
+      "itemsLegendary": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "gear"
+        }
+      },
+      "manaFeats2to10": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "mana-feat"
+        }
+      },
+      "manaFeats7to10": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "mana-feat"
+        }
+      },
+      "manaFeats11to20": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "mana-feat"
+        }
+      },
+      "manaFeats21to40": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "mana-feat"
+        }
+      },
+      "manaFeats41plus": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "mana-feat"
+        }
+      },
+      "shieldsUncommon": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "gear"
+        }
+      },
+      "shieldsVeryRare": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "gear"
+        }
+      },
+      "weaponsUncommon": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "gear"
+        }
+      },
+      "weaponsVeryRare": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "gear"
+        }
+      },
+      "energyFeats2to10": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "energy-feat"
+        }
+      },
+      "generalFeats7to8": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "general-feat"
+        }
+      },
+      "shieldsLegendary": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "gear"
+        }
+      },
+      "weaponsLegendary": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "gear"
+        }
+      },
+      "energyFeats11to20": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "energy-feat"
+        }
+      },
+      "energyFeats21to40": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "energy-feat"
+        }
+      },
+      "energyFeats41plus": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "energy-feat"
+        }
+      },
+      "staminaFeats2to10": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "stamina-feat"
+        }
+      },
+      "generalFeats10to12": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "general-feat"
+        }
+      },
+      "generalFeats14to18": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "general-feat"
+        }
+      },
+      "staminaFeats11to20": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "stamina-feat"
+        }
+      },
+      "staminaFeats21to40": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "stamina-feat"
+        }
+      },
+      "staminaFeats41plus": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "stamina-feat"
+        }
+      }
+    }
+  },
+  "layout": {
+    "root": "page",
+    "elements": {
+      "page": {
+        "type": "Stack",
+        "props": {
+          "gap": "lg",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": "rgba(8,11,20,.5)",
+          "justify": "start",
+          "rounded": null,
+          "className": "min-h-screen p-4 md:p-8",
+          "direction": "vertical"
+        },
+        "children": [
+          "hero-card",
+          "main-tabs"
+        ]
+      },
+      "hero-card": {
+        "type": "Card",
+        "props": {
+          "title": null,
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "2xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-6 md:p-8 border shadow-xl",
+          "borderColor": "#2b3a5c",
+          "description": null
+        },
+        "children": [
+          "hero-stack"
+        ]
+      },
+      "main-tabs": {
+        "type": "Tabs",
+        "props": {
+          "tabs": [
+            {
+              "label": "Player Options",
+              "value": "player-options"
+            },
+            {
+              "label": "Feats",
+              "value": "features"
+            },
+            {
+              "label": "Equipment",
+              "value": "equipment"
+            }
+          ],
+          "value": null,
+          "bgColor": "rgba(8,11,20,.5)",
+          "className": null,
+          "defaultValue": "player-options"
+        },
+        "children": [
+          "player-options-page",
+          "features-page",
+          "equipment-page"
+        ]
+      },
+      "hero-stack": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": null,
+          "justify": "start",
+          "rounded": null,
+          "className": null,
+          "direction": "vertical"
+        },
+        "children": [
+          "hero-header"
+        ]
+      },
+      "mana-panel": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": "rgba(8,11,20,.5)",
+          "justify": "start",
+          "rounded": "xl",
+          "className": "p-5 border",
+          "direction": "vertical"
+        },
+        "children": [
+          "mana-210-coll",
+          "mana-710-coll",
+          "mana-1120-coll",
+          "mana-2140-coll",
+          "mana-41-coll"
+        ]
+      },
+      "armor-panel": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": "rgba(8,11,20,.5)",
+          "justify": "start",
+          "rounded": "xl",
+          "className": "p-5 border",
+          "direction": "vertical"
+        },
+        "children": [
+          "armor-common-coll",
+          "armor-uncommon-coll",
+          "armor-rare-coll",
+          "armor-veryrare-coll",
+          "armor-legendary-coll"
+        ]
+      },
+      "gen-30-coll": {
+        "type": "Collapsible",
+        "props": {
+          "title": "19+ XP",
+          "className": null,
+          "defaultOpen": false
+        },
+        "children": [
+          "gen-30-grid"
+        ]
+      },
+      "gen-30-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "md",
+          "items": {
+            "$state": "/generalFeats30"
+          },
+          "label": "19+ XP General Feats",
+          "columns": 4,
+          "className": null,
+          "fileTypeSlug": "general-feat",
+          "referenceField": null
+        },
+        "children": []
+      },
+      "gen-78-coll": {
+        "type": "Collapsible",
+        "props": {
+          "title": "Up to 8 XP",
+          "className": null,
+          "defaultOpen": true
+        },
+        "children": [
+          "gen-78-grid"
+        ]
+      },
+      "gen-78-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "md",
+          "items": {
+            "$state": "/generalFeats7to8"
+          },
+          "label": "Up to 8 XP General Feats",
+          "columns": 4,
+          "className": null,
+          "fileTypeSlug": "general-feat",
+          "referenceField": null
+        },
+        "children": []
+      },
+      "hero-header": {
+        "type": "ImageHeader",
+        "props": {
+          "src": {
+            "$state": "/image/url"
+          },
+          "title": {
+            "$state": "/name"
+          },
+          "subtitle": {
+            "$state": "/description"
+          },
+          "className": null,
+          "aspectRatio": "video"
+        },
+        "children": []
+      },
+      "items-panel": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": "rgba(8,11,20,.5)",
+          "justify": "start",
+          "rounded": "xl",
+          "className": "p-5 border",
+          "direction": "vertical"
+        },
+        "children": [
+          "items-common-coll",
+          "items-uncommon-coll",
+          "items-rare-coll",
+          "items-veryrare-coll",
+          "items-legendary-coll"
+        ]
+      },
+      "energy-panel": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": "rgba(8,11,20,.5)",
+          "justify": "start",
+          "rounded": "xl",
+          "className": "p-5 border",
+          "direction": "vertical"
+        },
+        "children": [
+          "energy-210-coll",
+          "energy-1120-coll",
+          "energy-2140-coll",
+          "energy-41-coll"
+        ]
+      },
+      "mana-41-coll": {
+        "type": "Collapsible",
+        "props": {
+          "title": "41+ XP",
+          "className": null,
+          "defaultOpen": false
+        },
+        "children": [
+          "mana-41-grid"
+        ]
+      },
+      "mana-41-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "md",
+          "items": {
+            "$state": "/manaFeats41plus"
+          },
+          "label": "41+ XP Mana Feats",
+          "columns": 4,
+          "className": null,
+          "fileTypeSlug": "mana-feat",
+          "referenceField": null
+        },
+        "children": []
+      },
+      "species-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "md",
+          "items": {
+            "$state": "/species"
+          },
+          "label": "Species",
+          "columns": 4,
+          "className": null,
+          "fileTypeSlug": "species",
+          "referenceField": null
+        },
+        "children": []
+      },
+      "stam-41-coll": {
+        "type": "Collapsible",
+        "props": {
+          "title": "41+ XP",
+          "className": null,
+          "defaultOpen": false
+        },
+        "children": [
+          "stam-41-grid"
+        ]
+      },
+      "stam-41-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "md",
+          "items": {
+            "$state": "/staminaFeats41plus"
+          },
+          "label": "41+ XP Stamina Feats",
+          "columns": 4,
+          "className": null,
+          "fileTypeSlug": "stamina-feat",
+          "referenceField": null
+        },
+        "children": []
+      },
+      "features-page": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": "rgba(8,11,20,.5)",
+          "justify": "start",
+          "rounded": "2xl",
+          "className": "p-5 border",
+          "direction": "vertical"
+        },
+        "children": [
+          "features-tabs"
+        ]
+      },
+      "features-tabs": {
+        "type": "Tabs",
+        "props": {
+          "tabs": [
+            {
+              "label": "General",
+              "value": "general"
+            },
+            {
+              "label": "Mana",
+              "value": "mana"
+            },
+            {
+              "label": "Stamina",
+              "value": "stamina"
+            },
+            {
+              "label": "Energy",
+              "value": "energy"
+            }
+          ],
+          "value": null,
+          "bgColor": "rgba(8,11,20,.5)",
+          "className": null,
+          "defaultValue": "general"
+        },
+        "children": [
+          "general-panel",
+          "mana-panel",
+          "stamina-panel",
+          "energy-panel"
+        ]
+      },
+      "gen-1012-coll": {
+        "type": "Collapsible",
+        "props": {
+          "title": "9–12 XP",
+          "className": null,
+          "defaultOpen": false
+        },
+        "children": [
+          "gen-1012-grid"
+        ]
+      },
+      "gen-1012-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "md",
+          "items": {
+            "$state": "/generalFeats10to12"
+          },
+          "label": "9–12 XP General Feats",
+          "columns": 4,
+          "className": null,
+          "fileTypeSlug": "general-feat",
+          "referenceField": null
+        },
+        "children": []
+      },
+      "gen-1418-coll": {
+        "type": "Collapsible",
+        "props": {
+          "title": "13–18 XP",
+          "className": null,
+          "defaultOpen": false
+        },
+        "children": [
+          "gen-1418-grid"
+        ]
+      },
+      "gen-1418-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "md",
+          "items": {
+            "$state": "/generalFeats14to18"
+          },
+          "label": "13–18 XP General Feats",
+          "columns": 4,
+          "className": null,
+          "fileTypeSlug": "general-feat",
+          "referenceField": null
+        },
+        "children": []
+      },
+      "general-panel": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": "rgba(8,11,20,.5)",
+          "justify": "start",
+          "rounded": "xl",
+          "className": "p-5 border",
+          "direction": "vertical"
+        },
+        "children": [
+          "gen-78-coll",
+          "gen-1012-coll",
+          "gen-1418-coll",
+          "gen-30-coll"
+        ]
+      },
+      "mana-210-coll": {
+        "type": "Collapsible",
+        "props": {
+          "title": "2–6 XP",
+          "className": null,
+          "defaultOpen": true
+        },
+        "children": [
+          "mana-210-grid"
+        ]
+      },
+      "mana-210-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "md",
+          "items": {
+            "$state": "/manaFeats2to10"
+          },
+          "label": "2–6 XP Mana Feats",
+          "columns": 4,
+          "className": null,
+          "fileTypeSlug": "mana-feat",
+          "referenceField": null
+        },
+        "children": []
+      },
+      "mana-710-coll": {
+        "type": "Collapsible",
+        "props": {
+          "title": "7–10 XP",
+          "className": null,
+          "defaultOpen": false
+        },
+        "children": [
+          "mana-710-grid"
+        ]
+      },
+      "mana-710-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "md",
+          "items": {
+            "$state": "/manaFeats7to10"
+          },
+          "label": "7–10 XP Mana Feats",
+          "columns": 4,
+          "className": null,
+          "fileTypeSlug": "mana-feat",
+          "referenceField": null
+        },
+        "children": []
+      },
+      "shields-panel": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": "rgba(8,11,20,.5)",
+          "justify": "start",
+          "rounded": "xl",
+          "className": "p-5 border",
+          "direction": "vertical"
+        },
+        "children": [
+          "shields-common-coll",
+          "shields-uncommon-coll",
+          "shields-rare-coll",
+          "shields-veryrare-coll",
+          "shields-legendary-coll"
+        ]
+      },
+      "species-panel": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": "rgba(8,11,20,.5)",
+          "justify": "start",
+          "rounded": "xl",
+          "className": "p-5 border",
+          "direction": "vertical"
+        },
+        "children": [
+          "species-grid"
+        ]
+      },
+      "stam-210-coll": {
+        "type": "Collapsible",
+        "props": {
+          "title": "2–10 XP",
+          "className": null,
+          "defaultOpen": true
+        },
+        "children": [
+          "stam-210-grid"
+        ]
+      },
+      "stam-210-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "md",
+          "items": {
+            "$state": "/staminaFeats2to10"
+          },
+          "label": "2–10 XP Stamina Feats",
+          "columns": 4,
+          "className": null,
+          "fileTypeSlug": "stamina-feat",
+          "referenceField": null
+        },
+        "children": []
+      },
+      "stamina-panel": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": "rgba(8,11,20,.5)",
+          "justify": "start",
+          "rounded": "xl",
+          "className": "p-5 border",
+          "direction": "vertical"
+        },
+        "children": [
+          "stam-210-coll",
+          "stam-1120-coll",
+          "stam-2140-coll",
+          "stam-41-coll"
+        ]
+      },
+      "weapons-panel": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": "rgba(8,11,20,.5)",
+          "justify": "start",
+          "rounded": "xl",
+          "className": "p-5 border",
+          "direction": "vertical"
+        },
+        "children": [
+          "weapons-common-coll",
+          "weapons-uncommon-coll",
+          "weapons-rare-coll",
+          "weapons-veryrare-coll",
+          "weapons-legendary-coll"
+        ]
+      },
+      "archetype-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "md",
+          "items": {
+            "$state": "/archetypes"
+          },
+          "label": "Archetypes",
+          "columns": 4,
+          "className": null,
+          "fileTypeSlug": "archetype",
+          "referenceField": null
+        },
+        "children": []
+      },
+      "energy-41-coll": {
+        "type": "Collapsible",
+        "props": {
+          "title": "41+ XP",
+          "className": null,
+          "defaultOpen": false
+        },
+        "children": [
+          "energy-41-grid"
+        ]
+      },
+      "energy-41-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "md",
+          "items": {
+            "$state": "/energyFeats41plus"
+          },
+          "label": "41+ XP Energy Feats",
+          "columns": 4,
+          "className": null,
+          "fileTypeSlug": "energy-feat",
+          "referenceField": null
+        },
+        "children": []
+      },
+      "equipment-page": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": "rgba(8,11,20,.5)",
+          "justify": "start",
+          "rounded": "2xl",
+          "className": "p-5 border",
+          "direction": "vertical"
+        },
+        "children": [
+          "equipment-tabs"
+        ]
+      },
+      "equipment-tabs": {
+        "type": "Tabs",
+        "props": {
+          "tabs": [
+            {
+              "label": "Weapons",
+              "value": "weapons"
+            },
+            {
+              "label": "Armor",
+              "value": "armor"
+            },
+            {
+              "label": "Shields",
+              "value": "shields"
+            },
+            {
+              "label": "Items",
+              "value": "items"
+            }
+          ],
+          "value": null,
+          "bgColor": "rgba(8,11,20,.5)",
+          "className": null,
+          "defaultValue": "weapons"
+        },
+        "children": [
+          "weapons-panel",
+          "armor-panel",
+          "shields-panel",
+          "items-panel"
+        ]
+      },
+      "mana-1120-coll": {
+        "type": "Collapsible",
+        "props": {
+          "title": "11–20 XP",
+          "className": null,
+          "defaultOpen": false
+        },
+        "children": [
+          "mana-1120-grid"
+        ]
+      },
+      "mana-1120-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "md",
+          "items": {
+            "$state": "/manaFeats11to20"
+          },
+          "label": "11–20 XP Mana Feats",
+          "columns": 4,
+          "className": null,
+          "fileTypeSlug": "mana-feat",
+          "referenceField": null
+        },
+        "children": []
+      },
+      "mana-2140-coll": {
+        "type": "Collapsible",
+        "props": {
+          "title": "21–40 XP",
+          "className": null,
+          "defaultOpen": false
+        },
+        "children": [
+          "mana-2140-grid"
+        ]
+      },
+      "mana-2140-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "md",
+          "items": {
+            "$state": "/manaFeats21to40"
+          },
+          "label": "21–40 XP Mana Feats",
+          "columns": 4,
+          "className": null,
+          "fileTypeSlug": "mana-feat",
+          "referenceField": null
+        },
+        "children": []
+      },
+      "stam-1120-coll": {
+        "type": "Collapsible",
+        "props": {
+          "title": "11–20 XP",
+          "className": null,
+          "defaultOpen": false
+        },
+        "children": [
+          "stam-1120-grid"
+        ]
+      },
+      "stam-1120-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "md",
+          "items": {
+            "$state": "/staminaFeats11to20"
+          },
+          "label": "11–20 XP Stamina Feats",
+          "columns": 4,
+          "className": null,
+          "fileTypeSlug": "stamina-feat",
+          "referenceField": null
+        },
+        "children": []
+      },
+      "stam-2140-coll": {
+        "type": "Collapsible",
+        "props": {
+          "title": "21–40 XP",
+          "className": null,
+          "defaultOpen": false
+        },
+        "children": [
+          "stam-2140-grid"
+        ]
+      },
+      "stam-2140-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "md",
+          "items": {
+            "$state": "/staminaFeats21to40"
+          },
+          "label": "21–40 XP Stamina Feats",
+          "columns": 4,
+          "className": null,
+          "fileTypeSlug": "stamina-feat",
+          "referenceField": null
+        },
+        "children": []
+      },
+      "archetype-panel": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": "rgba(8,11,20,.5)",
+          "justify": "start",
+          "rounded": "xl",
+          "className": "p-5 border",
+          "direction": "vertical"
+        },
+        "children": [
+          "archetype-grid"
+        ]
+      },
+      "armor-rare-coll": {
+        "type": "Collapsible",
+        "props": {
+          "title": "Rare",
+          "className": null,
+          "defaultOpen": false
+        },
+        "children": [
+          "armor-rare-grid"
+        ]
+      },
+      "armor-rare-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "md",
+          "items": {
+            "$state": "/armorRare"
+          },
+          "label": "Rare Armor",
+          "columns": 4,
+          "className": null,
+          "fileTypeSlug": "gear",
+          "referenceField": null
+        },
+        "children": []
+      },
+      "energy-210-coll": {
+        "type": "Collapsible",
+        "props": {
+          "title": "2–10 XP",
+          "className": null,
+          "defaultOpen": true
+        },
+        "children": [
+          "energy-210-grid"
+        ]
+      },
+      "energy-210-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "md",
+          "items": {
+            "$state": "/energyFeats2to10"
+          },
+          "label": "2–10 XP Energy Feats",
+          "columns": 4,
+          "className": null,
+          "fileTypeSlug": "energy-feat",
+          "referenceField": null
+        },
+        "children": []
+      },
+      "items-rare-coll": {
+        "type": "Collapsible",
+        "props": {
+          "title": "Rare",
+          "className": null,
+          "defaultOpen": false
+        },
+        "children": [
+          "items-rare-grid"
+        ]
+      },
+      "items-rare-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "md",
+          "items": {
+            "$state": "/itemsRare"
+          },
+          "label": "Rare Items",
+          "columns": 4,
+          "className": null,
+          "fileTypeSlug": "gear",
+          "referenceField": null
+        },
+        "children": []
+      },
+      "energy-1120-coll": {
+        "type": "Collapsible",
+        "props": {
+          "title": "11–20 XP",
+          "className": null,
+          "defaultOpen": false
+        },
+        "children": [
+          "energy-1120-grid"
+        ]
+      },
+      "energy-1120-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "md",
+          "items": {
+            "$state": "/energyFeats11to20"
+          },
+          "label": "11–20 XP Energy Feats",
+          "columns": 4,
+          "className": null,
+          "fileTypeSlug": "energy-feat",
+          "referenceField": null
+        },
+        "children": []
+      },
+      "energy-2140-coll": {
+        "type": "Collapsible",
+        "props": {
+          "title": "21–40 XP",
+          "className": null,
+          "defaultOpen": false
+        },
+        "children": [
+          "energy-2140-grid"
+        ]
+      },
+      "energy-2140-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "md",
+          "items": {
+            "$state": "/energyFeats21to40"
+          },
+          "label": "21–40 XP Energy Feats",
+          "columns": 4,
+          "className": null,
+          "fileTypeSlug": "energy-feat",
+          "referenceField": null
+        },
+        "children": []
+      },
+      "armor-common-coll": {
+        "type": "Collapsible",
+        "props": {
+          "title": "Common",
+          "className": null,
+          "defaultOpen": true
+        },
+        "children": [
+          "armor-common-grid"
+        ]
+      },
+      "armor-common-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "md",
+          "items": {
+            "$state": "/armorCommon"
+          },
+          "label": "Common Armor",
+          "columns": 4,
+          "className": null,
+          "fileTypeSlug": "gear",
+          "referenceField": null
+        },
+        "children": []
+      },
+      "items-common-coll": {
+        "type": "Collapsible",
+        "props": {
+          "title": "Common",
+          "className": null,
+          "defaultOpen": true
+        },
+        "children": [
+          "items-common-grid"
+        ]
+      },
+      "items-common-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "md",
+          "items": {
+            "$state": "/itemsCommon"
+          },
+          "label": "Common Items",
+          "columns": 4,
+          "className": null,
+          "fileTypeSlug": "gear",
+          "referenceField": null
+        },
+        "children": []
+      },
+      "shields-rare-coll": {
+        "type": "Collapsible",
+        "props": {
+          "title": "Rare",
+          "className": null,
+          "defaultOpen": false
+        },
+        "children": [
+          "shields-rare-grid"
+        ]
+      },
+      "shields-rare-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "md",
+          "items": {
+            "$state": "/shieldsRare"
+          },
+          "label": "Rare Shields",
+          "columns": 4,
+          "className": null,
+          "fileTypeSlug": "gear",
+          "referenceField": null
+        },
+        "children": []
+      },
+      "weapons-rare-coll": {
+        "type": "Collapsible",
+        "props": {
+          "title": "Rare",
+          "className": null,
+          "defaultOpen": false
+        },
+        "children": [
+          "weapons-rare-grid"
+        ]
+      },
+      "weapons-rare-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "md",
+          "items": {
+            "$state": "/weaponsRare"
+          },
+          "label": "Rare Weapons",
+          "columns": 4,
+          "className": null,
+          "fileTypeSlug": "gear",
+          "referenceField": null
+        },
+        "children": []
+      },
+      "armor-uncommon-coll": {
+        "type": "Collapsible",
+        "props": {
+          "title": "Uncommon",
+          "className": null,
+          "defaultOpen": false
+        },
+        "children": [
+          "armor-uncommon-grid"
+        ]
+      },
+      "armor-uncommon-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "md",
+          "items": {
+            "$state": "/armorUncommon"
+          },
+          "label": "Uncommon Armor",
+          "columns": 4,
+          "className": null,
+          "fileTypeSlug": "gear",
+          "referenceField": null
+        },
+        "children": []
+      },
+      "armor-veryrare-coll": {
+        "type": "Collapsible",
+        "props": {
+          "title": "Very Rare",
+          "className": null,
+          "defaultOpen": false
+        },
+        "children": [
+          "armor-veryrare-grid"
+        ]
+      },
+      "armor-veryrare-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "md",
+          "items": {
+            "$state": "/armorVeryRare"
+          },
+          "label": "Very Rare Armor",
+          "columns": 4,
+          "className": null,
+          "fileTypeSlug": "gear",
+          "referenceField": null
+        },
+        "children": []
+      },
+      "items-uncommon-coll": {
+        "type": "Collapsible",
+        "props": {
+          "title": "Uncommon",
+          "className": null,
+          "defaultOpen": false
+        },
+        "children": [
+          "items-uncommon-grid"
+        ]
+      },
+      "items-uncommon-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "md",
+          "items": {
+            "$state": "/itemsUncommon"
+          },
+          "label": "Uncommon Items",
+          "columns": 4,
+          "className": null,
+          "fileTypeSlug": "gear",
+          "referenceField": null
+        },
+        "children": []
+      },
+      "items-veryrare-coll": {
+        "type": "Collapsible",
+        "props": {
+          "title": "Very Rare",
+          "className": null,
+          "defaultOpen": false
+        },
+        "children": [
+          "items-veryrare-grid"
+        ]
+      },
+      "items-veryrare-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "md",
+          "items": {
+            "$state": "/itemsVeryRare"
+          },
+          "label": "Very Rare Items",
+          "columns": 4,
+          "className": null,
+          "fileTypeSlug": "gear",
+          "referenceField": null
+        },
+        "children": []
+      },
+      "player-options-page": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": "rgba(8,11,20,.5)",
+          "justify": "start",
+          "rounded": "2xl",
+          "className": "p-5 border",
+          "direction": "vertical"
+        },
+        "children": [
+          "player-options-tabs"
+        ]
+      },
+      "player-options-tabs": {
+        "type": "Tabs",
+        "props": {
+          "tabs": [
+            {
+              "label": "Archetype",
+              "value": "archetype"
+            },
+            {
+              "label": "Species",
+              "value": "species"
+            }
+          ],
+          "value": null,
+          "bgColor": "rgba(8,11,20,.5)",
+          "className": null,
+          "defaultValue": "archetype"
+        },
+        "children": [
+          "archetype-panel",
+          "species-panel"
+        ]
+      },
+      "shields-common-coll": {
+        "type": "Collapsible",
+        "props": {
+          "title": "Common",
+          "className": null,
+          "defaultOpen": true
+        },
+        "children": [
+          "shields-common-grid"
+        ]
+      },
+      "shields-common-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "md",
+          "items": {
+            "$state": "/shieldsCommon"
+          },
+          "label": "Common Shields",
+          "columns": 4,
+          "className": null,
+          "fileTypeSlug": "gear",
+          "referenceField": null
+        },
+        "children": []
+      },
+      "weapons-common-coll": {
+        "type": "Collapsible",
+        "props": {
+          "title": "Common",
+          "className": null,
+          "defaultOpen": true
+        },
+        "children": [
+          "weapons-common-grid"
+        ]
+      },
+      "weapons-common-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "md",
+          "items": {
+            "$state": "/weaponsCommon"
+          },
+          "label": "Common Weapons",
+          "columns": 4,
+          "className": null,
+          "fileTypeSlug": "gear",
+          "referenceField": null
+        },
+        "children": []
+      },
+      "armor-legendary-coll": {
+        "type": "Collapsible",
+        "props": {
+          "title": "Legendary",
+          "className": null,
+          "defaultOpen": false
+        },
+        "children": [
+          "armor-legendary-grid"
+        ]
+      },
+      "armor-legendary-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "md",
+          "items": {
+            "$state": "/armorLegendary"
+          },
+          "label": "Legendary Armor",
+          "columns": 4,
+          "className": null,
+          "fileTypeSlug": "gear",
+          "referenceField": null
+        },
+        "children": []
+      },
+      "items-legendary-coll": {
+        "type": "Collapsible",
+        "props": {
+          "title": "Legendary",
+          "className": null,
+          "defaultOpen": false
+        },
+        "children": [
+          "items-legendary-grid"
+        ]
+      },
+      "items-legendary-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "md",
+          "items": {
+            "$state": "/itemsLegendary"
+          },
+          "label": "Legendary Items",
+          "columns": 4,
+          "className": null,
+          "fileTypeSlug": "gear",
+          "referenceField": null
+        },
+        "children": []
+      },
+      "shields-uncommon-coll": {
+        "type": "Collapsible",
+        "props": {
+          "title": "Uncommon",
+          "className": null,
+          "defaultOpen": false
+        },
+        "children": [
+          "shields-uncommon-grid"
+        ]
+      },
+      "shields-uncommon-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "md",
+          "items": {
+            "$state": "/shieldsUncommon"
+          },
+          "label": "Uncommon Shields",
+          "columns": 4,
+          "className": null,
+          "fileTypeSlug": "gear",
+          "referenceField": null
+        },
+        "children": []
+      },
+      "shields-veryrare-coll": {
+        "type": "Collapsible",
+        "props": {
+          "title": "Very Rare",
+          "className": null,
+          "defaultOpen": false
+        },
+        "children": [
+          "shields-veryrare-grid"
+        ]
+      },
+      "shields-veryrare-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "md",
+          "items": {
+            "$state": "/shieldsVeryRare"
+          },
+          "label": "Very Rare Shields",
+          "columns": 4,
+          "className": null,
+          "fileTypeSlug": "gear",
+          "referenceField": null
+        },
+        "children": []
+      },
+      "weapons-uncommon-coll": {
+        "type": "Collapsible",
+        "props": {
+          "title": "Uncommon",
+          "className": null,
+          "defaultOpen": false
+        },
+        "children": [
+          "weapons-uncommon-grid"
+        ]
+      },
+      "weapons-uncommon-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "md",
+          "items": {
+            "$state": "/weaponsUncommon"
+          },
+          "label": "Uncommon Weapons",
+          "columns": 4,
+          "className": null,
+          "fileTypeSlug": "gear",
+          "referenceField": null
+        },
+        "children": []
+      },
+      "weapons-veryrare-coll": {
+        "type": "Collapsible",
+        "props": {
+          "title": "Very Rare",
+          "className": null,
+          "defaultOpen": false
+        },
+        "children": [
+          "weapons-veryrare-grid"
+        ]
+      },
+      "weapons-veryrare-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "md",
+          "items": {
+            "$state": "/weaponsVeryRare"
+          },
+          "label": "Very Rare Weapons",
+          "columns": 4,
+          "className": null,
+          "fileTypeSlug": "gear",
+          "referenceField": null
+        },
+        "children": []
+      },
+      "shields-legendary-coll": {
+        "type": "Collapsible",
+        "props": {
+          "title": "Legendary",
+          "className": null,
+          "defaultOpen": false
+        },
+        "children": [
+          "shields-legendary-grid"
+        ]
+      },
+      "shields-legendary-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "md",
+          "items": {
+            "$state": "/shieldsLegendary"
+          },
+          "label": "Legendary Shields",
+          "columns": 4,
+          "className": null,
+          "fileTypeSlug": "gear",
+          "referenceField": null
+        },
+        "children": []
+      },
+      "weapons-legendary-coll": {
+        "type": "Collapsible",
+        "props": {
+          "title": "Legendary",
+          "className": null,
+          "defaultOpen": false
+        },
+        "children": [
+          "weapons-legendary-grid"
+        ]
+      },
+      "weapons-legendary-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "md",
+          "items": {
+            "$state": "/weaponsLegendary"
+          },
+          "label": "Legendary Weapons",
+          "columns": 4,
+          "className": null,
+          "fileTypeSlug": "gear",
+          "referenceField": null
+        },
+        "children": []
+      }
+    }
+  },
+  "imageStyleInstructions": "Fantasy digital art, lineless, bold flat shapes, high contrast. Reference icon: a single bold symbol for the reference subject, centered on a plain flat background. Two-tone palette, these exact colors only: a solid #6366F1 indigo symbol on a flat #0F1115 near-black background. Flat color only, no gradients, no glow, no rim light, no third color.",
+  "showCoverImage": true,
+  "creationFlow": null
+}

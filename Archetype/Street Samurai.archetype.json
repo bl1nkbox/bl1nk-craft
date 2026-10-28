@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "efabe965-3c78-4be6-91ba-fa5d78142df3"
+  },
+  "name": "Street Samurai",
+  "genre": "Cyberpunk",
+  "rarity": "Common",
+  "playsLike": "You have a blade in your arm and wired nerves. You cut first and you cut clean.\n\nStarting feats: Arm Blade and Wired Nerves.\n\nThis archetype uses the Blade Adept, Close Combat Mastery and Enhanced Speed branches.",
+  "description": "Street samurai are hired blades with chrome in their bodies. They sell their skill to whoever pays and keep a strict code about the jobs they take.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "arm-blade",
+      "referenceId": "01a0dcf4-8db3-70e6-abd3-a08d68406ff3",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "wired-nerves",
+      "referenceId": "01a0dcf4-8db3-70e6-abd3-a51a2e0cc190",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Finesse, +10 Stamina, +1 Initiative, +2 Precision",
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 1,
+  "resolveIncrease": 0,
+  "staminaIncrease": 10,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 2,
+  "initiativeIncrease": 1,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

@@ -1,0 +1,43 @@
+{
+  "name": "Blood Price",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/9239b105-b583-4813-afec-1b362fbadbe4",
+    "generation": {
+      "prompt": "A stylized vector icon representing the \"Blood Price\" ability. The composition features a sharp, jagged blade or a stylized claw slashing through a single, perfect droplet of blood, symbolizing a sacrifice for power. The imagery is minimalist and symbolic. Flat vector icon, lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "Spend 2 Stamina and make a melee attack. On hit, deal weapon damage +2 Physical damage.",
+  "xpCost": 6,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "crimson-recovery",
+      "referenceId": "019f006d-fec9-78bc-9641-6bee2022c40f",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "wounding-line",
+      "referenceId": "019f006e-05ca-773c-aa1e-b72da3fe623f",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "A heavy melee blow driven by your own blood.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Stamina"
+}

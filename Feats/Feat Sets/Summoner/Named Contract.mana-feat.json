@@ -1,0 +1,41 @@
+{
+  "$craft": {
+    "referenceId": "019effdc-50ea-7284-bb31-446d98862bbb"
+  },
+  "name": "Named Contract",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/3b4b822f-35d6-4f5d-842c-ee5c95678c92",
+    "generation": {
+      "prompt": "A bold, graphic illustration depicting a mystical pact between a summoner and a powerful ally. A centered composition shows two hands meeting in a firm, binding handshake: one human hand and one monstrous, armored claw of a demonic warrior. Ethereal blue mana currents coil around their joined grip like electrical conduits, symbolizing the \"Named Contract.\" The background is a stark, solid black. The scene is framed by a thick, stylized denim-blue square outline. Below the central image, a clean, serif Roman numeral \"X\" is centered. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:59:07.237Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 15 Mana to summon one named companion for 1 minute. Choose Dulvak the Mighty, Bloodtooth, Oakfell or Veragath. Each has its own stat block in Creatures/Summons, with 15 to 29 Health and one or two attacks for 2 or 3 damage. It acts on your turn and does what you tell it. You can have one Named Contract at a time.",
+  "xpCost": 24,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "greater-named-contract",
+      "referenceId": "019f629a-73a5-7078-b014-c2a652798093",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "High-tier summon that replaces swarm volume with one durable contracted ally.",
+  "resourceCost": 15,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "pack-manifest",
+      "referenceId": "019effdc-4582-7648-9c48-1f3ebfd64ac4",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "warding-bond",
+      "referenceId": "019effdc-49e7-7bc0-a5b0-6fdb80be87c2",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

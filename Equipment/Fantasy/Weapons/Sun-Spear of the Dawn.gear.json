@@ -1,0 +1,72 @@
+{
+  "$craft": {
+    "referenceId": "48fe4822-6774-4ba7-bc56-c8081bd65323"
+  },
+  "cost": 1000,
+  "kind": "Weapon",
+  "name": "Sun-Spear of the Dawn",
+  "slot": "Held",
+  "stat": "Might",
+  "tags": [
+    "held",
+    "melee",
+    "weapon"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/b544e605-017b-435a-93d3-705b3cd7800d",
+    "generation": {
+      "prompt": "Anime digital art of the Sun-Spear of the Dawn, centered on a plain black background. The weapon is a majestic polearm crafted from polished celestial bronze with a warm, golden glow. It features a long, sharp leaf-shaped spearhead and a sturdy shaft. Directly below the socket, an intricate sunburst emblem is inlaid into the metal, radiating light. Clean dark ink linework, bold cel shading, and high-contrast flat color blocks. Product-shot framing, dimensional form with detailed metallic textures, isolated object render.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:47:23.976Z"
+    }
+  },
+  "range": "5 ft",
+  "damage": 2,
+  "effect": "While equipped: +1 damage to melee Stamina Feats.",
+  "rarity": "Rare",
+  "setting": "Fantasy",
+  "costUnit": {
+    "slug": "gold",
+    "referenceId": "01a022d5-5bc7-72cd-bfe9-23b21c54cf5e",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "Physical",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "Celestial bronze spear with a long leaf-shaped head. The metal is warm to hold and a sunburst is inlaid into the shaft below the socket.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 1,
+  "staminaFeatDamageBonusRanged": 0
+}

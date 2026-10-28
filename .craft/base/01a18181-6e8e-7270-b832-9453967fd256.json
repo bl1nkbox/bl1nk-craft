@@ -1,0 +1,45 @@
+{
+  "name": "Warlord",
+  "genre": "Universal",
+  "rarity": "Common",
+  "playsLike": "You lead from the front with a weapon in hand. Your orders make your allies hit harder.\n\nStarting feats: Forward Order and Steadying Presence.\n\nThis archetype uses the Commander Tactician, Close Combat Mastery and Second Wind branches.",
+  "description": "Warlords are fighters who became leaders. People follow them because they stand in the fight with everyone else.",
+  "lieIncrease": 0,
+  "witIncrease": 1,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "forward-order",
+      "referenceId": "01a0dcf4-8db3-70e6-abd6-6dd3dd3dd449",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "steadying-presence",
+      "referenceId": "01a0dcf4-8db3-70e6-abd6-7376885af49d",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 1,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Might, +1 Wit, +10 Stamina, +1 Influence (Intimidate)",
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 10,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 1,
+  "finesseSaveIncrease": 0
+}

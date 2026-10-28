@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "019edd51-b2c2-7f0c-8f6f-f87af0c27c1e"
+  },
+  "name": "Plasma Shot VI",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/56453804-bd6a-4897-8ec6-1a1a0766e505",
+    "generation": {
+      "prompt": "A stylized, minimalist vector icon depicting a high-energy plasma projectile. The composition features a sharp, concentrated bolt of energy trailing a streamlined wake, conveying rapid motion and piercing power. Centered composition, flat design, solid indigo-violet symbol set against a deep, near-black background. No glow, no gradients, no shading, strictly two-tone. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "6 Fire damage, 30 ft range, attack roll. On hit, Finesse Save or Burning until the end of its next turn.",
+  "xpCost": 83,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Plasma Shot VI: an Energy-powered feat. 6 Fire damage, 30 ft range, attack roll. On hit, Finesse Save or Burning until the end of its next turn. Costs 8 Energy per use.",
+  "resourceCost": 8,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "plasma-shot-v",
+      "referenceId": "019edd51-a9d0-7354-bf7c-b6d349d9c74d",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

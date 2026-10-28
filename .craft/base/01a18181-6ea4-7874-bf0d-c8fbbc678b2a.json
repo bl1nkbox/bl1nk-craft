@@ -1,0 +1,40 @@
+{
+  "name": "Element Mantle",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/2977bc19-1c6f-4005-8841-f653dbb864d9",
+    "generation": {
+      "prompt": "A graphic, symbolic representation of \"Element Mantle.\" At the center, a singular, glowing orb of pure energy acts as the core, with four distinct, sharp elemental shards—jagged red fire, crystalline blue ice, electric yellow lightning, and bubbling green acid—spiraling outward in a dynamic, explosive radial composition. The entire emblem is contained within a thick, stylized blue square border. The background is a solid, deep black. The composition is balanced and symmetrical, evoking a sense of contained power and magical fortification. No text, no labels, no watermarks. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:58:06.535Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Spend 2 Mana to surround yourself with one element for 1 minute. Choose Fire, Cold, Lightning, or Acid. You gain resistance to that type, and your first successful melee attack each turn deals +1 damage of that type.",
+  "xpCost": 14,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "element-sovereign",
+      "referenceId": "019f0053-011e-7314-b1be-ca791cac0516",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Hybrid self-buff.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "element-ward",
+      "referenceId": "019f0052-e678-7f74-8df7-546a04817416",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Mana"
+}

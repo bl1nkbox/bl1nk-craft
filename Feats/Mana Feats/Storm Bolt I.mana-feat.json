@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "019edd4a-3e93-7d70-b59e-bd5a2fc3d79c"
+  },
+  "name": "Storm Bolt I",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/0e274f45-1a51-479d-9760-9835027832ba",
+    "generation": {
+      "prompt": "A graphic illustration of a powerful bolt of lightning erupting from a central focal point, depicted as a sharp, jagged energy strike tearing across the frame. The composition is a centered, explosive burst of electricity. The entire scene is enclosed within a thick, stylized denim blue square outline, set against a solid, deep black background. The lightning is rendered in warm off-white and brilliant yellow tones with sharp, angular edges. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:57:05.605Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "1 Lightning damage, 30 ft range, attack roll. On hit, Might Save or the target is jolted, suffering Disadvantage on its next attack before the end of its next turn.",
+  "xpCost": 2,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "storm-bolt-ii",
+      "referenceId": "019edd4a-42ba-71cc-93f9-ef607a135ca5",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "storm-stunned-bolt-i",
+      "referenceId": "019edd4c-7f93-7ab4-80b4-dcaa8c42b48b",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Storm Bolt I: a Mana-powered feat. 1 Lightning damage, 30 ft range, attack roll. On hit, Might Save or the target is jolted, suffering Disadvantage on its next attack before the end of its next turn. Costs 1 Mana per use.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

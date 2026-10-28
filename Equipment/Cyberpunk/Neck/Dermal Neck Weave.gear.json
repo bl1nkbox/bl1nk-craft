@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "d631543f-924b-441d-949c-dcd54468783d"
+  },
+  "cost": 750,
+  "kind": "Worn",
+  "name": "Dermal Neck Weave",
+  "slot": "Neck",
+  "stat": "Might",
+  "tags": [
+    "neck",
+    "worn"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/b7c5462b-e5d8-4af5-965e-5e221cf8ca08",
+    "generation": {
+      "prompt": "Anime digital art of a Dermal Neck Weave, a high-tech cyberpunk ballistic implant. The item is a sleek, reinforced collar of charcoal-grey carbon-fiber weave and matte black metallic plating, designed to be grafted flush against the skin of the throat. Visible micro-stitching and hexagonal weave patterns provide a tactical texture. The piece is centered as a floating object render on a plain black background. Clean dark ink linework, bold cel shading, high contrast, and flat color blocks. Product-shot framing, dimensional form, industrial cyberpunk aesthetic.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:49:03.982Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +10 Health.",
+  "rarity": "Rare",
+  "setting": "Cyberpunk",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "Ballistic weave grafted flush to the throat.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 10,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Mind Reading",
+  "tags": [
+    "psychic",
+    "social"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/f6acbe1e-e70c-4cab-97a7-7a49d90b3298",
+    "generation": {
+      "prompt": "A flat vector icon representing \"Mind Reading.\" The composition features a stylized silhouette of a human head in profile, with a bold, simple symbol of an eye or a radiating soundwave nested inside the brain area to represent psychic perception. Lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "For 1 minute you hear the surface thoughts of one creature you can see within 30 ft.",
+  "xpCost": 16,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "mind-control",
+      "referenceId": "599730ac-e388-41f4-bcc8-d040006c4c88",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You hear what a person is actually thinking.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "sense-thoughts",
+      "referenceId": "09f5c914-0a75-4a1d-98f8-fd1abc67fd79",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

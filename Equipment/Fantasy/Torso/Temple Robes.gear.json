@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "02a6831c-d2d3-4161-805c-af5caf228e6c"
+  },
+  "cost": 40,
+  "kind": "Armor",
+  "name": "Temple Robes",
+  "slot": "Torso",
+  "stat": "Might",
+  "tags": [
+    "armor",
+    "torso"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/a526e04e-a8e1-4ece-b56d-8d5d4f522f19",
+    "generation": {
+      "prompt": "Anime digital art of Temple Robes, rendered as a product-shot centered on a plain black background. The garment consists of simple layered robes made from heavy, coarse linen and thick wool, featuring muted earth tones of ochre, slate grey, and deep brown. The fabric shows a visible tactile weave and natural folds. Clean dark ink linework, bold cel shading, and high-contrast flat color blocks. The robes are presented in a dimensional, three-dimensional form, floating in the center of the frame with no wearer, showcasing the humble, monastic design. High-contrast lighting, professional object render, no text or watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:47:23.976Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +1 Defense, Defense uses Wit.",
+  "rarity": "Common",
+  "setting": "Fantasy",
+  "costUnit": {
+    "slug": "gold",
+    "referenceId": "01a022d5-5bc7-72cd-bfe9-23b21c54cf5e",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Wit",
+  "description": "Simple layered robes of coarse linen and wool in muted earth tones.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": true,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 1,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

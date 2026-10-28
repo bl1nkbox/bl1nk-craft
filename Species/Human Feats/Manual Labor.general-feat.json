@@ -1,0 +1,50 @@
+{
+  "$craft": {
+    "referenceId": "385f5d0b-bf3a-4745-b5a1-81f05182446c"
+  },
+  "name": "Manual Labor",
+  "tags": [
+    "human-feat",
+    "strength",
+    "work"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a09d79-b778-7cb8-ba10-166780ab3a4f/images/05387a4b-d9e6-450a-920d-13df8a997e09",
+    "generation": {
+      "prompt": "A flat vector icon for the ability \"Manual Labor\": a work glove gripping a heavy steel beam. No text, no labels, no watermarks.",
+      "status": "success",
+      "startedAt": "2026-09-21T05:20:15.830Z",
+      "finishedAt": "2026-09-21T05:20:28.233Z"
+    }
+  },
+  "effect": "Passive. Permanent +3 Exertion.",
+  "xpCost": 6,
+  "description": "You spent years hauling, lifting and climbing for a living. A Human Feat. Humans choose two Human Feats free when they build the character, and can learn more later for 6 XP each. Other species cannot take it.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 3,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

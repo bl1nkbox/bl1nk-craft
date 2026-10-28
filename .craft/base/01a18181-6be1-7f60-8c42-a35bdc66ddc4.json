@@ -1,0 +1,13 @@
+{
+  "name": "Familiar",
+  "notes": "Summoned by the Familiar feat. It cannot attack.",
+  "rawWit": 0,
+  "rawMight": 0,
+  "rawFinesse": 0,
+  "description": "A small creature the size of a dog or smaller. It can take any small form the summoner chooses, such as a cat, a crow, a rat or a small spirit.",
+  "utilityFeat": [],
+  "rawHealthMax": 1,
+  "currentHealth": 1,
+  "defensiveFeat": [],
+  "offensiveFeat": []
+}

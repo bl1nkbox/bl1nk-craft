@@ -1,0 +1,25 @@
+{
+  "$craft": {
+    "referenceId": "019ee2d4-7481-75dc-81c0-313e4a74a072"
+  },
+  "name": "Elemental Immunity",
+  "rank": "S",
+  "effect": "Immune to one chosen element (Fire/Cold/Lightning/Acid)",
+  "featRank": 0.65,
+  "moveBonus": 0,
+  "immunities": [
+    "One chosen element"
+  ],
+  "upgradesTo": [],
+  "description": "",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

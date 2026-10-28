@@ -1,0 +1,5 @@
+{
+  "content": "When an enemy, creature, or character dies in the narrative, immediately remove their token from the active scene map.\n\n1. Use the `map` tool with the `remove` action to clear the dead token.\n2. Keep the map matching the narrative state — no dead combatants left standing on the board.\n",
+  "name": "Remove Dead Tokens",
+  "description": ""
+}

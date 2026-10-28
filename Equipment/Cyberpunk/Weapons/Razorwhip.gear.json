@@ -1,0 +1,72 @@
+{
+  "$craft": {
+    "referenceId": "b429c149-3c54-48c5-9e55-55979285ea78"
+  },
+  "cost": 250,
+  "kind": "Weapon",
+  "name": "Razorwhip",
+  "slot": "Held",
+  "stat": "Finesse",
+  "tags": [
+    "held",
+    "melee",
+    "weapon"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/26fefee9-a9e0-4e06-9782-c588cc2846eb",
+    "generation": {
+      "prompt": "Anime digital art of a cyberpunk Razorwhip, centered on a plain black background. The weapon features a sleek, dark gunmetal handle with industrial grips, trailing a long, segmented lash made of interlocking, razor-sharp metallic plates. The plates are polished chrome with lethal, serrated edges. Clean dark ink linework, bold flat color blocks, and sharp cel shading. High contrast lighting emphasizing the metallic sheen and the dangerous geometry of the blades. Product-shot framing, dimensional 3D form, isolated object render.",
+      "status": "success",
+      "finishedAt": "2026-09-17T17:19:07.128Z"
+    }
+  },
+  "range": "5 ft",
+  "damage": 1,
+  "effect": "While equipped: +1 Mobility.",
+  "rarity": "Uncommon",
+  "setting": "Cyberpunk",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "Physical",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A dark metal handle trailing a segmented lash of razor-sharp interlocking plates.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 1,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

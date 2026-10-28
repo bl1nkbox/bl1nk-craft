@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "4b275f84-2685-4502-b9b1-b0f3d9aa657a"
+  },
+  "cost": 150,
+  "kind": "Worn",
+  "name": "Breaching Boots",
+  "slot": "Feet",
+  "stat": "Might",
+  "tags": [
+    "feet",
+    "footwear"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/e89514f1-9c06-474c-91a0-f24b5bf66707",
+    "generation": {
+      "prompt": "Anime digital art of a pair of Breaching Boots, centered as a product render against a solid black background. The boots are made of heavy-duty, matte black weather-resistant tactical nylon and leather, featuring chunky reinforced steel toes and thick lug soles. Small, precision-engineered lock-picking tools and metallic probes are discreetly integrated into the heels and outer edges of the soles. Clean dark ink linework, bold cel shading, and high-contrast flat color blocks. Dimensional form with detailed textures of reinforced stitching and industrial rubber. No background elements, no text.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:46:41.759Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "+2 on Precision rolls to pick locks.",
+  "rarity": "Uncommon",
+  "setting": "Modern",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "Black weather-resistant boots with reinforced toes and lock-picking tools built into the soles and heels.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

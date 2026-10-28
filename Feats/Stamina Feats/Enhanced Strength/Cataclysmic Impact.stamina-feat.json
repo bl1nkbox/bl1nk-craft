@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "b6592fae-23bb-4ec8-8d48-403f3f6851b4"
+  },
+  "name": "Cataclysmic Impact",
+  "tags": [
+    "enhanced-strength",
+    "strength",
+    "ranged"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/0f9bfa4d-4c2d-4e94-bf3c-95ac0a3a68d7",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized, clenched fist striking downward with immense force, creating a sharp, geometric shockwave of concentric arcs. Lineless design using bold, simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "60 ft",
+  "effect": "5 Physical damage, 60 ft range, attack roll. On a hit, Wit Save or Stunned until the end of its next turn.",
+  "xpCost": 30,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You put one overwhelming strike into a distant target.",
+  "resourceCost": 6,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "thunder-clap",
+      "referenceId": "c36e297c-79de-4bbe-9363-9500c617f3b9",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

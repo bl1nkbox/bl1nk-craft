@@ -1,0 +1,20 @@
+{
+  "name": "Probability Storm",
+  "rank": "S",
+  "effect": "Enemies within 20 ft treat rolled double 6s as double 1s (their crits become fumbles)",
+  "featRank": 0.65,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "Near it, the dice of the world are loaded and it holds the cup. Perfect shots become tragedies mid-flight.",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

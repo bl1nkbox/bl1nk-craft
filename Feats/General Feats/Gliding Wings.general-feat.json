@@ -1,0 +1,50 @@
+{
+  "$craft": {
+    "referenceId": "64d00e5b-76e3-42e2-8a27-46fa1e3af968"
+  },
+  "name": "Gliding Wings",
+  "tags": [
+    "movement",
+    "travel"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/3f9d6235-ef40-4963-ae19-b9905cd83a0b",
+    "generation": {
+      "prompt": "Flat vector icon of a pair of wide, outstretched gliding wings spread in a symmetrical, aerodynamic pose. Lineless design using bold, simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist geometric composition focusing on the silhouette of the wings. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-21T00:31:42.503Z"
+    }
+  },
+  "effect": "Passive. You never take falling damage. While falling you glide instead, moving 20 ft forward for every 10 ft you drop, and you choose where you land.",
+  "xpCost": 8,
+  "upgradesTo": [],
+  "description": "You have wings. They will not carry you up, but they will carry you across.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

@@ -1,0 +1,72 @@
+{
+  "$craft": {
+    "referenceId": "9d262e91-bb24-4738-98b2-698258144991"
+  },
+  "cost": 50,
+  "kind": "Weapon",
+  "name": "Stun Baton",
+  "slot": "Held",
+  "stat": "Finesse",
+  "tags": [
+    "held",
+    "melee",
+    "weapon"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/459fc94a-6a09-4662-a77d-6e2c02bfb79d",
+    "generation": {
+      "prompt": "Anime digital art, product shot of a sci-fi stun baton centered on a plain black background. The baton is crafted from matte black reinforced polymer with a textured, ergonomic grip. At the tip, a metallic electrode cap glows with an intense electric-blue light, emitting sharp, jagged arcs of blue lightning. Clean dark ink linework, bold cel shading, and high-contrast flat color blocks. Dimensional form with a focus on industrial materials, presented as a standalone object with no other elements in frame.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:36:22.116Z"
+    }
+  },
+  "range": "5 ft",
+  "damage": 1,
+  "effect": "",
+  "rarity": "Common",
+  "setting": "Sci-Fi",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "Lightning",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "Matte black baton with a reinforced grip and an electric-blue electrode cap at the tip. The cap crackles when the switch is thumbed.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

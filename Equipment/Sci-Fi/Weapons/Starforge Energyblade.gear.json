@@ -1,0 +1,72 @@
+{
+  "$craft": {
+    "referenceId": "0352c6fa-1668-4060-a455-4ff94316fb2d"
+  },
+  "cost": 5000,
+  "kind": "Weapon",
+  "name": "Starforge Energyblade",
+  "slot": "Held",
+  "stat": "Might",
+  "tags": [
+    "held",
+    "melee",
+    "weapon"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/5cbc13ac-d4be-4c1f-aedc-94175143136d",
+    "generation": {
+      "prompt": "Anime digital art, product shot of the Starforge Energyblade centered on a plain black background. The weapon features a sleek, industrial hilt crafted from matte grey and olive-drab metal with precise mechanical detailing. Projecting from the hilt is a vibrant blade of celestial energy, where brilliant streaks of crimson red and deep cobalt blue braid together in a spiraling double-helix pattern along the length of the blade. Clean dark ink linework, bold cel shading, high contrast, and flat color blocks. Dimensional form with sharp edges, glowing energy effects casting a slight colored rim light onto the metallic hilt. No text, no background elements.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:36:22.116Z"
+    }
+  },
+  "range": "5 ft",
+  "damage": 3,
+  "effect": "While equipped: +2 damage to melee Energy Feats. 1 Action, once per day: each creature within 5 ft of you, Might Save or Prone until the end of their next turn.",
+  "rarity": "Very Rare",
+  "setting": "Sci-Fi",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "Energy",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "Hilt of grey and olive metal that projects a blade of mixed red and blue celestial energy. The two colours braid together along its length.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 2,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

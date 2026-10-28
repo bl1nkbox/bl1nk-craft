@@ -1,0 +1,38 @@
+{
+  "name": "Frost Burst (20 ft cube)",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/365b8205-dcb3-4d80-8cf2-d62eccf97f61",
+    "generation": {
+      "prompt": "A graphic symbol representing \"Frost Burst,\" featuring a central, brilliant off-white crystalline core exploding outward into sharp, jagged shards and stylized frozen spikes. The composition is a radial burst of frozen energy, with geometric ice fragments splintering in all directions. The entire emblem is centered within a thick, stylized denim blue square outline, set against a solid, deep black background. Below the symbol, a bold Roman numeral \"X\" is centered in a warm off-white tone. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:57:05.605Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Cold damage, 20 ft cube, 30 ft range, Might Save, half damage on a successful save. Targets that fail are chilled, losing half their movement until the start of your next turn.",
+  "xpCost": 20,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "frost-detonation-30-ft-cube",
+      "referenceId": "019edd4c-c08c-71f8-9678-378b4b6ec50a",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "frost-burst-25-ft-cube",
+      "referenceId": "019edd4e-9be2-7840-a448-9dbfaf0c3eb8",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Frost Burst (20 ft cube): a Mana-powered feat. 2 Cold damage, 20 ft cube, 30 ft range, Might Save, half damage on a successful save. Targets that fail are chilled, losing half their movement until the start of your next turn. Costs 2 Mana per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "frost-burst-10-ft-cube",
+      "referenceId": "019edd4b-b5df-7498-a039-697aca9bc31f",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

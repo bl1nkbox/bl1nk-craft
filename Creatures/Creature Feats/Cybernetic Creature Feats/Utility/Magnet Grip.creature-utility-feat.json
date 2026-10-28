@@ -1,0 +1,23 @@
+{
+  "$craft": {
+    "referenceId": "019f5e5f-0039-746e-9411-2c307db31b82"
+  },
+  "name": "Magnet Grip",
+  "rank": "F",
+  "effect": "Climbs sheer and metal surfaces at full speed",
+  "featRank": 0.1,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "Electromagnetic pads in palms and soles. In a 2090 city, almost every surface is a road.",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

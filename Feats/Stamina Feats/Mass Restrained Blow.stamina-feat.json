@@ -1,0 +1,30 @@
+{
+  "$craft": {
+    "referenceId": "019edd2b-fccd-77c8-b4e8-2d3179373a62"
+  },
+  "name": "Mass Restrained Blow",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/f38302d8-ac93-46df-8e95-fd5a10d39c68",
+    "generation": {
+      "prompt": "A bold graphic symbol representing \"Mass Restrained Blow\" centered on a solid black background. The symbol consists of a central red core erupting into sharp, aggressive shards of denim blue and olive green, with jagged, waveform-like spikes extending horizontally to represent a concussive shockwave. Below the symbol, a prominent Roman numeral \"X\" is rendered in warm off-white. The entire composition is framed within a thick, weathered red square outline. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:48:19.284Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "Grab and lock down two foes at once. Might Save or Restrained until the end of their next turn, up to 2 targets, melee.",
+  "xpCost": 10,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Mass Restrained Blow: a Stamina-powered feat. Grab and lock down two foes at once. Might Save or Restrained until the end of their next turn, up to 2 targets, melee. Costs 1 Stamina per use.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "restrained-blow",
+      "referenceId": "019edd2b-2a6d-70ac-867b-1aab2ac1b977",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

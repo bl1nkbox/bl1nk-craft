@@ -1,0 +1,31 @@
+{
+  "name": "Drone Operator",
+  "tags": [
+    "drones",
+    "surveillance"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/9d5f0aef-7954-45fe-b2f0-05c735219c3e",
+    "generation": {
+      "prompt": "Flat vector icon of a sleek, futuristic surveillance drone viewed from a top-down perspective. The design features bold, simple geometric shapes, with four rotors and a central camera lens. Lineless composition with high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:19:57.344Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Summon 1 Summon Rank I scout drone within 30 ft for 1 minute. It uses the Scout Drone creature file. It acts on your turn and does what you tell it.",
+  "xpCost": 10,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "drone-swarm-operator",
+      "referenceId": "8de1626b-522c-4908-9759-c4ea57d2d0de",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "You fly and work small remote machines.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Energy"
+}

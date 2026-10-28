@@ -1,0 +1,29 @@
+{
+  "$craft": {
+    "referenceId": "85551302-ec34-4a8c-b9f4-1155e37e51b1"
+  },
+  "name": "Concussive Blast",
+  "tags": [
+    "tactical-equipment",
+    "equipment",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/e123a3a3-5039-457c-bc4a-c8dea34f7d39",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized melee weapon striking a surface, creating a powerful, symmetrical shockwave of geometric energy rings expanding outward. Lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background. Flat color only, no glow, no gradients. Minimalist composition, centered, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:19:57.344Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "2 Energy damage, melee, attack roll. On a hit, Might Save or Stunned until the end of its next turn.",
+  "xpCost": 6,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Your weapon strike carries a concussive charge.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Energy"
+}

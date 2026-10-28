@@ -1,0 +1,24 @@
+{
+  "$craft": {
+    "referenceId": "019f629a-73a5-7078-b014-d56131762c41"
+  },
+  "name": "Overclock Protocol",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/e5725a9f-b279-4c83-84d0-030378124951",
+    "generation": {
+      "prompt": "A bold, abstract graphic symbol representing \"Overclock Protocol,\" depicting a stylized, high-velocity energy burst or a shattered digital circuit breaking through a circular core. The composition is centered and explosive, with sharp, jagged shards of red and denim blue energy radiating outward against a solid black background. The entire emblem is framed within a thick, weathered olive green square outline. Directly below the symbol, a clean, sharp Roman numeral \"L\" is rendered in warm off-white. No text, no labels, no watermarks. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements.",
+      "status": "success",
+      "finishedAt": "2026-07-14T21:59:12.830Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Run every augment past the red line for 3 turns. You gain +10 ft Speed, +2 to attack rolls, and Advantage on Finesse Saves. When the protocol ends you are jolted, taking Disadvantage on your next attack before the end of your next turn.",
+  "xpCost": 95,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "To purchase this feat you must have a Character Power of 14. Overclock Protocol: an Energy-powered feat. Run every augment past the red line for 3 turns. You gain +10 ft Speed, +2 to attack rolls, and Advantage on Finesse Saves. When the protocol ends you are jolted, taking Disadvantage on your next attack before the end of your next turn. Costs 12 Energy per use, usable once per rest.",
+  "resourceCost": 12,
+  "actionEconomy": "1 Action, 1/Rest",
+  "prerequisites": [],
+  "resourceCategory": "Energy"
+}

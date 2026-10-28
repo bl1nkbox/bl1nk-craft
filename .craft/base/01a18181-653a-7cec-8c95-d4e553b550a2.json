@@ -1,0 +1,30 @@
+{
+  "name": "Skilled Fighter",
+  "tags": [
+    "combat"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/0968436f-d498-4a63-b587-2c5c2c4b20b1",
+    "generation": {
+      "prompt": "Flat vector icon of two crossed swords, minimalist and symmetrical, representing a skilled fighter's mastery. Lineless bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "4 Physical damage, up to 2 targets, melee, attack roll.",
+  "xpCost": 10,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "master-fighter",
+      "referenceId": "aa43a29c-e7a3-4f3d-9bb3-96bfed6b5b12",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "You have fought often enough that the thinking has dropped out of it.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

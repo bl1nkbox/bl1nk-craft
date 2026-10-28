@@ -1,0 +1,27 @@
+{
+  "$craft": {
+    "referenceId": "1431a965-cc5a-4668-aa9c-abcd44110a4f"
+  },
+  "name": "Dispel",
+  "tags": [
+    "counterspell"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/0f42b80f-d1ff-48dc-b9f1-b75ca8d5bb7f",
+    "generation": {
+      "prompt": "Flat vector icon of a shattered magical rune, depicted as a complex geometric seal breaking apart into clean, fragmented shards. Lineless, bold simple shapes with high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist composition focusing on the visual concept of a spell being dismantled. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "End one magical effect on a creature or an object you can see within 30 ft.",
+  "xpCost": 10,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You can take a working apart.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

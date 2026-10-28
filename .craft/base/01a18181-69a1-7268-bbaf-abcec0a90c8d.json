@@ -1,0 +1,15 @@
+{
+  "name": "Venom Fang",
+  "rank": "C",
+  "effect": "+1 Might",
+  "featRank": 0.2,
+  "upgradesTo": [],
+  "description": "",
+  "witIncrease": 0,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, 1 target within 5 ft, 2d6+Might, 3 Poison damage; on hit Poisoned (save vs 9 ends).",
+  "mightIncrease": 1,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "finesseIncrease": 0
+}

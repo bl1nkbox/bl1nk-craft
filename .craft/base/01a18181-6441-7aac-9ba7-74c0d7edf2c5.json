@@ -1,0 +1,30 @@
+{
+  "name": "Blink",
+  "tags": [
+    "teleportation"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/d488511c-e469-4278-88d7-889a8f14559c",
+    "generation": {
+      "prompt": "Flat vector icon of a teleportation symbol representing the Blink ability. The design features a bold, stylized silhouette of a humanoid figure fracturing into geometric shards and reappearing a short distance away, connected by a simple, sharp directional arrow. Lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Teleport up to 30 ft to a space you can see.",
+  "xpCost": 10,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "blink-far",
+      "referenceId": "019edd4e-13c2-78d8-b7b1-1062ff615a53",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You can step from where you are to somewhere close that you can see.",
+  "resourceCost": 3,
+  "actionEconomy": "Free Action, Once per turn",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

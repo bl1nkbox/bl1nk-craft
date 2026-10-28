@@ -1,0 +1,43 @@
+{
+  "name": "Kinetic Ram II",
+  "tags": [
+    "combat",
+    "melee",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/b0221c5a-997c-44d2-a463-05e746608468",
+    "generation": {
+      "prompt": "A minimalist vector icon representing a \"Kinetic Ram\" attack. The composition features a stylized, powerful forward-thrusting silhouette of a futuristic armored shoulder or a mechanical ram head, colliding with a fragmented impact burst to signify a heavy knockback. The design uses only two colors: a solid indigo-violet for the symbol and a near-black for the background. No gradients, no glows, and no shading. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "3 Physical damage, melee, attack roll. On hit, Might Save or the target is knocked Prone until the end of its next turn.",
+  "xpCost": 5,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "kinetic-ram-iii",
+      "referenceId": "019fd804-9420-7236-afba-ff7e68b5c96d",
+      "fileTypeSlug": "energy-feat"
+    },
+    {
+      "slug": "kinetic-ram-sweep-2-targets",
+      "referenceId": "019fd804-9420-7236-afbb-06b0cfcc12a2",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Kinetic Ram II: an Energy-powered feat. 3 Physical damage, melee, attack roll. On hit, Might Save or the target is knocked Prone until the end of its next turn. Costs 3 Energy per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "kinetic-ram-i",
+      "referenceId": "019fd804-9420-7236-afba-f4e5da2f8c4e",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

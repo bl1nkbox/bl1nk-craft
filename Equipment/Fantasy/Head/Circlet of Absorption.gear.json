@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "9e7cde59-de1b-47d1-83ee-3774311f00eb"
+  },
+  "cost": 150,
+  "kind": "Worn",
+  "name": "Circlet of Absorption",
+  "slot": "Head",
+  "stat": "Might",
+  "tags": [
+    "head",
+    "headwear"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/cfebd824-531c-4367-be31-3cb4eee9c71c",
+    "generation": {
+      "prompt": "Anime digital art of a Circlet of Absorption. A slender, polished steel headband centered on a plain black background. At the front brow, a single, faceted ruby-red crystal is embedded in a secure metal housing. The crystal glows with a faint, internal crimson light. Clean dark ink linework, bold flat color blocks, and sharp cel shading. High contrast product-shot framing, emphasizing the metallic sheen of the steel and the transparency of the gemstone. Dimensional form, isolated object render.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:36:22.116Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +1 Might Save.",
+  "rarity": "Uncommon",
+  "setting": "Fantasy",
+  "costUnit": {
+    "slug": "gold",
+    "referenceId": "01a022d5-5bc7-72cd-bfe9-23b21c54cf5e",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A steel circlet with a single red crystal set at the brow. The crystal soaks up the first hard hit of a fight.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 1,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

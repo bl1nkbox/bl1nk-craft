@@ -1,0 +1,16 @@
+{
+  "name": "Phase Displacer",
+  "rank": "S",
+  "effect": "Displacement field",
+  "featRank": 0.9,
+  "upgradesTo": [],
+  "description": "A blink-drive prototype that jolts the frame sideways through space a fraction of a second before impact lands.",
+  "witIncrease": 0,
+  "actionEconomy": "Passive (1/round)",
+  "activeAbility": "Once per round when it is hit, it teleports 10 ft and reduces that damage by 3 (min 0).",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0
+}

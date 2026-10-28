@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "019edd51-c030-72ac-b958-9441ef409386"
+  },
+  "name": "Plasma Lance",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/2c492297-8255-491e-b2ce-32f16c5ac311",
+    "generation": {
+      "prompt": "A minimalist vector icon of a futuristic Plasma Lance. The composition features a sleek, stylized energy spearhead composed of sharp, geometric shards and a thin, straight beam of concentrated energy, pointing diagonally upward. The design is a stark, solid indigo-violet symbol centered on a deep, near-black void background. No glow, no gradients, no shading. The aesthetic is clinical, high-tech, and aggressive. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "90 ft",
+  "effect": "2 Fire damage, 90 ft range, attack roll. On hit, Finesse Save or Burning until the end of its next turn.",
+  "xpCost": 11,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Plasma Lance: an Energy-powered feat. 2 Fire damage, 90 ft range, attack roll. On hit, Finesse Save or Burning until the end of its next turn. Costs 2 Energy per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "plasma-shot-ii",
+      "referenceId": "019edd51-924a-7818-ae97-abb32aaab0ed",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

@@ -1,0 +1,38 @@
+{
+  "name": "Speed Blur",
+  "tags": [
+    "enhanced-speed",
+    "speed",
+    "defence"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/ec839052-906a-4761-9205-10fecf295b34",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized humanoid silhouette captured in mid-sprint, trailing several overlapping, offset echoes of itself to represent high-speed motion blur. Lineless design with bold, simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no gradients, no glow, no shading. Minimalist composition focusing on the sense of rapid forward momentum. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain +2 Defense and +15 ft Speed.",
+  "xpCost": 21,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "blurring-movement",
+      "referenceId": "3354db40-b47c-41ba-af2e-5d189183b25a",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "You move fast enough to blur out of the moment.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "afterimage",
+      "referenceId": "aae4f8fe-66d4-41ae-b0e3-097b3f357ff0",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

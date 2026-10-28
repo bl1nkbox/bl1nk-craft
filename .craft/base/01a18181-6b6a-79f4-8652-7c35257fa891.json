@@ -1,0 +1,38 @@
+{
+  "name": "Kinetic Burst (10 ft cube)",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/fbca3123-c96e-491b-945f-2953eb3e1e4b",
+    "generation": {
+      "prompt": "A minimalist vector icon depicting a violent kinetic explosion expanding into a perfect cube shape. In the center, sharp, geometric shockwaves blast outward in all directions, symbolizing physical force and impact. The composition is centered and symmetrical, utilizing a stark two-tone palette of deep indigo-violet against a solid near-black background. No glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Physical damage, 10 ft cube, 30 ft range, Might Save, half damage on a successful save. Targets that fail are knocked Prone until the end of their next turn.",
+  "xpCost": 15,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "kinetic-burst-20-ft-cube",
+      "referenceId": "019edd53-83da-7458-ac56-a8f763b09007",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Kinetic Burst (10 ft cube): an Energy-powered feat. 2 Physical damage, 10 ft cube, 30 ft range, Might Save, half damage on a successful save. Targets that fail are knocked Prone until the end of their next turn. Costs 2 Energy per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "kinetic-shot-ii",
+      "referenceId": "019edd53-2b84-7490-ab24-333fbc4d84bb",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "90f79ce7-f051-44ca-abb4-262c73cad031"
+  },
+  "name": "Shadow Binding",
+  "tags": [
+    "umbramancy",
+    "shadow",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/36c11220-05a2-4cd3-aadd-6b108dcf699c",
+    "generation": {
+      "prompt": "Flat vector icon of the Shadow Binding magic ability. A high-contrast, lineless composition featuring bold, simple shapes. The central symbol depicts thick, sharp tendrils of shadow curling and clamping down around a stylized humanoid silhouette, pinning it firmly in place. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no gradients, no glow, no shading. Minimalist graphic design, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "One target, 30 ft range, Might Save or Restrained for 1 minute.",
+  "xpCost": 24,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Tendrils of shadow pin something in place.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "shadow-tendrils",
+      "referenceId": "123552e0-6ed2-4279-9c3c-fd9d7435c64c",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

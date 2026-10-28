@@ -1,0 +1,26 @@
+{
+  "name": "Keen Senses I",
+  "rank": "F",
+  "effect": "+1 Wit; advantage to notice; cannot be surprised",
+  "featRank": 0.1,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [
+    {
+      "slug": "keen-senses-ii",
+      "referenceId": "019ee2ce-c571-7f0c-9f0f-70128a99fb3a",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "description": "",
+  "resistances": [],
+  "witIncrease": 1,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

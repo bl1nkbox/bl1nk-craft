@@ -1,0 +1,32 @@
+{
+  "name": "Pulse Detonation (30 ft cube)",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/0a580089-6383-4d32-8dbc-4799642bf309",
+    "generation": {
+      "prompt": "A minimalist vector icon representing \"Pulse Detonation.\" The composition features a stylized, geometric 3D cube expanding outward from a central point, symbolizing a kinetic energy blast. The design consists of sharp, clean edges and bold flat shapes. Two-tone color palette: a solid indigo-violet symbol set against a stark, near-black background. No glow, no gradients, no shading. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "3 Energy damage, 30 ft cube, 30 ft range, Finesse Save, half damage on a successful save.",
+  "xpCost": 61,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Pulse Detonation (30 ft cube): an Energy-powered feat. 3 Energy damage, 30 ft cube, 30 ft range, Finesse Save, half damage on a successful save. Costs 5 Energy per use.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "pulse-burst-20-ft-cube",
+      "referenceId": "019edd51-7f45-7f58-a1c9-d9100fea1f6f",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

@@ -1,0 +1,19 @@
+{
+  "$craft": {
+    "referenceId": "019f5dbe-4fd5-7eec-9df1-4aad7eb63cb8"
+  },
+  "name": "Skull",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/1b5cdb2f-15bd-40c5-bd5a-634933d73569/images/f3965c13-b904-4290-b96b-f2d3d09c3641",
+    "focalPoint": {
+      "x": 0.541493735705273,
+      "y": 0.08371055457732147
+    },
+    "generation": {
+      "prompt": "A high-detail character illustration of an Avatar of Death. The creature is a ghostly skeleton with glowing ethereal eyes, clad in sweeping, tattered black robes that fray into smoke. It looms in a menacing pose, gripping a massive, translucent spectral scythe that hums with necrotic energy. The background is a void of swirling grey mists and floating debris. Created in the style of Mike Schley, featuring crisp black ink linework with soft, layered watercolor textures. The palette consists of deep obsidian, spectral teals, and bone-whites. Soft drop shadows create depth against a parchment-textured backdrop. High-resolution hand-drawn cartography style, vibrant yet grounded colors, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-13T23:15:56.174Z"
+    }
+  },
+  "description": "An Avatar of Death appears in an unoccupied space as close to you as possible. The avatar targets only you with its attacks, appearing as a ghostly skeleton clad in a tattered black robe and carrying a spectral scythe. The avatar disappears when it drops to 0 Hit Points or you die. If an ally of yours deals damage to the avatar, that ally summons another Avatar of Death. A creature slain by an avatar can't be restored to life."
+}

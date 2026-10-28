@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "37a66572-39e9-4967-be62-dfc85dd690b6"
+  },
+  "name": "Vortex Shackle",
+  "tags": [
+    "aeromancy",
+    "air",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/02c9b8cf-1fdb-48d9-8db8-5a62299c467d",
+    "generation": {
+      "prompt": "Flat vector icon of a \"Vortex Shackle,\" featuring a stylized, spiraling column of air twisting into a tight, restrictive coil. The design uses bold simple shapes and a lineless aesthetic to convey centrifugal motion and containment. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. High contrast, flat color only, no gradients, no glow, no shading. Minimalist graphic composition. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "One target, 30 ft range, Might Save or Restrained for 1 minute.",
+  "xpCost": 24,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You wrap a spinning column of air around something.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "evasive-gust",
+      "referenceId": "3b3537c3-fe9a-49db-b202-fa4ea63218fd",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

@@ -1,0 +1,45 @@
+{
+  "$craft": {
+    "referenceId": "019edd29-e6a8-73dc-a9c0-00aa1fa7e5db"
+  },
+  "name": "Power Burst (20 ft cube)",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/bdc08e16-0e86-4951-b018-2f1281b535b3",
+    "generation": {
+      "prompt": "A minimalist graphic symbol representing a violent kinetic explosion. A central, stylized impact point radiating sharp, jagged shockwave shards outward in a symmetrical cubic expansion. The composition is a flat vector icon centered on a near-black background, using only a solid indigo-violet for the symbol. No gradients, no glow, no shading. no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "3 Physical damage, 20 ft cube, melee range, Might Save, half damage on a successful save. Targets that fail are knocked back 5 ft.",
+  "xpCost": 34,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "power-shockwave-30-ft-cube",
+      "referenceId": "019edd2a-f9f2-7d2c-83f3-57a18b763bbc",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "power-burst-25-ft-cube",
+      "referenceId": "019edd2d-3391-7cc0-9c75-e8d110037efe",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Power Burst (20 ft cube): a Stamina-powered feat. 3 Physical damage, 20 ft cube, melee range, Might Save, half damage on a successful save. Targets that fail are knocked back 5 ft. Costs 3 Stamina per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "power-burst-10-ft-cube",
+      "referenceId": "019edd29-e092-7d94-a51b-8d53c77b94f5",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

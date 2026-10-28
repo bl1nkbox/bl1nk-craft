@@ -1,0 +1,70 @@
+{
+  "$craft": {
+    "referenceId": "729751f5-91a7-460f-9b79-72dfde8c9b37"
+  },
+  "cost": 15,
+  "kind": "Worn",
+  "name": "Quantum Bracers",
+  "slot": "Hands",
+  "stat": "Might",
+  "tags": [
+    "hands"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/383bc315-974e-4c9f-ad9f-b2e5ea3efcfe",
+    "generation": {
+      "prompt": "Anime digital art of a pair of Quantum Bracers, centered as a product shot on a plain black background. The bracers are crafted from industrial matte-grey metal with a non-reflective finish. Intricate, glowing circuitry is etched into the outer plating, with small recessed data ports and sockets located near the wrist. A series of narrow, functional leather straps with metallic buckles secure the armor. High-contrast cel shading, clean dark ink linework, and bold flat color blocks. The lighting emphasizes the dimensional form of the gear, contrasting the dark metal with the sharp glow of the circuitry. No text, no background elements, high-definition object render.",
+      "status": "success",
+      "finishedAt": "2026-09-17T17:32:24.987Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "",
+  "rarity": "Common",
+  "setting": "Sci-Fi",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "Bracers of matte metal, circuitry etched into the outer face and recessed ports near the wrist. They buckle on with a row of narrow straps.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

@@ -1,0 +1,49 @@
+{
+  "$craft": {
+    "referenceId": "66931660-e87e-456e-9ac9-a81398b10f4a"
+  },
+  "name": "Perfect Memory",
+  "tags": [
+    "knowledge"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/a7fb49f0-cad5-4e0d-b3bf-61ebe5ce8643",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized human profile silhouette in side view, with a glowing crystalline geometric brain or an intricate interlocking knot inside the head to represent total recall. Lineless design, bold simple shapes, high contrast. Two-tone palette: solid indigo-violet symbol on a near-black background. Flat color only, no glow, no gradients, no shading. no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:00:49.550Z"
+    }
+  },
+  "effect": "Passive. Permanent +1 Knowledge. You recall anything you have seen, read or heard exactly.",
+  "xpCost": 10,
+  "upgradesTo": [],
+  "description": "You do not forget things.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 1,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

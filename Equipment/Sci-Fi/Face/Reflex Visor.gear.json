@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "54e136f2-9464-4c9b-9fd4-a0e45fd01bc1"
+  },
+  "cost": 4000,
+  "kind": "Worn",
+  "name": "Reflex Visor",
+  "slot": "Face",
+  "stat": "Might",
+  "tags": [
+    "eyewear",
+    "face"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/116377c7-1521-4c26-b203-8e37b26b94fa",
+    "generation": {
+      "prompt": "Anime digital art, product shot of a sci-fi Reflex Visor centered on a plain black background. The visor is a charcoal-colored wraparound eyeglass made of matte polycarbonate and reinforced carbon fiber. On the dark lenses, a glowing holographic targeting display is visible, featuring neon cyan crosshairs and digital telemetry data. Polished chrome sensors are integrated into the temples of the frame. Clean dark ink linework, cel shading, bold flat color blocks, and high contrast. Dimensional form with a focus on the tactile grip of the band and the luminosity of the HUD. No background elements, no text.",
+      "status": "success",
+      "finishedAt": "2026-09-17T17:32:24.987Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +2 Initiative, +2 Precision.",
+  "rarity": "Very Rare",
+  "setting": "Sci-Fi",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "Charcoal wraparound visor that puts a targeting display on the lens, with metal sensors at each temple. The band grips tight and does not shift when you move.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 2,
+  "initiativeIncrease": 2,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

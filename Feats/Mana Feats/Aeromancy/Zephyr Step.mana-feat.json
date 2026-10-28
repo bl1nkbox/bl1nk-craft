@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "0dc43da5-23d2-4557-bea4-51ecf4ee81a7"
+  },
+  "name": "Zephyr Step",
+  "tags": [
+    "aeromancy",
+    "air",
+    "movement"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/7a856eff-6d08-420b-b13b-7dfbd1e2cc6b",
+    "generation": {
+      "prompt": "A flat vector icon of a stylized boot ascending amidst swirling wind currents, representing the Zephyr Step magic ability. The design features bold, simple shapes and clean lineless silhouettes. The composition is centered and minimal, depicting the motion of levitation through a few sweeping aerodynamic curves. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat colors only, no gradients, no glow, no shadows. High contrast, minimalist graphic design. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute you can fly at your Speed, and you make no sound in the air.",
+  "xpCost": 10,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "fast-flight",
+      "referenceId": "989b45b5-97cd-45d0-a267-0f790d086c82",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Wind carries you off the ground.",
+  "resourceCost": 3,
+  "actionEconomy": "Free Action, Once per turn",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

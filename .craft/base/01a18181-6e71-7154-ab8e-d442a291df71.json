@@ -1,0 +1,32 @@
+{
+  "name": "Spectral Warrior",
+  "rank": {
+    "slug": "summon-rank-ii",
+    "referenceId": "019f294a-6e81-700c-ae4e-c0ecdbd45706",
+    "fileTypeSlug": "creature-rank"
+  },
+  "tags": [
+    "summoned"
+  ],
+  "rawWit": 0,
+  "rawMight": -1,
+  "rawFinesse": 0,
+  "description": "A ghostly soldier with a weapon. It holds a position and fights best beside its allies. It is summoned by the Spectral Warrior feat.",
+  "utilityFeat": [],
+  "rawHealthMax": 0,
+  "currentHealth": 10,
+  "defensiveFeat": [
+    {
+      "slug": "shield-wall",
+      "referenceId": "019f5e5f-0039-746e-9411-96506e195efa",
+      "fileTypeSlug": "creature-defensive-feat"
+    }
+  ],
+  "offensiveFeat": [
+    {
+      "slug": "weapon-strike-ii",
+      "referenceId": "019f5e5f-0039-746e-9411-da14d9e44d15",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ]
+}

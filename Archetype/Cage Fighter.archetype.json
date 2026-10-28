@@ -1,0 +1,53 @@
+{
+  "$craft": {
+    "referenceId": "62fa0a17-1e93-435a-9261-a7e37c626bfa"
+  },
+  "name": "Cage Fighter",
+  "genre": "Cyberpunk",
+  "rarity": "Uncommon",
+  "playsLike": "You fight in underground cages with boosted muscles and an adrenal pump. You win by staying on your feet.\n\nStarting feats, pick two: Grafted Hook, Adrenal Pump or Pain Dampers.\n\nThis archetype uses the Close Combat Mastery, Brutal Strike and Second Wind branches.",
+  "description": "Cage fighters brawl in illegal cage matches for gang bosses and betting crowds. Their bodies are packed with cheap muscle grafts and painkiller implants.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "grafted-hook",
+      "referenceId": "01a0dcf4-8db3-70e6-abd3-2ca43c029e0f",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "adrenal-pump",
+      "referenceId": "01a0dcf4-8db3-70e6-abd3-2bb49575dbdc",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "pain-dampers",
+      "referenceId": "01a0dcf4-8db3-70e6-abd3-31fc9a7ad275",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 1,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Might, +5 Health, +10 Stamina, +2 Exertion",
+  "energyIncrease": 0,
+  "healthIncrease": 5,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 10,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 2,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

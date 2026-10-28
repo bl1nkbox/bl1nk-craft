@@ -1,0 +1,5 @@
+{
+  "content": "Use a Rank Benchmarks row.\n1. `rawMight`/`rawFinesse`/`rawWit` = row stats. Link `species`, `archetype`. Set `rank`.\n2. `rawHealthMax` = Health. Pool into `rawManaMax`/`rawEnergyMax`/`rawStaminaMax`.\n3. `currentHealth`, `Mana`, `Energy`, `Stamina` = maxes.\n4. Feats into `manaFeat`/`energyFeat`/`staminaFeat`/`generalFeat`, plus 2 Human Feats, 2 `starterFeats`.\n5. `concept`, text, `currencyType`. Gear in slots, spares in `pack`.\nexception: raw fields get no species or archetype bonus.\n",
+  "name": "Tool: Create Character",
+  "description": "Trigger: A Character file is created"
+}

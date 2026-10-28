@@ -1,0 +1,21 @@
+{
+  "name": "Nanite Reconstruction",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/0edcd44c-95b9-41ac-9a62-91c56fcd7aac",
+    "generation": {
+      "prompt": "A stylized graphic symbol representing \"Nanite Reconstruction\" centered on a solid black background. The symbol depicts a futuristic, abstract medical icon—a fusion of a crystalline hexagonal lattice and a shimmering energy droplet—suggesting microscopic repair and molecular reconstruction. The image is framed by a weathered, olive green square outline. Below the central symbol, a clean Roman numeral \"L\" is rendered in warm off-white. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-14T21:59:12.830Z"
+    }
+  },
+  "range": "5 ft",
+  "effect": "Inject a military-grade nanite dose into yourself or a creature you touch. It regains 15 Health and is cleansed of Bleeding, Poisoned, and Burning.",
+  "xpCost": 105,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "To purchase this feat you must have a Character Power of 14. Nanite Reconstruction: an Energy-powered feat. Inject a military-grade nanite dose into yourself or a creature you touch. It regains 15 Health and is cleansed of Bleeding, Poisoned, and Burning. Costs 15 Energy per use, usable once per rest.",
+  "resourceCost": 15,
+  "actionEconomy": "1 Action, 1/Rest",
+  "prerequisites": [],
+  "resourceCategory": "Energy"
+}

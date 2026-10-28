@@ -1,0 +1,58 @@
+{
+  "$craft": {
+    "referenceId": "019edd1b-e3a2-7e20-8a6c-c68d6409fdd9"
+  },
+  "name": "Might Mastery",
+  "tags": [
+    "combat",
+    "strength"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/21446c96-e750-45f2-be40-159cc14c821b",
+    "generation": {
+      "prompt": "A minimalist, high-impact vector icon representing \"Might Mastery.\" The central subject is a powerful, stylized clenched fist emerging from the bottom of the frame, symbolizing raw strength and combat dominance. The composition is centered and symmetrical, using bold, clean geometry to convey power. The artwork uses a strict two-tone palette: a solid indigo-violet symbol set against a deep, near-black background. Flat colors only, no gradients, no glow, and no shading. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:38:24.815Z"
+    }
+  },
+  "effect": "Passive. Permanent +1 Might.",
+  "xpCost": 30,
+  "upgradesTo": [],
+  "description": "Years of heavy conditioning have made your strength permanent.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 1,
+  "prerequisites": [
+    {
+      "slug": "might-training-iii",
+      "referenceId": "019edd1b-defe-76fc-b4a4-b054dec5fca1",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "resourceCategory": "None",
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

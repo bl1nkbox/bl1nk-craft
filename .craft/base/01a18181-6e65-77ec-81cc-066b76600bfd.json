@@ -1,0 +1,32 @@
+{
+  "name": "Shock Gauntlet Sweep (3 targets)",
+  "tags": [
+    "combat",
+    "melee",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/05024dc2-50e3-4f3e-a3cf-c8233790bd7a",
+    "generation": {
+      "prompt": "A stylized, flat vector icon of a heavy mechanical gauntlet performing a wide, sweeping horizontal arc. Jagged, geometric lightning bolts erupt from the fist, extending outward to strike three distinct points. Minimalist composition centered on a near-black background. Solid indigo-violet color for the gauntlet and electricity, no gradients, no glow, no shading. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "3 Lightning damage, up to 3 targets, melee, attack roll. Targets hit must pass a Might Save or be Shocked until the start of your next turn.",
+  "xpCost": 11,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Shock Gauntlet Sweep (3 targets): an Energy-powered feat. 3 Lightning damage, up to 3 targets, melee, attack roll. Targets hit must pass a Might Save or be Shocked until the start of your next turn. Costs 3 Energy per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "shock-gauntlet-sweep-2-targets",
+      "referenceId": "019fd804-9420-7236-afbb-4d662d588de2",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

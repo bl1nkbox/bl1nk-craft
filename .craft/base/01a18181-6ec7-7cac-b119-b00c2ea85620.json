@@ -1,0 +1,14 @@
+{
+  "code": "A",
+  "name": "A Rank",
+  "baseWit": 0,
+  "featMax": 8,
+  "featMin": 6,
+  "baseMove": 30,
+  "baseMight": 2,
+  "baseHealth": 20,
+  "baseActions": 3,
+  "baseFinesse": 1,
+  "description": "",
+  "threatValue": 13
+}

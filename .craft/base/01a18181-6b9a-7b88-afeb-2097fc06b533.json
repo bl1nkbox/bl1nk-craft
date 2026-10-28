@@ -1,0 +1,42 @@
+{
+  "name": "Rapid Strike III",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/4c07dc71-bbc1-4108-a256-941aa0bf97de",
+    "generation": {
+      "prompt": "A stylized vector icon depicting the essence of a \"Rapid Strike.\" The image features a sharp, dynamic silhouette of a blade slashing through the air, accompanied by bold, trailing motion lines that suggest extreme speed and an immediate repositioning. The composition is centered and minimalist, focusing on the aggressive angle of the strike. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "4 Physical damage, melee, attack roll. After the attack you may immediately move 5 ft for free.",
+  "xpCost": 8,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "rapid-strike-iv",
+      "referenceId": "019edd28-8123-7f44-8502-97eaf5a48031",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "efficient-rapid-strike",
+      "referenceId": "019edd2d-2c41-7480-b0d6-d502396e4c3c",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Rapid Strike III: a Stamina-powered feat. 4 Physical damage, melee, attack roll. After the attack you may immediately move 5 ft for free. Costs 4 Stamina per use.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "rapid-strike-ii",
+      "referenceId": "019edd28-6fe1-72b0-96cd-edeeec14233b",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

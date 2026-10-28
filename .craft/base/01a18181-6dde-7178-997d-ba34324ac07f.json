@@ -1,0 +1,27 @@
+{
+  "name": "Phase Jump (Greater)",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/67747cd4-d98f-4730-97df-9fbf47592faa",
+    "generation": {
+      "prompt": "A bold graphic symbol representing \"Phase Jump,\" depicting a stylized, fragmented silhouette of a human figure shattering into geometric shards and reappearing instantaneously, creating a visual sense of teleportation and kinetic energy. The symbol is centered within a distressed, olive green square border. Below the symbol, a clean Roman numeral \"III\" is centered. The entire composition is set against a solid, deep black background. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T19:11:33.769Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Teleport up to 150 ft.",
+  "xpCost": 30,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Phase Jump (Greater): an Energy-powered feat. Teleport up to 150 ft. Costs 3 Energy per use.",
+  "resourceCost": 3,
+  "actionEconomy": "Free Action, Once per turn",
+  "prerequisites": [
+    {
+      "slug": "phase-jump-far",
+      "referenceId": "019edd56-3879-7be0-b835-e249bb9e9d97",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

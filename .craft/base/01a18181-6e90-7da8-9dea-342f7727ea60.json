@@ -1,0 +1,50 @@
+{
+  "name": "Witch",
+  "genre": "Fantasy",
+  "rarity": "Uncommon",
+  "playsLike": "You lay curses, bind your enemies with spells and send your crow to spy for you.\n\nStarting feats, pick two: Withering Curse, Crow Familiar or Binding Charm.\n\nThis archetype uses the Curse Scribe, Frightened Hex, Restrained Hex and Charmed Hex branches.",
+  "description": "Witches learn their craft from old books, older teachers or bargains best left unspoken. Villagers fear them and still come to their doors for charms and cures. A witch remembers every slight.",
+  "lieIncrease": 1,
+  "witIncrease": 1,
+  "manaIncrease": 15,
+  "starterFeats": [
+    {
+      "slug": "withering-curse",
+      "referenceId": "01a0dcf4-8db3-70e6-abd4-77ab47c10bdb",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "crow-familiar",
+      "referenceId": "01a0dcf4-8db3-70e6-abd4-70fe218b671c",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "binding-charm",
+      "referenceId": "01a0dcf4-8db3-70e6-abd4-6fccaa16b075",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Wit, +15 Mana, +1 Wit Save, +1 Influence (Lie), +1 Influence (Intimidate)",
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 1,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 1,
+  "finesseSaveIncrease": 0
+}

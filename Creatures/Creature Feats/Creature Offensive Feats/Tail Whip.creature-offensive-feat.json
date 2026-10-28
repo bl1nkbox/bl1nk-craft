@@ -1,0 +1,18 @@
+{
+  "$craft": {
+    "referenceId": "019ee2c4-9fea-755c-8b70-fafbeba281c1"
+  },
+  "name": "Tail Whip",
+  "rank": "D",
+  "effect": "+1 Might",
+  "featRank": 0.15,
+  "upgradesTo": [],
+  "description": "",
+  "witIncrease": 0,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, up to 2 targets within 5 ft, 2d6+Might, 2 Physical damage.",
+  "mightIncrease": 1,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "finesseIncrease": 0
+}

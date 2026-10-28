@@ -1,0 +1,57 @@
+{
+  "$craft": {
+    "referenceId": "019edd1c-69e3-7340-9228-b61339a9ff4a"
+  },
+  "name": "Stamina Reserve II",
+  "tags": [
+    "endurance"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/d9752dd7-21f5-46df-a05d-7712bd014d8a",
+    "generation": {
+      "prompt": "A minimalist vector icon representing endurance and vitality. The subject is a stylized, bold symbol of a pulsing heart intertwined with a sturdy lightning bolt or a reinforced battery cell, symbolizing a deep reserve of physical energy. Centered composition, flat vector style, no glow, no gradients. Two-tone palette: a solid indigo-violet symbol set against a solid near-black background. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:38:24.815Z"
+    }
+  },
+  "effect": "Passive. Permanent +5 Stamina and +1 Endurance.",
+  "xpCost": 30,
+  "upgradesTo": [],
+  "description": "Endurance work that raises how much Stamina you can spend.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "stamina-reserve-i",
+      "referenceId": "019edd1c-62d7-73a4-9eee-8112c1db2c78",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 5,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "resourceCategory": "None",
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 1,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

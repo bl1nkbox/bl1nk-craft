@@ -1,0 +1,52 @@
+{
+  "$craft": {
+    "referenceId": "019edd1b-49a0-7dbc-b86f-5774cf2d4f64"
+  },
+  "name": "Animal Handler",
+  "tags": [
+    "animals",
+    "nature"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/b7e0731f-1aaf-4b55-812b-f09ab66b0f0a",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized human hand gently resting on the head of a calm dog, lineless bold simple shapes, high contrast silhouette. Minimalist composition. Two-tone palette: solid indigo-violet symbol on a near-black background, flat colors only, no gradients, no glow.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:00:49.550Z"
+    }
+  },
+  "effect": "Passive. Permanent +1 Influence (Persuade). Domestic and trained animals stay calm around you and follow your simple commands.",
+  "xpCost": 10,
+  "upgradesTo": [],
+  "description": "Animals settle for you.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 1,
+  "resourceCategory": "None",
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

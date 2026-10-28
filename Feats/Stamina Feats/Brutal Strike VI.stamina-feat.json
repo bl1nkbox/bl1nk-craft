@@ -1,0 +1,34 @@
+{
+  "$craft": {
+    "referenceId": "019edd28-a5c4-77c4-8d16-e78d1ee78626"
+  },
+  "name": "Brutal Strike VI",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/65f6176b-c021-4e9c-978d-5e87ef4f4435",
+    "generation": {
+      "prompt": "A minimalist, high-impact vector icon representing a \"Brutal Strike.\" The composition features a stylized, heavy gauntlet or a crushing fist impacting a shattered surface, conveying immense physical power and force. The design consists of bold, simplified geometric shapes. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "7 Physical damage, melee, attack roll. On hit, Might Save or the target has Disadvantage on its next attack before the end of its next turn.",
+  "xpCost": 44,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Brutal Strike VI: a Stamina-powered feat. 7 Physical damage, melee, attack roll. On hit, Might Save or the target has Disadvantage on its next attack before the end of its next turn. Costs 7 Stamina per use.",
+  "resourceCost": 7,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "brutal-strike-v",
+      "referenceId": "019edd28-60b3-7c60-8939-0eb0a2cf1632",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

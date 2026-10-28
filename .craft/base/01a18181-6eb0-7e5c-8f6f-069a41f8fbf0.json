@@ -1,0 +1,39 @@
+{
+  "name": "Close Wounds",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/cd71c5a0-7b66-4668-872e-c3dbedc803b9",
+    "generation": {
+      "prompt": "A minimalist graphic symbol representing the \"Close Wounds\" mana feat. The central icon is a stylized, abstract representation of healing and restoration—such as a shimmering spark of energy crossing a jagged wound or a simplified medical cross fused with a mana crystal—composed of sharp, dynamic shards and concentric circular arcs. The symbol is centered within a bold, stylized blue square outline, set against a solid black void. The composition is flat and iconic, focusing on clean geometry and high-contrast energy. No text, no labels, no watermarks. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no accidental text, no logo, watermark, label, or typography.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:57:05.605Z"
+    }
+  },
+  "range": "5 ft",
+  "effect": "Spend 1 Mana to heal yourself or one adjacent ally for 2 Health.",
+  "xpCost": 4,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "cleanse-harm",
+      "referenceId": "019f000d-b784-7048-995d-c3a3cee98bf7",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "distant-mend",
+      "referenceId": "019f000d-be59-7bdc-a5e1-9cf7a8b19880",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Base heal matching low-tier resource costs.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Mana"
+}

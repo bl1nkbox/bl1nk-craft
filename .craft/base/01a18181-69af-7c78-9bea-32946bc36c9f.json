@@ -1,0 +1,24 @@
+{
+  "name": "Elemental Body",
+  "rank": "A",
+  "effect": "Immune to one chosen element; Vulnerable to the opposing element; +8 HP",
+  "featRank": 0.5,
+  "moveBonus": 0,
+  "immunities": [
+    "One chosen element"
+  ],
+  "upgradesTo": [],
+  "description": "",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 8,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": [
+    "Opposing element"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Rune Matrix",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/891d6d94-ab1c-4795-8446-9590f93bd77c",
+    "generation": {
+      "prompt": "A bold graphic symbol representing a \"Rune Matrix,\" consisting of three interlocking geometric arcane seals floating in a triangular formation. The symbols are sharp, crystalline shapes with radiating energy spikes, suggesting a complex magical network. The composition is centered within a stylized, weathered olive green square frame. Below the runes, a bold Roman numeral \"X\" is centered. The background is a solid, deep matte black, creating a stark, high-contrast silhouette. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T19:11:33.769Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 3 Energy to place three runes on different surfaces within 30 ft. They last 1 minute. The first creature other than you to enter a rune's space triggers it, and then that rune vanishes. An ally who triggers a rune gains +1 Defense until the end of its next turn. When an enemy triggers a rune, make a Wit attack against it. On hit, it takes 2 Energy damage and is Prone until the end of its next turn.",
+  "xpCost": 22,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You set three runes at once. Each one helps an ally or trips an enemy.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "seal-rune",
+      "referenceId": "019f006b-fab2-7704-b946-f0f492a57918",
+      "fileTypeSlug": "energy-feat"
+    },
+    {
+      "slug": "overclock-rune",
+      "referenceId": "019f006c-0414-7580-8147-25b3e6afd043",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

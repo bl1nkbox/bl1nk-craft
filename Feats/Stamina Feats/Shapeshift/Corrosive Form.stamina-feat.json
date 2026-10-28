@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "fed25f37-5b16-44fb-ac40-f4c3833fe907"
+  },
+  "name": "Corrosive Form",
+  "tags": [
+    "shapeshift",
+    "shapeshift",
+    "transformation"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/4d4b42c6-39ad-49c9-a5ee-5f921fccb38c",
+    "generation": {
+      "prompt": "Flat vector icon of a humanoid figure dissolving into a fluid, flowing stream of acid pouring across the ground. Bold simple shapes, lineless design, high contrast. The composition shows a silhouette transitioning from a solid form into a spreading, viscous liquid wave. Two-tone palette: a solid indigo-violet symbol on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "3 Acid damage, 30 ft line, placed with its edge within 5 ft of you, Finesse Save, half damage on a successful save.",
+  "xpCost": 26,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You become a mass of acidic matter and pour across the ground.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "acidic-spit",
+      "referenceId": "a64ff2bf-8c35-44d0-9abd-8d81de5eb0fa",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

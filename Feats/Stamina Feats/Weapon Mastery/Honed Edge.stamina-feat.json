@@ -1,0 +1,62 @@
+{
+  "$craft": {
+    "referenceId": "a2f0e820-30ee-476c-b368-d02531d55572"
+  },
+  "name": "Honed Edge",
+  "tags": [
+    "weapon-mastery",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/13412d54-97df-43f4-b419-09ca7f7b9412",
+    "generation": {
+      "prompt": "A flat vector icon of a stylized, ethereal sword blade slicing through the air, emphasizing an impossibly sharp, razor-thin edge. The design uses bold, simple shapes and clean lines to represent a conjured weapon of pure energy. Lineless composition with high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist geometric aesthetic. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain +1 on attack rolls and +1 damage on attacks and damaging feats.",
+  "xpCost": 16,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "knockdown-strike",
+      "referenceId": "e8bdb24c-6e49-434d-9681-a0f1510e1d5a",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "fighting-rhythm",
+      "referenceId": "2eee8856-dce8-4c3f-a47d-b14cb729a3b9",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "You check your weapon, tighten your grip and settle into the fight.",
+  "lieIncrease": 0,
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "precision-aim",
+      "referenceId": "cf07ccd4-a84b-463a-8ef5-f0ac5847b4a4",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "speedIncrease": 0,
+  "resolveIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "resourceCategory": "Stamina",
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

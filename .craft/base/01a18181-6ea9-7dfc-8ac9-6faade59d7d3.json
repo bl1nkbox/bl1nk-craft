@@ -1,0 +1,32 @@
+{
+  "name": "Thought Needle",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/bb297b70-5f2d-4f71-9f3b-cae887a5ffc1",
+    "generation": {
+      "prompt": "A stylized, abstract psychic symbol representing a \"Thought Needle,\" depicting a sharp, crystalline needle of pure mental energy piercing through a concentric series of psychic ripples. The composition is centered and symmetrical, with the needle creating a focal point of high tension. The entire emblem is enclosed within a minimalist, stylized blue square outline, set against a stark, solid black background. Bold graphic anime style, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:54:49.838Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 1 Mana and contest your Wit vs one creature's Wit within 30ft. On a win, the target takes 1 Magic damage and has -1 on its next roll before the end of its next turn.",
+  "xpCost": 4,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "read-intent",
+      "referenceId": "019effdc-1bef-7778-b9ab-027d5aeff2e3",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "panic-spike",
+      "referenceId": "019effdc-1fa3-7588-8151-12d552e24cce",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Basic psychic poke with a small, explicit penalty.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

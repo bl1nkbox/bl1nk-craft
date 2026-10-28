@@ -1,0 +1,33 @@
+{
+  "name": "Antidote Kit",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/1444f5b3-e7b3-4de2-a8b5-080252e739c5",
+    "generation": {
+      "prompt": "A stylized graphic icon of an Antidote Kit, featuring a medical injector and a small chemical vial with a glowing curative liquid. The composition is centered and symmetrical, set against a solid black background. The entire image is framed within a weathered, olive-green square outline. Below the central symbol, a bold Roman numeral \"X\" is integrated into the bottom edge of the frame. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T19:11:33.769Z"
+    }
+  },
+  "range": "5 ft",
+  "effect": "Spend 1 Energy to remove Poisoned from yourself or one adjacent ally. The target also gains resistance to Poison damage until the start of your next turn.",
+  "xpCost": 10,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "master-chemist",
+      "referenceId": "019f006b-ebfa-7e40-9d06-1f56333d53d4",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Specific cleanse and resistance.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "smoke-ampoule",
+      "referenceId": "019f006b-d310-7530-86ff-2b96f4188807",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

@@ -1,0 +1,34 @@
+{
+  "$craft": {
+    "referenceId": "019edd4d-2722-7bd8-815d-1f36f36bb0bc"
+  },
+  "name": "Mass Stunned Hex",
+  "tags": [
+    "combat",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/537a37fe-5138-4875-acf0-203177c9e74e",
+    "generation": {
+      "prompt": "A minimalist symbolic representation of a Mass Stunned Hex. A central, stylized arcane eye radiating sharp, geometric shockwaves that split to strike two distinct silhouettes of dazed figures. The composition is centered and symmetrical, emphasizing psychic paralysis and magical control. Flat vector icon, lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:32:11.057Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Wit Save or Stunned until the end of their next turn, up to 2 targets, 30 ft range.",
+  "xpCost": 6,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Mass Stunned Hex: a Mana-powered feat. Wit Save or Stunned until the end of their next turn, up to 2 targets, 30 ft range. Costs 1 Mana per use.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "stunned-hex",
+      "referenceId": "019edd4c-cf73-78bc-8bff-5336b803c2b3",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Stone Spike",
+  "tags": [
+    "geomancy",
+    "earth",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/f6cc56ce-5720-43fd-ae69-41d76c7750f7",
+    "generation": {
+      "prompt": "Flat vector icon of a single, sharp stone spike erupting violently upward from a flat ground line. Lineless design using bold, simple geometric shapes. High contrast composition. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat colors only, no gradients, no glow, no shading. Minimalist silhouette. no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "4 Physical damage, 30 ft range, attack roll. On a hit, Might Save or Restrained until the end of its next turn.",
+  "xpCost": 25,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "cataclysmic-eruption",
+      "referenceId": "8fddbfeb-b6e1-47db-94af-2e69edc93fca",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "A spike of stone drives up out of the ground.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

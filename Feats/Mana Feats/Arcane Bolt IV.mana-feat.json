@@ -1,0 +1,40 @@
+{
+  "$craft": {
+    "referenceId": "019edd48-0fad-75b4-bf20-59989bc5a8b9"
+  },
+  "name": "Arcane Bolt IV",
+  "tags": [
+    "combat",
+    "ranged"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/22bab6e4-9875-427c-8d25-d73636473e8b",
+    "generation": {
+      "prompt": "A minimalist vector icon representing a powerful magical projectile. The composition features a sharp, stylized bolt of arcane energy surging forward, depicted as a streamlined geometric streak with a pointed arrowhead, symbolizing precision and speed. The image is a flat graphic centered on a dark void. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:32:11.057Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "4 Magic damage, 30 ft range, attack roll.",
+  "xpCost": 23,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "arcane-bolt-v",
+      "referenceId": "019edd48-171e-710c-986f-95cfb664ae9f",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Arcane Bolt IV: a Mana-powered feat. 4 Magic damage, 30 ft range, attack roll. Costs 4 Mana per use.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "arcane-bolt-iii",
+      "referenceId": "019edd48-0af8-716c-aba6-7562407ef4e1",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

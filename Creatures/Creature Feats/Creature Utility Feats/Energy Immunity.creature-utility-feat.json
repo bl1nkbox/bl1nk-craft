@@ -1,0 +1,27 @@
+{
+  "$craft": {
+    "referenceId": "019ee2d4-dc47-725c-a562-33d6ed755dc5"
+  },
+  "name": "Energy Immunity",
+  "rank": "S+",
+  "effect": "Immune to Energy damage; Vulnerable to Magic; +15 HP",
+  "featRank": 0.75,
+  "moveBonus": 0,
+  "immunities": [
+    "Energy"
+  ],
+  "upgradesTo": [],
+  "description": "",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 15,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": [
+    "Magic"
+  ]
+}

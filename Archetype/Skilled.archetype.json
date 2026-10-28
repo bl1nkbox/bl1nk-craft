@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "019ee1ad-bbb1-7ad4-a0e6-7681c4bb2f18"
+  },
+  "name": "Skilled",
+  "genre": "Universal",
+  "rarity": "Common",
+  "playsLike": "You have trained with every kind of weapon. Whatever is in your hand, you know how to use it well.\n\nStarting feats: Drilled Strike and Weapon Generalist.\n\nThis archetype uses the Weapon Mastery, Blade Adept and Piercing Shot branches.",
+  "description": "Skilled fighters put in years of practice. They are steady, accurate and hard to surprise.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "drilled-strike",
+      "referenceId": "01a0dcf4-8db3-70e6-abd6-551ea99c6f84",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "weapon-generalist",
+      "referenceId": "01a0dcf4-8db3-70e6-abd6-583a2834dd5b",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Finesse, +5 Health, +10 Stamina, +1 Initiative, +2 Precision",
+  "energyIncrease": 0,
+  "healthIncrease": 5,
+  "defenseIncrease": 0,
+  "finesseIncrease": 1,
+  "resolveIncrease": 0,
+  "staminaIncrease": 10,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 2,
+  "initiativeIncrease": 1,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

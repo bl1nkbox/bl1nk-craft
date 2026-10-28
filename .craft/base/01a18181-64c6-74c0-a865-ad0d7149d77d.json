@@ -1,0 +1,44 @@
+{
+  "name": "Endure Punishment",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/7bf4c94d-bae1-4db5-aaa8-d7ca05b30bb8",
+    "generation": {
+      "prompt": "A minimalist vector icon symbolizing \"Endure Punishment.\" The composition features a stylized, muscular arm crossed in a defensive bracing position, forming a solid shield-like barrier. The design uses bold, simple geometric shapes to convey strength, rigidity, and immovability. A two-tone palette consists of a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Spend 2 Stamina to gain resistance to Physical damage until the start of your next turn. You cannot move during the turn you use this feat.",
+  "xpCost": 12,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "titan-break",
+      "referenceId": "019f000e-4944-748c-8ff9-21aafa5d9bdf",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Physical resistance with action and movement cost.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "iron-posture",
+      "referenceId": "019f000e-32e2-7dc8-a32b-cc8351e573f8",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Stamina"
+}

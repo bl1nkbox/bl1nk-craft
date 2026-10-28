@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "28388b9b-faf0-4776-8844-fe1b4b979b84"
+  },
+  "cost": 5000,
+  "kind": "Armor",
+  "name": "Warlord's Plate",
+  "slot": "Torso",
+  "stat": "Might",
+  "tags": [
+    "armor",
+    "torso"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/9d1b0d86-b5e9-4437-b92b-7b5ea4064eb5",
+    "generation": {
+      "prompt": "Anime digital art of a full set of Warlord's Plate armor, centered as a product render on a plain black background. The armor consists of imposing, heavy matte-black steel plating with clean dark ink linework and bold cel shading. Thick, rugged forest-green leather straps and weathered padding secure the plates. The design is bulky and intimidating, featuring high-contrast highlights on the metallic edges and flat color blocks. Professional object render, dimensional form, high-detail fantasy gear, isolated on black.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:47:23.976Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +10 Stamina, +2 Defense, Defense uses Might.",
+  "rarity": "Very Rare",
+  "setting": "Fantasy",
+  "costUnit": {
+    "slug": "gold",
+    "referenceId": "01a022d5-5bc7-72cd-bfe9-23b21c54cf5e",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Might",
+  "description": "Imposing matte-black plate armor with heavy green straps and rugged padding.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": true,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 2,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 10,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

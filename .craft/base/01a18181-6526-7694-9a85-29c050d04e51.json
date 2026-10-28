@@ -1,0 +1,37 @@
+{
+  "name": "Kinetic Dart",
+  "tags": [
+    "enhanced-speed",
+    "speed",
+    "ranged"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/2000de7a-8be2-4489-80d7-1a3cc0c14a8f",
+    "generation": {
+      "prompt": "A flat vector icon of a Kinetic Dart, depicted as a sharp, stylized projectile of pure energy streaking forward. The composition features a sleek, aerodynamic needle-shape with bold, trailing speed lines to convey rapid forward motion. Lineless design using bold simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Physical damage, 30 ft range, attack roll.",
+  "xpCost": 2,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "kinetic-ricochet",
+      "referenceId": "2fccc4c0-1dbc-4417-93ab-7da409024bc5",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "kinetic-barrage",
+      "referenceId": "a6c7ad61-fa30-4c6e-8129-28a1611946a6",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "You throw kinetic force at one target at speed.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

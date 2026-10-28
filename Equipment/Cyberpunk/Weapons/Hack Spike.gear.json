@@ -1,0 +1,72 @@
+{
+  "$craft": {
+    "referenceId": "5f6df6fc-475a-4bd9-b24f-f78dc5d906a3"
+  },
+  "cost": 25000,
+  "kind": "Weapon",
+  "name": "Hack Spike",
+  "slot": "Held",
+  "stat": "Might",
+  "tags": [
+    "held",
+    "melee",
+    "weapon"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/9476b98e-b8d1-4c1f-8561-b80e08193df0",
+    "generation": {
+      "prompt": "Anime digital art, product-shot render of a \"Hack Spike\" weapon centered on a plain black background. The weapon is a lethal, reinforced steel spike with a jagged, serrated profile. Vivid red data conduits are embedded along the length of the metallic shaft, glowing with internal energy. The grip is wrapped in tight, industrial black cord where the circuitry ends. High contrast cel shading, bold flat color blocks, and clean dark ink linework. The steel has a brushed industrial texture, while the red conduits provide a sharp, luminous contrast. Dimensional form, sharp edges, cyberpunk aesthetic, professional object illustration.",
+      "status": "success",
+      "finishedAt": "2026-09-17T17:19:07.128Z"
+    }
+  },
+  "range": "5 ft",
+  "damage": 4,
+  "effect": "While equipped: +3 damage to melee Energy Feats. On a hit, Might Save or Sunder until the end of its next turn. 1 Action, 3 times per day: restore 5 Health to yourself.",
+  "rarity": "Legendary",
+  "setting": "Cyberpunk",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "Physical",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "Reinforced steel spike with a jagged profile and red data conduits laid along the shaft. Cord wraps the grip where the conduits stop. Every kill feeds a jolt of stolen charge back into its wielder.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 3,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

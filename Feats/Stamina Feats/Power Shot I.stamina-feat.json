@@ -1,0 +1,30 @@
+{
+  "$craft": {
+    "referenceId": "019fd804-9421-772e-87d5-be02921c1644"
+  },
+  "name": "Power Shot I",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/d2a6af56-686a-4620-8f56-804958c24354",
+    "generation": {
+      "prompt": "A bold graphic symbol representing \"Power Shot,\" depicting a stylized, high-impact projectile or energy burst radiating outward from a central focal point. The design features sharp, aggressive shards and jagged kinetic lines that suggest a powerful concussive blast and knockback effect. The symbol is centered within a thick, distressed red square border, set against a solid black background. Below the central symbol, a clean Roman numeral \"I\" is positioned. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-08-06T17:38:08.367Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Physical damage, 30 ft range, attack roll. On hit, Might Save or the target is knocked back 5 ft.",
+  "xpCost": 4,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "power-shot-ii",
+      "referenceId": "019fd804-9421-772e-87d5-c2c04d42ca4c",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Power Shot I: a Stamina-powered feat. 2 Physical damage, 30 ft range, attack roll. On hit, Might Save or the target is knocked back 5 ft. Costs 2 Stamina per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

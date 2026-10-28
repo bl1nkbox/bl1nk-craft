@@ -1,0 +1,32 @@
+{
+  "name": "Concussive Clap",
+  "tags": [
+    "enhanced-durability",
+    "durability",
+    "area"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/f773410d-2af4-403f-8167-6789a142571e",
+    "generation": {
+      "prompt": "Flat vector icon of two stylized hands clapping together, creating a powerful, symmetrical shockwave of expanding concentric arcs. Bold, simple shapes with a high-contrast, lineless design. Two-tone palette: solid indigo-violet symbol centered on a near-black background. Flat colors only, no gradients, no glow, no shading. Minimalist composition focusing on the kinetic energy of the impact. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "2 Physical damage, 10 ft cube, placed with its edge within 5 ft of you, Might Save, half damage on a successful save. Targets that fail are also Prone until the end of their next turn.",
+  "xpCost": 20,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "forceful-repulsion",
+      "referenceId": "835cfacc-5e51-4255-8430-21845560e59f",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "You release a wave of concussive force around you.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

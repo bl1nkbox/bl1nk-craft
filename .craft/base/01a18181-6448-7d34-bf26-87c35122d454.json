@@ -1,0 +1,32 @@
+{
+  "name": "Tailwind Strike",
+  "tags": [
+    "aeromancy",
+    "air",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/3062fb45-734d-43fb-8d69-3da0b0c0c4a2",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized clenched fist striking forward, enveloped by sharp, sweeping aerodynamic wind swirls and curved air currents to represent a powerful gust. Lineless design using bold simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat colors only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "3 Physical damage, melee, attack roll.",
+  "xpCost": 5,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "blustering-shove",
+      "referenceId": "e1fc7a1d-4fc0-4156-9b47-cafb7167a4e9",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Wind adds weight behind your blow.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

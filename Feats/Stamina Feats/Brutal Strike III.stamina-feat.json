@@ -1,0 +1,45 @@
+{
+  "$craft": {
+    "referenceId": "019edd28-5377-7264-a801-db4fc736ffb4"
+  },
+  "name": "Brutal Strike III",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/abd57fd8-acf8-486e-ab3a-0d9ed40e12ff",
+    "generation": {
+      "prompt": "A stylized, powerful fist impacting a surface with explosive force, symbolizing a crushing blow. The composition is a dynamic close-up focusing on the point of impact, with sharp, angular shockwaves radiating outward to convey immense physical power and momentum. No text, no labels, no watermarks. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "4 Physical damage, melee, attack roll. On hit, Might Save or the target has Disadvantage on its next attack before the end of its next turn.",
+  "xpCost": 8,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "brutal-strike-iv",
+      "referenceId": "019edd28-5dd6-7754-a97b-a136fb0ff82a",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "efficient-brutal-strike",
+      "referenceId": "019edd2d-2462-79a4-8498-323265ea7324",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Brutal Strike III: a Stamina-powered feat. 4 Physical damage, melee, attack roll. On hit, Might Save or the target has Disadvantage on its next attack before the end of its next turn. Costs 4 Stamina per use.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "brutal-strike-ii",
+      "referenceId": "019edd28-4c8e-79ac-92fc-cb707f378045",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

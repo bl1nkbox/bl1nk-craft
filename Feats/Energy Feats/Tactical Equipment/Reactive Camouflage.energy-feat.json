@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "db5af804-5407-4484-ba97-6dc4a4c98d71"
+  },
+  "name": "Reactive Camouflage",
+  "tags": [
+    "tactical-equipment",
+    "equipment",
+    "stealth"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/cb1da914-ef6c-4d5f-81c9-3048fc7d73ac",
+    "generation": {
+      "prompt": "A flat vector icon of a stylized humanoid silhouette partially dissolving into geometric shards, representing a cloaking effect. The figure is composed of bold, simple shapes with a clean, lineless aesthetic. High contrast composition featuring a solid indigo-violet symbol centered on a near-black background. Flat colors only, no gradients, no glow, no shading. Minimalist tactical design. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:19:57.344Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Become Hidden for 1 minute. Attacking ends it.",
+  "xpCost": 10,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "personal-cloaking-field",
+      "referenceId": "dd47a395-7f7e-46e4-8c6d-83197d18cf2b",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Your suit matches what is behind you.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Energy"
+}

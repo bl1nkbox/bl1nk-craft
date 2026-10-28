@@ -1,0 +1,33 @@
+{
+  "name": "Frost Grasp Sweep (2 targets)",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/2541c13d-103b-4e0b-adc2-abedc0be39d4",
+    "generation": {
+      "prompt": "A bold graphic symbol representing \"Frost Grasp Sweep,\" centered within a stylized denim blue square outline against a solid black background. The symbol features a central off-white crystalline core with two sharp, aggressive shards of ice sweeping outward in a wide arc, evoking a frozen melee strike. Shards of ice-blue and muted red accent the motion. Below the symbol, a clean Roman numeral \"X\" is rendered in off-white. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-08-06T17:33:40.539Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "3 Cold damage, up to 2 targets, melee, attack roll. Targets hit must pass a Might Save or be chilled, losing half their movement until the start of your next turn.",
+  "xpCost": 7,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "frost-grasp-sweep-3-targets",
+      "referenceId": "019fd804-9421-772e-87d5-7dfa2f8a65a4",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Frost Grasp Sweep (2 targets): a Mana-powered feat. 3 Cold damage, up to 2 targets, melee, attack roll. Targets hit must pass a Might Save or be chilled, losing half their movement until the start of your next turn. Costs 3 Mana per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "frost-grasp-ii",
+      "referenceId": "019fd804-9421-772e-87d5-6e1a8d5db0b3",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

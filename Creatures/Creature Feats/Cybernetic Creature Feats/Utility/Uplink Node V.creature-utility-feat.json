@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "019f5e5f-0039-746e-9411-62e618ab9daf"
+  },
+  "name": "Uplink Node V",
+  "rank": "A",
+  "effect": "+2 to its attack rolls while a networked ally is within 10 ft of its target",
+  "featRank": 0.5,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [
+    {
+      "slug": "uplink-node-vi",
+      "referenceId": "019f5e5f-0039-746e-9411-65ecdfc90b3b",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "description": "An antenna cluster ties this unit into Center's local mesh. Every networked thrall sees what every other one sees — and they strike together.",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "uplink-node-iv",
+      "referenceId": "019f5e5f-0039-746e-9411-5cc2d124b21c",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

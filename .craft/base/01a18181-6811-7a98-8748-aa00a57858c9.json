@@ -1,0 +1,32 @@
+{
+  "name": "Burrow IV",
+  "rank": "B",
+  "effect": "Burrow speed equal to its Move",
+  "featRank": 0.4,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [
+    {
+      "slug": "burrow-v",
+      "referenceId": "019ee2cf-716a-7994-9694-798f32908261",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "description": "",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "burrow-iii",
+      "referenceId": "019ee2cf-325b-77f4-8f46-239aa4cb655c",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

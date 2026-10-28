@@ -1,0 +1,70 @@
+{
+  "$craft": {
+    "referenceId": "9da3968d-e2d0-45cd-ba21-7209b0ae67ca"
+  },
+  "cost": 4000,
+  "kind": "Worn",
+  "name": "Optimizer Power Belt",
+  "slot": "Belt",
+  "stat": "Might",
+  "tags": [
+    "belt"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/88039f59-fd8d-4fa9-966e-85426e0281e6",
+    "generation": {
+      "prompt": "A high-tech Optimizer Power Belt isolated against a solid black background. The belt is constructed from industrial matte-black carbon fiber and reinforced olive green webbing, featuring a heavy-duty mechanical buckle with an integrated amber energy core. Small pneumatic pistons and circuitry conduits run along the strap, suggesting mechanical enhancement and stamina optimization. The composition is a clean, centered product shot of the accessory. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette- denim blue, asphalt gray, warm off-white tones, asphalt gray, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no accidental text, no logo, watermark, label, or typography.",
+      "status": "success",
+      "finishedAt": "2026-06-24T01:05:50.890Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +1 Might. 1 Action, twice per day: restore 4 Stamina to yourself.",
+  "rarity": "Very Rare",
+  "setting": "Sci-Fi",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A carbon-fiber belt with olive webbing and a heavy buckle housing an amber energy core.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 1,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

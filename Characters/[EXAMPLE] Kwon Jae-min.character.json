@@ -1,0 +1,181 @@
+{
+  "$craft": {
+    "referenceId": "019f4343-a714-7658-b743-5db404122b79"
+  },
+  "Mana": 0,
+  "back": {
+    "slug": "guardian-vest",
+    "referenceId": "c4374b83-b3b0-492b-94b9-7b98d60991c1",
+    "fileTypeSlug": "gear"
+  },
+  "face": {
+    "slug": "gyro-visor",
+    "referenceId": "1abecc23-7575-44b0-b28f-c33167414b93",
+    "fileTypeSlug": "gear"
+  },
+  "name": "[EXAMPLE] Kwon Jae-min",
+  "pack": [
+    {
+      "slug": "ballistic-vest",
+      "referenceId": "f32123ac-c6df-422d-86d6-914707e2efca",
+      "fileTypeSlug": "gear"
+    },
+    {
+      "slug": "energy-glaive",
+      "referenceId": "ad957a0f-365c-45e3-bf69-4fca2be060fc",
+      "fileTypeSlug": "gear"
+    }
+  ],
+  "rank": "D",
+  "drive": "He wants to bring every member of his squad home. He is afraid of the one call he gets wrong.",
+  "hands": {
+    "slug": "focus-ring",
+    "referenceId": "140ee5f8-ea6c-4341-b46f-fa4adf0c9df0",
+    "fileTypeSlug": "gear"
+  },
+  "notes": "D-Rank Tactician. Squad leader of Strike Team HAETAE, SABLE Seoul Response.",
+  "torso": {
+    "slug": "concealed-vest",
+    "referenceId": "04b403b5-1018-42cc-907f-93836060f951",
+    "fileTypeSlug": "gear"
+  },
+  "voice": "rex",
+  "Energy": 0,
+  "rawWit": 2,
+  "Stamina": 26,
+  "concept": "A former pro gamer who calls fights like tournament matches",
+  "faction": {
+    "slug": "example-project-sable",
+    "referenceId": "019f42c1-5c71-72b4-a5b8-fa4714cf40a6",
+    "fileTypeSlug": "faction"
+  },
+  "offHand": {
+    "slug": "unarmed",
+    "referenceId": "5f4d40a6-52f0-4dc9-afd6-a6af8b1d0d2e",
+    "fileTypeSlug": "gear"
+  },
+  "species": {
+    "slug": "human",
+    "referenceId": "019ee1a6-d185-702c-846a-923b412b5f1f",
+    "fileTypeSlug": "species"
+  },
+  "currency": 130,
+  "lorePage": {
+    "slug": "example-project-sable",
+    "referenceId": "019f00f0-d5af-7bbc-9350-bd821bdc3b3f",
+    "fileTypeSlug": "lore"
+  },
+  "mainHand": {
+    "slug": "javelin",
+    "referenceId": "e4726e26-4af3-40fb-a5aa-3511957a3401",
+    "fileTypeSlug": "gear"
+  },
+  "manaFeat": [],
+  "rawMight": 1,
+  "archetype": {
+    "slug": "tactician",
+    "referenceId": "019ee1ad-de83-7420-922f-29b2d6738d42",
+    "fileTypeSlug": "archetype"
+  },
+  "reference": {
+    "slug": "reference-sheet",
+    "referenceId": "019ef6a1-ee9f-74e0-8fba-9eaab5a37954",
+    "fileTypeSlug": "reference"
+  },
+  "appearance": "He is a lean, sharp-featured young man of 23, with an immaculate black undercut and cool dark brown eyes, his gray SABLE field coat chalked with formation diagrams.",
+  "background": "Known as \"Gambit\". Seoul's top-ranked strategy gamer until SABLE's talent scouts noticed his tournament instincts worked even better on live Outbreak footage.",
+  "energyFeat": [],
+  "experience": 2,
+  "rawFinesse": 2,
+  "rawManaMax": 0,
+  "description": "Squad HAETAE's boy-general, a former pro gamer who calls containment fights like tournament matches and has never once looked rattled on comms.",
+  "generalFeat": [
+    {
+      "slug": "guard-duty",
+      "referenceId": "9c950e22-7878-473e-99f2-8d7051dd846c",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "university-degree",
+      "referenceId": "b56ab21e-59db-4005-9465-6695695e414b",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "alert",
+      "referenceId": "019edd1b-9d58-7f0c-98cf-b1512dcb8972",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "creature-read",
+      "referenceId": "019f006e-9342-7de0-9e1c-b28d24b56311",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "weakness-note",
+      "referenceId": "019f006e-9d28-7298-a5c6-b99ec6c146ab",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "lucky",
+      "referenceId": "019edd1b-a614-7d68-a3ff-3101fc2c5147",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "insightful",
+      "referenceId": "019edd1a-d5e0-7acc-94d3-230cb4ab83a8",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "athlete",
+      "referenceId": "019edd1a-cf15-7c24-9d82-0aa3c0134efe",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "flank-signal",
+      "referenceId": "01a0dcf4-8db3-70e6-abd6-62de38b3635a",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "battlefield-survey",
+      "referenceId": "01a0dcf4-8db3-70e6-abd6-5dc777ec6c0f",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "personality": "Cocky, calculating, secretly terrified of losing anyone.",
+  "staminaFeat": [
+    {
+      "slug": "burst-step",
+      "referenceId": "019f000e-a598-72c4-8ccc-5e84d4530abc",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "measured-cut",
+      "referenceId": "019f0052-4c02-7650-b1b2-798663b99e92",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "sweeping-strike-i",
+      "referenceId": "019edd28-2396-728c-b84a-346634c8a2d5",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "call-opening",
+      "referenceId": "019f006e-610a-79d4-adf9-459ebf33e121",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "second-wind-i",
+      "referenceId": "019edd2c-04cc-70b0-b078-3befc6f461ae",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "currencyType": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "rawEnergyMax": 0,
+  "rawHealthMax": 16,
+  "currentHealth": 21,
+  "rawStaminaMax": 16
+}

@@ -1,0 +1,39 @@
+{
+  "$craft": {
+    "referenceId": "3940beb7-926d-4419-84e8-e239f8713e06"
+  },
+  "name": "Fast",
+  "tags": [
+    "speed"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/f47092b7-b9e7-40c4-b269-92564f5ee3f4",
+    "generation": {
+      "prompt": "A flat vector icon of a stylized running figure in mid-stride, captured in a dynamic pose of extreme speed. The design uses bold, simple, lineless shapes, with abstract wind streaks trailing behind the silhouette to convey rapid motion. High contrast composition. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain +15 ft Speed.",
+  "xpCost": 15,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "superhuman-speed",
+      "referenceId": "87e239e9-8130-4a62-beb5-8f1732d45761",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "You are among the fastest people anyone present has seen move.",
+  "resourceCost": 3,
+  "actionEconomy": "Free Action, Once per turn",
+  "prerequisites": [
+    {
+      "slug": "quick",
+      "referenceId": "89ca552e-f73b-4b17-8b5f-aad01c536f9d",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "b0434a4c-b6db-46a1-88fb-5b417df8e4ed"
+  },
+  "name": "Planar Gateway",
+  "tags": [
+    "spatial-manipulation",
+    "space",
+    "utility"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/e54ede11-8905-4b9a-882a-633fc3f85b7d",
+    "generation": {
+      "prompt": "Flat vector icon of a Planar Gateway, consisting of a bold, stylized circular portal frame with a contrasting void center. The composition uses simple, geometric shapes and high contrast to represent a tear in space. Lineless design, two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no gradients, no glow, no shadows. Minimalist symmetry, clean edges, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Open a gateway 20 ft wide to any place on Earth you have been or can clearly picture. It stays open for 1 minute and anyone can walk through it in either direction.",
+  "xpCost": 22,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You open a full gateway to anywhere in the world.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "greater-warp",
+      "referenceId": "f927edf9-1afd-413e-9499-61f4b9afd877",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

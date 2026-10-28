@@ -1,0 +1,18 @@
+{
+  "$craft": {
+    "referenceId": "019f5e5f-0039-746e-940f-bd63c83a0488"
+  },
+  "name": "Force Lash",
+  "rank": "C",
+  "effect": "+1 Might",
+  "featRank": 0.2,
+  "upgradesTo": [],
+  "description": "An invisible limb of pressure and will. Cameras record the victims folding around nothing at all.",
+  "witIncrease": 0,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, 1 target within 15 ft, 2d6+Might to hit, 3 Physical damage; on hit, the target is pulled 10 ft closer or knocked Prone (creature's choice).",
+  "mightIncrease": 1,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "finesseIncrease": 0
+}

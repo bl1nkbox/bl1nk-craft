@@ -1,0 +1,45 @@
+{
+  "$craft": {
+    "referenceId": "019edd2c-11ef-7aa8-a709-967e9449c81c"
+  },
+  "name": "Second Wind III",
+  "tags": [
+    "toughness",
+    "endurance"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/a842f1e2-8261-41a4-b28a-2968ecd72f27",
+    "generation": {
+      "prompt": "A bold, stylized vector icon symbolizing resilience and endurance. The image features a clenched fist punching upward or a stylized heart entwined with a sturdy knot, representing the act of steadying oneself and recovering strength. Composition is centered and symmetrical. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "Grit your teeth and steady yourself, restore 6 Health, self.",
+  "xpCost": 8,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "second-wind-iv",
+      "referenceId": "019edd2c-1bbd-7c9c-9252-f808151d51e4",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "rallying-cry-3-allies",
+      "referenceId": "019edd2c-2cfd-7364-98f9-7ca111cc3a5a",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Second Wind III: a Stamina-powered feat. Grit your teeth and steady yourself, restore 6 Health, self. Costs 3 Stamina per use.",
+  "resourceCost": 3,
+  "actionEconomy": "2 Actions",
+  "prerequisites": [
+    {
+      "slug": "second-wind-ii",
+      "referenceId": "019edd2c-09d4-75f8-a63f-cbc6f2bdb218",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

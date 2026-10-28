@@ -1,0 +1,55 @@
+{
+  "$craft": {
+    "referenceId": "84cf125b-2758-4415-a879-b287986ed833"
+  },
+  "name": "Musician",
+  "tags": [
+    "performance"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/ace32ac7-d336-4476-a5a2-0a4546ab2367",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized lute or lyre, lineless design using bold simple shapes. The composition is centered and minimalist. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat colors only, high contrast, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:00:49.550Z"
+    }
+  },
+  "effect": "Passive. Permanent +1 Influence (Persuade). Your playing earns you a meal and a bed in any town with a tavern.",
+  "xpCost": 10,
+  "upgradesTo": [
+    {
+      "slug": "professional-musician",
+      "referenceId": "b5e332b0-bc1f-4ffc-93c7-e8f89919035e",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "description": "You play, and people are happy to listen.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 1,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

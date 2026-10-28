@@ -1,0 +1,18 @@
+{
+  "$craft": {
+    "referenceId": "019f5e5f-0039-746e-9410-c467081c2a36"
+  },
+  "name": "Buzzsaw Rush",
+  "rank": "D",
+  "effect": "+1 Might",
+  "featRank": 0.15,
+  "upgradesTo": [],
+  "description": "Spinning saw discs replace both hands. The thrall accelerates and simply does not stop at the target.",
+  "witIncrease": 0,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, move up to its speed in a line then 1 target, 2d6+Might to hit, 2 Physical damage (must move 10+ ft first).",
+  "mightIncrease": 1,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "finesseIncrease": 0
+}

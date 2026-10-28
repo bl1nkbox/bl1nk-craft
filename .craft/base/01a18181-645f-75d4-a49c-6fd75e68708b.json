@@ -1,0 +1,38 @@
+{
+  "name": "Lightning Storm",
+  "tags": [
+    "electromancy",
+    "lightning",
+    "area"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/ad4a02d9-ed10-4b38-8f86-e017827d2c9d",
+    "generation": {
+      "prompt": "Flat vector icon of a lightning storm, featuring several jagged, bold lightning bolts striking downward in a symmetrical, stylized arrangement. Lineless design with bold simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat colors only, no glow, no gradients, no shading. Minimalist geometric composition representing electrical energy and area-of-effect magic. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "60 ft",
+  "effect": "4 Lightning damage, 20 ft cube, 60 ft range, Finesse Save, half damage on a successful save.",
+  "xpCost": 40,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "catastrophic-discharge",
+      "referenceId": "a446cd45-de1f-45e0-a2f4-43117831af8f",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You bring lightning down across an area.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "static-beam",
+      "referenceId": "024703c4-a235-4e46-b4a3-c4251cee3ee7",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "86737a12-12a5-410b-9743-b6aef08f6f1a"
+  },
+  "name": "Corporate Spy",
+  "genre": "Cyberpunk",
+  "rarity": "Common",
+  "playsLike": "You walk into rival offices wearing someone else's face. You talk your way to the files and walk out.\n\nStarting feats: Holo Mask and Office Cover.\n\nThis archetype uses the Cloak Field, Holo-Decoy and Charmed Field branches.",
+  "description": "Corporate spies steal secrets from one megacorp for another. They live under false names, and their employers deny they exist when they get caught.",
+  "lieIncrease": 2,
+  "witIncrease": 1,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "holo-mask",
+      "referenceId": "01a0dcf4-8db3-70e6-abd3-41e823feddc9",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "office-cover",
+      "referenceId": "01a0dcf4-8db3-70e6-abd3-44380e21925d",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Wit, +10 Energy, +1 Stealth, +1 Awareness, +2 Influence (Lie), +1 Influence (Persuade)",
+  "energyIncrease": 10,
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 1,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 1,
+  "awarenessIncrease": 1,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Telekinesis",
+  "tags": [
+    "telekinesis",
+    "psychic"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/99c5739c-75b3-4f4d-90b7-e8e9e9cef401",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized human hand silhouette suspended in mid-air, fingers curved in a gripping motion, centered around a floating geometric sphere that is visibly buckling and collapsing inward from an invisible force. Lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "60 ft",
+  "effect": "3 Magic damage, 60 ft range, attack roll. On a hit, Might Save or Restrained until the end of its next turn.",
+  "xpCost": 15,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "greater-telekinesis",
+      "referenceId": "d2c8f9c3-acc7-4eb3-a8c7-53e83c3260fd",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You seize and crush things at a distance as easily as with your hands.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "minor-telekinesis",
+      "referenceId": "3f6ade84-5b74-462a-8651-88deccb4e223",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

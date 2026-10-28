@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "10207e8b-d632-4a94-9fd6-f8642dce7dfc"
+  },
+  "name": "Slick Defense",
+  "tags": [
+    "cryomancy",
+    "ice",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/746495dd-d9aa-483e-be0d-3c38e3ff19e7",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized, jagged patch of ice spreading across a ground surface, depicted with bold simple shapes and a lineless design. A single high-contrast silhouette of a frozen crystalline shard bursting upward from a slick, frozen plane. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, high contrast, minimalist geometric composition. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "One target, 30 ft range, Finesse Save or Prone until the end of its next turn.",
+  "xpCost": 4,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "slick-terrain",
+      "referenceId": "dff0d2cf-61f8-4078-a55a-e1b7e1e83447",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You freeze the ground under something.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

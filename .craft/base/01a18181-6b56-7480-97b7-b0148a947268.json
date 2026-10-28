@@ -1,0 +1,31 @@
+{
+  "name": "Mass Restrained Hex",
+  "tags": [
+    "combat",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/0158bd8b-c28d-4536-9f73-a6abf3b0e2c1",
+    "generation": {
+      "prompt": "A minimalist conceptual illustration of two humanoid silhouettes bound together by thick, intersecting magical shackles and spectral chains. The composition is centered and symmetrical, focusing on the feeling of immobilization and control. No text, no labels, no watermarks. Flat vector icon, lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:32:11.057Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Might Save or Restrained until the end of their next turn, up to 2 targets, 30 ft range.",
+  "xpCost": 6,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Mass Restrained Hex: a Mana-powered feat. Might Save or Restrained until the end of their next turn, up to 2 targets, 30 ft range. Costs 1 Mana per use.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "restrained-hex",
+      "referenceId": "019edd4c-f126-71e8-8be6-6ce2612561ae",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

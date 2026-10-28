@@ -1,0 +1,43 @@
+{
+  "$craft": {
+    "referenceId": "019f006d-c6ec-73e0-86ae-b56606b9b667"
+  },
+  "name": "Purifying Touch",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/36617d73-1440-4077-90d2-a8c0ecd4164d",
+    "generation": {
+      "prompt": "A minimalist graphic symbol representing \"Purifying Touch,\" centered inside a bold, stylized denim blue square outline against a solid black background. The symbol consists of a luminous, warm off-white circular core emanating sharp, stylized shards of light and purifying energy that pierce outward in a dynamic, radial composition. Accents of red and olive green geometric sparks flicker around the periphery of the light. Below the central symbol, a bold Roman numeral \"X\" is rendered in warm off-white. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:57:05.605Z"
+    }
+  },
+  "range": "5 ft",
+  "effect": "Spend 1 Mana to remove Poisoned, Frightened, or Charmed from yourself or one adjacent ally.",
+  "xpCost": 6,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "sanctuary-glow",
+      "referenceId": "019f006d-d93f-7e58-bb34-0886b14c6a8f",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Cleanse branch with defined conditions.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "revealing-light",
+      "referenceId": "019f006d-c4c2-7a18-bd4d-20b81d2decd5",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Mana"
+}

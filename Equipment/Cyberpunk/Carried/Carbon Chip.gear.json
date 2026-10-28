@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "f3719c62-54c6-425a-8542-dd8998ebb9ec"
+  },
+  "cost": 10,
+  "kind": "Carried",
+  "name": "Carbon Chip",
+  "slot": "Carried",
+  "stat": "Might",
+  "tags": [
+    "carried",
+    "gear"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/4c1e7dc2-dbfe-4c56-a120-40742bbf611a",
+    "generation": {
+      "prompt": "Anime digital art, product-shot render of a small, rectangular cyberpunk carbon-fiber chip centered on a plain black background. The chip is crafted from matte black carbon-fiber with a visible woven texture, featuring intricate, glowing gold circuitry etched across its surface in sharp, geometric patterns. Clean dark ink linework, bold cel shading, and high contrast. Dimensional form with a slight isometric tilt to show thickness. Flat color blocks, vivid gold against deep black, high-tech aesthetic.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:49:03.982Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "",
+  "rarity": "Common",
+  "setting": "Cyberpunk",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A small black carbon-fiber chip etched with gold circuitry.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

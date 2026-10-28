@@ -1,0 +1,21 @@
+{
+  "$craft": {
+    "referenceId": "019f5d97-844b-756c-bab7-4260897aa7c4"
+  },
+  "deck": {
+    "slug": "standard-52-card-deck",
+    "referenceId": "019f5d98-87f0-74ac-be5c-d4c1c5ac3e9e",
+    "fileTypeSlug": "deck"
+  },
+  "name": "10 of Clubs",
+  "rank": "10",
+  "suit": "Clubs",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/1b5cdb2f-15bd-40c5-bd5a-634933d73569/images/baf5b6c6-babd-4e17-bbc1-eccfeb67cb9d",
+    "generation": {
+      "prompt": "A high-detail fantasy playing card illustration for the 10 of Clubs. In the center, ten ornate, stylized clover-shaped clubs are arranged in a symmetrical, artistic pattern. Each club is rendered as a carved piece of ancient polished mahogany wood with intricate gold filigree inlay and glowing emerald gemstones embedded in the centers. The background is a rich, weathered parchment texture with subtle mystical sigils etched into the edges. The art style features crisp black ink linework and soft, layered watercolor textures in the style of Mike Schley, blending deep forest greens, burnished golds, and warm sepia tones. Soft drop shadows give the clubs a three-dimensional embossed effect. High-resolution fantasy cartography aesthetic, elegant borders, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-13T22:48:52.782Z"
+    }
+  }
+}

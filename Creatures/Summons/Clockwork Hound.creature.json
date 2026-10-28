@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "01a0dcfe-ee31-73c9-8911-3225b11d63db"
+  },
+  "name": "Clockwork Hound",
+  "rank": {
+    "slug": "summon-rank-ii",
+    "referenceId": "019f294a-6e81-700c-ae4e-c0ecdbd45706",
+    "fileTypeSlug": "creature-rank"
+  },
+  "tags": [
+    "summoned"
+  ],
+  "rawWit": 0,
+  "rawMight": -1,
+  "rawFinesse": 1,
+  "description": "A wind-up hound of brass and steel. Its metal body turns aside blows. It is built by the Clockwork Hound feat.",
+  "utilityFeat": [],
+  "rawHealthMax": -4,
+  "currentHealth": 6,
+  "defensiveFeat": [
+    {
+      "slug": "hardened-chassis",
+      "referenceId": "019f5e5f-0039-746e-9410-9b2224d3be7e",
+      "fileTypeSlug": "creature-defensive-feat"
+    }
+  ],
+  "offensiveFeat": [
+    {
+      "slug": "bite-ii",
+      "referenceId": "019ee2b4-e43e-7a08-bd2e-f5d27ff20207",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ]
+}

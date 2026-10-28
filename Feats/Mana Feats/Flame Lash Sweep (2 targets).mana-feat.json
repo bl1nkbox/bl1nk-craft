@@ -1,0 +1,36 @@
+{
+  "$craft": {
+    "referenceId": "019fd804-9421-772e-87d5-58303cec91ca"
+  },
+  "name": "Flame Lash Sweep (2 targets)",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/6c51f2f4-13e9-4ab9-9d6a-a39929f57422",
+    "generation": {
+      "prompt": "A graphic symbol representing a \"Flame Lash Sweep,\" featuring a central circular core from which two sweeping, stylized arcs of fire erupt outward in a wide, symmetrical crescent. The flames are rendered as sharp, aggressive shards and jagged streaks of red and warm off-white, conveying kinetic motion and searing heat. The entire emblem is centered within a thin, stylized denim-blue square border, set against a solid, void-black background. Below the symbol, a bold Roman numeral \"X\" is centered. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-08-06T17:33:40.539Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "3 Fire damage, up to 2 targets, melee, attack roll. Targets hit must pass a Finesse Save or be Burning for up to 3 turns.",
+  "xpCost": 7,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "flame-lash-sweep-3-targets",
+      "referenceId": "019fd804-9421-772e-87d5-5cd60e4390f2",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Flame Lash Sweep (2 targets): a Mana-powered feat. 3 Fire damage, up to 2 targets, melee, attack roll. Targets hit must pass a Finesse Save or be Burning for up to 3 turns. Costs 3 Mana per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "flame-lash-ii",
+      "referenceId": "019fd804-9421-772e-87d5-4ccb2f3d2a08",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

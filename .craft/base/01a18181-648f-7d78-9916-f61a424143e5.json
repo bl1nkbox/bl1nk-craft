@@ -1,0 +1,38 @@
+{
+  "name": "Gravity Well",
+  "tags": [
+    "reality-warping",
+    "reality",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/f53d47eb-1c21-4f8d-8e12-185566e84933",
+    "generation": {
+      "prompt": "Flat vector icon of a Gravity Well, featuring a dense, collapsing sphere at the center with sharp, inward-curving arrows pressing down from all directions to symbolize crushing force and intense gravitational pressure. Lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "1 Physical damage, 10 ft cube, 30 ft range, Might Save, half damage on a successful save. Targets that fail are also Restrained until the end of their next turn.",
+  "xpCost": 12,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "gravity-inversion",
+      "referenceId": "ae29f112-2ff8-4f90-8176-923be38c4aa9",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You increase gravity inside an area, crushing and pinning everything in it.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "gravity-nudge",
+      "referenceId": "f0285a28-f756-47cc-a2e4-3deed20a476f",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

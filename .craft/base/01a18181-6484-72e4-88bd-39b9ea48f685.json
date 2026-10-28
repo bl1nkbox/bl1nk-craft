@@ -1,0 +1,26 @@
+{
+  "name": "Elemental Translocation",
+  "tags": [
+    "primordial",
+    "primordial",
+    "movement"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/1dcb7b53-f281-4508-997b-bf463a76be7f",
+    "generation": {
+      "prompt": "Flat vector icon of a humanoid silhouette dissolving into a swirling vortex of elemental particles and reforming in a second position, depicting a seamless teleportation loop. Lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Teleport up to 90 ft to a space you can see. Alternatively step into fire, water, bare earth or open air and come out of the same element up to 150 ft away.",
+  "xpCost": 20,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You dissolve into your elements and reform elsewhere.",
+  "resourceCost": 3,
+  "actionEconomy": "Free Action, Once per turn",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

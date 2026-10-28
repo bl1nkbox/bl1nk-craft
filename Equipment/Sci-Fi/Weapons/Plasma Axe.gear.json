@@ -1,0 +1,72 @@
+{
+  "$craft": {
+    "referenceId": "d88dc9f3-4192-42cb-8612-8784d96b8e4e"
+  },
+  "cost": 250,
+  "kind": "Weapon",
+  "name": "Plasma Axe",
+  "slot": "Held",
+  "stat": "Might",
+  "tags": [
+    "held",
+    "melee",
+    "weapon"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/09b61e7b-8687-4c7e-b2a4-28c534036bbd",
+    "generation": {
+      "prompt": "Anime digital art, high-contrast object render of a sci-fi Plasma Axe centered on a plain black background. The weapon features a heavy, matte black industrial handle and a reinforced, front-heavy metallic head. A searing, vibrant red plasma blade erupts from the cutting edge, casting a sharp crimson glow on the dark metal. Clean dark ink linework, cel shading, and bold flat color blocks. Product-shot framing, dimensional form with detailed mechanical textures, no background elements.",
+      "status": "success",
+      "finishedAt": "2026-09-17T17:19:07.128Z"
+    }
+  },
+  "range": "5 ft",
+  "damage": 1,
+  "effect": "Free Action, once per day: restore 3 Stamina to yourself.",
+  "rarity": "Uncommon",
+  "setting": "Sci-Fi",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "Energy",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "Axe with a black handle and a reinforced head carrying an edge of red plasma. The head is front-heavy and pulls through the swing.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

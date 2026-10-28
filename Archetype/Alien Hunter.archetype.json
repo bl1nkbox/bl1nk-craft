@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "f0e360fa-95a8-4eb1-9782-d030a731bab2"
+  },
+  "name": "Alien Hunter",
+  "genre": "Sci-Fi",
+  "rarity": "Common",
+  "playsLike": "You hunt the dangerous creatures of alien worlds. You know where they are weak and you carry a harpoon to pin them down.\n\nStarting feats: Xeno Anatomy and Barbed Harpoon.\n\nThis archetype uses the Piercing Strike and Monster Scholar branches.",
+  "description": "Alien hunters are hired by colonies to clear out predators and by collectors to bring back live specimens. They study every creature they kill.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "xeno-anatomy",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-38d403b81dec",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "barbed-harpoon",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-35757d564df1",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 1,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Might, +10 Stamina, +1 Endurance, +2 Awareness, +2 Knowledge",
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 10,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 2,
+  "enduranceIncrease": 1,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 2,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

@@ -1,0 +1,14 @@
+{
+  "code": "C",
+  "name": "C Rank",
+  "baseWit": 0,
+  "featMax": 7,
+  "featMin": 5,
+  "baseMove": 30,
+  "baseMight": 1,
+  "baseHealth": 8,
+  "baseActions": 2,
+  "baseFinesse": 0,
+  "description": "",
+  "threatValue": 5
+}

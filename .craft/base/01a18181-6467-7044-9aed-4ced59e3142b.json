@@ -1,0 +1,32 @@
+{
+  "name": "Rock Shards",
+  "tags": [
+    "geomancy",
+    "earth",
+    "area"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/371e7a4e-50dc-47f7-9f56-a22322c0808b",
+    "generation": {
+      "prompt": "Flat vector icon of a conical blast of jagged rock shards and geometric stone fragments erupting outward. Lineless design using bold, simple shapes to represent a spray of earth and debris. High contrast composition. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "2 Physical damage, 15 ft cone, placed with its edge within 5 ft of you, Finesse Save, half damage on a successful save.",
+  "xpCost": 12,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You spray a heavier cone of rock fragments.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "stone-shards",
+      "referenceId": "3fef9ee6-0e2d-4bad-9ad9-4fce17fae2b8",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

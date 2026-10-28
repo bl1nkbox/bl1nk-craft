@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "18d8816e-dd7c-492e-b6a5-a0e5c99ed91b"
+  },
+  "cost": 150,
+  "kind": "Worn",
+  "name": "Carbon Leg Plating",
+  "slot": "Legs",
+  "stat": "Might",
+  "tags": [
+    "legs",
+    "worn"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/9f3cb860-4fbb-4ae1-bfa5-2770781786b9",
+    "generation": {
+      "prompt": "Anime digital art, product shot of a pair of Carbon Leg Plating. Segmented, high-tech carbon fiber shells designed to clip over the thighs and shins, featuring a matte black woven texture and sharp, angular geometry. The plating is held together by industrial metallic clips and reinforced straps. Clean dark ink linework, bold cel shading, and high contrast. The gear is positioned dead-center on a solid black background, showcasing a dimensional 3D form with a cyberpunk aesthetic. Flat color blocks, professional anime render, no background elements.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:49:03.982Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +5 Health.",
+  "rarity": "Uncommon",
+  "setting": "Cyberpunk",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "Segmented carbon shells clipped over the thigh and shin.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 5,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

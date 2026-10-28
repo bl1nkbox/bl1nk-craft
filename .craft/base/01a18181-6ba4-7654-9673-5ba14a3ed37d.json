@@ -1,0 +1,27 @@
+{
+  "name": "Efficient Frost Grasp",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/d637a958-65c7-4d04-8946-0f9baf74a6de",
+    "generation": {
+      "prompt": "A bold graphic symbol representing \"Efficient Frost Grasp\" centered within a stylized blue square outline against a solid black background. The symbol depicts a stylized, frozen hand or claw clutching a shard of jagged ice, rendered with sharp, aggressive geometric angles and radiating frost spikes. A Roman numeral \"X\" is positioned centered below the symbol. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-08-06T17:33:40.539Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "4 Cold damage, melee, attack roll. On hit, Might Save or the target is chilled, losing half its movement until the start of your next turn.",
+  "xpCost": 17,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Efficient Frost Grasp: a Mana-powered feat. 4 Cold damage, melee, attack roll. On hit, Might Save or the target is chilled, losing half its movement until the start of your next turn. Costs 0 Mana per use.",
+  "resourceCost": 0,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "frost-grasp-iii",
+      "referenceId": "019fd804-9421-772e-87d5-73381c3df708",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

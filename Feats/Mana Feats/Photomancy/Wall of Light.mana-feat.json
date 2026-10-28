@@ -1,0 +1,29 @@
+{
+  "$craft": {
+    "referenceId": "2c421476-5b44-42a3-b7cd-963b6bc51051"
+  },
+  "name": "Wall of Light",
+  "tags": [
+    "photomancy",
+    "light",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/1b2af8fe-179d-4f12-81a0-af067c651729",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized, monolithic wall of hard light, depicted as a sharp vertical rectangular slab with clean geometric edges. The composition is centered and minimalist, utilizing bold simple shapes and high contrast. Lineless design. Two-tone palette: a solid indigo-violet symbol against a near-black background. Flat color only, no glow, no gradients, no shading. no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Raise a wall of hard light up to 30 ft long and 10 ft high at a point within 30 ft. It blocks movement and sight for 1 minute.",
+  "xpCost": 16,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You raise a standing wall of hard light.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

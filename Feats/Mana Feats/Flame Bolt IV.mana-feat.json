@@ -1,0 +1,36 @@
+{
+  "$craft": {
+    "referenceId": "019edd48-3a80-774c-918e-74f7a6d97f06"
+  },
+  "name": "Flame Bolt IV",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/54012b44-c66f-4d53-8f94-98c285d01315",
+    "generation": {
+      "prompt": "A minimalist, bold graphic symbol representing \"Flame Bolt IV.\" The central icon is a stylized, sharp-edged projectile of fire, depicted as a collection of jagged, explosive shards and intersecting geometric streaks radiating from a central circular core. The symbol is centered within a thick, distressed denim-blue square frame. Below the symbol, a clean, serif Roman numeral \"IV\" is positioned. The entire composition is set against a solid, deep black background. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:54:49.838Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "4 Fire damage, 30 ft range, attack roll. On hit, Finesse Save or Burning for up to 3 turns.",
+  "xpCost": 23,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "flame-bolt-v",
+      "referenceId": "019edd48-4121-7538-bef0-cf7e4d03ac7a",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Flame Bolt IV: a Mana-powered feat. 4 Fire damage, 30 ft range, attack roll. On hit, Finesse Save or Burning for up to 3 turns. Costs 4 Mana per use.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "flame-bolt-iii",
+      "referenceId": "019edd48-30c2-7734-864d-54f818e9844a",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

@@ -1,0 +1,39 @@
+{
+  "name": "Hundred-Step Finish",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/661fb4b1-c3a5-4cb1-a1f6-b924a1291a19",
+    "generation": {
+      "prompt": "A bold graphic symbol representing a high-speed mobility strike, centered within a stylized red square outline against a solid black background. The symbol features an explosive, radial burst of sharp, jagged shards and kinetic streaks emanating from a central red core, suggesting a blur of motion and precision strikes. Below the symbol, a large, weathered off-white Roman numeral \"X\" is positioned. The composition is symmetrical and aggressive, evoking a sense of extreme velocity and impact. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:46:00.091Z"
+    }
+  },
+  "range": "5 ft",
+  "effect": "Spend 3 Stamina and move up to 60ft. During this move, make one Finesse attack against up to two different creatures you pass within 5ft of. Each hit deals weapon damage. You cannot end this movement in an occupied space.",
+  "xpCost": 22,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Capstone mobility strike with two attacks and clear positioning limits.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "mirage-trail",
+      "referenceId": "019f000e-bc47-7138-9df0-5afa424b8c56",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "line-break",
+      "referenceId": "019f000e-c4f4-7dbc-8b7e-2366692ea8a0",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Stamina"
+}

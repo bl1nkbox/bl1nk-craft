@@ -1,0 +1,16 @@
+{
+  "name": "Phalanx Master",
+  "rank": "A",
+  "effect": "Allies within 10 ft gain +1 Defense",
+  "featRank": 0.6,
+  "upgradesTo": [],
+  "description": "It arranges bodies the way an engineer arranges load-bearing walls. Its formation is the fortification.",
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0
+}

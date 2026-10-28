@@ -1,0 +1,19 @@
+{
+  "$craft": {
+    "referenceId": "019f5dbe-1de3-73cc-8861-3e73ccae28a8"
+  },
+  "name": "Jester",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/1b5cdb2f-15bd-40c5-bd5a-634933d73569/images/c0ed5fe4-6db9-4621-adb3-510258107e49",
+    "focalPoint": {
+      "x": 0.5337136528408691,
+      "y": 0.0408756666658348
+    },
+    "generation": {
+      "prompt": "A high-detail character illustration of a whimsical yet sinister Jester, centered in a dynamic pose. The Jester wears a motley outfit of deep violet and burnt orange silk, with ornate gold embroidery and small silver bells that seem to chime. One hand holds a deck of hovering, glowing tarot cards, while the other gestures with a mischievous, knowing smirk. The character sports a classic three-pointed fool's cap with drooping ends. \n\nThe art style is high-detail hand-drawn cartography in the style of Mike Schley, featuring crisp black ink linework with soft, layered watercolor textures. A vibrant yet grounded color palette emphasizes the rich fabrics against a neutral, parchment-like background. Soft drop shadows provide depth, creating a polished TTRPG asset feel. High resolution, focused on intricate fabric textures and expressive facial detail. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-13T23:17:15.497Z"
+    }
+  },
+  "description": "You have Advantage on d20 Tests for the next 72 hours, or you can draw two additional cards beyond your declared draws."
+}

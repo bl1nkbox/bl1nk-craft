@@ -1,0 +1,18 @@
+{
+  "$craft": {
+    "referenceId": "019f5e5f-0039-746e-9410-e63aeed4fc03"
+  },
+  "name": "Overclock Frenzy",
+  "rank": "S",
+  "effect": "+2 Might",
+  "featRank": 0.4,
+  "upgradesTo": [],
+  "description": "Center strips the frame's safety governors remotely. The body moves faster than its own joints can survive — Center does not care.",
+  "witIncrease": 0,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, make three separate melee strikes, 2d6+Might to hit each, 3 Physical damage each; until the start of its next turn it has -1 Defense (systems overheated).",
+  "mightIncrease": 2,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "finesseIncrease": 0
+}

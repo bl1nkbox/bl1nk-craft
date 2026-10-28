@@ -1,0 +1,15 @@
+{
+  "name": "Mind Sting",
+  "rank": "D",
+  "effect": "+1 Wit",
+  "featRank": 0.15,
+  "upgradesTo": [],
+  "description": "A needle of alien thought pushed straight into the target's mind. Victims describe it as remembering a pain that never happened.",
+  "witIncrease": 1,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, 1 target within 30 ft, Wit save vs 8 or take 2 Magic damage and have -1 to its next attack roll.",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "finesseIncrease": 0
+}

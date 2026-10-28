@@ -1,0 +1,47 @@
+{
+  "name": "Military Service",
+  "tags": [
+    "human-feat",
+    "temperament",
+    "military"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a09d79-b778-7cb8-ba10-166780ab3a4f/images/4c91f83d-494f-4fdc-ab00-6c65d0d92edd",
+    "generation": {
+      "prompt": "A flat vector icon for the ability \"Military Service\": a military dog tag on a chain. No text, no labels, no watermarks.",
+      "status": "success",
+      "startedAt": "2026-09-21T05:22:20.411Z",
+      "finishedAt": "2026-09-21T05:22:30.895Z"
+    }
+  },
+  "effect": "Passive. Permanent +3 Resolve.",
+  "xpCost": 6,
+  "description": "You served as a soldier. Fear and pressure do not move you as easily as they move other people. A Human Feat. Humans choose two Human Feats free when they build the character, and can learn more later for 6 XP each. Other species cannot take it.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 3,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

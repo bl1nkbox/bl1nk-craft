@@ -1,0 +1,72 @@
+{
+  "$craft": {
+    "referenceId": "31cddf24-e84e-47f7-ace3-2af01b2b1d18"
+  },
+  "cost": 250,
+  "kind": "Weapon",
+  "name": "Singularity Shiv",
+  "slot": "Held",
+  "stat": "Finesse",
+  "tags": [
+    "held",
+    "melee",
+    "weapon"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/6da3eb3b-f504-47f6-800c-c1367f0b4799",
+    "generation": {
+      "prompt": "Anime digital art of a Singularity Shiv, a compact sci-fi folding knife, dead-center on a plain black background. The knife features a matte grey industrial handle with clean dark ink linework and bold cel shading. The unfolded blade is a shimmering, translucent obsidian, with its cutting edge visually warping and rippling like a gravitational lens, bending the space around it. High contrast, flat color blocks, product-shot framing. Dimensional form with realistic material textures of brushed metal and distorted spacetime energy. No text, logos, or watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:36:22.116Z"
+    }
+  },
+  "range": "5 ft",
+  "damage": 1,
+  "effect": "+2 on Precision rolls to sabotage machines and drones.",
+  "rarity": "Uncommon",
+  "setting": "Sci-Fi",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "Energy",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "Compact folding blade in a grey handle, its cutting edge rippling where it bends spacetime. Closed, it passes for an ordinary pocket knife.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

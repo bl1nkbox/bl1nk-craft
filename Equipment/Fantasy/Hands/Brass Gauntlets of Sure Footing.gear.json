@@ -1,0 +1,70 @@
+{
+  "$craft": {
+    "referenceId": "b85d2a10-c680-4d93-98e1-7a78c37fc5ee"
+  },
+  "cost": 4000,
+  "kind": "Worn",
+  "name": "Brass Gauntlets of Sure Footing",
+  "slot": "Hands",
+  "stat": "Might",
+  "tags": [
+    "hands"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/00a694ca-7aee-4410-8aca-9c0d2dc843b3",
+    "generation": {
+      "prompt": "Anime digital art of a pair of heavy Brass Gauntlets of Sure Footing, centered on a plain black background. The gauntlets are crafted from polished, golden-yellow brass with thick, reinforced knuckles and wide, supportive armored cuffs. The design is chunky and industrial with visible rivets and heavy plating. Clean dark ink linework, bold cel shading, and high-contrast flat color blocks. Professional product-shot framing, dimensional 3D form with metallic luster and material detail. No text, no background elements, just the armored gloves.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:56:21.313Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +2 Exertion. You climb at full Speed.",
+  "rarity": "Very Rare",
+  "setting": "Fantasy",
+  "costUnit": {
+    "slug": "gold",
+    "referenceId": "01a022d5-5bc7-72cd-bfe9-23b21c54cf5e",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "Heavy brass gauntlets with reinforced knuckles and wide supportive cuffs.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 2,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

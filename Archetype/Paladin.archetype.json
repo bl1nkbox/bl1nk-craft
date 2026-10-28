@@ -1,0 +1,53 @@
+{
+  "$craft": {
+    "referenceId": "8f756534-16cb-4ead-8712-e0926d8ef78e"
+  },
+  "name": "Paladin",
+  "genre": "Fantasy",
+  "rarity": "Uncommon",
+  "playsLike": "You are a holy knight bound by an oath. You stand in front, strike down evil and keep your allies brave.\n\nStarting feats, pick two: Oathbound Smite, Laying On Hands or Aura of Resolve.\n\nThis archetype uses the Enhanced Durability, Searing Weapon and Second Wind branches.",
+  "description": "Paladins are knights who swear an oath to a god or a sacred cause. Their faith hardens their bodies and gives weight to their blows. Temples and noble orders train them to guard the weak.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "oathbound-smite",
+      "referenceId": "01a0dcf4-8db3-70e6-abd4-30bcb32d9d15",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "laying-on-hands",
+      "referenceId": "01a0dcf4-8db3-70e6-abd4-2d7dd600349e",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "aura-of-resolve",
+      "referenceId": "01a0dcf4-8db3-70e6-abd4-2af26528351d",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 1,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Might, +5 Health, +10 Stamina, +1 Defense, +1 Resolve",
+  "energyIncrease": 0,
+  "healthIncrease": 5,
+  "defenseIncrease": 1,
+  "finesseIncrease": 0,
+  "resolveIncrease": 1,
+  "staminaIncrease": 10,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

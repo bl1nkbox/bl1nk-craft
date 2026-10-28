@@ -1,0 +1,27 @@
+{
+  "name": "Efficient Storm Bolt",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/bd6e5c77-8690-43dd-af59-faa350ac4e23",
+    "generation": {
+      "prompt": "A bold graphic illustration of a powerful lightning bolt striking downward, stylized as a sharp, jagged geometric symbol of electric energy. The bolt is composed of intersecting shards and kinetic lines, radiating from a central focal point of intense power. The composition is centered and symmetrical, framed within a thick, stylized denim-blue square border against a solid, deep black background. At the bottom center, below the symbol, is a clean, off-white Roman numeral \"X\". Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, and dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:57:05.605Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "3 Lightning damage, 30 ft range, attack roll. On hit, Might Save or the target is jolted, suffering Disadvantage on its next attack before the end of its next turn.",
+  "xpCost": 17,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Efficient Storm Bolt: a Mana-powered feat. 3 Lightning damage, 30 ft range, attack roll. On hit, Might Save or the target is jolted, suffering Disadvantage on its next attack before the end of its next turn. Costs 0 Mana per use.",
+  "resourceCost": 0,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "storm-bolt-iii",
+      "referenceId": "019edd4a-4c6a-73cc-b186-da0bdad42c45",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Crippling Grasp",
+  "tags": [
+    "enhanced-strength",
+    "strength",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/428500bc-f822-4c22-8bb9-2349488df416",
+    "generation": {
+      "prompt": "A flat vector icon of a powerful, clenched fist crushing a thick iron chain, with links snapping under the pressure. Lineless design using bold, simple shapes and high contrast. The composition is centered and minimalist. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no shading. no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "2 Physical damage, melee, attack roll. On a hit, Might Save or Restrained until the end of its next turn.",
+  "xpCost": 10,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Your grip crushes what it closes on.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

@@ -1,0 +1,70 @@
+{
+  "$craft": {
+    "referenceId": "b90c6ec6-1e8a-4e9b-8216-25feb1d2d8a4"
+  },
+  "cost": 25000,
+  "kind": "Worn",
+  "name": "Steady Harness",
+  "slot": "Belt",
+  "stat": "Might",
+  "tags": [
+    "belt"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/999a61ef-91b1-4cc9-a4f3-e9350e5c6642",
+    "generation": {
+      "prompt": "Anime digital art of a Steady Harness, a high-end tactical gear piece. The item is a heavy-duty harness crafted from matte black reinforced nylon and weathered dark leather, featuring a chunky, industrial brushed-steel buckle and various organized utility pouches with reinforced stitching. Product-shot framing, the harness is centered and rendered with dimensional form on a solid black background. Clean dark ink linework, sharp cel shading, bold flat color blocks, and high contrast. Professional gear render, no background elements, no mannequins, just the object.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:47:23.976Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +2 Wit. You cannot be Frightened.",
+  "rarity": "Legendary",
+  "setting": "Modern",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A heavy tactical nylon and leather harness with a sturdy metal buckle and organized pouches, worn to keep a cool head in any crisis.",
+  "lieIncrease": 0,
+  "witIncrease": 2,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

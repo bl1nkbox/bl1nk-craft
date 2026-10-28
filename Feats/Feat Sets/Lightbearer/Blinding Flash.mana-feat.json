@@ -1,0 +1,43 @@
+{
+  "$craft": {
+    "referenceId": "019f006d-ddfb-731c-9428-9507d31e35e1"
+  },
+  "name": "Blinding Flash",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/462afcb5-73a7-4dea-8024-a3c35ba5bc53",
+    "generation": {
+      "prompt": "A bold graphic symbol representing \"Blinding Flash\" centered on a solid black background. The symbol consists of a brilliant, off-white central orb erupting with sharp, jagged shards of light and explosive geometric rays that pierce outward in all directions. Some shards are accented in deep red and olive green. The entire composition is enclosed within a clean, stylized denim-blue square outline. Below the symbol, a sharp, off-white Roman numeral \"X\" is centered. The composition is flat and impactful, utilizing high contrast and a poster-like aesthetic. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:57:05.605Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 2 Mana and make a Wit attack against each creature in a 10ft cube within 30ft. On hit, deal 1 Magic damage and the target has -1 on attack rolls until the start of your next turn.",
+  "xpCost": 14,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "dawn-mantle",
+      "referenceId": "019f006d-e955-7e00-b637-322676397654",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Area light debuff without introducing a permanent blind condition.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "radiant-bolt",
+      "referenceId": "019f006d-d144-7f48-ab46-32f39db55037",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Mana"
+}

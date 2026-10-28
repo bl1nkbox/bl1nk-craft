@@ -1,0 +1,34 @@
+{
+  "$craft": {
+    "referenceId": "019edd2d-0c19-798c-a418-45ca095a0268"
+  },
+  "name": "Efficient Crushing Strike",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/2b671c7d-1268-4099-bf5e-70706f9a8acf",
+    "generation": {
+      "prompt": "A minimalist graphic symbol representing a crushing blow: a heavy, stylized gauntlet or warhammer slamming downward with immense force, creating a sharp, geometric shockwave beneath it to signify a staggering impact. The composition is centered and symmetrical, utilizing a stark two-tone palette of solid indigo-violet and deep black. No gradients, no glow, and no shading. Flat vector icon, lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "4 Physical damage, melee, attack roll. On hit, Might Save or the target is knocked Prone until the end of its next turn.",
+  "xpCost": 14,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Efficient Crushing Strike: a Stamina-powered feat. 4 Physical damage, melee, attack roll. On hit, Might Save or the target is knocked Prone until the end of its next turn. Costs 1 Stamina per use.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "crushing-strike-iii",
+      "referenceId": "019edd27-e8a6-7864-ace9-5d1a37be30f6",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

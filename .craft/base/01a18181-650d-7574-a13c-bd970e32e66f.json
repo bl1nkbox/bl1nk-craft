@@ -1,0 +1,59 @@
+{
+  "name": "Professional Musician",
+  "tags": [
+    "performance",
+    "profession"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/e50eb77b-73c9-45ca-8851-e98242dace4b",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized musical treble clef merged with a professional conductor's baton, lineless bold simple shapes, high contrast. A solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:00:49.550Z"
+    }
+  },
+  "effect": "Passive. Permanent +2 Influence (Persuade). You can sight-read any piece of music and find paid work in any town with a venue.",
+  "xpCost": 14,
+  "upgradesTo": [
+    {
+      "slug": "virtuoso",
+      "referenceId": "915200f4-373a-47f0-a35c-549422e85e3f",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "description": "You do this for a living and you are properly good.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "musician",
+      "referenceId": "84cf125b-2758-4415-a879-b287986ed833",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 2,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

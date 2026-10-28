@@ -1,0 +1,40 @@
+{
+  "name": "Steel Rhythm",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/3155c2e8-eb2b-4d77-bfc3-1761578ef8e1",
+    "generation": {
+      "prompt": "A bold graphic symbol representing \"Steel Rhythm,\" centered on a solid black background. The symbol consists of a sharp, stylized circular core resembling a gear or a clock face, intersected by aggressive, jagged spikes and a horizontal waveform resembling a heart rate monitor or a sonic vibration. The entire composition is encased within a weathered, distressed red square outline. At the bottom center, beneath the symbol, is a large, sharp Roman numeral \"X\". The art features high-contrast shadow blocks, simplified geometric shapes, and a distressed, tactile texture. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:46:00.091Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "Once per turn as a Free Action, after you hit with a melee weapon attack, spend 1 Stamina to gain +1 Defense until the start of your next turn. This does not apply if you used another defense-modifying feat this turn.",
+  "xpCost": 12,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "duelist-finish",
+      "referenceId": "019f0052-6d77-715c-9a1a-863244eb2df0",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Attack-to-defense tempo without reactions.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 1,
+  "actionEconomy": "Free Action, Once per turn",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "guarded-footwork",
+      "referenceId": "019f0052-56ff-7d24-89a2-fbd83f9c8d1a",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Stamina"
+}

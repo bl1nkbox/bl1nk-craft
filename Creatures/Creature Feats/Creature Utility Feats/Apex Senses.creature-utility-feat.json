@@ -1,0 +1,23 @@
+{
+  "$craft": {
+    "referenceId": "019ee2d4-adde-7060-8358-535b7b65c7cb"
+  },
+  "name": "Apex Senses",
+  "rank": "S",
+  "effect": "Blindsight 60 ft; cannot be surprised; ignores invisibility and Hidden within range",
+  "featRank": 0.65,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

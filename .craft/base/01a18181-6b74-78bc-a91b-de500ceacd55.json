@@ -1,0 +1,38 @@
+{
+  "name": "Pulse Beam (30 ft line)",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/f54f6cf9-153d-40e2-ba5e-500db0e23c8d",
+    "generation": {
+      "prompt": "A minimalist flat vector icon depicting a concentrated, linear energy discharge. A sharp, horizontal beam of power cuts across the frame, originating from a small circular focal point on the left and extending in a straight, precise line to the right, representing a 30 ft range. The composition is centered and symmetrical. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Energy damage, 30 ft line, 30 ft range, Finesse Save, half damage on a successful save.",
+  "xpCost": 25,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "pulse-beam-50-ft-line",
+      "referenceId": "019edd54-62fb-7334-898f-2310b034fc82",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Pulse Beam (30 ft line): an Energy-powered feat. 2 Energy damage, 30 ft line, 30 ft range, Finesse Save, half damage on a successful save. Costs 2 Energy per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "pulse-shot-ii",
+      "referenceId": "019edd51-2a72-7774-9955-65c8f9935be2",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

@@ -1,0 +1,41 @@
+{
+  "$craft": {
+    "referenceId": "019edd54-3fc5-7f8c-ab44-d49405b2fc31"
+  },
+  "name": "Cryo Beam (30 ft line)",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/ebd44803-d3af-41ba-9b7d-8122c1dc821f",
+    "generation": {
+      "prompt": "A flat vector icon representing a \"Cryo Beam,\" featuring a sharp, linear blast of freezing energy extending horizontally. The composition is a minimalist, symmetrical symbol of a concentrated beam of ice and frost cutting through a void. A solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Cold damage, 30 ft line, 30 ft range, Might Save, half damage on a successful save. Targets that fail are Restrained until the start of your next turn.",
+  "xpCost": 25,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "cryo-beam-50-ft-line",
+      "referenceId": "019edd54-776d-7bc0-a8bb-04112c0e2088",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Cryo Beam (30 ft line): an Energy-powered feat. 2 Cold damage, 30 ft line, 30 ft range, Might Save, half damage on a successful save. Targets that fail are Restrained until the start of your next turn. Costs 2 Energy per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "cryo-shot-ii",
+      "referenceId": "019edd51-fb2b-781c-8d48-a3a8276e87df",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

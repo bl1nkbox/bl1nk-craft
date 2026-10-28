@@ -1,0 +1,38 @@
+{
+  "name": "Arise (Shadow Warrior)",
+  "tags": [
+    "necromancy",
+    "death",
+    "summon"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/917bda8a-9560-498a-9b6c-512ec6fc04b0",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized spectral warrior rising from a grave, depicted as a bold silhouette. The composition features a sharp, angular shadow figure emerging upwards, clutching a jagged sword. Lineless design using bold simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Summon 2 Summon Rank I shadow warriors within 30 ft for 1 minute. Each one uses the Shadow Warrior creature file. They act on your turn and do what you tell them.",
+  "xpCost": 14,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "arise-shadow-mage",
+      "referenceId": "4428f80e-43cd-4e36-9949-47446d47aa4d",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You raise a fresher corpse as a stronger shadow.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "arise-shadow-soldier",
+      "referenceId": "127e3b78-7401-446b-978f-9a7dd8e74389",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

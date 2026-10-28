@@ -1,0 +1,40 @@
+{
+  "$craft": {
+    "referenceId": "019edd27-f2e6-7c8c-aba9-d40db196924f"
+  },
+  "name": "Crushing Strike V",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/bd000ee0-4139-4e69-b416-0c71e30e94b9",
+    "generation": {
+      "prompt": "A minimalist vector icon depicting a massive, stylized warhammer slamming downward into a cracked surface, symbolizing a crushing blow. The composition is a centered, powerful vertical strike with sharp, jagged fragments flying outward to represent impact and staggered momentum. Flat design, two-tone palette: solid indigo-violet symbol on a near-black background, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "6 Physical damage, melee, attack roll. On hit, Might Save or the target's movement is halved until the end of its next turn.",
+  "xpCost": 28,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "crushing-strike-vi",
+      "referenceId": "019edd28-9564-7510-aac1-949b070902c6",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Crushing Strike V: a Stamina-powered feat. 6 Physical damage, melee, attack roll. On hit, Might Save or the target's movement is halved until the end of its next turn. Costs 6 Stamina per use.",
+  "resourceCost": 6,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "crushing-strike-iv",
+      "referenceId": "019edd27-ef9d-759c-8dc4-ac8e0801582c",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

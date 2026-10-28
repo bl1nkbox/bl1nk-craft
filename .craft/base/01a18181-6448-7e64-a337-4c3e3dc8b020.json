@@ -1,0 +1,26 @@
+{
+  "name": "Tailwind",
+  "tags": [
+    "aeromancy",
+    "air",
+    "support"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/a1a36be7-4f81-449f-850a-122a13e5ca11",
+    "generation": {
+      "prompt": "Flat vector icon of a \"Tailwind\" magic ability. The design features bold, simple shapes depicting three streamlined, parallel curving wind streaks sweeping forward to represent a sustained current of air and speed. Lineless composition, high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no gradients, no glow, no shading. Minimalist graphic symbol, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "You and every ally within 30 ft gain +30 ft Speed for 1 minute.",
+  "xpCost": 26,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You lay a sustained current of wind along a route.",
+  "resourceCost": 3,
+  "actionEconomy": "Free Action, Once per turn",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

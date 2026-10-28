@@ -1,0 +1,30 @@
+{
+  "$craft": {
+    "referenceId": "019edd4e-581b-7cb8-84b2-d37ef2ad27fc"
+  },
+  "name": "Efficient Frost Bolt",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/4f358a71-0bd7-4054-b967-a1d382d34aa5",
+    "generation": {
+      "prompt": "A stylized, graphic emblem representing \"Efficient Frost Bolt.\" The central symbol is a sharp, crystalline shard of ice frozen in a dynamic, radial burst of frost and energy. The design is composed of aggressive, geometric shapes and jagged spikes radiating from a cold core. The emblem is enclosed within a bold, stylized denim blue square outline. Below the symbol, a clean Roman numeral \"X\" is centered. The entire composition is set against a solid, deep black background. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:54:49.838Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "3 Cold damage, 30 ft range, attack roll. On hit, Might Save or the target is chilled, losing half its movement until the start of your next turn.",
+  "xpCost": 17,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Efficient Frost Bolt: a Mana-powered feat. 3 Cold damage, 30 ft range, attack roll. On hit, Might Save or the target is chilled, losing half its movement until the start of your next turn. Costs 0 Mana per use.",
+  "resourceCost": 0,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "frost-bolt-iii",
+      "referenceId": "019edd48-5b8d-7904-afae-b5fb11449784",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

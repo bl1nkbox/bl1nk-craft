@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "2f7949ea-f483-4dba-b3c0-a3c682ed8f72"
+  },
+  "cost": 4000,
+  "kind": "Carried",
+  "name": "Thermdamp Deck",
+  "slot": "Carried",
+  "stat": "Might",
+  "tags": [
+    "carried",
+    "gear"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/a18ccb2e-43b0-40a5-9b84-c9e298f9a6cd",
+    "generation": {
+      "prompt": "Anime digital art, product-shot render of a Thermdamp Deck centered on a plain black background. The item is a thick, rectangular reinforced composite industrial deck plate made of matte grey carbon-fiber and brushed steel. Integrated into the surface are glowing orange heating coils weaving in geometric patterns, flanked by sharp, vertical metallic heat-sink fins. Clean dark ink linework, bold cel shading, and high-contrast flat color blocks. High-tech cyberpunk aesthetic, focusing on the dimensional form and industrial materials of the gear. No text, logos, or watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:49:54.193Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +1 Wit. Resistance to Cold damage.",
+  "rarity": "Very Rare",
+  "setting": "Cyberpunk",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A thick reinforced composite deck plate with integrated heating coils and heat-sink fins.",
+  "lieIncrease": 0,
+  "witIncrease": 1,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

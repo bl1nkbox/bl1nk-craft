@@ -1,0 +1,45 @@
+{
+  "name": "Pilot",
+  "genre": "Sci-Fi",
+  "rarity": "Common",
+  "playsLike": "You fly anything with an engine, from a cargo shuttle to a fighter. In the air or in space, you are the fastest thing around.\n\nStarting feats: Any Helm and Strafing Run.\n\nThis archetype uses the Jetpack, Kinetic Shot and Overclock branches.",
+  "description": "Pilots fly the shuttles, fighters and freighters that hold settled space together. A good one is worth more to a crew than the ship itself.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "any-helm",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-b3966c537f98",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "strafing-run",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-b56e51dfbd31",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Finesse, +10 Energy, +2 Initiative, +2 Mobility",
+  "energyIncrease": 10,
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 1,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 2,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 2,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

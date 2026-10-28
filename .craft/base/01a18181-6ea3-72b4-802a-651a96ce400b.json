@@ -1,0 +1,39 @@
+{
+  "name": "Element Bolt",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/457c29bf-2fd1-4cf2-bbd0-bed53777b90e",
+    "generation": {
+      "prompt": "A bold graphic symbol representing \"Element Bolt,\" featuring a central white orb of pure energy emitting sharp, jagged shards of fire-red, lightning-white, acid-green, and frost-blue energy. The shards explode outward in a symmetrical, radial burst of power. The entire symbol is encased within a thick, stylized denim-blue square outline, set against a solid, deep black background. Below the symbol, a centered Roman numeral \"X\" is rendered in a clean, off-white serif font. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:59:07.237Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Choose Fire, Cold, Lightning, or Acid when you use this feat. Spend 1 Mana and make a Wit attack against one target within 30ft. On hit, deal 1 damage of the chosen elemental type.",
+  "xpCost": 2,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "element-ward",
+      "referenceId": "019f0052-e678-7f74-8df7-546a04817416",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "element-burst",
+      "referenceId": "019f0052-ee2e-7e4c-b4cb-66b741e46847",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Flexible basic elemental attack using official damage types.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Mana"
+}

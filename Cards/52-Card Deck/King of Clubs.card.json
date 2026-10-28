@@ -1,0 +1,21 @@
+{
+  "$craft": {
+    "referenceId": "019f5d97-8487-7270-ab0e-1d784eb45678"
+  },
+  "deck": {
+    "slug": "standard-52-card-deck",
+    "referenceId": "019f5d98-87f0-74ac-be5c-d4c1c5ac3e9e",
+    "fileTypeSlug": "deck"
+  },
+  "name": "King of Clubs",
+  "rank": "King",
+  "suit": "Clubs",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/1b5cdb2f-15bd-40c5-bd5a-634933d73569/images/a1c9c13a-4aef-48d4-9afd-658d0f9c5fac",
+    "generation": {
+      "prompt": "A full-body fantasy illustration for a playing card depicting the King of Clubs. The character is a regal, battle-hardened warrior king clad in ornate plate armor etched with clover motifs and heavy emerald-green velvet robes. He holds a massive, stylized war-mace shaped like a three-leaf clover, crafted from blackened iron and gold. He stands in a commanding pose against a stylized, symmetrical backdrop of heraldic banners and iron portcullises. \n\nThe art style is high-detail hand-drawn fantasy art with crisp black ink linework and soft, layered watercolor textures. The color palette is vibrant yet grounded, focusing on deep greens, burnished golds, and steel greys. Soft drop shadows provide depth to the character and his gear. The composition is centered and symmetrical, designed for a vertical playing card layout. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-13T22:40:43.006Z"
+    }
+  }
+}

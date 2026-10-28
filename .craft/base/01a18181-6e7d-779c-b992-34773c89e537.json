@@ -1,0 +1,50 @@
+{
+  "name": "Nanite Host",
+  "genre": "Cyberpunk",
+  "rarity": "Rare",
+  "playsLike": "Billions of tiny machines live in your blood. They mend you, armor you and eat through anything you point them at.\n\nStarting feats, pick two: Swarm Mend, Nanite Skin or Gray Cloud.\n\nThis archetype uses the Repair and Power Armor branches.",
+  "description": "Nanite hosts are the survivors of corporate trials that most test subjects did not live through. The machines in their blood answer to them now, and the corporation wants them back.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "swarm-mend",
+      "referenceId": "01a0dcf4-8db3-70e6-abd3-7ee92795a885",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "nanite-skin",
+      "referenceId": "01a0dcf4-8db3-70e6-abd3-7a69fca2864f",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "gray-cloud",
+      "referenceId": "01a0dcf4-8db3-70e6-abd3-774da2d41346",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 1,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Might, +5 Health, +10 Energy, +2 Endurance",
+  "energyIncrease": 10,
+  "healthIncrease": 5,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 2,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

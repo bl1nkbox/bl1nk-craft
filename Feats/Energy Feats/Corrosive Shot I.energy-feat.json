@@ -1,0 +1,40 @@
+{
+  "$craft": {
+    "referenceId": "019edd52-bcc5-7454-bd3e-44b7173113b8"
+  },
+  "name": "Corrosive Shot I",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/65e6d296-fab6-42e2-854d-61c4ff238bee",
+    "generation": {
+      "prompt": "A minimalist vector icon representing a \"Corrosive Shot.\" The composition features a stylized, sharp projectile or bolt of energy streaking forward, leaving a trail of melting, caustic droplets and eroding chemical splashes. The design is centered and symmetrical, emphasizing a sense of precision and decay. The image uses only a two-tone palette: a solid indigo-violet symbol set against a stark, near-black background. No gradients, no glow, no shading, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "1 Acid damage, 30 ft range, attack roll. On hit, Finesse Save or the target suffers Sunder until the start of your next turn.",
+  "xpCost": 2,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "corrosive-shot-ii",
+      "referenceId": "019edd52-c605-7a90-823e-cb29673e4c43",
+      "fileTypeSlug": "energy-feat"
+    },
+    {
+      "slug": "corrosive-sunder-shot-i",
+      "referenceId": "019edd55-00ec-733c-8006-7d154f604001",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Corrosive Shot I: an Energy-powered feat. 1 Acid damage, 30 ft range, attack roll. On hit, Finesse Save or the target suffers Sunder until the start of your next turn. Costs 1 Energy per use.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Energy"
+}

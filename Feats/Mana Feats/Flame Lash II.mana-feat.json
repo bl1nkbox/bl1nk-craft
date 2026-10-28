@@ -1,0 +1,41 @@
+{
+  "$craft": {
+    "referenceId": "019fd804-9421-772e-87d5-4ccb2f3d2a08"
+  },
+  "name": "Flame Lash II",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/51db1a60-1d4c-4e41-9a2b-622abab1f4b2",
+    "generation": {
+      "prompt": "A stylized graphic symbol of a whip made of swirling, jagged flames, depicted as a sharp and dynamic abstract icon. The flame lash curls in an aggressive, sweeping motion, emanating from a central point of energy. The entire symbol is enclosed within a thick, stylized denim-blue square outline, set against a solid, deep black background. Below the symbol, a clean Roman numeral \"II\" is centered. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-08-06T17:33:40.539Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "3 Fire damage, melee, attack roll. On hit, Finesse Save or Burning for up to 3 turns.",
+  "xpCost": 5,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "flame-lash-iii",
+      "referenceId": "019fd804-9421-772e-87d5-5302ae372e1b",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "flame-lash-sweep-2-targets",
+      "referenceId": "019fd804-9421-772e-87d5-58303cec91ca",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Flame Lash II: a Mana-powered feat. 3 Fire damage, melee, attack roll. On hit, Finesse Save or Burning for up to 3 turns. Costs 3 Mana per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "flame-lash-i",
+      "referenceId": "019fd804-9421-772e-87d5-4a638ac624f2",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

@@ -1,0 +1,45 @@
+{
+  "name": "Brawler",
+  "genre": "Universal",
+  "rarity": "Common",
+  "playsLike": "You fight with your fists and you are good at it. You get in close and put people on the ground.\n\nStarting feats: Clinch Throw and Calloused Knuckles.\n\nThis archetype uses the Close Combat Mastery, Power Strike and Stunned Blow branches.",
+  "description": "Brawlers learned to fight in rough places with whatever they had, which was usually their hands. They can take a hit and give one back.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "clinch-throw",
+      "referenceId": "01a0dcf4-8db3-70e6-abd6-10aeaf3afe56",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "calloused-knuckles",
+      "referenceId": "01a0dcf4-8db3-70e6-abd6-0c6f0f95f977",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 1,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Might, +5 Health, +10 Stamina, +2 Exertion, +1 Endurance",
+  "energyIncrease": 0,
+  "healthIncrease": 5,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 10,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 2,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 1,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

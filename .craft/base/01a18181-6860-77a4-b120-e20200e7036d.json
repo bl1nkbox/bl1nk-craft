@@ -1,0 +1,28 @@
+{
+  "name": "Second Wind II",
+  "rank": "D",
+  "effect": "Self-heal",
+  "featRank": 0.25,
+  "upgradesTo": [
+    {
+      "slug": "second-wind-iii",
+      "referenceId": "019ee2cb-f785-7130-b414-d9651c559ad8",
+      "fileTypeSlug": "creature-defensive-feat"
+    }
+  ],
+  "description": "",
+  "witIncrease": 0,
+  "actionEconomy": "1 Action (1/encounter)",
+  "activeAbility": "1 Action, heal 3 HP (1/encounter).",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "second-wind-i",
+      "referenceId": "019ee2cb-8016-74bc-b525-37c53c8ecffa",
+      "fileTypeSlug": "creature-defensive-feat"
+    }
+  ],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0
+}

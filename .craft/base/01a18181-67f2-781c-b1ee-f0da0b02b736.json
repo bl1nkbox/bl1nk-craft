@@ -1,0 +1,5 @@
+{
+  "content": "Apply damage in this exact order.\n\n1. Adjust for the target's defenses: resistant = half damage, immune = 0, vulnerable = double.\n2. Subtract the result from the target's `currentHealth`.\n3. Note any condition the hit inflicts — it resolves on the target's turn.\n\nexception: critical hits double the damage after reductions.\n",
+  "name": "Attack hits or damage dealt",
+  "description": "Trigger: Attack hits, damage dealt, wound applied"
+}

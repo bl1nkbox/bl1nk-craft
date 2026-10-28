@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "fe046b61-0ed4-4b2c-afea-8aab4ede7f16"
+  },
+  "cost": 4000,
+  "kind": "Worn",
+  "name": "Amulet of Absorption",
+  "slot": "Neck",
+  "stat": "Might",
+  "tags": [
+    "amulet",
+    "neck"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/241d321a-d185-4c53-8f8b-0d43e4bdeba4",
+    "generation": {
+      "prompt": "Anime digital art, high-contrast product shot of an Amulet of Absorption centered on a plain black background. The amulet features a thick, heavy obsidian pendant, precision-cut with two flat, polished faces that reflect a cold, void-like luster. The stone is suspended from a chunky, industrial metal chain with visible, welded-shut links, emphasizing its permanent nature. Clean dark ink linework, bold flat color blocks of deep black and steely grey, and sharp cel shading. Dimensional form with a focus on the tactile contrast between the glass-like obsidian and the matte, welded metal. No text, logos, or background elements.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:47:19.383Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +10 Health, +2 Might Save.",
+  "rarity": "Very Rare",
+  "setting": "Fantasy",
+  "costUnit": {
+    "slug": "gold",
+    "referenceId": "01a022d5-5bc7-72cd-bfe9-23b21c54cf5e",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A thick obsidian pendant on a heavy metal chain, cut flat on both faces. The stone stays cold and the links are welded shut so it cannot be pulled off in a hurry. The core soaks up the blow that should have put you down.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 10,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 2,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

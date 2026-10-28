@@ -1,0 +1,32 @@
+{
+  "name": "Ray of Frost",
+  "tags": [
+    "cryomancy",
+    "ice",
+    "ranged"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/8faeac46-8071-40a6-b29f-1a6acb274521",
+    "generation": {
+      "prompt": "Flat vector icon of a \"Ray of Frost\" magic ability. A stylized, linear beam of freezing energy cutting horizontally across the frame, composed of sharp, jagged ice shards and geometric frost crystals. Bold simple shapes, lineless design, high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "3 Cold damage, 30 ft line, placed with its edge within 5 ft of you, Finesse Save, half damage on a successful save. Targets that fail are also Restrained until the end of their next turn.",
+  "xpCost": 17,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You put a beam of freezing energy through everything in a line.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "frost-dart",
+      "referenceId": "3bc3801f-7e06-4ecc-b336-732ca13dde2c",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

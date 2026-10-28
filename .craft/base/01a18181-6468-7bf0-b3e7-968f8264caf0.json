@@ -1,0 +1,32 @@
+{
+  "name": "Stone Barrage",
+  "tags": [
+    "geomancy",
+    "earth",
+    "ranged"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/978eee1d-1c41-4b88-9a8a-67639bd1e384",
+    "generation": {
+      "prompt": "Flat vector icon of a \"Stone Barrage\" magic ability. The composition features three heavy, jagged stones flying outward in a radial spray, symbolizing a multi-target attack. Bold, simple shapes with a lineless design. High contrast, two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no shadows. Minimalist geomancy aesthetic. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "60 ft",
+  "effect": "4 Physical damage, up to 3 targets, 60 ft range, attack roll. On a hit, Might Save or Prone until the end of its next turn.",
+  "xpCost": 33,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You throw several heavy stones at once, one at each of up to three targets.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "boulder-toss",
+      "referenceId": "c5063456-f356-443f-be17-63b07c61fc3e",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

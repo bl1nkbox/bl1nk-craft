@@ -1,0 +1,29 @@
+{
+  "$craft": {
+    "referenceId": "019f5e5f-0039-746e-9411-68a3d6b2d3c1"
+  },
+  "name": "Uplink Node VII",
+  "rank": "S+",
+  "effect": "+2 to its attack rolls while a networked ally is within 10 ft of its target; +1 Wit",
+  "featRank": 0.75,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "An antenna cluster ties this unit into Center's local mesh. Every networked thrall sees what every other one sees — and they strike together.",
+  "resistances": [],
+  "witIncrease": 1,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "uplink-node-vi",
+      "referenceId": "019f5e5f-0039-746e-9411-65ecdfc90b3b",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

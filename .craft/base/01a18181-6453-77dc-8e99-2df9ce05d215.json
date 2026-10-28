@@ -1,0 +1,26 @@
+{
+  "name": "Time Dilation",
+  "tags": [
+    "chronokinesis",
+    "time",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/c513857e-1ecb-4170-bea7-0a15fffa604a",
+    "generation": {
+      "prompt": "A flat vector icon representing \"Time Dilation,\" featuring a stylized hourglass shattered into fragmented, floating shards that curve in a circular motion to suggest a warping vortex. Bold, simple shapes with no outlines. High contrast composition: a solid indigo-violet symbol centered on a near-black background. Flat colors only, no gradients, no glow, no shading. Minimalist symbolic art, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "One target, 30 ft range, Wit Save or Stunned for 1 minute.",
+  "xpCost": 24,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You make one target experience time far too fast.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

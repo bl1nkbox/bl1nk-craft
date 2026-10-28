@@ -1,0 +1,28 @@
+{
+  "name": "Bulk IV",
+  "rank": "B",
+  "effect": "+8 HP",
+  "featRank": 0.7,
+  "upgradesTo": [
+    {
+      "slug": "bulk-v",
+      "referenceId": "019ee2cc-cced-71d8-bc00-1f1a0396a861",
+      "fileTypeSlug": "creature-defensive-feat"
+    }
+  ],
+  "description": "",
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "bulk-iii",
+      "referenceId": "019ee2cb-d2e2-7a60-b3d0-e31bcad8db2f",
+      "fileTypeSlug": "creature-defensive-feat"
+    }
+  ],
+  "healthIncrease": 8,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0
+}

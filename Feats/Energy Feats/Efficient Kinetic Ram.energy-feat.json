@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "019fd804-9420-7236-afba-e264a05963bb"
+  },
+  "name": "Efficient Kinetic Ram",
+  "tags": [
+    "combat",
+    "melee",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/182bbf88-589b-4b7d-8c4b-265f9013b5d7",
+    "generation": {
+      "prompt": "A minimalist vector icon depicting a stylized, powerful shoulder-bash or ramming impact. The composition features a bold, geometric silhouette of a reinforced armored shoulder and a shockwave burst, symbolizing kinetic energy and knockback force. Centered composition, flat design, two-tone palette: solid indigo-violet symbol on a near-black background. No glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "4 Physical damage, melee, attack roll. On hit, Might Save or the target is knocked Prone until the end of its next turn.",
+  "xpCost": 17,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Efficient Kinetic Ram: an Energy-powered feat. 4 Physical damage, melee, attack roll. On hit, Might Save or the target is knocked Prone until the end of its next turn. Costs 0 Energy per use.",
+  "resourceCost": 0,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "kinetic-ram-iii",
+      "referenceId": "019fd804-9420-7236-afba-ff7e68b5c96d",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

@@ -1,0 +1,72 @@
+{
+  "$craft": {
+    "referenceId": "0c8e4296-7980-45f8-adb6-7111e071dfa6"
+  },
+  "cost": 50,
+  "kind": "Weapon",
+  "name": "Fire Axe",
+  "slot": "Held",
+  "stat": "Might",
+  "tags": [
+    "held",
+    "melee",
+    "weapon"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/f7ca4ed2-b970-4a51-9ff0-2f1197e9b857",
+    "generation": {
+      "prompt": "Anime digital art, product-shot of a modern fire axe centered on a plain black background. The tool features a heavy industrial steel head with a sharp chopping blade on one side and a pointed pick on the other, showing slight metallic scuffs. The handle is crafted from weathered, grainy hardwood, finished with a textured black rubber grip at the base for stability. Clean dark ink linework, bold flat color blocks, and sharp cel shading create high contrast. Dimensional form with a focus on the material difference between the cold steel and the aged wood. High contrast, minimal lighting, no text.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:43:14.826Z"
+    }
+  },
+  "range": "5 ft",
+  "damage": 1,
+  "effect": "",
+  "rarity": "Common",
+  "setting": "Modern",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "Physical",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A fire axe with a steel chopping blade and pick, mounted on a weathered wooden handle with a rubber grip.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

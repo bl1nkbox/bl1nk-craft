@@ -1,0 +1,45 @@
+{
+  "name": "Zombie Lord",
+  "rank": {
+    "slug": "summon-rank-iii",
+    "referenceId": "019f2952-1f06-7128-a4d6-4448ce65e66b",
+    "fileTypeSlug": "creature-rank"
+  },
+  "rawWit": 0,
+  "rawMight": -1,
+  "rawFinesse": -3,
+  "description": "Not the fastest thing the grave gives back, but the most patient. The Zombie Lord grinds forward, crushes what it catches, and knits its own rot closed while it works. Once per fight it beckons, and the nearest dead earth answers with shamblers of its own. Attrition wearing a crown of grave mold.",
+  "utilityFeat": [
+    {
+      "slug": "toxic-immunity",
+      "referenceId": "019ee2d3-c192-76dc-a70d-579d342a0386",
+      "fileTypeSlug": "creature-utility-feat"
+    },
+    {
+      "slug": "summon-lesser",
+      "referenceId": "019ee2d3-b381-7d24-be90-c593dd318ddf",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "rawHealthMax": -2,
+  "currentHealth": 18,
+  "defensiveFeat": [
+    {
+      "slug": "regeneration-i",
+      "referenceId": "019ee2cc-ada1-7920-b6fc-53524e00fe17",
+      "fileTypeSlug": "creature-defensive-feat"
+    },
+    {
+      "slug": "bulk-iii",
+      "referenceId": "019ee2cb-d2e2-7a60-b3d0-e31bcad8db2f",
+      "fileTypeSlug": "creature-defensive-feat"
+    }
+  ],
+  "offensiveFeat": [
+    {
+      "slug": "crush",
+      "referenceId": "019ee2c4-beea-71d4-a219-269eaf78afc7",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ]
+}

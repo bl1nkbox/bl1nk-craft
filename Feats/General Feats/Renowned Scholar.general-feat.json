@@ -1,0 +1,56 @@
+{
+  "$craft": {
+    "referenceId": "bfa144b3-2d09-4e0b-ac29-c6c853412b77"
+  },
+  "name": "Renowned Scholar",
+  "tags": [
+    "knowledge",
+    "renown"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/ccb798b5-6f0d-41bc-a04c-bae0569a1eb8",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized open tome with a laurel wreath encircling it, symbolizing academic achievement and renown. Lineless design using bold simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:00:49.550Z"
+    }
+  },
+  "effect": "Passive. Permanent +3 Knowledge, +2 Awareness and +2 Wit Save. Archives and institutions let you in when you give your name.",
+  "xpCost": 33,
+  "upgradesTo": [],
+  "description": "Your work in your field is what other people cite.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "scholar",
+      "referenceId": "019edd1b-54e9-7a8c-91af-5b4f9c0cecb1",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 2,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 2,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 3,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

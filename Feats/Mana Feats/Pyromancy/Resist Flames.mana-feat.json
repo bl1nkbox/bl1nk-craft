@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "b1493fa5-bc87-4ec0-9f48-19a66118647a"
+  },
+  "name": "Resist Flames",
+  "tags": [
+    "pyromancy",
+    "fire",
+    "defence"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/9f465a40-3af9-4789-bc8c-42b58bea8f5d",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized shield entwined with a licking flame, representing fire resistance and protection. Lineless design using bold, simple geometric shapes and high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist composition, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Passive. You have resistance to Fire damage.",
+  "xpCost": 8,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "elemental-form-fire",
+      "referenceId": "06c78fe2-999e-40a8-99d9-24bd317fc557",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You stop being troubled by heat.",
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

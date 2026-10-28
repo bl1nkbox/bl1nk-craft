@@ -1,0 +1,38 @@
+{
+  "name": "Plasma Burning Shot I",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/8dabbad0-07fd-4dd1-bbe7-21b159906be7",
+    "generation": {
+      "prompt": "A minimalist, stylized vector icon representing a high-velocity plasma projectile. The composition features a sharp, streamlined bolt of energy streaking horizontally across the frame, leaving a trail of geometric sparks and stylized heat waves. The image is a stark, two-tone composition consisting only of a solid indigo-violet symbol set against a deep, near-black background. No gradients, no glows, and no shading; the focus is on a clean, aggressive silhouette of a burning energy shot. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "1 Fire damage, 30 ft range, attack roll. On hit applies Burning until the end of its next turn.",
+  "xpCost": 6,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "plasma-burning-shot-ii",
+      "referenceId": "019edd54-d7a8-73dc-8957-3d8cc86c0edc",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Plasma Burning Shot I: an Energy-powered feat. 1 Fire damage, 30 ft range, attack roll. On hit applies Burning until the end of its next turn. Costs 2 Energy per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "plasma-shot-i",
+      "referenceId": "019edd51-8d38-74b4-bbc7-4d3d6d1eec37",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "019edd2c-ea91-7400-9570-337115077b8a"
+  },
+  "name": "Frozen Restrained Weapon",
+  "tags": [
+    "combat",
+    "melee",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/23d8501f-ce4a-478e-8f52-05f4c793eeed",
+    "generation": {
+      "prompt": "A stylized icon of a melee weapon, such as a sword or axe, encased in sharp, jagged shards of ice and crystalline frost. The design is a minimalist silhouette, emphasizing the frozen shards gripping the blade to represent the restrained effect. Two-tone color palette: a solid indigo-violet symbol set against a near-black background. Flat vector style, no gradients, no glow, no shading. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "Charge your weapon with a cryo canister that flash-freezes on impact, 3 Cold damage, melee, attack roll. On hit applies Restrained until the end of its next turn.",
+  "xpCost": 14,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Frozen Restrained Weapon: a Stamina-powered feat. Charge your weapon with a cryo canister that flash-freezes on impact, 3 Cold damage, melee, attack roll. On hit applies Restrained until the end of its next turn. Costs 4 Stamina per use.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "frozen-weapon-ii",
+      "referenceId": "019edd2c-e23e-7a20-9cfa-7fa05d8c1d15",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

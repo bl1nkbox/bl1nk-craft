@@ -1,0 +1,43 @@
+{
+  "name": "Perfect Adaptation",
+  "tags": [
+    "combat",
+    "toughness"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/ca99bd95-263a-471b-bb35-4c367e226a01",
+    "generation": {
+      "prompt": "A minimalist vector icon representing \"Perfect Adaptation,\" depicting a stylized human silhouette transitioning into a reinforced, armored form. The design features a central figure with geometric, crystalline plating emerging from the shoulders and forearms, symbolizing toughness and biological evolution. Symmetrical composition, centered, bold flat shapes. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Spend 3 Stamina to enter adaptive form for 1 minute. For the duration, you gain +1 Defense, your unarmed attacks deal +1 Physical damage, and you heal 1 Health at the start of each of your turns.",
+  "xpCost": 24,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Capstone self-buff with a clear duration and steady healing.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "reactive-carapace",
+      "referenceId": "019f000e-0669-7e50-b3d1-60f59e851ff5",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "morph-strike",
+      "referenceId": "019f000e-1144-7330-9396-21ca8df2e1db",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Stamina"
+}

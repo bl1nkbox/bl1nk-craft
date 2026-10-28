@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "f69562df-2908-4339-8768-7dae59dff074"
+  },
+  "name": "Cataclysmic Shift",
+  "tags": [
+    "reality-warping",
+    "reality",
+    "area"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/c5aa85e3-ad4b-49b6-b801-216477653943",
+    "generation": {
+      "prompt": "A flat vector icon of a stylized gravity collapse. A central, downward-pointing arrowhead is surrounded by jagged, fragmented geometric shards and debris, all being crushed violently toward a flat baseline. The composition uses bold, simple shapes to convey a powerful downward force and systemic wreckage. Lineless design, high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "5 Physical damage, 40 ft cone, placed with its edge within 5 ft of you, Might Save, half damage on a successful save. Targets that fail are also Prone until the end of their next turn.",
+  "xpCost": 55,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You rewrite gravity across everything in front of you, hurling it down and pinning it in the wreckage.",
+  "resourceCost": 6,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "gravity-shift",
+      "referenceId": "2ea7b2d8-ac81-4847-bf2f-844537f8d3de",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

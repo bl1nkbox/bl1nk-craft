@@ -1,0 +1,18 @@
+{
+  "$craft": {
+    "referenceId": "019ee2c4-af5f-7ce8-b0e2-c36ab5d62403"
+  },
+  "name": "Pounce",
+  "rank": "C",
+  "effect": "+1 Finesse",
+  "featRank": 0.2,
+  "upgradesTo": [],
+  "description": "",
+  "witIncrease": 0,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, move up to its speed then 1 target, 2d6+Finesse, 3 Physical damage; on hit Prone (save vs 9 negates).",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "finesseIncrease": 1
+}

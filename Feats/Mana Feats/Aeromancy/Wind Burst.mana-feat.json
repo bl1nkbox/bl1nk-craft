@@ -1,0 +1,29 @@
+{
+  "$craft": {
+    "referenceId": "59b4e1a5-1f31-482c-bbd5-440e7280687d"
+  },
+  "name": "Wind Burst",
+  "tags": [
+    "aeromancy",
+    "air",
+    "area"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/c6d23245-c1d3-49cb-82c9-82241d8273f7",
+    "generation": {
+      "prompt": "Flat vector icon of a \"Wind Burst\" magic ability. A bold, stylized blast of rushing air depicted as a series of sharp, dynamic sweeping curves and linear streaks pushing forward in a straight line. Lineless, simple geometric shapes. High contrast, two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no gradients, no glow, no shading. Minimalist aesthetic. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "1 Physical damage, 20 ft line, placed with its edge within 5 ft of you, Might Save, half damage on a successful save. Targets that fail are also Prone until the end of their next turn.",
+  "xpCost": 9,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You fire a line of hard wind that knocks things down.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

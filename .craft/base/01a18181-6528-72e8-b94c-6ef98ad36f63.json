@@ -1,0 +1,32 @@
+{
+  "name": "Kinetic Ricochet",
+  "tags": [
+    "enhanced-speed",
+    "speed",
+    "ranged"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/524ef944-1047-4fbf-88aa-5f3d1c0bd424",
+    "generation": {
+      "prompt": "Flat vector icon of a kinetic ricochet, featuring a sharp, stylized projectile trajectory. A single bold line zig-zags sharply between two abstract circular targets, creating a dynamic geometric lightning-bolt shape. Lineless design with bold simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Physical damage, up to 2 targets, 30 ft range, attack roll.",
+  "xpCost": 4,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Your projectile bounces on to further targets.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "kinetic-dart",
+      "referenceId": "3a3d617e-dbd9-4a4d-ab16-2c6a7918040f",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

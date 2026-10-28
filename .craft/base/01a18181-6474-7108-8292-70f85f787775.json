@@ -1,0 +1,38 @@
+{
+  "name": "Water Lash",
+  "tags": [
+    "hydromancy",
+    "water",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/5245678e-b3b0-4a03-920b-714ca78c26b9",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized whip made of swirling water, coiling tightly around a simplified silhouette of a humanoid figure. Lineless design with bold, simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist composition focusing on the fluid motion of the water lash. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "3 Cold damage, melee, attack roll. On a hit, Might Save or Restrained until the end of its next turn.",
+  "xpCost": 7,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "crushing-wave",
+      "referenceId": "367b7e53-3836-4e33-a325-33e6af0e9044",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Your strike wraps the target in water and holds it.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "drenching-strike",
+      "referenceId": "0f266bd1-120a-427a-9d2d-d291ddfecf5f",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

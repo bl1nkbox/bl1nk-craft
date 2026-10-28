@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "0a21d37e-e493-4ff8-b357-4d3c4523c222"
+  },
+  "cost": 750,
+  "kind": "Worn",
+  "name": "Oaken Boots of Agility",
+  "slot": "Feet",
+  "stat": "Might",
+  "tags": [
+    "feet",
+    "footwear"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/2b40aa14-1f5e-4aca-bfaf-eb05ff596589",
+    "generation": {
+      "prompt": "Anime digital art of the Oaken Boots of Agility, centered as a product render on a plain black background. The boots are crafted from polished, honey-colored oak wood with a smooth lacquer finish, integrated with supple dark brown leather straps and secured by small, gleaming brass rivets. Clean dark ink linework, bold cel shading, and high contrast. The boots have a lightweight, aerodynamic form, floating in the center of the frame to showcase the dimensional wood grain and leather texture. Flat color blocks and sharp highlights, no background elements.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:56:21.313Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +2 Mobility.",
+  "rarity": "Rare",
+  "setting": "Fantasy",
+  "costUnit": {
+    "slug": "gold",
+    "referenceId": "01a022d5-5bc7-72cd-bfe9-23b21c54cf5e",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "Light boots of polished oak and supple leather straps with brass rivets.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 2,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

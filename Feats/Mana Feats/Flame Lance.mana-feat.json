@@ -1,0 +1,30 @@
+{
+  "$craft": {
+    "referenceId": "019edd48-488b-7e8c-9329-f24117e03bf3"
+  },
+  "name": "Flame Lance",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/ca863ffe-2234-4495-8e6d-a26d749124dc",
+    "generation": {
+      "prompt": "A bold graphic illustration of a \"Flame Lance,\" depicted as a stylized, supernatural projectile of concentrated fire and plasma. The lance is a sharp, jagged streak of intense orange and crimson energy piercing through the center of the frame, trailing sparks and heat distortions. The composition is centered and symmetrical, encased within a thick, stylized denim-blue square outline. Below the lance, a clean, serif Roman numeral \"X\" is positioned. The background is a solid, deep black. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:57:05.605Z"
+    }
+  },
+  "range": "90 ft",
+  "effect": "2 Fire damage, 90 ft range, attack roll. On hit, Finesse Save or Burning for up to 3 turns.",
+  "xpCost": 11,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Flame Lance: a Mana-powered feat. 2 Fire damage, 90 ft range, attack roll. On hit, Finesse Save or Burning for up to 3 turns. Costs 2 Mana per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "flame-bolt-ii",
+      "referenceId": "019edd48-2c5c-7a58-b9ff-5c71bd412479",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

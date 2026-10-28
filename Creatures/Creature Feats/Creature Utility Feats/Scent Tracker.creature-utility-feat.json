@@ -1,0 +1,23 @@
+{
+  "$craft": {
+    "referenceId": "019ee2d1-f836-76bc-a168-17a7c6dc6349"
+  },
+  "name": "Scent Tracker",
+  "rank": "F",
+  "effect": "+1 Wit; advantage to track by smell",
+  "featRank": 0.1,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "",
+  "resistances": [],
+  "witIncrease": 1,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

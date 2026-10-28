@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "b2629981-ea57-4b97-aeca-2dd0e5c49b92"
+  },
+  "name": "Glacial Spike",
+  "tags": [
+    "cryomancy",
+    "ice",
+    "area"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/c0d80b93-9ba0-4cb6-8d20-a8e2298ec528",
+    "generation": {
+      "prompt": "Flat vector icon of a Glacial Spike, featuring sharp, jagged shards of ice erupting violently upward from a flat horizon line. Bold, simple geometric shapes and high contrast. Lineless design. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no gradients, no glow, no shading. Minimalist composition, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "4 Cold damage, 25 ft cube, 30 ft range, Finesse Save, half damage on a successful save. Targets that fail are also Prone until the end of their next turn.",
+  "xpCost": 45,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Huge spikes of ice erupt out of the ground where you choose.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "ice-storm",
+      "referenceId": "b79be37a-5915-4b8c-a171-b2ec63a677a1",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

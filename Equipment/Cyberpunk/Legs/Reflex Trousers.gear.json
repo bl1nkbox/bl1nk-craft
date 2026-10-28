@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "81d3aecc-1bbf-4dee-8115-5515fb3f4a32"
+  },
+  "cost": 150,
+  "kind": "Worn",
+  "name": "Reflex Trousers",
+  "slot": "Legs",
+  "stat": "Might",
+  "tags": [
+    "legs",
+    "worn"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/ac91ff60-189c-47ac-b14c-8c8864a22321",
+    "generation": {
+      "prompt": "Anime digital art, product-shot render of futuristic Cyberpunk Reflex Trousers centered on a plain black background. The trousers are made of heavy-duty matte black tactical fabric with integrated synthetic myomer muscle threading running visibly down the outer side of each leg. Thin, glowing fiber-optic wires connect the threading to a compact, metallic hip-mounted controller unit with small LED indicators. Clean dark ink linework, bold flat color blocks, and sharp cel shading. High contrast lighting emphasizes the dimensional form and technical materials. No background elements, no mannequins, no text.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:49:03.982Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +5 ft Speed.",
+  "rarity": "Uncommon",
+  "setting": "Cyberpunk",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "Myomer threading down the outside of each leg, wired to a small hip controller.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 5,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

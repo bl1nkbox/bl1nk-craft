@@ -1,0 +1,24 @@
+{
+  "$craft": {
+    "referenceId": "019f629a-73a5-7078-b014-dff95a4f94eb"
+  },
+  "name": "Puppet Strings",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/1b73aa62-5120-4152-94c3-4e5037e70668",
+    "generation": {
+      "prompt": "A graphic symbol representing \"Puppet Strings,\" featuring a stylized human hand silhouette from which several glowing, jagged threads of mana energy extend downward like marionette strings. The symbol is centered within a bold, weathered blue square frame, set against a solid pitch-black background. Below the symbol, a classic Roman numeral \"L\" is positioned. The composition is flat and iconic, utilizing sharp angles and a stark contrast between the dark void and the vibrant energy lines. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-14T21:56:08.033Z"
+    }
+  },
+  "range": "60 ft",
+  "effect": "Threads of magic settle over one creature within 60 ft, Wit Save or you control its actions for 1 minute. It repeats the save whenever it takes damage, ending the effect on a success.",
+  "xpCost": 130,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "To purchase this feat you must have a Character Power of 14. Puppet Strings: a Mana-powered feat. Threads of magic settle over one creature within 60 ft, Wit Save or you control its actions for 1 minute. It repeats the save whenever it takes damage, ending the effect on a success. Costs 16 Mana per use, usable once per rest.",
+  "resourceCost": 16,
+  "actionEconomy": "1 Action, 1/Rest",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "7bdd0254-7b20-4036-b70f-257eff63f6bc"
+  },
+  "name": "Combat Flow",
+  "tags": [
+    "close-combat-mastery",
+    "technique",
+    "defence"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/ded1b939-d7d7-4491-b4ae-a1f3f8bb3da7",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized warrior in a dynamic motion blur, depicting a seamless transition from a defensive parry with a blade to a lethal forward strike. Bold simple shapes, lineless design, high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients. The composition emphasizes a circular flow of energy and movement. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain +1 Defense and +1 on attack rolls.",
+  "xpCost": 18,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "anticipatory-movement",
+      "referenceId": "b13a1ca9-cb98-4697-96ad-8faeebbf01e6",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "You move between attack and defence without a break.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

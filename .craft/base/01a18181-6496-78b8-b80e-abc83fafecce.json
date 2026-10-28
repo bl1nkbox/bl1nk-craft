@@ -1,0 +1,32 @@
+{
+  "name": "Shear Line",
+  "tags": [
+    "spatial-manipulation",
+    "space",
+    "area"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/be656bd7-1fe1-4934-9128-79a975c61e67",
+    "generation": {
+      "prompt": "A flat vector icon depicting a \"Shear Line\" spatial magic ability. The composition features a sharp, jagged horizontal fissure cutting through the center of the frame, symbolizing warped space and a dimensional tear. Bold simple shapes, lineless design, high contrast. The image uses a strict two-tone palette: a solid indigo-violet symbol for the spatial rift set against a solid near-black background. Flat color only, no glow, no gradients, no shading. Minimalist geometric execution. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "2 Magic damage, 30 ft line, placed with its edge within 5 ft of you, Finesse Save, half damage on a successful save.",
+  "xpCost": 12,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "spatial-maelstrom",
+      "referenceId": "2f91b200-dbe5-4232-92d2-ada2eb2734ba",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You send warped space out in a line.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

@@ -1,0 +1,30 @@
+{
+  "$craft": {
+    "referenceId": "019f5e5f-0039-746e-940f-c8a9ed1f3253"
+  },
+  "name": "Hex Bolt II",
+  "rank": "D",
+  "effect": "+1 Wit",
+  "featRank": 0.15,
+  "upgradesTo": [
+    {
+      "slug": "hex-bolt-iii",
+      "referenceId": "019f5e5f-0039-746e-940f-ce0789d63972",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ],
+  "description": "A lance of raw Current, thrown the way an animal bares its teeth — no ritual, no words, just power looking for somewhere to go.",
+  "witIncrease": 1,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, 1 target within 20 ft, 2d6+Wit to hit, 2 Magic damage.",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "hex-bolt-i",
+      "referenceId": "019f5e5f-0039-746e-940f-c52ad6e63424",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ],
+  "healthIncrease": 0,
+  "finesseIncrease": 0
+}

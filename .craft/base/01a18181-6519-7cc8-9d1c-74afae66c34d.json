@@ -1,0 +1,37 @@
+{
+  "name": "Precision Strike",
+  "tags": [
+    "close-combat-mastery",
+    "technique",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/824d31f6-d732-45e8-b13d-a6b8148a9967",
+    "generation": {
+      "prompt": "A minimalist flat vector icon representing a \"Precision Strike.\" The composition features a sharp, stylized blade or a piercing spearhead striking a single, perfect focal point, depicted as a small concentric circle or a singular diamond spark. Use bold, simple shapes and high contrast. Lineless design. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no shadows. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "3 Physical damage, melee, attack roll.",
+  "xpCost": 4,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "crippling-blow",
+      "referenceId": "70323fe7-b45a-416c-a43d-fe94e7641a65",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "pressure-point",
+      "referenceId": "1ed60b8b-ddf7-4480-a7c2-f95d3088fa57",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "You aim one strike exactly.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Shared Shield",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/8eabefef-f3e0-4f83-903a-0ca4c423b2be",
+    "generation": {
+      "prompt": "A bold graphic symbol representing \"Shared Shield,\" featuring two interlocking geometric shield silhouettes centered within a stylized blue square frame. The design is abstract and symmetrical, evoking a protective barrier and unity. The composition is set against a solid black background, with a Roman numeral \"X\" positioned centered below the square. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:59:07.237Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 2 Mana and choose yourself and one ally within 30ft. Both gain +2 Defense until the start of your next turn.",
+  "xpCost": 12,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "fortress-ward",
+      "referenceId": "019f0010-416f-7334-9d74-68591489c329",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Two-target barrier action.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "ward-ally",
+      "referenceId": "019f000c-92f5-7f5c-9de4-c06f83f2627d",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Mana"
+}

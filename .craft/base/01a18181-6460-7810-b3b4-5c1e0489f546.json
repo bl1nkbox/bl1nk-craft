@@ -1,0 +1,38 @@
+{
+  "name": "Overload Strike",
+  "tags": [
+    "electromancy",
+    "lightning",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/8109feb4-4492-42bf-b627-ed95634ac3e4",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized fist colliding with a jagged lightning bolt, representing a powerful electric melee strike. Bold, simple shapes and high contrast. Lineless design. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat colors only, no gradients, no glow, no shading. Minimalist composition, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "4 Lightning damage, melee, attack roll. On a hit, Might Save or Stunned until the end of its next turn.",
+  "xpCost": 13,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "paralytic-arc",
+      "referenceId": "21d4e21f-bf7f-4723-aa04-98b7002a7a1c",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Your strike overloads the target completely.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "charged-blow",
+      "referenceId": "831af99f-36c4-4a2a-9fee-f110ef2bddc3",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

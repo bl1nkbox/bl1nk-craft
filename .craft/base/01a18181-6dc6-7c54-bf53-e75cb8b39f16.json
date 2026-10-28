@@ -1,0 +1,20 @@
+{
+  "name": "Signal Jammer",
+  "rank": "D",
+  "effect": "Enemies within 20 ft gain no attack bonuses from their allies (flanking, pack tactics, auras)",
+  "featRank": 0.2,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "A wide-band scrambler that chews up comms, hand signs read by HUDs, and coordination itself.",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

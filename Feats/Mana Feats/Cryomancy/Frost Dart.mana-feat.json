@@ -1,0 +1,40 @@
+{
+  "$craft": {
+    "referenceId": "3bc3801f-7e06-4ecc-b336-732ca13dde2c"
+  },
+  "name": "Frost Dart",
+  "tags": [
+    "cryomancy",
+    "ice",
+    "ranged"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/1dadded1-86cf-4ce0-ac9b-b9978d93808c",
+    "generation": {
+      "prompt": "Flat vector icon of a sharp, crystalline ice shard flying forward at a dynamic angle, stylized as a single sleek projectile. Lineless design with bold, simple geometric shapes and high contrast. Two-tone palette: the frost dart is a solid indigo-violet symbol set against a near-black background. Flat color only, no gradients, no glow, no shading. Minimalist composition, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Cold damage, 30 ft range, attack roll.",
+  "xpCost": 5,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "ice-shard-volley",
+      "referenceId": "1fd605f9-b6b9-47d0-ab38-d32a8fc9b833",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "ray-of-frost",
+      "referenceId": "abdfef4f-e039-4cc0-8720-b61dab41ebe6",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You throw a shard of ice at one target.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

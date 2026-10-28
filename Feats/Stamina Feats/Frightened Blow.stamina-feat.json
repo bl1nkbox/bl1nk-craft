@@ -1,0 +1,34 @@
+{
+  "$craft": {
+    "referenceId": "019edd2b-12ac-78a4-b71e-b45f317e2edb"
+  },
+  "name": "Frightened Blow",
+  "tags": [
+    "combat",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/4f7f1398-e532-42df-9844-ff9c1fa27171",
+    "generation": {
+      "prompt": "A minimalist vector icon depicting a stylized, menacing fist striking downward with force. The fist is rendered as a bold, sharp silhouette, evoking a sense of overwhelming dread and aggression. The composition is centered and symmetrical, focusing on the impact of the blow. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "A blow delivered with naked menace, Wit Save or Frightened until the end of its next turn, melee.",
+  "xpCost": 8,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "greater-frightened-blow",
+      "referenceId": "019edd2b-dd9d-752c-9b33-798d3994788c",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Frightened Blow: a Stamina-powered feat. A blow delivered with naked menace, Wit Save or Frightened until the end of its next turn, melee. Costs 1 Stamina per use.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

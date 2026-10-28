@@ -1,0 +1,41 @@
+{
+  "$craft": {
+    "referenceId": "98653322-9be1-4a5a-82e6-6a44e17ef2f3"
+  },
+  "name": "Equilibrium Shift",
+  "tags": [
+    "balance",
+    "balance",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/dd97ce8f-2d4a-4f00-9038-29cbddb06000",
+    "generation": {
+      "prompt": "A flat vector icon representing \"Equilibrium Shift,\" featuring a bold, lineless symbol of a stylized scale tipped violently to one side, with a singular fractured spark of energy floating off-balance. Simple geometric shapes, high contrast, two-tone palette consisting of a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist composition, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "3 Magic damage, 30 ft range, attack roll. On a hit, Wit Save or Stunned until the end of its next turn.",
+  "xpCost": 13,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "astral-step",
+      "referenceId": "3cb7500f-5021-45c8-b117-ee22e88493fd",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You unbalance the energies inside a target.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "umbral-aegis",
+      "referenceId": "b19652be-176f-4ce8-a20c-0b5c38c6ce4b",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

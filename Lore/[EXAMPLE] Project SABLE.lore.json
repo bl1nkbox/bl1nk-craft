@@ -1,0 +1,14 @@
+{
+  "$craft": {
+    "referenceId": "019f00f0-d5af-7bbc-9350-bd821bdc3b3f"
+  },
+  "name": "[EXAMPLE] Project SABLE",
+  "tags": [
+    "Organization",
+    "SABLE",
+    "Secret Bureau",
+    "Multinational"
+  ],
+  "type": "Organization Profile",
+  "description": "Project SABLE is a secret multi-national bureau created to handle the Outbreak threat. The name stands for Strategic Anomaly Bureau for Lockdown and Extermination. It was founded in 2071 by the world's largest and most affected nations, who agreed to share money and information in exchange for protection and secrecy.\n\nSABLE is the largest secret organization on Earth. It has bases on every continent, its own military forces, science teams, intelligence agents, and Enhanced operatives. It answers to a council of member nations rather than to any single government. Officially, SABLE does not exist. Its work is hidden from the public, and most world leaders outside the council have no detailed knowledge of it.\n\nSABLE is powerful but not unified. It is built from competing national divisions that distrust each other. It is also stretched thin, because Outbreaks are increasing faster than SABLE can grow. SABLE holds the line, but it is a tense and fragile peace."
+}

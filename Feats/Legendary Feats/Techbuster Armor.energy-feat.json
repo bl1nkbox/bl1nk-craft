@@ -1,0 +1,24 @@
+{
+  "$craft": {
+    "referenceId": "019f629a-73a5-7078-b015-03813cffc71f"
+  },
+  "name": "Techbuster Armor",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/433733c4-56f1-4e8b-a89c-fe1e422079cd",
+    "generation": {
+      "prompt": "A graphic symbol representing the \"Techbuster Armor,\" depicting a stylized, geometric collapsible combat frame unfolding in a burst of kinetic energy. The iconography consists of sharp, interlocking mechanical plates and angular energy shards. The symbol is centered within a weathered olive green square border on a solid black background. Below the symbol, a clean Roman numeral \"L\" is rendered in warm off-white. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no accidental text, no logo, watermark, label, or typography.",
+      "status": "success",
+      "finishedAt": "2026-07-14T21:59:12.830Z"
+    }
+  },
+  "range": "Self",
+  "effect": "A collapsible combat frame unfolds around you and you pilot it. The frame has 25 Health, Defense 14, Might +5, 40 ft move, and its strikes deal 6 Physical damage. Its full stat block is the Techbuster Frame creature in Creatures/Summons. While you pilot it, you act as the frame and all damage you take hits the frame first. When the frame reaches 0 Health it ejects you into the nearest open space, unharmed by the ejection. You can enter or exit the frame by spending 10 ft of your movement. While unpiloted, it acts on your turn and does what you tell it. The frame lasts 1 minute.",
+  "xpCost": 150,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "To purchase this feat you must have a Character Power of 14. Techbuster Armor: an Energy-powered feat. A collapsible combat frame unfolds around you and you pilot it. The frame has 25 Health, Defense 14, Might +5, 40 ft move, and its strikes deal 6 Physical damage. Its full stat block is the Techbuster Frame creature in Creatures/Summons. While you pilot it, you act as the frame and all damage you take hits the frame first. When the frame reaches 0 Health it ejects you into the nearest open space, unharmed by the ejection. You can enter or exit the frame by spending 10 ft of your movement. While unpiloted, it acts on your turn and does what you tell it. The frame lasts 1 minute. Costs 20 Energy per use, usable once per rest.",
+  "resourceCost": 20,
+  "actionEconomy": "1 Action, 1/Rest",
+  "prerequisites": [],
+  "resourceCategory": "Energy"
+}

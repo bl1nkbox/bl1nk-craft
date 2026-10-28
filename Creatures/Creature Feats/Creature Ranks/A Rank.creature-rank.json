@@ -1,0 +1,17 @@
+{
+  "$craft": {
+    "referenceId": "019ee2fc-dc13-78fc-a5d7-dbc71f3b1d4a"
+  },
+  "code": "A",
+  "name": "A Rank",
+  "baseWit": 0,
+  "featMax": 8,
+  "featMin": 6,
+  "baseMove": 30,
+  "baseMight": 2,
+  "baseHealth": 20,
+  "baseActions": 3,
+  "baseFinesse": 1,
+  "description": "",
+  "threatValue": 13
+}

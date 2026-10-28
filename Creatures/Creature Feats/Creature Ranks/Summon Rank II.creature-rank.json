@@ -1,0 +1,17 @@
+{
+  "$craft": {
+    "referenceId": "019f294a-6e81-700c-ae4e-c0ecdbd45706"
+  },
+  "code": "D",
+  "name": "Summon Rank II",
+  "baseWit": 0,
+  "featMax": 4,
+  "featMin": 2,
+  "baseMove": 30,
+  "baseMight": 2,
+  "baseHealth": 10,
+  "baseActions": 1,
+  "baseFinesse": 2,
+  "description": "The stat block for solid summons that fight beside an ally or guard one. Health 10, Defense 10, Might +2, Finesse +2, Wit 0, Move 30 ft. Basic attack is 1 Action against 1 target within 5 ft, 2d6 + Might to hit, 2 Physical damage. A summon lasts 1 minute. It acts on its summoner's turn and does what the summoner tells it. Feats that say Summon Rank II use this block.",
+  "threatValue": 2.4
+}

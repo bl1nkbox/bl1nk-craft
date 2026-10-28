@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "a0176e0d-7929-4ab9-8021-59847f60c012"
+  },
+  "cost": 150,
+  "kind": "Carried",
+  "name": "Trauma Pack",
+  "slot": "Carried",
+  "stat": "Might",
+  "tags": [
+    "carried",
+    "gear"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/f7398650-7d01-4981-9515-c68d87710d8d",
+    "generation": {
+      "prompt": "Anime digital art of a modern military trauma pack, centered on a plain black background. The medical pouch is made of heavy-duty olive green nylon with visible webbing and rugged stitching. The pack is open, revealing meticulously organized interior compartments containing rolls of white gauze, medical adhesive tape, and a pair of black heavy-duty trauma shears. Clean dark ink linework, bold flat color blocks, and sharp cel shading. High contrast lighting creating a dimensional product-shot render. No text, no logos.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:45:54.016Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "1 Action, once per day: restore 2 Health to one creature within 5 ft.",
+  "rarity": "Uncommon",
+  "setting": "Modern",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "An olive green nylon medical pouch with organized compartments of gauze, tape, and trauma shears.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

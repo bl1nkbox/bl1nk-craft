@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "72632e0a-c02f-4c80-adc0-d2f9d447985d"
+  },
+  "name": "Sellsword",
+  "genre": "Fantasy",
+  "rarity": "Common",
+  "playsLike": "You fight for gold and you are good at it. You swing hard and you take on more than one foe at a time.\n\nStarting feats: Cleaving Swing and Campaign Veteran.\n\nThis archetype uses the Weapon Mastery, Blade Adept and Power Strike branches.",
+  "description": "Sellswords are hired fighters who follow the coin from war to war. Lords, caravans and adventuring parties all pay for their steel. A good one keeps a contract even when the pay runs late.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "cleaving-swing",
+      "referenceId": "01a0dcf4-8db3-70e6-abd4-512dd6e77156",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "campaign-veteran",
+      "referenceId": "01a0dcf4-8db3-70e6-abd4-4d2eba08536f",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 1,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Might, +10 Stamina, +1 Exertion, +1 Endurance, +1 Influence (Intimidate)",
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 10,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 1,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 1,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 1,
+  "finesseSaveIncrease": 0
+}

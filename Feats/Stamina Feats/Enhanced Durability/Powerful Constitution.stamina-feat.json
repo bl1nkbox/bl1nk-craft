@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "6e2535fc-b6f8-48d3-9d25-e15b0c7ea687"
+  },
+  "name": "Powerful Constitution",
+  "tags": [
+    "enhanced-durability",
+    "durability",
+    "healing"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/217edbc7-aa75-46cc-bbc8-a936b1a33869",
+    "generation": {
+      "prompt": "A flat vector icon representing \"Powerful Constitution,\" featuring a bold, simplified symbol of a muscular human torso or a stylized heart entwined with a reinforcing shield. Lineless design with bold simple shapes and high contrast. Two-tone palette: the symbol is a solid indigo-violet on a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist geometric composition. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Restore 2 Health to yourself.",
+  "xpCost": 5,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "stoneblood-renewal",
+      "referenceId": "e242ab17-0bee-4bd4-b8aa-fd565661fde5",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Your body repairs itself on demand.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

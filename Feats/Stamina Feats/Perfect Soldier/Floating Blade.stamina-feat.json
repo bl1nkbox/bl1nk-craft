@@ -1,0 +1,41 @@
+{
+  "$craft": {
+    "referenceId": "49824e8e-adca-4457-a1d6-44094d23b56d"
+  },
+  "name": "Floating Blade",
+  "tags": [
+    "perfect-soldier",
+    "soldier",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/e5317353-5ccd-46ee-bca1-1d50643aec8e",
+    "generation": {
+      "prompt": "Flat vector icon of a sleek, floating combat blade suspended in mid-air, angled aggressively. Lineless design with bold simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background. Flat colors only, no glow, no gradients, no shading. A minimalist representation of a conjured melee weapon. no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "4 Physical damage, 30 ft range, attack roll. On a hit, Finesse Save or Bleeding until the end of its next turn.",
+  "xpCost": 16,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "avatar-of-blades",
+      "referenceId": "958f0f26-b71e-4c81-8f75-7210c54e16af",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "You conjure a melee weapon and fight with it at a distance.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "conjured-aegis",
+      "referenceId": "3fc92afd-1122-4c5b-980a-c631648357fc",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Velocity Cataclysm",
+  "tags": [
+    "enhanced-speed",
+    "speed",
+    "area"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/33be825d-d3cf-45d7-8a17-0b2c793667f2",
+    "generation": {
+      "prompt": "Flat vector icon of a kinetic explosion, represented by a central stylized impact point with sharp, diverging shockwave shards radiating outward in a cubic symmetry. Lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "4 Physical damage, 25 ft cube, placed with its edge within 5 ft of you, Might Save, half damage on a successful save. Targets that fail are also Prone until the end of their next turn.",
+  "xpCost": 56,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You release everything you have built as a kinetic explosion.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "accelerated-particles",
+      "referenceId": "1a9727b4-0a7e-40ae-9ef3-17b72d02f64b",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

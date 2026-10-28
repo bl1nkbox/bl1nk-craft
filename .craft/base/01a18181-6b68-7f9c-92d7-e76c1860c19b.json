@@ -1,0 +1,32 @@
+{
+  "name": "Efficient Pulse Shot",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/05e3aff4-f236-486f-9a55-78c7f263ee93",
+    "generation": {
+      "prompt": "A minimalist vector icon of a focused energy projectile firing from a high-tech barrel. The composition features a sharp, streamlined bolt of energy streaking horizontally across the frame, leaving a precise, geometric trail of power. The design uses only two colors: a solid indigo-violet for the projectile and equipment, set against a stark, near-black background. No glow, no gradients, and no shading. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "3 Energy damage, 30 ft range, attack roll.",
+  "xpCost": 17,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Efficient Pulse Shot: an Energy-powered feat. 3 Energy damage, 30 ft range, attack roll. Costs 0 Energy per use.",
+  "resourceCost": 0,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "pulse-shot-iii",
+      "referenceId": "019edd51-30ce-7e7c-b8f7-d60ba982c83c",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

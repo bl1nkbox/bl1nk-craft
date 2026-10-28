@@ -1,0 +1,38 @@
+{
+  "name": "Fortified Barrier",
+  "tags": [
+    "enhanced-durability",
+    "durability",
+    "defence"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/6dbf9acd-bb3a-4ab4-869c-4d6276e01a9e",
+    "generation": {
+      "prompt": "Flat vector icon of a fortified barrier, depicted as a bold, stylized hexagonal shield or a series of interlocking geometric plates forming a protective dome. Lineless design with simple, high-contrast shapes. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist composition, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain +4 Defense and resistance to Physical damage.",
+  "xpCost": 27,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "cataclysmic-shield",
+      "referenceId": "aac8f58a-d04e-4fcf-90ff-df5025daa2ad",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "A barrier of force stands around you.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "stonehide",
+      "referenceId": "3f053ede-f9f1-4d28-aaba-589bd84b3a8c",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

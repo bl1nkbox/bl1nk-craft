@@ -1,0 +1,30 @@
+{
+  "$craft": {
+    "referenceId": "019edd4e-4e9c-77a8-8e2e-d1640768f3c2"
+  },
+  "name": "Efficient Flame Bolt",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/e7f94580-bf3c-4279-b0dd-ca2af73c3df5",
+    "generation": {
+      "prompt": "A bold graphic symbol representing \"Efficient Flame Bolt,\" featuring a stylized, sharp projectile of fire and energy erupting from a central core, designed as a minimalist icon. The symbol is centered within a weathered, thin blue square outline against a solid black background. Below the symbol, a clean Roman numeral \"X\" is positioned. The composition is flat and centered, emphasizing sharp angles and explosive energy. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:57:05.605Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "3 Fire damage, 30 ft range, attack roll. On hit, Finesse Save or Burning for up to 3 turns.",
+  "xpCost": 17,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Efficient Flame Bolt: a Mana-powered feat. 3 Fire damage, 30 ft range, attack roll. On hit, Finesse Save or Burning for up to 3 turns. Costs 0 Mana per use.",
+  "resourceCost": 0,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "flame-bolt-iii",
+      "referenceId": "019edd48-30c2-7734-864d-54f818e9844a",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

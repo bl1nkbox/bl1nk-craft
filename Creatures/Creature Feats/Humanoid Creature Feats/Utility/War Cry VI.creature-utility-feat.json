@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "019f5e5f-0039-746e-9412-1e3048a3f2d5"
+  },
+  "name": "War Cry VI",
+  "rank": "S",
+  "effect": "Rallying shout",
+  "featRank": 0.65,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [
+    {
+      "slug": "war-cry-vii",
+      "referenceId": "019f5e5f-0039-746e-9412-2036776a946a",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "description": "A voice that turns a mob into a unit. Higher tiers carry across whole battlefields and put iron in broken lines.",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, allies within 30 ft gain +2 to attack rolls until the start of its next turn.",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "war-cry-v",
+      "referenceId": "019f5e5f-0039-746e-9412-1aa3daa6b6dd",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

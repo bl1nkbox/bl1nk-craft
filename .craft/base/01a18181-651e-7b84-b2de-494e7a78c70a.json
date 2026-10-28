@@ -1,0 +1,26 @@
+{
+  "name": "Crash Line",
+  "tags": [
+    "enhanced-durability",
+    "durability",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/fe9a9a4a-72ef-4a69-a71a-af82c7c49506",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized, powerful silhouette charging forward, depicted as a bold wedge shape crashing through a series of vertical bars. Lineless, high contrast composition using simple geometric shapes to convey momentum and impact. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat colors only, no glow, no gradients, no shading. Minimalist graphic design. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "2 Physical damage, 20 ft line, placed with its edge within 5 ft of you, Might Save, half damage on a successful save. Targets that fail are also Prone until the end of their next turn.",
+  "xpCost": 20,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You charge through a line of things.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

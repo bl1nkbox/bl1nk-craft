@@ -1,0 +1,30 @@
+{
+  "name": "Greater Illusion",
+  "tags": [
+    "illusion"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/097752dc-bde4-4220-8850-3e63fb45606e",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized human eye merged with a shimmering crystalline prism, symbolizing perception and deception. Lineless, bold simple shapes with high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shadows. Minimalist geometric design. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "60 ft",
+  "effect": "Create a convincing image with sound and smell of anything up to the size of a house within 60 ft, or make yourself look and sound like another person. It lasts 1 minute.",
+  "xpCost": 16,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Your illusions hold up to inspection.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "illusion",
+      "referenceId": "49588b6f-802f-4ab9-bf0c-db3eff1db8d9",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

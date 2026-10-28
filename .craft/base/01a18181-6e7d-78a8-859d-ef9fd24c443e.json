@@ -1,0 +1,45 @@
+{
+  "name": "Middleman",
+  "genre": "Modern",
+  "rarity": "Common",
+  "playsLike": "You know someone for everything. Guns, fake papers, rides and favors all go through you.\n\nStarting feats: Contact List and Cut Rate.\n\nThis archetype uses the Wit Training and Finesse Training branches.",
+  "description": "Middlemen sit in the middle of the city's deals. They connect buyers with sellers and take a cut. Nobody likes them much, but everyone keeps their number.",
+  "lieIncrease": 0,
+  "witIncrease": 1,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "contact-list",
+      "referenceId": "01a0dcf4-8db3-70e6-abd4-acfc8f95d1b7",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "cut-rate",
+      "referenceId": "01a0dcf4-8db3-70e6-abd4-b3b318d1c1d6",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Wit, +5 Health, +1 Awareness, +2 Influence",
+  "energyIncrease": 0,
+  "healthIncrease": 5,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 1,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 2,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

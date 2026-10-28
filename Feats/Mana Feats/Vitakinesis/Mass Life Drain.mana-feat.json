@@ -1,0 +1,29 @@
+{
+  "$craft": {
+    "referenceId": "a91bc1ad-4365-40a3-a414-8a8670c3642f"
+  },
+  "name": "Mass Life Drain",
+  "tags": [
+    "vitakinesis",
+    "life",
+    "area"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/e8f26899-85e6-4126-8354-797068f3fb4a",
+    "generation": {
+      "prompt": "A flat vector icon depicting a stylized silhouette of a central figure with arms outstretched, surrounded by several smaller, fragmented silhouettes of falling foes. Sharp, jagged lines spiral inward from the surrounding figures toward the center, symbolizing the forceful extraction of life essence. Lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:02:25.311Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "5 Magic damage, 30 ft cube, placed with its edge within 5 ft of you, Might Save, half damage on a successful save. Targets that fail are also Bleeding until the end of their next turn.",
+  "xpCost": 50,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You tear the life out of everything hostile around you.",
+  "resourceCost": 6,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

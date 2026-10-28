@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "bb3d7223-b1bd-4ec4-8e17-7fc659574518"
+  },
+  "name": "Aether State",
+  "tags": [
+    "primordial",
+    "primordial",
+    "transformation"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/85fd00dd-0d44-4146-b712-5e48f466d98f",
+    "generation": {
+      "prompt": "A flat vector icon of a stylized human silhouette dissolving into swirling primordial energy and geometric shards. The figure is centered, poised in a state of transcendence, with their form breaking apart into abstract elemental fragments. Lineless design with bold, simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat colors only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain +2 Defense, resistance to Lightning damage, resistance to Acid damage, immunity to Fire damage and immunity to Cold damage.",
+  "xpCost": 46,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You become raw elemental potential.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "aegis",
+      "referenceId": "fbd211db-482b-4d25-a617-e81be95afda6",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

@@ -1,0 +1,59 @@
+{
+  "name": "Fighting Rhythm",
+  "tags": [
+    "weapon-mastery",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/a5f5057a-a225-4413-aac5-7550ff498155",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized sword intertwined with a thick, curling magical chain, representing a mystical bond. Lineless design using bold, simple geometric shapes and high contrast. Two-tone color palette: a solid indigo-violet symbol centered on a near-black background. Flat colors only, no gradients, no glows, no shadows. Minimalist fantasy heraldry style.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain +1 on attack rolls and +2 damage on attacks and damaging feats.",
+  "xpCost": 22,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "devastating-blow",
+      "referenceId": "8accbce3-4da6-4e02-8786-a9467fbbba12",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "perfect-arsenal",
+      "referenceId": "9ebaa091-f2bf-4b10-8955-3fed8c45c533",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "You find the rhythm of the fight and every swing and shot lands harder.",
+  "lieIncrease": 0,
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "honed-edge",
+      "referenceId": "a2f0e820-30ee-476c-b368-d02531d55572",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "speedIncrease": 0,
+  "resolveIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "resourceCategory": "Stamina",
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

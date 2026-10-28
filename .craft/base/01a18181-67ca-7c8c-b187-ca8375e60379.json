@@ -1,0 +1,21 @@
+{
+  "name": "Hurricane of Blows",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/790340d9-bf42-4e34-a25e-7da527324c51",
+    "generation": {
+      "prompt": "A powerful graphic symbol representing a \"Hurricane of Blows,\" featuring a central explosive burst of sharp, jagged shards and radial energy spikes that evoke a spinning whirlwind of strikes. The symbol is centered within a distressed, stylized red square frame against a solid black background. Below the symbol, a clean Roman numeral \"L\" is rendered in warm off-white. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-14T21:57:34.094Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "Make a melee attack against every enemy within 10 ft of you. Each hit deals 7 Physical damage.",
+  "xpCost": 90,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "To purchase this feat you must have a Character Power of 14. Hurricane of Blows: a Stamina-powered feat. Make a melee attack against every enemy within 10 ft of you. Each hit deals 7 Physical damage. Costs 14 Stamina per use, usable once per rest.",
+  "resourceCost": 14,
+  "actionEconomy": "1 Action, 1/Rest",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

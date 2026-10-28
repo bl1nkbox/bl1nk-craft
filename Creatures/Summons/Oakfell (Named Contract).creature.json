@@ -1,0 +1,37 @@
+{
+  "$craft": {
+    "referenceId": "019f2972-f29e-7bf4-985e-661a8eebed0e"
+  },
+  "name": "Oakfell (Named Contract)",
+  "rank": {
+    "slug": "summon-rank-iii",
+    "referenceId": "019f2952-1f06-7128-a4d6-4448ce65e66b",
+    "fileTypeSlug": "creature-rank"
+  },
+  "notes": "Oakfell is Resistant to Cold damage and Vulnerable to Fire damage. ",
+  "rawWit": 0,
+  "rawMight": 1,
+  "rawFinesse": -5,
+  "description": "A summoned magical tree that protects its summoner. The summoned animated tree spirit is roughly 20 feet tall, slow moving, and powerful. ",
+  "utilityFeat": [
+    {
+      "slug": "elemental-body",
+      "referenceId": "019ee2d3-d105-7d34-9fcf-eb7ae41507d0",
+      "fileTypeSlug": "creature-utility-feat"
+    },
+    {
+      "slug": "huge",
+      "referenceId": "019ee2d3-a3eb-7714-b3cf-105ed26713b3",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "rawHealthMax": -2,
+  "currentHealth": 29,
+  "offensiveFeat": [
+    {
+      "slug": "slam-iii",
+      "referenceId": "019ee2b5-375e-76b0-8ef9-61efa9433ae7",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ]
+}

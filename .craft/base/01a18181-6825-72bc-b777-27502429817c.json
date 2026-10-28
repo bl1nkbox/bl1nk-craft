@@ -1,0 +1,15 @@
+{
+  "name": "Reality Shear",
+  "rank": "S",
+  "effect": "+2 Wit",
+  "featRank": 0.4,
+  "upgradesTo": [],
+  "description": "A moving crease in the world, like a page being folded with people still printed on it.",
+  "witIncrease": 2,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, 60-ft line, each creature saves vs 12 for half, 6 Magic damage; ignores cover, wards, and Damage Reduction.",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "finesseIncrease": 0
+}

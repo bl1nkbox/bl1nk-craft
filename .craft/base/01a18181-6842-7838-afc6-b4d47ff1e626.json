@@ -1,0 +1,26 @@
+{
+  "name": "Burrow VII",
+  "rank": "S+",
+  "effect": "Burrow speed equal to its Move",
+  "featRank": 0.75,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "burrow-vi",
+      "referenceId": "019ee2cf-9414-7340-95d5-5324e1a166c5",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

@@ -1,0 +1,40 @@
+{
+  "$craft": {
+    "referenceId": "019edd2a-e16a-7e58-a408-dee775d8bfe3"
+  },
+  "name": "Rapid Prone Strike I",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/6aae65ae-f09f-47bd-bd39-40b999f7aa66",
+    "generation": {
+      "prompt": "A minimalist vector icon depicting a stylized warrior in a low, aggressive crouch, delivering a powerful sweeping strike with a blade that knocks an unseen opponent backward. The composition focuses on the dynamic silhouette of the attack, emphasizing speed and a downward force to represent the \"Prone\" effect. Solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "2 Physical damage, melee, attack roll. On hit applies Prone until the end of its next turn.",
+  "xpCost": 10,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "rapid-prone-strike-ii",
+      "referenceId": "019edd2a-ee0c-7594-a40f-f950be121187",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Rapid Prone Strike I: a Stamina-powered feat. 2 Physical damage, melee, attack roll. On hit applies Prone until the end of its next turn. Costs 3 Stamina per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "rapid-strike-i",
+      "referenceId": "019edd28-675a-703c-8cf7-118d4400d2a8",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

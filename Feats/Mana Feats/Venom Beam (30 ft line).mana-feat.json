@@ -1,0 +1,36 @@
+{
+  "$craft": {
+    "referenceId": "019edd4c-34e7-7e30-8ae7-5f66f84ef418"
+  },
+  "name": "Venom Beam (30 ft line)",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/e593341a-8876-44fb-b67c-98f91812f7fb",
+    "generation": {
+      "prompt": "A bold graphic symbol representing a \"Venom Beam,\" featuring a sharp, aggressive beam of jagged toxic energy blasting outward from a central core. The composition is centered and symmetrical, utilizing sharp geometric shards and concentric circular energy rings that suggest a focused projectile. The entire emblem is encased within a stylized, thick denim-blue square outline against a solid black background. Below the symbol, a clean, off-white Roman numeral \"X\" is positioned. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:54:49.838Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Poison damage, 30 ft line, 30 ft range, Might Save, half damage on a successful save. Targets that fail are also Poisoned until the end of their next turn.",
+  "xpCost": 15,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "venom-beam-50-ft-line",
+      "referenceId": "019edd4f-1550-7560-a0e4-a1790ae67b22",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Venom Beam (30 ft line): a Mana-powered feat. 2 Poison damage, 30 ft line, 30 ft range, Might Save, half damage on a successful save. Targets that fail are also Poisoned until the end of their next turn. Costs 2 Mana per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "venom-bolt-ii",
+      "referenceId": "019edd4a-9d9e-7de4-baa7-b2dad6757579",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

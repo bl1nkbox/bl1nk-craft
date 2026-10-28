@@ -1,0 +1,18 @@
+{
+  "deck": {
+    "slug": "standard-52-card-deck",
+    "referenceId": "019f5d98-87f0-74ac-be5c-d4c1c5ac3e9e",
+    "fileTypeSlug": "deck"
+  },
+  "name": "3 of Clubs",
+  "rank": "3",
+  "suit": "Clubs",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/1b5cdb2f-15bd-40c5-bd5a-634933d73569/images/34e00faf-5963-4391-96bd-4c7a6dede8ab",
+    "generation": {
+      "prompt": "A high-detail fantasy playing card illustration for the 3 of Clubs, designed in a D&D fantasy style. The composition features three stylized, ornate club symbols integrated into a lush, magical forest scene. In the center, a rugged woodland ranger or druid leans against a gnarled ancient oak tree, their cloak textured with moss and fur. The background is filled with thick ferns, floating spores, and dappled sunlight filtering through a dense canopy. The art style features crisp black ink linework combined with soft, layered watercolor textures and a vibrant, grounded color palette of deep emeralds, earthy browns, and golden highlights. Intricate filigree borders frame the image, with a small, elegant \"3\" and club icon in the corners. Soft drop shadows provide depth to the character and foliage. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-13T22:40:43.006Z"
+    }
+  }
+}

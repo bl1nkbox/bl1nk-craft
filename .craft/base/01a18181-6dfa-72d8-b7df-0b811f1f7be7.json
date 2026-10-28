@@ -1,0 +1,38 @@
+{
+  "name": "Kinetic Prone Ram I",
+  "tags": [
+    "combat",
+    "melee",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/ab978f20-a284-40c1-8ebe-67102f152fbf",
+    "generation": {
+      "prompt": "A minimalist, high-impact vector icon representing a powerful kinetic strike. The composition features a stylized, aggressive ram's head or a charging shoulder silhouette colliding with a flat surface, creating a sharp shockwave of energy that forces a downward motion. The imagery is centered and symmetrical, conveying force and impact. Solid indigo-violet symbol set against a deep near-black background. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "1 Physical damage, melee, attack roll. On hit applies Prone until the end of its next turn.",
+  "xpCost": 6,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "kinetic-prone-ram-ii",
+      "referenceId": "019fd804-9420-7236-afba-f20ec3e0a18c",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Kinetic Prone Ram I: an Energy-powered feat. 1 Physical damage, melee, attack roll. On hit applies Prone until the end of its next turn. Costs 2 Energy per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "kinetic-ram-i",
+      "referenceId": "019fd804-9420-7236-afba-f4e5da2f8c4e",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

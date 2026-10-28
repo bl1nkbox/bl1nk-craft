@@ -1,0 +1,43 @@
+{
+  "name": "Cryo Shot III",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/0e7912a7-af6f-4228-8bef-96a6cf02c874",
+    "generation": {
+      "prompt": "A minimalist vector icon representing a futuristic frost-bolt. The composition features a sharp, stylized crystalline projectile surging forward, leaving a trail of jagged ice shards and geometric frozen fragments. The design is purely symbolic and abstract, emphasizing speed and freezing energy. No text, no labels, no watermarks. Flat vector icon, lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "3 Cold damage, 30 ft range, attack roll. On hit, Might Save or the target is Restrained until the start of your next turn.",
+  "xpCost": 11,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "cryo-shot-iv",
+      "referenceId": "019edd52-0ddf-7b5c-9750-48fc33c9f4b3",
+      "fileTypeSlug": "energy-feat"
+    },
+    {
+      "slug": "efficient-cryo-shot",
+      "referenceId": "019edd56-7618-7348-ad24-d0eaf5562c90",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Cryo Shot III: an Energy-powered feat. 3 Cold damage, 30 ft range, attack roll. On hit, Might Save or the target is Restrained until the start of your next turn. Costs 3 Energy per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "cryo-shot-ii",
+      "referenceId": "019edd51-fb2b-781c-8d48-a3a8276e87df",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

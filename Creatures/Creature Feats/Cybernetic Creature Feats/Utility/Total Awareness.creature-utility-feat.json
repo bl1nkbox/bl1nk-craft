@@ -1,0 +1,23 @@
+{
+  "$craft": {
+    "referenceId": "019f5e5f-0039-746e-9411-4e87308b009b"
+  },
+  "name": "Total Awareness",
+  "rank": "S+",
+  "effect": "+2 Wit; cannot be surprised or flanked; knows the position of every creature within 60 ft",
+  "featRank": 0.75,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "Every camera, drone, and converted set of eyes in the district reports to this unit. It watched you arrive an hour ago.",
+  "resistances": [],
+  "witIncrease": 2,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

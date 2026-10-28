@@ -1,0 +1,26 @@
+{
+  "name": "Climber VII",
+  "rank": "S+",
+  "effect": "+1 Finesse; climb speed equal to its Move; ignores climbing penalties",
+  "featRank": 0.75,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "climber-vi",
+      "referenceId": "019ee2d0-1d20-746c-a0e2-3345851ef62a",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 1,
+  "vulnerabilities": []
+}

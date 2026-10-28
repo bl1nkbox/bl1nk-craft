@@ -1,0 +1,40 @@
+{
+  "name": "Death Knight",
+  "rank": {
+    "slug": "summon-rank-iii",
+    "referenceId": "019f2952-1f06-7128-a4d6-4448ce65e66b",
+    "fileTypeSlug": "creature-rank"
+  },
+  "rawWit": 0,
+  "rawMight": 0,
+  "rawFinesse": -2,
+  "description": "A greater undead raised in the shape of a duelist, plate fused to bone and a blade that never dulls. It walks straight at whatever its summoner names and cuts until the wound stays open. The air around it smells of cold iron, and lesser foes flinch before it swings.",
+  "utilityFeat": [
+    {
+      "slug": "toxic-immunity",
+      "referenceId": "019ee2d3-c192-76dc-a70d-579d342a0386",
+      "fileTypeSlug": "creature-utility-feat"
+    },
+    {
+      "slug": "frightful-presence-iii",
+      "referenceId": "019ee2cf-420b-7010-85c9-501e479b5787",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "rawHealthMax": -2,
+  "currentHealth": 17,
+  "defensiveFeat": [
+    {
+      "slug": "armored-iv",
+      "referenceId": "019f5e5f-0039-746e-9411-7aa33d114b7f",
+      "fileTypeSlug": "creature-defensive-feat"
+    }
+  ],
+  "offensiveFeat": [
+    {
+      "slug": "weapon-strike-iv",
+      "referenceId": "019f5e5f-0039-746e-9411-e38ca7a317c3",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ]
+}

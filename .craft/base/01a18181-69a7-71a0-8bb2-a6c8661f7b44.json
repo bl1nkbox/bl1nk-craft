@@ -1,0 +1,32 @@
+{
+  "name": "Camouflage II",
+  "rank": "D",
+  "effect": "+1 Finesse; advantage on Stealth; may Hide as part of its Move",
+  "featRank": 0.2,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [
+    {
+      "slug": "camouflage-iii",
+      "referenceId": "019ee2cf-3e0c-7354-b8c0-116907927189",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "description": "",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "camouflage-i",
+      "referenceId": "019ee2ce-a956-765c-8d95-e087578ca226",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 1,
+  "vulnerabilities": []
+}

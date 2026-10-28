@@ -1,0 +1,41 @@
+{
+  "$craft": {
+    "referenceId": "66d7856d-e73f-452c-adc5-85781453c38c"
+  },
+  "name": "Stunning Strike",
+  "tags": [
+    "close-combat-mastery",
+    "technique",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/9583bc70-4c85-4247-9bf2-f45aeb88d0cb",
+    "generation": {
+      "prompt": "A flat vector icon of a stylized hand performing a precise strike to a nerve center, depicted as a sharp, focused point of impact. The composition uses bold, simple shapes to convey a sudden stop and physical precision. Lineless design, high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "3 Physical damage, melee, attack roll. On a hit, Might Save or Stunned until the end of its next turn.",
+  "xpCost": 14,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "nerve-sever",
+      "referenceId": "d53573db-bea5-4016-838c-0683ce6379a5",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "You strike a vital point and the target stops.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "pressure-point",
+      "referenceId": "1ed60b8b-ddf7-4480-a7c2-f95d3088fa57",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

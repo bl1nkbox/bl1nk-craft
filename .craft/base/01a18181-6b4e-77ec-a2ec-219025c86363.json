@@ -1,0 +1,37 @@
+{
+  "name": "Arcane Spread (2 targets)",
+  "tags": [
+    "combat",
+    "ranged"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/4fe23030-8808-4f69-90df-0e3d54322cfe",
+    "generation": {
+      "prompt": "A minimalist magic icon representing a split arcane attack. A single point of origin erupts into two symmetrical, jagged bolts of magical energy striking outward in opposite directions. The composition is centered and balanced, evoking a sense of precision and power. The imagery is purely symbolic, featuring sharp geometric shapes and clean lines. Only two colors are used: a deep indigo-violet for the arcane energy and a near-black for the void background. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:33:55.824Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Magic damage, up to 2 targets, 30 ft range, attack roll.",
+  "xpCost": 7,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "arcane-spread-3-targets",
+      "referenceId": "019edd4b-2ddd-7910-bb4f-b822b55187b0",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Arcane Spread (2 targets): a Mana-powered feat. 2 Magic damage, up to 2 targets, 30 ft range, attack roll. Costs 2 Mana per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "arcane-bolt-ii",
+      "referenceId": "019edd48-0398-7d1c-b5ed-df355f31f49b",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

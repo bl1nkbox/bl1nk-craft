@@ -1,0 +1,29 @@
+{
+  "$craft": {
+    "referenceId": "019ee2ce-b57c-78c8-b5ec-ef3e7297784a"
+  },
+  "name": "Pack Tactics I",
+  "rank": "F",
+  "effect": "+1 to its attack rolls while an ally is within 5 ft of its target",
+  "featRank": 0.1,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [
+    {
+      "slug": "pack-tactics-ii",
+      "referenceId": "019ee2ce-da4e-7db0-8c09-a64452a0fd6c",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "description": "",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

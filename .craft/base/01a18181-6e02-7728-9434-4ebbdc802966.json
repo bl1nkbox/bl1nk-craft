@@ -1,0 +1,50 @@
+{
+  "name": "Bioweapon",
+  "genre": "Cyberpunk",
+  "rarity": "Rare",
+  "playsLike": "A corporation grew you in a lab to be the perfect soldier. You heal fast, move faster and have claws.\n\nStarting feats, pick two: Predator Pounce, Lab Claws or Rapid Regrowth.\n\nThis archetype uses the Ultimate Specimen, Adaptive Body and Enhanced Speed branches.",
+  "description": "Bioweapons are people grown in corporate labs from edited DNA and trained from birth to fight. The ones who escape live on the run, hunted by the company that owns their patent.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "predator-pounce",
+      "referenceId": "01a0dcf4-8db3-70e6-abd3-190a24576dbc",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "lab-claws",
+      "referenceId": "01a0dcf4-8db3-70e6-abd3-163159c24bca",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "rapid-regrowth",
+      "referenceId": "01a0dcf4-8db3-70e6-abd3-1d27622cb798",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Finesse, +5 Health, +15 Stamina, +1 Might Save",
+  "energyIncrease": 0,
+  "healthIncrease": 5,
+  "defenseIncrease": 0,
+  "finesseIncrease": 1,
+  "resolveIncrease": 0,
+  "staminaIncrease": 15,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 1,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

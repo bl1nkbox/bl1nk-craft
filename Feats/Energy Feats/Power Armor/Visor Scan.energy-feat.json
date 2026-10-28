@@ -1,0 +1,29 @@
+{
+  "$craft": {
+    "referenceId": "8b365958-19e8-4f28-bd99-1c261a91d533"
+  },
+  "name": "Visor Scan",
+  "tags": [
+    "power-armor",
+    "armor",
+    "perception"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/ad679719-ac3c-4e93-957b-cf8f22db980d",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized high-tech visor emitting a wide, semicircular radar pulse. The composition features bold, simple shapes depicting a futuristic helmet eye-piece with concentric scanning arcs radiating outward to signify perception and detection. Lineless design, high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat colors only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:19:57.344Z"
+    }
+  },
+  "range": "Self",
+  "effect": "You learn the position of every creature and object within 30 ft of you, and Hidden creatures within 30 ft are no longer Hidden.",
+  "xpCost": 10,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Your visor reads the area for you.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Energy"
+}

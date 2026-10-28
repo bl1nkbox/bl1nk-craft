@@ -1,0 +1,32 @@
+{
+  "name": "Resistive Aura",
+  "tags": [
+    "summoning",
+    "summoning",
+    "defence"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/188e3539-9427-4dd7-bc77-d1dcf516cab2",
+    "generation": {
+      "prompt": "A flat vector icon of a \"Resistive Aura,\" featuring a stylized humanoid silhouette centered within a protective circular shield. A single, bold tethering line connects the silhouette to a floating arcane focal point above. The design uses bold simple shapes and high contrast with no gradients or glows. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Lineless, flat color only, minimalistic composition. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain resistance to Magic damage.",
+  "xpCost": 10,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "protective-shell",
+      "referenceId": "70ae1ada-6007-45f6-869d-58b3b85c3102",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "A tether puts a protective field around you that blunts magical harm.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

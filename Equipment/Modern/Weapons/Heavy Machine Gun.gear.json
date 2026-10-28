@@ -1,0 +1,72 @@
+{
+  "$craft": {
+    "referenceId": "fcc2193b-1798-4e0c-9adc-6ba2a0963e1f"
+  },
+  "cost": 5000,
+  "kind": "Weapon",
+  "name": "Heavy Machine Gun",
+  "slot": "Held",
+  "stat": "Finesse",
+  "tags": [
+    "held",
+    "ranged",
+    "weapon"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/210c26f0-0b62-4014-9a74-707408bd725f",
+    "generation": {
+      "prompt": "Anime digital art, clean dark ink linework, cel-shaded product shot of a modern heavy machine gun centered on a plain black background. The weapon features a thick, reinforced steel barrel with a matte metallic finish, a rugged integrated bipod deployed at the front, and a visible belt-fed ammunition chain looping into the receiver. Bold flat color blocks of gunmetal grey and industrial black, high contrast lighting, dimensional form emphasizing the heavy mechanical weight and tactile textures of the metal and polymer. No background, no text, no watermark.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:43:14.826Z"
+    }
+  },
+  "range": "60 ft",
+  "damage": 3,
+  "effect": "While equipped: +2 damage to ranged Stamina Feats.",
+  "rarity": "Very Rare",
+  "setting": "Modern",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "Physical",
+  "weaponType": "Ranged",
+  "defenseStat": "Finesse",
+  "description": "A heavy machine gun with a thick reinforced barrel, a belt feed, and a rugged bipod.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 2
+}

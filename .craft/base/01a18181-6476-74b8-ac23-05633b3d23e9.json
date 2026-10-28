@@ -1,0 +1,32 @@
+{
+  "name": "Gloom Line",
+  "tags": [
+    "necromancy",
+    "death",
+    "area"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/eb36f843-73c1-4b2d-a781-22fa2be1c906",
+    "generation": {
+      "prompt": "A flat vector icon representing a necromantic magic ability. The image features a bold, stylized horizontal bolt of withering energy, depicted as a jagged, sharp line cutting across the frame. Simple geometric shapes evoke a sense of decay and sudden force. Lineless design with high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat colors only, no gradients, no glow, no shading. Minimalist composition, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "2 Poison damage, 20 ft line, placed with its edge within 5 ft of you, Might Save, half damage on a successful save.",
+  "xpCost": 7,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "soul-scythe",
+      "referenceId": "741f37ce-a293-4846-b52b-9e9d008e6849",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You send withering energy out in a line.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

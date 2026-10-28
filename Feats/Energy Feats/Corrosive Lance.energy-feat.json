@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "019edd52-e97e-7560-aa9a-05a093a034d3"
+  },
+  "name": "Corrosive Lance",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/41598836-b77d-455a-ae81-42f658f0a76d",
+    "generation": {
+      "prompt": "A minimalist vector icon of a sleek, futuristic lance forged from shimmering acid energy, pointed diagonally. The lance is composed of sharp, geometric shards and liquid droplets of corrosive energy suspended in a crystalline form. Centered composition on a void-black background, using only a deep indigo-violet for the subject. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "90 ft",
+  "effect": "2 Acid damage, 90 ft range, attack roll. On hit, Finesse Save or the target suffers Sunder until the start of your next turn.",
+  "xpCost": 11,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Corrosive Lance: an Energy-powered feat. 2 Acid damage, 90 ft range, attack roll. On hit, Finesse Save or the target suffers Sunder until the start of your next turn. Costs 2 Energy per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "corrosive-shot-ii",
+      "referenceId": "019edd52-c605-7a90-823e-cb29673e4c43",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

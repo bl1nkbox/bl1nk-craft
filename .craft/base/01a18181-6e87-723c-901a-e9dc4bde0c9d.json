@@ -1,0 +1,45 @@
+{
+  "name": "Soldier",
+  "genre": "Modern",
+  "rarity": "Common",
+  "playsLike": "You are trained to fight with a rifle as part of a team. You keep enemies pinned while your squad moves.\n\nStarting feats: Suppression Burst and Field Drills.\n\nThis archetype uses the Weapon Mastery, Rapid Shot and Commander Tactician branches.",
+  "description": "Soldiers serve in armies, private military companies and special forces units around the world. They are drilled in firearms, tactics and staying calm under fire. Many leave the service and take their skills into dangerous private work.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "suppression-burst",
+      "referenceId": "01a0dcf4-8db3-70e6-abd4-fa2d781f3676",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "field-drills",
+      "referenceId": "01a0dcf4-8db3-70e6-abd4-f735463067ca",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Finesse, +10 Stamina, +1 Endurance, +2 Precision",
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 1,
+  "resolveIncrease": 0,
+  "staminaIncrease": 10,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 1,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 2,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

@@ -1,0 +1,58 @@
+{
+  "$craft": {
+    "referenceId": "019edd1c-09e4-7c28-b7c0-c3957630c564"
+  },
+  "name": "Wit Mastery",
+  "tags": [
+    "combat",
+    "knowledge"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/36a56587-9c5a-4dc1-a4a1-0732f1808055",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized open book merged with a glowing human brain, symbolizing scholarly wit and monster knowledge. Lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shadows. Minimalist geometric composition. no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:00:49.550Z"
+    }
+  },
+  "effect": "Passive. Permanent +1 Wit.",
+  "xpCost": 30,
+  "upgradesTo": [],
+  "description": "A trained mind that stays sharp under any pressure.",
+  "lieIncrease": 0,
+  "witIncrease": 1,
+  "manaIncrease": 0,
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "wit-training-iii",
+      "referenceId": "019edd1c-0295-7a44-949b-0c7367b530f9",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "resourceCategory": "None",
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

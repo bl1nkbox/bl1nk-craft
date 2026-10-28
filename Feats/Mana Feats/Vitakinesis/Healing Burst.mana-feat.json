@@ -1,0 +1,41 @@
+{
+  "$craft": {
+    "referenceId": "e29c6d03-e75e-49e0-bd01-c192ade071d2"
+  },
+  "name": "Healing Burst",
+  "tags": [
+    "vitakinesis",
+    "life",
+    "healing"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/0a0ddcbc-4c43-4ba2-93c0-700eba644aaf",
+    "generation": {
+      "prompt": "Flat vector icon of a \"Healing Burst\" magic ability. The design features a central stylized spark or starburst emitting expanding, concentric circular waves of energy that ripple outward. Bold simple shapes, lineless composition, high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat colors only, no glow, no gradients, no shading. Minimalist symbolic representation of vitakinesis and life energy. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:02:25.311Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Restore 2 Health to yourself and every ally within 30 ft.",
+  "xpCost": 20,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "regenerative-aura",
+      "referenceId": "9667f3cf-096b-4008-b528-8b914414bbf7",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Healing energy washes out around you.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "focused-pulse",
+      "referenceId": "1bb58deb-d0b4-4c03-9e36-66c84441998f",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

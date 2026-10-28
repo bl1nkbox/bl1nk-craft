@@ -1,0 +1,32 @@
+{
+  "name": "Quick Shift",
+  "tags": [
+    "shapeshift",
+    "shapeshift",
+    "movement"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/b0b14d06-31aa-46ff-9dc2-0bf546195697",
+    "generation": {
+      "prompt": "A flat vector icon depicting a stylized, abstract silhouette of legs mid-stride in a dynamic sprint, symbolizing extreme speed and shapeshifting. The composition uses bold, simple shapes and lineless geometry to convey forward momentum. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, high contrast, minimalist design. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Move up to 30 ft in a straight line. You can climb, swim or squeeze through a gap the size of a cat as part of it. This movement is in addition to your normal Move.",
+  "xpCost": 7,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "winged-form",
+      "referenceId": "11e1ca1c-c192-4e00-b10c-ab92f1d67847",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "You rebuild your legs for speed.",
+  "resourceCost": 2,
+  "actionEconomy": "Free Action, Once per turn",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

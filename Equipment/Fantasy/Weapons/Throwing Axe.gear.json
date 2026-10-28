@@ -1,0 +1,72 @@
+{
+  "$craft": {
+    "referenceId": "8e1be36e-e9eb-41fb-ac04-57347139ac92"
+  },
+  "cost": 50,
+  "kind": "Weapon",
+  "name": "Throwing Axe",
+  "slot": "Held",
+  "stat": "Might",
+  "tags": [
+    "held",
+    "weapon",
+    "melee & ranged"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/87330e43-e199-4891-9534-b09dc2f55760",
+    "generation": {
+      "prompt": "A single, balanced steel throwing axe centered against a solid black background. The weapon features a utilitarian, industrial design with a heavy, weighted steel head and a short, sturdy handle wrapped in weathered grip tape. The metal is matte and scuffed from use, presented as a front-facing prop illustration. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette- denim blue, asphalt gray, warm off-white tones, asphalt gray, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no accidental text, no logo, watermark, label, or typography.",
+      "status": "success",
+      "finishedAt": "2026-08-21T05:25:17.864Z"
+    }
+  },
+  "range": "Melee or thrown 30 ft",
+  "damage": 1,
+  "effect": "",
+  "rarity": "Common",
+  "setting": "Fantasy",
+  "costUnit": {
+    "slug": "gold",
+    "referenceId": "01a022d5-5bc7-72cd-bfe9-23b21c54cf5e",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "Physical",
+  "weaponType": "Melee & Ranged",
+  "defenseStat": "Finesse",
+  "description": "A balanced steel axe weighted for throwing.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

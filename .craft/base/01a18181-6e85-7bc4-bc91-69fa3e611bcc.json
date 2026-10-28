@@ -1,0 +1,50 @@
+{
+  "name": "Shapeshifter",
+  "genre": "Fantasy",
+  "rarity": "Rare",
+  "playsLike": "You take the shape of a wolf or a bear when you need to. Beasts know you as one of their own.\n\nStarting feats, pick two: Wolf Shape, Bear Shape or Beast Tongue.\n\nThis archetype uses the Shapeshift, Beast Caller and Enhanced Strength branches.",
+  "description": "Shapeshifters carry beast blood from an old curse, a forest spirit or a family line. Villages whisper about them and hunters sometimes track them. Most live at the edge of the wild and choose their friends with care.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "wolf-shape",
+      "referenceId": "01a0dcf4-8db3-70e6-abd4-5cd5b0464932",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "bear-shape",
+      "referenceId": "01a0dcf4-8db3-70e6-abd4-57e5d05194ae",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "beast-tongue",
+      "referenceId": "01a0dcf4-8db3-70e6-abd4-5a909408201f",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 1,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Might, +5 Health, +10 Stamina, +1 Mobility, +1 Awareness",
+  "energyIncrease": 0,
+  "healthIncrease": 5,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 10,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 1,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 1,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

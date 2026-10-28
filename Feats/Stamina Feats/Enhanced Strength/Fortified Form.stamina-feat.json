@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "d7474f81-e988-43a5-8868-e6b8504f62d6"
+  },
+  "name": "Fortified Form",
+  "tags": [
+    "enhanced-strength",
+    "strength",
+    "defence"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/84a0178d-0008-4d85-9312-5855d4dd0fd7",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized, muscular humanoid torso in a braced, defensive posture, arms crossed firmly in front of the chest to form a protective wall. The design uses bold simple shapes and a lineless aesthetic to convey solidity and strength. High contrast composition featuring a solid indigo-violet symbol centered on a near-black background. Flat color only, no gradients, no glow, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain +2 Defense.",
+  "xpCost": 15,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "adamantine-shell",
+      "referenceId": "83281b4e-d1ff-4d4e-836c-cc7d2bdc0293",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "You brace and everything glances off.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

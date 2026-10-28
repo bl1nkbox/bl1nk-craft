@@ -1,0 +1,32 @@
+{
+  "name": "Warp Gust",
+  "tags": [
+    "spatial-manipulation",
+    "space",
+    "area"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/9f8922fa-f15f-4402-9513-959a2a4dd2a1",
+    "generation": {
+      "prompt": "Flat vector icon of a Warp Gust magic ability. A stylized, expanding cone of distorted space, represented by bold, fractured geometric shards and swirling abstract lines that suggest a spatial rupture. Lineless, simple shapes, high contrast composition. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "1 Magic damage, 15 ft cone, placed with its edge within 5 ft of you, Finesse Save, half damage on a successful save. Targets that fail are also Prone until the end of their next turn.",
+  "xpCost": 14,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "warp-detonation",
+      "referenceId": "694267d5-fdaf-4ef4-845b-27261589503c",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You throw a cone of distorted space close in.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

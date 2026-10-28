@@ -1,0 +1,31 @@
+{
+  "name": "Free Runner",
+  "tags": [
+    "movement",
+    "climbing"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/93096120-cda5-42b2-b0f8-8ce7f0ab592c",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized human silhouette in a dynamic parkour pose, sprinting vertically up a sharp angular wall. Lineless, bold simple shapes, high contrast. A solid indigo-violet symbol of the athlete against a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute you can climb walls and ceilings at your Speed.",
+  "xpCost": 7,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You move through built-up ground at speed without stopping for its layout.",
+  "resourceCost": 2,
+  "actionEconomy": "Free Action, Once per turn",
+  "prerequisites": [
+    {
+      "slug": "climber",
+      "referenceId": "66dc35cf-8320-4bab-95af-52702cc6e947",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

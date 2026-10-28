@@ -1,0 +1,31 @@
+{
+  "name": "Brutal Prone Strike II",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/52ede216-47ad-42ca-b5d1-467f07eb3900",
+    "generation": {
+      "prompt": "A high-impact, minimalist vector icon depicting a powerful downward strike. The composition features a stylized, heavy fist or weapon slamming violently into a flat surface, creating a sharp shockwave of energy that forces an implied opponent downward. The design uses only a solid indigo-violet symbol against a near-black background. No glow, no gradients, no text, no labels, no watermarks. Flat vector icon, lineless, bold simple shapes, high contrast. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:01:17.047Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "3 Physical damage, melee, attack roll. On hit applies Prone until the end of its next turn.",
+  "xpCost": 12,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Brutal Prone Strike II: a Stamina-powered feat. 3 Physical damage, melee, attack roll. On hit applies Prone until the end of its next turn. Costs 4 Stamina per use.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "brutal-prone-strike-i",
+      "referenceId": "019edd2a-d071-77e0-a741-92e78ab6a1db",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

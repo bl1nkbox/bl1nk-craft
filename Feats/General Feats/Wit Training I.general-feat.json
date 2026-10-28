@@ -1,0 +1,58 @@
+{
+  "$craft": {
+    "referenceId": "019edd1b-f284-7348-b913-042559b66945"
+  },
+  "name": "Wit Training I",
+  "tags": [
+    "combat",
+    "knowledge"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/2a691473-1c10-4cec-a804-df0dd9f93546",
+    "generation": {
+      "prompt": "A minimalist vector icon representing intellect and combat strategy. The image features a stylized, sharp-edged human eye merged with the silhouette of a tactical dagger or a quill, symbolizing the union of knowledge and combat. The composition is centered and symmetrical. A two-tone palette consisting only of a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:38:24.815Z"
+    }
+  },
+  "effect": "Passive. Permanent +1 Awareness and +1 Knowledge.",
+  "xpCost": 8,
+  "upgradesTo": [
+    {
+      "slug": "wit-training-ii",
+      "referenceId": "019edd1b-fa92-7768-8296-b9e117dd5c12",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "description": "Study and drills that make the mind sharper for good.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "resourceCategory": "None",
+  "awarenessIncrease": 1,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 1,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

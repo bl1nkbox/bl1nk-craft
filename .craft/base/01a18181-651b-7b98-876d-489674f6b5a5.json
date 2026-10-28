@@ -1,0 +1,31 @@
+{
+  "name": "Diver",
+  "tags": [
+    "movement",
+    "water"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/5d74ee33-2790-4af6-b486-8beebfdff58a",
+    "generation": {
+      "prompt": "A flat vector icon of a stylized deep-sea diver's helmet, seen from a profile view. The design uses bold, simple shapes and a lineless aesthetic to create a minimalist silhouette of a vintage diving bell helmet. High contrast composition featuring a solid indigo-violet symbol centered on a near-black background. Flat color only, no gradients, no glow, no shading. Clean, sharp edges, professional graphic design style. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Passive. You can hold your breath for 10 minutes and see clearly underwater.",
+  "xpCost": 8,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You work underwater, deep and for a long time.",
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "prerequisites": [
+    {
+      "slug": "swimmer",
+      "referenceId": "01b67960-f503-4a12-bb87-6daeba20d09e",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

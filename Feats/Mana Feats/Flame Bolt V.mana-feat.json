@@ -1,0 +1,36 @@
+{
+  "$craft": {
+    "referenceId": "019edd48-4121-7538-bef0-cf7e4d03ac7a"
+  },
+  "name": "Flame Bolt V",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/4bb4df12-a515-4c30-b9f5-21174c5ae34c",
+    "generation": {
+      "prompt": "A bold graphic icon of a concentrated blast of fire and arcane energy, centered as a stylized symbol. The composition features a sharp, explosive focal point of warm off-white and searing red flames radiating outward in jagged, lightning-like shards. The symbol is encased within a thick, stylized denim blue square outline, set against a stark, solid black background. Below the central symbol, a clean Roman numeral \"V\" is positioned. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:57:05.605Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "5 Fire damage, 30 ft range, attack roll. On hit, Finesse Save or Burning for up to 3 turns.",
+  "xpCost": 47,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "flame-bolt-vi",
+      "referenceId": "019edd48-4465-7550-8e57-3de0f2b8079b",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Flame Bolt V: a Mana-powered feat. 5 Fire damage, 30 ft range, attack roll. On hit, Finesse Save or Burning for up to 3 turns. Costs 7 Mana per use.",
+  "resourceCost": 7,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "flame-bolt-iv",
+      "referenceId": "019edd48-3a80-774c-918e-74f7a6d97f06",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

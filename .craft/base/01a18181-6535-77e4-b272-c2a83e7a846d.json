@@ -1,0 +1,31 @@
+{
+  "name": "Powerfully Built",
+  "tags": [
+    "strength"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/21d26565-edc7-49f3-b3d0-2115de21889f",
+    "generation": {
+      "prompt": "Flat vector icon of a powerful, muscular arm flexing a bicep, symbolizing immense strength and physical power. Lineless design using bold, simple geometric shapes. High contrast composition featuring a solid indigo-violet symbol centered on a near-black background. Flat color only, no gradients, no glow, no shading. Minimalist aesthetic. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Passive. Permanent +2 Exertion. You carry twice the load of an ordinary person.",
+  "xpCost": 14,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "superhuman-strength",
+      "referenceId": "9735ac89-0c9a-449a-8cad-335091a28b20",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "You are built like the last man standing at the end of a long shift, and you have the record to match.",
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "prerequisites": [],
+  "exertionIncrease": 2,
+  "resourceCategory": "Stamina"
+}

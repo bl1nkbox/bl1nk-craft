@@ -1,0 +1,22 @@
+{
+  "name": "Tough Hide I",
+  "rank": "F",
+  "effect": "+1 Defense",
+  "featRank": 0.15,
+  "upgradesTo": [
+    {
+      "slug": "tough-hide-ii",
+      "referenceId": "019ee2cb-a36f-7b84-bc92-205bc05abe17",
+      "fileTypeSlug": "creature-defensive-feat"
+    }
+  ],
+  "description": "",
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 1,
+  "finesseIncrease": 0
+}

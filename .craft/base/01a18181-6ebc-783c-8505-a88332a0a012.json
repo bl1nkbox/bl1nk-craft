@@ -1,0 +1,37 @@
+{
+  "name": "Crushing Strike IV",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/7c0b7c60-b76b-4df8-9c22-eb1c599bf1ab",
+    "generation": {
+      "prompt": "A powerful, stylized silhouette of a heavy warhammer impacting a cracked stone surface, capturing the exact moment of a devastating blow. The composition is a dynamic close-up focusing on the point of impact, with sharp, geometric shards of rock exploding outward to convey immense force and a staggering effect. No text, no labels, no watermarks. Flat vector icon, lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "5 Physical damage, melee, attack roll. On hit, Might Save or the target's movement is halved until the end of its next turn.",
+  "xpCost": 16,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "crushing-strike-v",
+      "referenceId": "019edd27-f2e6-7c8c-aba9-d40db196924f",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Crushing Strike IV: a Stamina-powered feat. 5 Physical damage, melee, attack roll. On hit, Might Save or the target's movement is halved until the end of its next turn. Costs 5 Stamina per use.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "crushing-strike-iii",
+      "referenceId": "019edd27-e8a6-7864-ace9-5d1a37be30f6",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Spectral Executioner",
+  "tags": [
+    "summoning",
+    "summoning",
+    "summon"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/abab32a3-02c4-4652-abff-7907149e2e9b",
+    "generation": {
+      "prompt": "Flat vector icon of a towering spectral executioner, depicted as a bold silhouette swinging a massive heavy blade downward in a powerful arc. Lineless design using simple, high-contrast geometric shapes. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat colors only, no gradients, no glow, no shading. Minimalist composition focusing on the imposing form of the executioner and the sharp edge of the axe. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "5 Magic damage, 30 ft range, attack roll. On a hit, Might Save or Bleeding until the end of its next turn.",
+  "xpCost": 49,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You call a towering executioner through for one moment and it brings its blade down on the target you point at.",
+  "resourceCost": 6,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "spectral-guardian",
+      "referenceId": "21ccbf46-38ed-4072-8a40-ee7216c4ff63",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

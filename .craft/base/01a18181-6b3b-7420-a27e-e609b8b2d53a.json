@@ -1,0 +1,32 @@
+{
+  "name": "Ley Sense VI",
+  "rank": "S",
+  "effect": "+2 Wit; senses the arcane — detects magic and magic-touched creatures within 60 ft; cannot be surprised; sees invisible and hidden creatures in that range",
+  "featRank": 0.65,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [
+    {
+      "slug": "ley-sense-vii",
+      "referenceId": "019f5e5f-0039-746e-9410-4d62d22ab550",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "description": "It feels the world's thin places the way other things feel wind. At higher attunement, it feels intentions arriving before they do.",
+  "resistances": [],
+  "witIncrease": 2,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "ley-sense-v",
+      "referenceId": "019f5e5f-0039-746e-9410-44fbf14a59c3",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

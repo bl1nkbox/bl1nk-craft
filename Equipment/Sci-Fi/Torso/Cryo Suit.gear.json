@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "6f5b5862-c247-44e2-8ddd-f5ccbdbff3b0"
+  },
+  "cost": 40,
+  "kind": "Armor",
+  "name": "Cryo Suit",
+  "slot": "Torso",
+  "stat": "Might",
+  "tags": [
+    "armor",
+    "torso"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/951cd551-c2bd-43ab-a337-4383ebd482a0",
+    "generation": {
+      "prompt": "Anime digital art of a Sci-Fi Cryo Suit, rendered as a product shot dead-center on a plain black background. The suit is a streamlined piece of torso armor consisting of sleek, insulated white and cobalt blue plating with visible integrated thermal regulator tubes and cooling vents. High-contrast cel shading highlights the smooth, metallic curves and reinforced padding of the armor. Clean dark ink linework defines the panel gaps and technical detailing. Bold flat color blocks, high contrast, dimensional form, sharp edges, professional object render.",
+      "status": "success",
+      "finishedAt": "2026-09-17T17:32:31.603Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +1 Defense, Defense uses Finesse.",
+  "rarity": "Common",
+  "setting": "Sci-Fi",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A streamlined suit of insulated plating with integrated thermal regulators.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 1,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": true,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

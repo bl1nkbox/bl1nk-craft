@@ -1,0 +1,18 @@
+{
+  "$craft": {
+    "referenceId": "019ee2c4-9851-7b18-909c-b11fb5b3dda3"
+  },
+  "name": "Sting",
+  "rank": "F",
+  "effect": "+1 Finesse",
+  "featRank": 0.1,
+  "upgradesTo": [],
+  "description": "",
+  "witIncrease": 0,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, 1 target within 5 ft, 2d6+Finesse, 1 Poison damage; on hit Poisoned (save vs 8 ends).",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "finesseIncrease": 1
+}

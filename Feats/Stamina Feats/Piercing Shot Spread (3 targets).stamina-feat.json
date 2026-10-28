@@ -1,0 +1,30 @@
+{
+  "$craft": {
+    "referenceId": "019fd804-9421-772e-87d5-b2c8570bede5"
+  },
+  "name": "Piercing Shot Spread (3 targets)",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/aefd0cd5-37eb-467a-8d95-35b33f8f737a",
+    "generation": {
+      "prompt": "A bold graphic symbol representing a \"Piercing Shot Spread,\" featuring three sharp, stylized arrows or kinetic energy bolts radiating outward from a central focal point in a wide arc. The composition is centered within a thick, distressed red square border against a solid black background. Below the symbol, a large, stylized Roman numeral \"X\" is positioned. The imagery is abstract and aggressive, emphasizing speed and penetration. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-08-06T17:38:08.367Z"
+    }
+  },
+  "range": "45 ft",
+  "effect": "3 Physical damage, up to 3 targets, 45 ft range, attack roll.",
+  "xpCost": 12,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Piercing Shot Spread (3 targets): a Stamina-powered feat. 3 Physical damage, up to 3 targets, 45 ft range, attack roll. Costs 3 Stamina per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "piercing-shot-spread-2-targets",
+      "referenceId": "019fd804-9421-772e-87d5-ad7f4cf80f2c",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

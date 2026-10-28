@@ -1,0 +1,45 @@
+{
+  "name": "Corpse Golem",
+  "rank": {
+    "slug": "summon-rank-iii",
+    "referenceId": "019f2952-1f06-7128-a4d6-4448ce65e66b",
+    "fileTypeSlug": "creature-rank"
+  },
+  "rawWit": -2,
+  "rawMight": 1,
+  "rawFinesse": -3,
+  "description": "A dozen bodies packed into one, stitched with Current-silt instead of thread. The Corpse Golem is the anvil of the greater undead: slow, nearly mindless, and built to stand in a doorway and refuse. It slams intruders flat and simply absorbs what would drop anything else the working can raise.",
+  "utilityFeat": [
+    {
+      "slug": "large",
+      "referenceId": "019ee2d2-690a-79fc-b709-62dc5a97f6cb",
+      "fileTypeSlug": "creature-utility-feat"
+    },
+    {
+      "slug": "toxic-immunity",
+      "referenceId": "019ee2d3-c192-76dc-a70d-579d342a0386",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "rawHealthMax": -2,
+  "currentHealth": 24,
+  "defensiveFeat": [
+    {
+      "slug": "bulk-iv",
+      "referenceId": "019ee2cc-12b3-7b80-9446-f1de30466ffb",
+      "fileTypeSlug": "creature-defensive-feat"
+    },
+    {
+      "slug": "natural-armor-iii",
+      "referenceId": "019ee2cb-e097-7ec4-838e-2cf201115c12",
+      "fileTypeSlug": "creature-defensive-feat"
+    }
+  ],
+  "offensiveFeat": [
+    {
+      "slug": "slam-iv",
+      "referenceId": "019ee2b5-7d69-7514-9665-23aa844baf88",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ]
+}

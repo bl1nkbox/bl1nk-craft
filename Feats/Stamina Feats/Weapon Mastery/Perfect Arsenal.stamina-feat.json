@@ -1,0 +1,51 @@
+{
+  "$craft": {
+    "referenceId": "9ebaa091-f2bf-4b10-8955-3fed8c45c533"
+  },
+  "name": "Perfect Arsenal",
+  "tags": [
+    "weapon-mastery",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/826a50cf-87bf-4326-a7a3-318657e4c7b7",
+    "generation": {
+      "prompt": "Flat vector icon of two crossed conjured weapons, a sharp longsword and a heavy warhammer, forming a symmetrical X shape. Lineless, bold simple shapes, high contrast. The symbol is a solid indigo-violet color set against a near-black background. Flat color only, no glow, no gradients, no shadows. Minimalist composition, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 hour, you gain +2 Defense, +1 on attack rolls and +1 damage on attacks and damaging feats.",
+  "xpCost": 52,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You carry two weapons and swap between them without losing a beat.",
+  "lieIncrease": 0,
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "fighting-rhythm",
+      "referenceId": "2eee8856-dce8-4c3f-a47d-b14cb729a3b9",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "speedIncrease": 0,
+  "resolveIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "resourceCategory": "Stamina",
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

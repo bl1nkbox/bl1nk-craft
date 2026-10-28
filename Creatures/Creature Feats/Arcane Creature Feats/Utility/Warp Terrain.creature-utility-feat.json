@@ -1,0 +1,23 @@
+{
+  "$craft": {
+    "referenceId": "019f5e5f-0039-746e-9410-6bff13b0b2a9"
+  },
+  "name": "Warp Terrain",
+  "rank": "B",
+  "effect": "The ground within 20 ft of it ripples: enemies treat it as difficult terrain",
+  "featRank": 0.4,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "Around it, floors breathe and streets flex. Running at it feels like running on the deck of a ship in a storm.",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

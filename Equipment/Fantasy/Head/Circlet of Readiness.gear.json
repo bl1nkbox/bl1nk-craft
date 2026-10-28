@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "3191f0d7-fe01-4797-b8d4-fb829d1bc7e2"
+  },
+  "cost": 4000,
+  "kind": "Worn",
+  "name": "Circlet of Readiness",
+  "slot": "Head",
+  "stat": "Might",
+  "tags": [
+    "head",
+    "headwear"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/e78f347b-9b60-4430-88ea-b00fa56fd12e",
+    "generation": {
+      "prompt": "Anime digital art, product-shot render of a \"Circlet of Readiness\" centered on a plain black background. A slim, elegant head-band crafted from polished silver steel and flat, mirror-finish black obsidian. At the center front, a brilliant, faceted crimson gemstone is embedded in the metal. Clean dark ink linework, cel shading with bold flat color blocks, and high contrast. Dimensional form showing the circular curvature of the band, professional lighting, sharp edges, high-quality material detail. No text, no background elements.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:36:22.116Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +1 Finesse, +2 Initiative.",
+  "rarity": "Very Rare",
+  "setting": "Fantasy",
+  "costUnit": {
+    "slug": "gold",
+    "referenceId": "01a022d5-5bc7-72cd-bfe9-23b21c54cf5e",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "Slim circlet of steel and obsidian with a crimson gemstone at the front. The obsidian is polished flat and the band flexes a little to fit.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 1,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 2,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Lightning Teleport",
+  "tags": [
+    "electromancy",
+    "lightning",
+    "movement"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/e16645f4-47bd-4a02-b30f-ab009a7c0efa",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized lightning bolt splitting into three divergent paths, symbolizing a sudden teleportation shift. Lineless, bold simple shapes, high contrast. A solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Teleport up to 90 ft to a space you can see. Alternatively travel up to 300 ft along a wire, rail or other metal conductor you are touching.",
+  "xpCost": 20,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You become current and reappear elsewhere.",
+  "resourceCost": 3,
+  "actionEconomy": "Free Action, Once per turn",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

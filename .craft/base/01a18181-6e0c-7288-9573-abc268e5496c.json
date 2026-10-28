@@ -1,0 +1,47 @@
+{
+  "name": "Contact Sports",
+  "tags": [
+    "human-feat",
+    "strength",
+    "fitness"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a09d79-b778-7cb8-ba10-166780ab3a4f/images/9151a58d-a317-40b0-acf9-0c5785fff205",
+    "generation": {
+      "prompt": "A flat vector icon for the ability \"Contact Sports\": a boxing glove and a mouthguard. No text, no labels, no watermarks.",
+      "status": "success",
+      "startedAt": "2026-09-21T05:22:31.647Z",
+      "finishedAt": "2026-09-21T05:22:41.842Z"
+    }
+  },
+  "effect": "Passive. Permanent +3 Might Save.",
+  "xpCost": 6,
+  "description": "You wrestled, boxed or fought in rough games for years. You stay on your feet when something hits you. A Human Feat. Humans choose two Human Feats free when they build the character, and can learn more later for 6 XP each. Other species cannot take it.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 3,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

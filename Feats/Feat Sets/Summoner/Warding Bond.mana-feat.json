@@ -1,0 +1,36 @@
+{
+  "$craft": {
+    "referenceId": "019effdc-49e7-7bc0-a5b0-6fdb80be87c2"
+  },
+  "name": "Warding Bond",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/65eb122f-9b00-4b75-9f27-9221bb7b78c6",
+    "generation": {
+      "prompt": "A bold, stylized graphic symbol representing \"Warding Bond,\" depicting a heavy armored shield intersecting with a commanding sword or spear, centered within a sharp, minimalist blue square outline. The composition is centered on a solid black background. Below the symbol, a clean, serif Roman numeral \"X\" is placed symmetrically. The image uses a flat, vector-like approach with sharp angles and geometric precision. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:59:07.237Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Passive. Your summons get +2 Defense.",
+  "xpCost": 14,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "named-contract",
+      "referenceId": "019effdc-50ea-7284-bb31-446d98862bbb",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "A thread of your power wraps your summons and turns blows aside.",
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "prerequisites": [
+    {
+      "slug": "guard-summon",
+      "referenceId": "019effdc-4332-7628-ba8a-017e014b1eb2",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

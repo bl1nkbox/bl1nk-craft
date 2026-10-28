@@ -1,0 +1,5 @@
+{
+  "content": "Keep the Encounter Tracker current every turn.\n\n1. Update `hp` and conditions as they change; remove the fallen.\n2. Set `currentTurnIndex` and `currentTurnName` to the acting combatant; advance `round` after the last combatant acts.\n3. Run NPCs at full action economy: companions spend every Action their `actionsPerTurn` grants; creatures use their full movement plus exactly the actions their file grants. Never leave NPC actions unspent — keep the tactical pressure on.\n",
+  "name": "If an encounter is active.",
+  "description": "Trigger: encounter ongoing, combat turn resolves, NPC or creature acts"
+}

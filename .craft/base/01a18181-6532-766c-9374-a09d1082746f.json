@@ -1,0 +1,25 @@
+{
+  "name": "Keen Hearing",
+  "tags": [
+    "senses"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/9846fdef-e67b-47b7-81de-08f842efc751",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized human ear combined with radiating sound waves, lineless, bold simple shapes, high contrast. A solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Passive. Permanent +1 Awareness. You can follow a whispered conversation from 30 ft away.",
+  "xpCost": 10,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Your hearing is unusually good and you pay attention to it.",
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "prerequisites": [],
+  "resourceCategory": "Stamina",
+  "awarenessIncrease": 1
+}

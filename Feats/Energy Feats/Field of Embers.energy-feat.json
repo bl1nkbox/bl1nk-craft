@@ -1,0 +1,34 @@
+{
+  "$craft": {
+    "referenceId": "019edd55-abfd-7c48-864d-702ee30b6832"
+  },
+  "name": "Field of Embers",
+  "tags": [
+    "combat",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/d6db3fce-60bd-4b95-a462-5eca20b28cb1",
+    "generation": {
+      "prompt": "A flat vector icon representing the \"Field of Embers\" ability. The composition features a stylized, symmetrical explosion of jagged embers and geometric shards radiating outward from a central point, symbolizing a shockwave of energy. The imagery is composed of bold, simplified shapes. The color palette is strictly two-tone: a solid, vibrant indigo-violet symbol set against a near-black background. No glow, no gradients, no shading. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Might Save or Burning until the end of its next turn, 30 ft range.",
+  "xpCost": 4,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "lasting-field-of-embers",
+      "referenceId": "019edd55-b677-789c-b15f-d8bea6a22872",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Field of Embers: an Energy-powered feat. Might Save or Burning until the end of its next turn, 30 ft range. Costs 1 Energy per use.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Energy"
+}

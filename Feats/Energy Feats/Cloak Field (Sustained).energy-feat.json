@@ -1,0 +1,30 @@
+{
+  "$craft": {
+    "referenceId": "019edd56-4113-75d0-a7cc-d51cef580e31"
+  },
+  "name": "Cloak Field (Sustained)",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/0dff6d8e-0ad4-4bf0-b31b-8f9cce28b4a3",
+    "generation": {
+      "prompt": "A bold graphic symbol representing a \"Cloak Field,\" depicting a stylized, fragmented eye or a shimmering geometric prism that appears to be refracting and disappearing into shards. The symbol is centered within a weathered olive green square border. Below the symbol, a bold Roman numeral \"X\" is centered. The entire composition is set against a solid, deep black background. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T19:11:33.769Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Become invisible for 1 hour.",
+  "xpCost": 40,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Cloak Field (Sustained): an Energy-powered feat. Become invisible for 1 hour. Costs 5 Energy per use.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "cloak-field",
+      "referenceId": "019edd55-fd4b-7ab8-8aaa-440ef2a91bce",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

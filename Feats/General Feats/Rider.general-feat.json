@@ -1,0 +1,51 @@
+{
+  "$craft": {
+    "referenceId": "019edd1b-6c24-7734-aca4-58f4c19ceb25"
+  },
+  "name": "Rider",
+  "tags": [
+    "travel",
+    "animals"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/c374fde9-7a41-49ca-a989-954196eb5012",
+    "generation": {
+      "prompt": "A flat vector icon of a stylized silhouette showing a rider mounted upon a galloping horse. The composition uses bold, simple shapes and a high-contrast, lineless design. The image features a two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat colors only, no gradients, no glow, no shading. Minimalist aesthetic. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "effect": "Passive. Permanent +1 Mobility.",
+  "xpCost": 4,
+  "upgradesTo": [],
+  "description": "You are at home on a horse or whatever your world rides.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 1,
+  "persuadeIncrease": 0,
+  "resourceCategory": "None",
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

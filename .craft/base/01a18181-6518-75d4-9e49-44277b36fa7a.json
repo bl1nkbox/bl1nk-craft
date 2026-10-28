@@ -1,0 +1,32 @@
+{
+  "name": "Nerve Sever",
+  "tags": [
+    "close-combat-mastery",
+    "technique",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/31c63e68-d28b-44c7-b15b-2b3b51f43040",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized human hand performing a precise, sharp strike against a simplified anatomical nerve cluster. The design uses bold, lineless shapes and high contrast to depict a singular point of impact, evoking precision and paralysis. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist composition, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "4 Physical damage, melee, attack roll. On a hit, Might Save or Poisoned for 1 minute.",
+  "xpCost": 55,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You destroy a nerve cluster with one strike.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "stunning-strike",
+      "referenceId": "66d7856d-e73f-452c-adc5-85781453c38c",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

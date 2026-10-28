@@ -1,0 +1,41 @@
+{
+  "$craft": {
+    "referenceId": "29ad8c0e-9f37-4a5a-8574-e9919f56f3ee"
+  },
+  "name": "Energy Barrier",
+  "tags": [
+    "power-armor",
+    "armor",
+    "defence"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/4220e995-48d6-4f7c-9adb-1170f102ddbc",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized energy barrier, depicted as a bold, semi-circular geometric shield wall protecting a simplified power-armor silhouette. Lineless design using bold simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist composition focusing on the concept of defense and protection. no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:19:57.344Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain +4 Defense, resistance to Physical damage, resistance to Energy damage and resistance to Fire damage.",
+  "xpCost": 34,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "siege-mode",
+      "referenceId": "d6bc4a48-f233-43b6-987b-754448f4b681",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "The suit throws up a heavy barrier.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "integrated-shield",
+      "referenceId": "7f47b676-51fd-453d-a01d-f711e969e7fb",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

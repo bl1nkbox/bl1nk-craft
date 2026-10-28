@@ -1,0 +1,72 @@
+{
+  "$craft": {
+    "referenceId": "38e2e83e-7169-4aa6-85ad-572dcbfcbc68"
+  },
+  "cost": 25000,
+  "kind": "Weapon",
+  "name": "Quantum Aether-Bow",
+  "slot": "Held",
+  "stat": "Finesse",
+  "tags": [
+    "held",
+    "ranged",
+    "weapon"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/b252e5b3-8fc1-4552-ae1d-1327dcc1a6f1",
+    "generation": {
+      "prompt": "Anime digital art, product-shot of a Quantum Aether-Bow centered on a solid black background. The recurve bow is constructed from a sleek, polished silver aerospace alloy fused with matte, obsidian-dark stone segments. The bowstring is a glowing, iridescent cord of entangled particles, shimmering with shifting holographic colors and quantum energy. Clean dark ink linework, bold cel shading, and high-contrast flat color blocks. Dimensional form with sharp edges and metallic luster, showcasing a futuristic sci-fi aesthetic. No background elements, no text.",
+      "status": "success",
+      "finishedAt": "2026-09-17T17:19:07.128Z"
+    }
+  },
+  "range": "90 ft",
+  "damage": 4,
+  "effect": "While equipped: +2 Initiative, +3 damage to ranged Energy Feats. On a hit, Might Save or Restrained until the end of its next turn.",
+  "rarity": "Legendary",
+  "setting": "Sci-Fi",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "Energy",
+  "weaponType": "Ranged",
+  "defenseStat": "Finesse",
+  "description": "Recurve bow of aerospace alloy and dark stone, strung with a cord of entangled particles. The cord has no weight and the draw feels like nothing at all.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 2,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 3,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

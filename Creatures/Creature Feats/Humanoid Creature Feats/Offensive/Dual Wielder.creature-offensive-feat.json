@@ -1,0 +1,18 @@
+{
+  "$craft": {
+    "referenceId": "019f5e5f-0039-746e-9411-a0fc0fdeb2de"
+  },
+  "name": "Dual Wielder",
+  "rank": "C",
+  "effect": "+1 Finesse",
+  "featRank": 0.2,
+  "upgradesTo": [],
+  "description": "A blade in each hand and no wasted motion. The second cut arrives while the first is still being regretted.",
+  "witIncrease": 0,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, make two weapon strikes against one or two targets within 5 ft, 2d6+Finesse to hit each, 2 Physical damage each.",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "finesseIncrease": 1
+}

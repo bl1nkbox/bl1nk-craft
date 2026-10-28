@@ -1,0 +1,31 @@
+{
+  "name": "Piercing Throw",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/ff58c8b1-7df7-4ca2-a8d6-6b2eb3981456",
+    "generation": {
+      "prompt": "A minimalist vector icon depicting a stylized spear or throwing dagger frozen in mid-flight, trailing a sharp, circular kinetic arc that suggests a returning trajectory. The composition is centered and symmetrical, focusing on the sleek silhouette of the weapon piercing through the void. High contrast, two-tone palette: solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "45 ft",
+  "effect": "Hurl your weapon, 3 Physical damage, 45 ft range, attack roll. The weapon returns to your hand as part of the throw.",
+  "xpCost": 10,
+  "featRange": "Melee & Ranged",
+  "upgradesTo": [],
+  "description": "Piercing Throw: a Stamina-powered feat. Hurl your weapon, 3 Physical damage, 45 ft range, attack roll. The weapon returns to your hand as part of the throw. Costs 3 Stamina per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "piercing-strike-ii",
+      "referenceId": "019edd28-0295-73a8-8897-11f2540480dd",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

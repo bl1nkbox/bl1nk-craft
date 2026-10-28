@@ -1,0 +1,23 @@
+{
+  "$craft": {
+    "referenceId": "019ee2d2-2b43-78dc-a656-02c55fda65af"
+  },
+  "name": "Tremorsense",
+  "rank": "D",
+  "effect": "Senses creatures touching the ground within 30 ft",
+  "featRank": 0.2,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

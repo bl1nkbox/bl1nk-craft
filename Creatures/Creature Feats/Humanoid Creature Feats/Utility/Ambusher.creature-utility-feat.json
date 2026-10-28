@@ -1,0 +1,23 @@
+{
+  "$craft": {
+    "referenceId": "019f5e5f-0039-746e-9411-f0f5872a5422"
+  },
+  "name": "Ambusher",
+  "rank": "D",
+  "effect": "+1 Finesse; +2 to attack rolls against surprised targets; advantage to Hide",
+  "featRank": 0.2,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "It picks the ground, waits out the light, and starts the fight that is already over.",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 1,
+  "vulnerabilities": []
+}

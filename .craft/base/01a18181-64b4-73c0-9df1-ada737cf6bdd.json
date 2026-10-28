@@ -1,0 +1,44 @@
+{
+  "name": "Morph Strike",
+  "tags": [
+    "combat",
+    "toughness"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/30264afb-ca64-4495-8328-7eddbaf7d092",
+    "generation": {
+      "prompt": "A stylized, minimalist vector icon depicting a powerful unarmed strike. The image features a clenched fist at the moment of impact, with dynamic, sharp-edged shockwaves radiating outward to represent a physical push or pull. The composition is centered and symmetrical, emphasizing force and kinetic energy through bold, geometric abstraction. No text, no labels, no watermarks. Two-tone palette: solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "Spend 2 Stamina and make a melee attack. On hit, deal weapon damage +1 Physical damage and choose push 10ft, pull 10ft, or knock Prone until the end of its next turn.",
+  "xpCost": 14,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "perfect-adaptation",
+      "referenceId": "019f000e-1298-72a4-84fe-b944a923809a",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "A blow from a limb that changes shape as it lands.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "elastic-reach",
+      "referenceId": "019f000d-fd71-7084-a4ec-4175f31e8ffc",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Stamina"
+}

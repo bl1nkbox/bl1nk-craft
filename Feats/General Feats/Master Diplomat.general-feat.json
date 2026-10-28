@@ -1,0 +1,56 @@
+{
+  "$craft": {
+    "referenceId": "febaba22-9a3c-45e6-b81a-9647f69aa202"
+  },
+  "name": "Master Diplomat",
+  "tags": [
+    "social",
+    "renown"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/cf9a7d4c-0c11-4b6b-b7e4-71dead47d9ba",
+    "generation": {
+      "prompt": "Flat vector icon of two stylized hands shaking in a firm grip, symbolizing a successful treaty and the resolution of conflict. Lineless design using bold, simple geometric shapes. High contrast composition featuring a solid indigo-violet symbol centered on a near-black background. Flat colors only, no gradients, no glow, no shading. Minimalist graphic representation of diplomacy and agreement. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:00:49.550Z"
+    }
+  },
+  "effect": "Passive. Permanent +3 Influence (Persuade), +2 Awareness and +1 Resolve.",
+  "xpCost": 25,
+  "upgradesTo": [],
+  "description": "You settle things that other people have failed to settle.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "diplomat",
+      "referenceId": "94db197c-a04f-4d94-a54b-78dcadea61e9",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 1,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 3,
+  "awarenessIncrease": 2,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

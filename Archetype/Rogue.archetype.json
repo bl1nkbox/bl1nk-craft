@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "79659f86-ee53-43e3-a290-362c7866a71e"
+  },
+  "name": "Rogue",
+  "genre": "Fantasy",
+  "rarity": "Common",
+  "playsLike": "You pick locks, lift purses and strike where the enemy is not looking. You work best when a friend keeps them busy.\n\nStarting feats: Blind Side Cut and Nimble Fingers.\n\nThis archetype uses the Shadow Assassin, Blow of Wounds and Quick Disguise branches.",
+  "description": "Rogues are thieves, spies and cutpurses who live by quick hands and quicker wits. Every city has a guild of them, whether the watch admits it or not. Adventuring parties hire them to open doors and find traps.",
+  "lieIncrease": 1,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "blind-side-cut",
+      "referenceId": "01a0dcf4-8db3-70e6-abd4-44aa92439ea1",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "nimble-fingers",
+      "referenceId": "01a0dcf4-8db3-70e6-abd4-4aca61b4491a",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Finesse, +10 Stamina, +1 Mobility, +2 Stealth, +1 Precision, +1 Influence (Lie)",
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 1,
+  "resolveIncrease": 0,
+  "staminaIncrease": 10,
+  "stealthIncrease": 2,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 1,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 1,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

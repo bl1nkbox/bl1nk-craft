@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "2aa040bc-8567-4c8f-a309-4285fc1dbdab"
+  },
+  "cost": 150,
+  "kind": "Worn",
+  "name": "Power Mask",
+  "slot": "Face",
+  "stat": "Might",
+  "tags": [
+    "face",
+    "headwear"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/4503b1e0-8eca-46ed-b42a-d1764dcb5f54",
+    "generation": {
+      "prompt": "Anime digital art, product-shot render of a Power Mask centered on a solid plain black background. The mask is crafted from a matte charcoal-grey industrial polymer, featuring a streamlined, modern tactical design. It includes precision-cut ventilation slats across the jaw and cheek areas and sharp, glowing red accent piping tracing the edges of the frame. Clean dark ink linework, bold cel shading with high-contrast flat color blocks. Dimensional form with detailed synthetic material texture, no characters, no text, no logos.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:45:54.016Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +1 Initiative.",
+  "rarity": "Uncommon",
+  "setting": "Modern",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A charcoal polymer face mask with ventilation slats and red accent piping.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 1,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

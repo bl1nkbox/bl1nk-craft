@@ -1,0 +1,28 @@
+{
+  "name": "Hardy IV",
+  "rank": "B",
+  "effect": "+2 to saves vs conditions; immune to Prone and Bleeding",
+  "featRank": 0.5,
+  "upgradesTo": [
+    {
+      "slug": "hardy-v",
+      "referenceId": "019ee2cc-e13e-751c-9ed6-cb82417cfaa9",
+      "fileTypeSlug": "creature-defensive-feat"
+    }
+  ],
+  "description": "",
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "hardy-iii",
+      "referenceId": "019ee2cb-e721-755c-bd92-a9e9415e873f",
+      "fileTypeSlug": "creature-defensive-feat"
+    }
+  ],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0
+}

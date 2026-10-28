@@ -1,0 +1,32 @@
+{
+  "name": "Thunder Clap",
+  "tags": [
+    "enhanced-strength",
+    "strength",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/eff9a86e-f007-455e-b847-67a7b41a44a3",
+    "generation": {
+      "prompt": "A flat vector icon representing a \"Thunder Clap\" physical ability. The composition features two stylized, open palms colliding head-on in a powerful strike, surrounded by sharp, symmetrical shockwave arcs to signify an explosive impact. Bold simple shapes, lineless design, high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "4 Physical damage, melee, attack roll. On a hit, Wit Save or Stunned until the end of its next turn.",
+  "xpCost": 16,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "cataclysmic-impact",
+      "referenceId": "b6592fae-23bb-4ec8-8d48-403f3f6851b4",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "You clap your hands together against one target.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

@@ -1,0 +1,24 @@
+{
+  "$craft": {
+    "referenceId": "019f629a-73a5-7078-b014-f6f2bfd6aee7"
+  },
+  "name": "Summon Greater Undead",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/99afd6de-4cfb-4c56-a59e-954e6fa0ac86",
+    "generation": {
+      "prompt": "A bold, graphic symbol representing the power to summon the dead, centered within a stylized denim blue square outline against a solid black background. The symbol features a stylized, skeletal hand emerging from a swirling vortex of grave-earth and silt, rendered with sharp, aggressive geometric shards and jagged energy bolts radiating outward. Below the symbol, a clean Roman numeral \"L\" is centered. The composition is a flat, poster-like design with high-contrast shadow blocks and a limited color palette of denim blue, asphalt gray, warm off-white, deep red, and olive green. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-14T21:56:08.033Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Raise one greater undead of your choice from grave-earth: a Lich King, Death Knight, Zombie Lord, or Corpse Golem. Each has its own stat block in Creatures/Summons. It lasts 1 minute. It acts on your turn and does what you tell it. You can have one greater undead at a time.",
+  "xpCost": 100,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "To purchase this feat you must have a Character Power of 14. Summon Greater Undead: a Mana-powered feat. Raise one greater undead of your choice from grave-earth: a Lich King, Death Knight, Zombie Lord, or Corpse Golem. Each has its own stat block in Creatures/Summons. It lasts 1 minute. It acts on your turn and does what you tell it. You can have one greater undead at a time. Costs 15 Mana per use, usable once per rest.",
+  "resourceCost": 15,
+  "actionEconomy": "1 Action, 1/Rest",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

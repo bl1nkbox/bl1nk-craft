@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "2f91b200-dbe5-4232-92d2-ada2eb2734ba"
+  },
+  "name": "Spatial Maelstrom",
+  "tags": [
+    "spatial-manipulation",
+    "space",
+    "area"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/26e76a00-5d29-429a-829f-69e0398345f1",
+    "generation": {
+      "prompt": "Flat vector icon of a Spatial Maelstrom, depicting a violent, jagged rift tearing through the center of the frame in a long, sharp linear void. The composition features bold, simple shapes of fragmented geometric shards swirling around a central rupture. Lineless style, high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat colors only, no gradients, no glow, no shading. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "4 Magic damage, 60 ft line, 30 ft range, Finesse Save, half damage on a successful save.",
+  "xpCost": 48,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You tear a long line of space apart.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "shear-line",
+      "referenceId": "024cd175-a07f-4d74-afe3-22d78cfe0d0c",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

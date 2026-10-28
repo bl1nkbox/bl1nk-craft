@@ -1,0 +1,45 @@
+{
+  "$craft": {
+    "referenceId": "1d05032c-0c58-441a-981e-7d6a87ba3274"
+  },
+  "name": "Suppressing Fire",
+  "tags": [
+    "weapon-mastery",
+    "area"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/ec064702-19c7-4e8c-b693-d203ab7b235d",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized arcane handgun firing a straight, concentrated beam of force. Lineless design featuring bold, simple geometric shapes and high contrast. A solid indigo-violet symbol set against a near-black background. Flat color only, no gradients, no glow, no shading. Minimalist composition focusing on the silhouette of the weapon and the linear trajectory of the beam. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "2 Physical damage, 30 ft line, placed with its edge within 5 ft of you, Finesse Save, half damage on a successful save.",
+  "xpCost": 12,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You sweep a line of automatic fire across the lane.",
+  "lieIncrease": 0,
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "speedIncrease": 0,
+  "resolveIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "resourceCategory": "Stamina",
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

@@ -1,0 +1,34 @@
+{
+  "$craft": {
+    "referenceId": "019edd55-88aa-72f4-bc8c-9f725d82465a"
+  },
+  "name": "Greater Restrained Field",
+  "tags": [
+    "combat",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/5eff8864-b658-41d0-97cf-2e29469f81b6",
+    "generation": {
+      "prompt": "A minimalist, abstract vector icon representing a \"Greater Restrained Field.\" The composition features a central, stylized geometric glyph symbolizing containment and gravitational force, such as interlocking rings or a crushing hexagonal grid, centered on a stark, near-black background. The symbol is rendered in a solid, saturated indigo-violet. The image is a clean, symbolic representation of an energy-powered restraint field, focusing on symmetry and powerful negative space. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Might Save or Restrained for 3 turns, 30 ft range.",
+  "xpCost": 16,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Greater Restrained Field: an Energy-powered feat. Might Save or Restrained for 3 turns, 30 ft range. Costs 1 Energy per use.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "restrained-field",
+      "referenceId": "019edd55-65b6-758c-82d9-fec9b260f3d6",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

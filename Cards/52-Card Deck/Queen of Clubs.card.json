@@ -1,0 +1,21 @@
+{
+  "$craft": {
+    "referenceId": "019f5d97-845f-7080-b213-0e4bdbff2a6e"
+  },
+  "deck": {
+    "slug": "standard-52-card-deck",
+    "referenceId": "019f5d98-87f0-74ac-be5c-d4c1c5ac3e9e",
+    "fileTypeSlug": "deck"
+  },
+  "name": "Queen of Clubs",
+  "rank": "Queen",
+  "suit": "Clubs",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/1b5cdb2f-15bd-40c5-bd5a-634933d73569/images/8a1f5bc7-dcb8-44a8-a4be-920b12e1d2ce",
+    "generation": {
+      "prompt": "A high-detail fantasy playing card illustration of the Queen of Clubs, designed in a D&D fantasy art style. The Queen is a regal and formidable figure, dressed in ornate velvet and blackened steel armor with intricate clover motifs etched into the metal. She holds a scepter topped with a stylized obsidian club. She possesses a piercing gaze and a commanding presence, framed by an elaborate high collar of gold lace. The composition is a symmetrical portrait, mirroring the traditional playing card layout. The art features crisp black ink linework paired with rich, layered watercolor textures. The color palette consists of deep emerald greens, royal purples, and burnished gold. Soft drop shadows provide depth against a parchment-textured background with ornate floral filigree bordering the scene. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-13T22:58:29.131Z"
+    }
+  }
+}

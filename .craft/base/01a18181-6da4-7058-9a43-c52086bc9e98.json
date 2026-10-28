@@ -1,0 +1,26 @@
+{
+  "name": "Keen Senses VII",
+  "rank": "S+",
+  "effect": "+1 Wit; advantage to notice; cannot be surprised",
+  "featRank": 0.75,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "",
+  "resistances": [],
+  "witIncrease": 1,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "keen-senses-vi",
+      "referenceId": "019ee2d0-2612-74ec-bb0f-79aa6e8d2f53",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

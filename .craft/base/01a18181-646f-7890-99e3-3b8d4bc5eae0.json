@@ -1,0 +1,38 @@
+{
+  "name": "Focused Geyser",
+  "tags": [
+    "hydromancy",
+    "water",
+    "ranged"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/34f0a93c-37fd-4245-a758-c44cd64f7842",
+    "generation": {
+      "prompt": "Flat vector icon of a powerful, vertical jet of water blasting upward with force, designed with bold simple shapes and lineless silhouettes. The composition features a sharp, concentrated stream of water erupting from a single point, creating a sense of high-pressure impact. Two-tone palette: the water symbol is a solid indigo-violet against a near-black background. Flat color only, high contrast, no gradients, no glow, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "60 ft",
+  "effect": "4 Cold damage, 60 ft range, attack roll. On a hit, Might Save or Prone until the end of its next turn.",
+  "xpCost": 27,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "geyser-eruption",
+      "referenceId": "97a8036c-47c2-42c0-8f23-7ebfe3f8177e",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You drive a hard jet of water into one target.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "water-jet",
+      "referenceId": "e4551d1b-b2d6-4425-a4d6-b5ac0c50e3c3",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

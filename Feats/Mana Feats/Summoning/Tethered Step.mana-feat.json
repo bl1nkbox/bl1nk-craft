@@ -1,0 +1,29 @@
+{
+  "$craft": {
+    "referenceId": "cdeb42b9-8267-436c-af19-4987c9b459bd"
+  },
+  "name": "Tethered Step",
+  "tags": [
+    "summoning",
+    "summoning",
+    "movement"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/897f91ee-c3e2-46f0-ba97-b3dc17949aff",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized spectral hand emerging from a void, gripping a thick ethereal chain that pulls a simplified human silhouette forward. Lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Teleport up to 30 ft to a space you can see. Alternatively teleport to a space next to one of your summons within 90 ft.",
+  "xpCost": 10,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "A tethered entity pulls you a short distance.",
+  "resourceCost": 3,
+  "actionEconomy": "Free Action, Once per turn",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

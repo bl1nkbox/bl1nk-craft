@@ -1,0 +1,38 @@
+{
+  "name": "Thunder Weapon II",
+  "tags": [
+    "combat",
+    "melee",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/12ee2402-041b-4e0c-89b0-0883d4b26cd5",
+    "generation": {
+      "prompt": "A stylized vector icon of a melee weapon integrated with a mechanical shock capacitor, featuring jagged lightning bolts surging along the blade's edge. The design is a minimalist silhouette, using only a solid indigo-violet for the weapon and electricity against a stark, near-black background. No gradients, no glow, and no shading. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "Rig your weapon with a crackling shock capacitor, 3 Lightning damage, melee, attack roll.",
+  "xpCost": 6,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "thunder-stunned-weapon",
+      "referenceId": "019edd2d-0211-76a4-99e3-f91e497bebb5",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Thunder Weapon II: a Stamina-powered feat. Rig your weapon with a crackling shock capacitor, 3 Lightning damage, melee, attack roll. Costs 3 Stamina per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "thunder-weapon-i",
+      "referenceId": "019edd2c-ec7a-76c4-a653-e4cb3e7decf6",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

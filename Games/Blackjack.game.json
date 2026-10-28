@@ -1,0 +1,25 @@
+{
+  "$craft": {
+    "referenceId": "019f5dfd-8629-7418-a822-5243876aae6f"
+  },
+  "deck": {
+    "slug": "standard-52-card-deck",
+    "referenceId": "019f5d98-87f0-74ac-be5c-d4c1c5ac3e9e",
+    "fileTypeSlug": "deck"
+  },
+  "name": "Blackjack",
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/019e517e-193f-718c-adb4-79778aa237ce/images/62844e7e-aab1-45f9-beec-b41af8628e0b"
+  },
+  "rules": "## How to Play\n\n1. **Placing Bets** — All players place their bets before any cards are dealt.\n2. **The Deal** — Each player receives two cards face-up. The dealer receives one card face-up and one card face-down (the hole card).\n3. **Player Turns** — Starting from the dealer's left, each player decides how to play their hand:\n   - **Hit** — Take another card.\n   - **Stand** — Keep your current hand.\n   - **Double Down** — Double your bet and receive exactly one more card.\n   - **Split** — If your two cards are the same value, split them into two separate hands with an additional bet equal to your original.\n   \n4. **Dealer's Turn** — After all players have acted, the dealer reveals their hole card. The dealer must hit on 16 or below and stand on 17 or above.\n5. **Resolution** — Compare hands to determine winners.\n\n## Card Values\n- **Number cards (2–10)** — Face value\n- **Face cards (Jack, Queen, King)** — 10\n- **Ace** — 1 or 11 (whichever benefits the hand)\n\n## Winning\n- Hand closer to 21 than the dealer wins (pays 1:1)\n- Blackjack (Ace + 10-value card) pays 3:2\n- Dealer busts (exceeds 21) — all remaining players win\n- Push (tie) — bets are returned",
+  "gameType": "Card Game",
+  "deckCount": 6,
+  "objective": "Beat the dealer by having a hand value closer to 21 without exceeding it.",
+  "turnOrder": "Players act in clockwise order starting from the dealer's left. The dealer acts last after all players have completed their hands.",
+  "components": "Chips, one or more standard 52-card decks (typically 6-8 decks shoe)",
+  "maxPlayers": 7,
+  "minPlayers": 1,
+  "description": "A classic card game where players aim to beat the dealer by getting a hand value as close to 21 as possible without going over.",
+  "tableLayout": "Blackjack",
+  "bettingMechanics": "Players place bets before cards are dealt. Standard payouts: regular wins pay 1:1, Blackjack pays 3:2, insurance pays 2:1. Side bets may be available depending on the table."
+}

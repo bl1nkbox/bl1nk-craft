@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "e0d7619b-1479-4ae5-999b-4a9b5948c797"
+  },
+  "cost": 25000,
+  "kind": "Worn",
+  "name": "Plasma Helm",
+  "slot": "Head",
+  "stat": "Might",
+  "tags": [
+    "head",
+    "headwear"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/0066ccb5-d5b5-47d3-979f-7e827711b06a",
+    "generation": {
+      "prompt": "Anime digital art of a legendary Plasma Helm, centered on a solid black background. The helmet is crafted from a heavy, matte charcoal alloy with a futuristic, angular sci-fi design. Searing, high-intensity neon plasma surges through recessed glowing channels and conduits embedded within the visor, emitting a brilliant, high-contrast light. Clean dark ink linework, cel shading, and bold flat color blocks. Product-shot framing, dimensional form, showcasing the metallic texture of the dark alloy against the vivid glow of the plasma. No text, no logos, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-09-17T17:32:31.603Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +2 Wit. 1 Action, twice per day: each creature in a 10 ft radius within 30 ft takes 3 Energy damage, Finesse Save for half.",
+  "rarity": "Legendary",
+  "setting": "Sci-Fi",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A charcoal alloy helmet with searing plasma coursing through channels in its visor.",
+  "lieIncrease": 0,
+  "witIncrease": 2,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

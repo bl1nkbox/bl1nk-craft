@@ -1,0 +1,53 @@
+{
+  "$craft": {
+    "referenceId": "34ecdeba-b19e-4088-973e-7e3defbb8934"
+  },
+  "name": "Necromancer",
+  "genre": "Fantasy",
+  "rarity": "Uncommon",
+  "playsLike": "You raise the dead to fight for you and draw the cold of the grave into your spells.\n\nStarting feats, pick two: Raise Skeleton, Grave Chill or Speak with Corpses.\n\nThis archetype uses the Necromancy, Grave Binder and Hex of Wounds branches.",
+  "description": "Necromancers study death and the magic that lingers after it. Most kingdoms outlaw their work, so they practice in crypts and far towers. Some seek to end death. Others only want servants that never tire.",
+  "lieIncrease": 0,
+  "witIncrease": 1,
+  "manaIncrease": 15,
+  "starterFeats": [
+    {
+      "slug": "raise-skeleton",
+      "referenceId": "01a0dcf4-8db3-70e6-abd4-20fe9f092e58",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "grave-chill",
+      "referenceId": "01a0dcf4-8db3-70e6-abd4-1ed5334a74fc",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "speak-with-corpses",
+      "referenceId": "01a0dcf4-8db3-70e6-abd4-25f2f3c8f0b6",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Wit, +15 Mana, +1 Knowledge, +1 Resolve, +1 Influence (Intimidate)",
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 1,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 1,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 1,
+  "finesseSaveIncrease": 0
+}

@@ -1,0 +1,47 @@
+{
+  "$craft": {
+    "referenceId": "019edd1a-cf39-7b3c-a11b-cf2b24451ab3"
+  },
+  "name": "Keen Senses",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/6903b7b2-5ebf-4ebe-96b6-eb4f853b69d3",
+    "generation": {
+      "prompt": "A stylized graphic symbol representing \"Keen Senses,\" depicting a sharp, abstract human eye integrated with radiating sensory waves and geometric shards. The composition is centered and symmetrical, conveying heightened perception and mental acuity. The symbol is contained within a thick, weathered gray square frame, set against a solid, void-black background. Below the central symbol, a bold Roman numeral \"X\" is integrated into the bottom edge of the frame. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T19:14:09.018Z"
+    }
+  },
+  "effect": "Passive. Permanent +2 Awareness.",
+  "xpCost": 7,
+  "upgradesTo": [],
+  "description": "Your sight and hearing are sharper than most.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "resourceCategory": "None",
+  "awarenessIncrease": 2,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

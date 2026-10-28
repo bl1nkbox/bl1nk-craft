@@ -1,0 +1,72 @@
+{
+  "$craft": {
+    "referenceId": "815de423-b0b6-416e-9045-ef964d98b20b"
+  },
+  "cost": 5000,
+  "kind": "Weapon",
+  "name": "Neon-Hex Heavy Pistol",
+  "slot": "Held",
+  "stat": "Wit",
+  "tags": [
+    "held",
+    "ranged",
+    "weapon"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/60e91896-6079-4cb6-97e1-87a06d11c892",
+    "generation": {
+      "prompt": "Anime digital art of a Neon-Hex Heavy Pistol, centered on a plain black background. The weapon is a chunky, oversized cyberpunk handgun crafted from matte black industrial polymer. Etched deeply into the barrel are glowing violet runes and complex neon-purple hexagrams that emit a soft magical hum. The pistol features a massive, reinforced grip and a heavy-duty slide, conveying a sense of immense recoil and power. Clean dark ink linework, bold cel shading, and high-contrast flat color blocks. Product-shot framing, dimensional 3D form with detailed material textures. No text, no background elements.",
+      "status": "success",
+      "finishedAt": "2026-09-17T17:23:00.543Z"
+    }
+  },
+  "range": "60 ft",
+  "damage": 3,
+  "effect": "While equipped: +2 damage to ranged Mana Feats. On a hit, Might Save or Prone until the end of its next turn.",
+  "rarity": "Very Rare",
+  "setting": "Cyberpunk",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "Magic",
+  "weaponType": "Ranged",
+  "defenseStat": "Finesse",
+  "description": "Chunky matte black pistol with violet runes and hexagrams etched down the barrel. The grip is oversized and the recoil throws the wrist back hard.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 2,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

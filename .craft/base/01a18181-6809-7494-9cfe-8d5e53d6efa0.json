@@ -1,0 +1,24 @@
+{
+  "name": "Adamantine Hide",
+  "rank": "B",
+  "effect": "Resist Physical; Vulnerable to Energy; +5 HP and +1 Defense",
+  "featRank": 0.4,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "",
+  "resistances": [
+    "Physical"
+  ],
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 5,
+  "defenseIncrease": 1,
+  "finesseIncrease": 0,
+  "vulnerabilities": [
+    "Energy"
+  ]
+}

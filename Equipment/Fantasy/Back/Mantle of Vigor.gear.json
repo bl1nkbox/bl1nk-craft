@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "4dff6fa0-ce87-49d8-89a9-3eb76ded1144"
+  },
+  "cost": 150,
+  "kind": "Worn",
+  "name": "Mantle of Vigor",
+  "slot": "Back",
+  "stat": "Might",
+  "tags": [
+    "back",
+    "cloak"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/00d3583c-23e2-4f6a-a43c-a878c3ed5941",
+    "generation": {
+      "prompt": "Anime digital art, product-shot of the Mantle of Vigor centered on a plain black background. A weathered, heavy green cloak featuring a stiff, worn collar and thick fabric. The weave is shot through with thin, vein-like patterns of crimson red thread. The garment is secured by rugged brown leather straps and tarnished brass buckles. High contrast cel shading, clean dark ink linework, bold flat color blocks. Dimensional form with detailed textile texture, no background elements.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:56:21.313Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +1 Initiative.",
+  "rarity": "Uncommon",
+  "setting": "Fantasy",
+  "costUnit": {
+    "slug": "gold",
+    "referenceId": "01a022d5-5bc7-72cd-bfe9-23b21c54cf5e",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "Weathered green cloak held shut by leather straps and brass buckles. Red thread runs through the weave in thin veins and the collar has gone stiff from hard wear.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 1,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

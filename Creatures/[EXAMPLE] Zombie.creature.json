@@ -1,0 +1,49 @@
+{
+  "$craft": {
+    "referenceId": "019f5e82-8fc7-7349-92c9-94eaf80cb38e"
+  },
+  "name": "[EXAMPLE] Zombie",
+  "rank": {
+    "slug": "d-rank",
+    "referenceId": "019ee2fc-d423-7a50-801a-a7b65307ec07",
+    "fileTypeSlug": "creature-rank"
+  },
+  "notes": "Not a plague and not a bite-chain — Wellspring is emphatic, and checks monthly. The Current occasionally refuses a single death, and the result walks: one body, one unfinished errand, no appetite for anything but arrival. The bite is septic, not contagious. Most zombies are tragedies on a schedule — they reach the door, the bedside, the depot gate, and fall for good. SABLE's protocol is to identify the destination and clear the route, which is the gentlest standing order in the bureau and the one most often violated by panicking bystanders.",
+  "rawWit": 0,
+  "rawMight": 0,
+  "rawFinesse": 0,
+  "description": "A dead body that did not stop, shuffling in work clothes or a hospital gown, eyes clouded, breath still and gone.",
+  "utilityFeat": [
+    {
+      "slug": "frightful-presence-ii",
+      "referenceId": "019ee2ce-cdcc-76e0-9695-a2e6b82bdc1a",
+      "fileTypeSlug": "creature-utility-feat"
+    },
+    {
+      "slug": "toxic-hide",
+      "referenceId": "019ee2d2-3638-7028-abc8-a5d2a1a7c20e",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "rawHealthMax": 0,
+  "currentHealth": 9,
+  "defensiveFeat": [
+    {
+      "slug": "stubborn-ii",
+      "referenceId": "019ee2cb-bc17-7ca0-85b3-296021bc2499",
+      "fileTypeSlug": "creature-defensive-feat"
+    },
+    {
+      "slug": "second-wind-ii",
+      "referenceId": "019ee2cb-b49e-7348-ac14-037d6e8015cd",
+      "fileTypeSlug": "creature-defensive-feat"
+    }
+  ],
+  "offensiveFeat": [
+    {
+      "slug": "bite-ii",
+      "referenceId": "019ee2b4-e43e-7a08-bd2e-f5d27ff20207",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ]
+}

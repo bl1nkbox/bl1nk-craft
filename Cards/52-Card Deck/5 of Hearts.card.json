@@ -1,0 +1,21 @@
+{
+  "$craft": {
+    "referenceId": "019f5d98-457b-7254-8efa-cc7cdfcc796d"
+  },
+  "deck": {
+    "slug": "standard-52-card-deck",
+    "referenceId": "019f5d98-87f0-74ac-be5c-d4c1c5ac3e9e",
+    "fileTypeSlug": "deck"
+  },
+  "name": "5 of Hearts",
+  "rank": "5",
+  "suit": "Hearts",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/1b5cdb2f-15bd-40c5-bd5a-634933d73569/images/367d1a73-5d43-4aff-b11d-f68107115806",
+    "generation": {
+      "prompt": "A high-detail fantasy playing card illustration for the 5 of Hearts. The central artwork features five romanticized, glowing crimson hearts entwined with thorny golden vines and delicate white lilies, arranged in a symmetrical pattern. The style is reminiscent of Mike Schley's hand-drawn cartography, featuring crisp black ink linework and soft, layered watercolor textures. The color palette is a vibrant mix of deep rubies, gold leaf, and creamy parchment. The composition is centered on a weathered, heavy vellum card stock with ornate, filigreed borders. Soft drop shadows provide depth, making the elements feel tactile. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-13T22:40:43.006Z"
+    }
+  }
+}

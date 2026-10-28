@@ -1,0 +1,34 @@
+{
+  "$craft": {
+    "referenceId": "019edd4e-46a7-7910-85a8-a2887ebc1f25"
+  },
+  "name": "Efficient Arcane Bolt",
+  "tags": [
+    "combat",
+    "ranged"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/6d99d2d6-ce85-445b-826d-9784774207d8",
+    "generation": {
+      "prompt": "A minimalist graphic symbol representing a streamlined magical projectile. A sharp, stylized bolt of arcane energy piercing forward, composed of clean geometric angles and a singular focused point of impact. The composition is centered and symmetrical, evoking speed and effortless precision. A solid indigo-violet symbol set against a near-black background, flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:32:11.057Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "3 Magic damage, 30 ft range, attack roll.",
+  "xpCost": 17,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Efficient Arcane Bolt: a Mana-powered feat. 3 Magic damage, 30 ft range, attack roll. Costs 0 Mana per use.",
+  "resourceCost": 0,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "arcane-bolt-iii",
+      "referenceId": "019edd48-0af8-716c-aba6-7562407ef4e1",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "bba49952-ce88-4ad9-96e2-0f3bef531ebf"
+  },
+  "cost": 15,
+  "kind": "Worn",
+  "name": "Chrome Subplate",
+  "slot": "Torso",
+  "stat": "Might",
+  "tags": [
+    "armor-piece",
+    "torso"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/671c348d-7d34-4bc9-a89a-6cee2454fc76",
+    "generation": {
+      "prompt": "Anime digital art, product-shot of a Chrome Subplate armor piece centered on a plain black background. The modular torso plate is constructed from a mix of reflective brushed chrome and industrial matte black polymer. Deeply recessed circuitry grooves carve intricate geometric patterns into the metal, glowing with a faint, high-contrast light. Clean dark ink linework, bold cel shading, and flat color blocks. High-contrast lighting emphasizing the dimensional form and metallic texture of the cyberpunk gear. No text, no background elements.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:47:19.383Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "",
+  "rarity": "Common",
+  "setting": "Cyberpunk",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A modular armor plate of brushed chrome and matte polymer with recessed circuitry grooves.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": true,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

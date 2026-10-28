@@ -1,0 +1,72 @@
+{
+  "$craft": {
+    "referenceId": "d492fb6a-e1fd-4ddb-9574-af41ce77405b"
+  },
+  "cost": 1000,
+  "kind": "Weapon",
+  "name": "Aether-Link Smart SMG",
+  "slot": "Held",
+  "stat": "Wit",
+  "tags": [
+    "held",
+    "ranged",
+    "weapon"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/86ff8d5c-20e6-4558-b6dd-fb46c92dccff",
+    "generation": {
+      "prompt": "Anime digital art of an Aether-Link Smart SMG, a futuristic submachine gun centered on a plain black background. The weapon features a matte grey industrial chassis with clean, sharp edges. Glowing spell-weaver conduits are threaded through the body like intricate neon circuit traces, emitting a soft, warm light that concentrates around the forward grip. High-contrast cel shading, bold flat color blocks, and clean dark ink linework. Product-shot framing, dimensional form, cyberpunk aesthetic, focusing on the material contrast between the flat grey metal and the luminous energy conduits. No text, logos, or watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T17:19:07.128Z"
+    }
+  },
+  "range": "60 ft",
+  "damage": 2,
+  "effect": "While equipped: +1 damage to ranged Mana Feats. On a hit, Might Save or Sunder until the end of its next turn.",
+  "rarity": "Rare",
+  "setting": "Cyberpunk",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "Magic",
+  "weaponType": "Ranged",
+  "defenseStat": "Finesse",
+  "description": "Matte grey submachine gun with spell-weaver conduits threaded through the chassis like circuit traces. The conduits run warm against the forward grip. Its rounds chew through plating and cyberware alike.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 1,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Earthshatter Slam",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/db70306a-3762-4a12-ae7e-8e8da640bf2c",
+    "generation": {
+      "prompt": "A powerful, stylized symbol representing a seismic impact, featuring a central red circular core with sharp, jagged shards of off-white and charcoal grey exploding outward like a shockwave. The composition is centered and symmetric, encased within a thick, distressed red square border against a solid black background. Below the central symbol, a clean Roman numeral \"L\" is rendered in warm off-white. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-14T21:57:34.094Z"
+    }
+  },
+  "range": "20 ft cube",
+  "effect": "Drive your fist or weapon into the ground. 10 Physical damage, 20 ft cube centered on you, Might Save, half damage on a successful save. Targets that fail are knocked Prone until the end of their next turn.",
+  "xpCost": 95,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "To purchase this feat you must have a Character Power of 14. Earthshatter Slam: a Stamina-powered feat. Drive your fist or weapon into the ground. 10 Physical damage, 20 ft cube centered on you, Might Save, half damage on a successful save. Targets that fail are knocked Prone until the end of their next turn. Costs 15 Stamina per use, usable once per rest.",
+  "resourceCost": 15,
+  "actionEconomy": "1 Action, 1/Rest",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

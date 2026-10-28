@@ -1,0 +1,26 @@
+{
+  "name": "Black Muffle",
+  "tags": [
+    "necromancy",
+    "death",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/051d1484-80be-4dd5-8d44-fb07967b23c5",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized human silhouette's head in profile, with a bold, simplified hand reaching from the void to clasp firmly over the mouth, symbolizing the theft of a voice. Lineless design using bold simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no shading. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "One target within 30 ft loses its voice for 1 minute. It cannot speak, shout or call for help.",
+  "xpCost": 10,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You take a target's voice.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

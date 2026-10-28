@@ -1,0 +1,75 @@
+{
+  "name": "[EXAMPLE] Zombie Ambush",
+  "notes": "**Round 1.** The zombies close in from two sides. Kwon holds the ramp so they have to come to him one at a time.",
+  "round": 1,
+  "combatants": [
+    {
+      "ac": 11,
+      "hp": 16,
+      "id": "kwon",
+      "name": "[EXAMPLE] Kwon Jae-min",
+      "page": "/Characters/[EXAMPLE] Kwon Jae-min.character",
+      "type": "character",
+      "maxHp": 16,
+      "notes": "Holding the ramp with his Energy Glaive.",
+      "speed": "30 ft.",
+      "conditions": [],
+      "initiative": 14
+    },
+    {
+      "ac": 8,
+      "hp": 9,
+      "id": "zombie-1",
+      "name": "Zombie",
+      "type": "monster",
+      "maxHp": 9,
+      "notes": "Came out from behind a van. Slow and relentless.",
+      "speed": "30 ft.",
+      "conditions": [],
+      "initiative": 6,
+      "statBlockPage": "/Creatures/[EXAMPLE] Zombie.creature"
+    },
+    {
+      "ac": 8,
+      "hp": 9,
+      "id": "zombie-2",
+      "name": "Zombie 2",
+      "type": "monster",
+      "maxHp": 9,
+      "notes": "Crawling under the cars toward Kwon's back.",
+      "speed": "30 ft.",
+      "conditions": [],
+      "initiative": 5,
+      "statBlockPage": "/Creatures/[EXAMPLE] Zombie.creature"
+    }
+  ],
+  "description": "An example encounter. Kwon Jae-min is caught in a dark parking garage when two zombies come out from behind the parked cars. Replace this file with your own fights.",
+  "statColumns": [
+    {
+      "field": "hp",
+      "label": "HP",
+      "display": "bar",
+      "maxField": "maxHp"
+    },
+    {
+      "field": "ac",
+      "label": "Def",
+      "display": "text",
+      "maxField": null
+    },
+    {
+      "field": "initiative",
+      "label": "Init",
+      "display": "text",
+      "maxField": null
+    },
+    {
+      "field": "speed",
+      "label": "Speed",
+      "display": "text",
+      "maxField": null
+    }
+  ],
+  "currentTurnName": "[EXAMPLE] Kwon Jae-min",
+  "currentTurnIndex": 0
+}

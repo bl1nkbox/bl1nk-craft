@@ -1,0 +1,20 @@
+{
+  "name": "Nanocloud Aegis",
+  "rank": "S",
+  "effect": "It and allies within 20 ft heal 1 HP at the start of its turn",
+  "featRank": 0.65,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "The unit exhales a haze of repair nanites that drift to damaged frames and knit them closed mid-fight.",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

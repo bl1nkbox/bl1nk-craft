@@ -1,0 +1,32 @@
+{
+  "name": "Efficient Shock Shot",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/a2bd669f-544c-4bc2-b5db-fc3b8099dfe9",
+    "generation": {
+      "prompt": "A stylized, minimalist icon representing a precise bolt of electricity. A sharp, jagged lightning bolt strikes diagonally across the frame, intersecting with a circular target reticle to symbolize a ranged attack. The composition is centered and symmetrical, focusing on clean geometry and stark silhouettes. No text, no labels, no watermarks. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "3 Lightning damage, 30 ft range, attack roll. On hit, Might Save or the target is Shocked until the start of your next turn.",
+  "xpCost": 17,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Efficient Shock Shot: an Energy-powered feat. 3 Lightning damage, 30 ft range, attack roll. On hit, Might Save or the target is Shocked until the start of your next turn. Costs 0 Energy per use.",
+  "resourceCost": 0,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "shock-shot-iii",
+      "referenceId": "019edd52-77db-717c-a59b-6c29010050f1",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

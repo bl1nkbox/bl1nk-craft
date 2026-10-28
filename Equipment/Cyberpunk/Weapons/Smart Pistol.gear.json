@@ -1,0 +1,72 @@
+{
+  "$craft": {
+    "referenceId": "36d908c0-c692-4f36-badc-d0f07faeab97"
+  },
+  "cost": 50,
+  "kind": "Weapon",
+  "name": "Smart Pistol",
+  "slot": "Held",
+  "stat": "Finesse",
+  "tags": [
+    "held",
+    "ranged",
+    "weapon"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/ab471ea4-18eb-43ce-a28b-80c5eb1a4be7",
+    "generation": {
+      "prompt": "Anime digital art, product-shot of a compact Smart Pistol centered on a plain black background. The weapon features a matte black polymer frame with stippled grips and a non-reflective coated steel slide. A small, intricate guild sigil is engraved into the metal slide. The sights glow with a sharp, neon-green tritium luminescence. Clean dark ink linework, bold flat color blocks, cel shading, and high contrast. Professional object render with dimensional form and realistic material textures. No text, logos, or watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:56:21.313Z"
+    }
+  },
+  "range": "60 ft",
+  "damage": 1,
+  "effect": "",
+  "rarity": "Common",
+  "setting": "Cyberpunk",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "Physical",
+  "weaponType": "Ranged",
+  "defenseStat": "Finesse",
+  "description": "A compact pistol with a targeting chip linked to its sights. The polymer frame and coated steel slide take a non-reflective finish, the grips are stippled, and the tritium sights show up in the dark. A maker's mark is cut into the slide. Shooters who trust tech more than practice carry it as a sidearm.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

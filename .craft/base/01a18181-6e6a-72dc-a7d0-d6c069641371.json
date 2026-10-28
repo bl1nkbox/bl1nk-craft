@@ -1,0 +1,32 @@
+{
+  "name": "Arise (Wraith Knight)",
+  "tags": [
+    "necromancy",
+    "death",
+    "summon"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/bedf35b5-fd67-498e-b6c6-1eadd6698bef",
+    "generation": {
+      "prompt": "Flat vector icon of a spectral armored knight rising from a grave, depicted as a stylized silhouette. The figure wears a tattered cape and holds a jagged greatsword pointed downward. Lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. Minimalist composition, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Summon 1 Summon Rank III wraith knight within 30 ft for 1 minute. It uses the Wraith Knight creature file. It acts on your turn and does what you tell it.",
+  "xpCost": 35,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You raise a body as a wraith knight.",
+  "resourceCost": 8,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "arise-wraith-soldier",
+      "referenceId": "fc90d040-e789-439e-8ca3-e9c069a3cffd",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

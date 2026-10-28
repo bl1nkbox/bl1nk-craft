@@ -1,0 +1,42 @@
+{
+  "$craft": {
+    "referenceId": "019f0053-0a2e-72e0-a2f5-f0e2a41fd2ca"
+  },
+  "name": "Frost Pin",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/34596b2b-203e-4c40-91c8-396610d8d652",
+    "generation": {
+      "prompt": "A stylized graphic symbol of a \"Frost Pin,\" depicting a sharp, crystalline ice spike piercing downward through a frozen ripple of ice. The composition is centered, featuring jagged, geometric shards of frost and a central focal point of impact. The image is set against a solid black background, enclosed within a bold, stylized denim blue square outline. Below the central symbol, a clean Roman numeral \"X\" is centered. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:59:07.237Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 1 Mana and make a Wit attack against one creature within 30ft. On hit, deal 1 Cold damage and reduce the target's movement by 15ft until the start of your next turn.",
+  "xpCost": 2,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "ice-armor",
+      "referenceId": "019f0053-0f0e-75d4-ac60-8785324ba420",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "frozen-ground",
+      "referenceId": "019f0053-1db8-7704-b54c-c77f9f33f1ea",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Basic cold damage with movement penalty.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Mana"
+}

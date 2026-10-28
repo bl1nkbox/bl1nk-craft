@@ -1,0 +1,25 @@
+{
+  "name": "Subdermal Armour",
+  "tags": [
+    "implant",
+    "toughness"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/e3eb5e44-a4d7-4c93-a9d3-3df41fce9e09",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized human forearm silhouette in profile, revealing a geometric, interlocking hexagonal plating pattern embedded beneath the skin. Lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. Minimalist cyberpunk aesthetic.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:19:57.344Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Passive. You have resistance to Physical damage.",
+  "xpCost": 8,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "There is engineered plating under your skin.",
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "prerequisites": [],
+  "resourceCategory": "Energy"
+}

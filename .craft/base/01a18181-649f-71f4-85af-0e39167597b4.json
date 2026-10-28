@@ -1,0 +1,32 @@
+{
+  "name": "Enervating Shadow",
+  "tags": [
+    "umbramancy",
+    "shadow",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/d00405e6-95cd-4529-8517-49a0a11379b1",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized clawed hand emerging from a void, grasping and squeezing a fading, fragmented silhouette of a muscular arm to represent the theft of strength. Lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "4 Magic damage, melee, attack roll. On a hit, Might Save or Sunder for 1 minute.",
+  "xpCost": 33,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Your strike pulls the strength out of the target.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "shadow-tendrils",
+      "referenceId": "123552e0-6ed2-4279-9c3c-fd9d7435c64c",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

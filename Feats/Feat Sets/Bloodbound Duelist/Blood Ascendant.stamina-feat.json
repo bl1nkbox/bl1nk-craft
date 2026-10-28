@@ -1,0 +1,46 @@
+{
+  "$craft": {
+    "referenceId": "019f006e-1962-7274-818a-4cbab6c0c786"
+  },
+  "name": "Blood Ascendant",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/cbebd551-8ddb-4df4-89c9-e05e7373e6d9",
+    "generation": {
+      "prompt": "A minimalist vector icon representing \"Blood Ascendant,\" featuring a stylized, aggressive silhouette of a warrior in a powerful combat stance, surrounded by sharp, jagged shards and droplets resembling crystalline blood. The composition is centered and symmetrical, utilizing a two-tone palette: a solid indigo-violet symbol set against a stark, near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "Spend 3 Stamina to enter a bloodbound state for 1 minute. For the duration, your melee attacks deal +1 Physical damage and you gain +1 on melee attack rolls.",
+  "xpCost": 24,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Capstone aggressive stance with clear bonuses.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "red-momentum",
+      "referenceId": "019f006e-0fc7-7144-a172-f84d784a3f2d",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "deep-cut",
+      "referenceId": "019f006e-124b-7468-83ea-47349d26dc35",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Stamina"
+}

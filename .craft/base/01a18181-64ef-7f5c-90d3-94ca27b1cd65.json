@@ -1,0 +1,37 @@
+{
+  "name": "Mechanic",
+  "tags": [
+    "repair",
+    "profession"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/6b5165de-64be-44f2-983a-76cf8fd65fe6",
+    "generation": {
+      "prompt": "A flat vector icon of a stylized mechanical gear intersected by a sleek wrench, symbolizing repair and engineering. The composition uses bold, simple shapes with a lineless design and high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat colors only, no glow, no gradients, no shading. Minimalist geometric silhouette. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:19:57.344Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Repair one vehicle, engine or complex machine you can touch to full working order. A drone, robot or vehicle ally you repair this way regains 4 Health.",
+  "xpCost": 16,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "genius-mechanic",
+      "referenceId": "24fa607a-cc12-42ea-955c-74067e77e92b",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "You work on machines for a living and you bring them back to full working order.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "handy",
+      "referenceId": "162a7f82-be9f-4d78-9220-2374f90fd293",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

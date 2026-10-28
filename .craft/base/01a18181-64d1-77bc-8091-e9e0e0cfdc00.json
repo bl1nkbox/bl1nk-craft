@@ -1,0 +1,36 @@
+{
+  "name": "No Witnesses",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/b6048aca-a8b1-4ab7-8283-d925b1c028af",
+    "generation": {
+      "prompt": "A stylized silhouette of a hooded assassin vanishing into shadow, depicted at the moment of a lethal strike. The figure is poised in a dynamic, low-profile crouch, a sleek blade held reverse-grip. Only the sharp outline of the assassin and a single, falling drop of blood are visible, blending into a void of darkness to represent stealth and the \"no witnesses\" theme. Composition is a tight, centered focal point with heavy negative space. No text, no labels, no watermarks. Two-tone palette: solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Move up to 90 ft in a straight line. The movement makes no sound and leaves no tracks. This movement is in addition to your normal Move.",
+  "xpCost": 15,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You are gone before anyone looks your way.",
+  "resourceCost": 2,
+  "actionEconomy": "Free Action, Once per turn",
+  "prerequisites": [
+    {
+      "slug": "silent-execution",
+      "referenceId": "019effd6-44ef-7d74-a71e-93e8a1b13359",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "empty-corner",
+      "referenceId": "019effd6-4b66-7290-9f9a-83738f65de75",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

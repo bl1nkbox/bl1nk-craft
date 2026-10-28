@@ -1,0 +1,33 @@
+{
+  "$craft": {
+    "referenceId": "a79c21b6-27c9-4f68-a314-67635dfef638"
+  },
+  "name": "Scrying",
+  "tags": [
+    "divination"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/92922ab7-c5f5-49bd-a386-9ab3ceb262ed",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized all-seeing eye centered within a crystalline orb, representing the magic ability of Scrying. Lineless design with bold, simple geometric shapes and high contrast. The composition is a singular, centered symbol. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat colors only, no gradients, no glow, no shading. no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute you see and hear the surroundings of one person or place you know, at any distance.",
+  "xpCost": 16,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You can find and watch a person or a place you know, at any distance.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "far-sight",
+      "referenceId": "412314c2-c988-4865-8ec6-5d0d87ef1f4e",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

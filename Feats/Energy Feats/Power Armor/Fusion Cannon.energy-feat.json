@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "ae05c6fe-759f-4621-8c76-49e6f315456b"
+  },
+  "name": "Fusion Cannon",
+  "tags": [
+    "power-armor",
+    "armor",
+    "area"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/c3c1d684-8f2f-4f28-99d8-c588d7469e4e",
+    "generation": {
+      "prompt": "Flat vector icon of a power-armor gauntlet firing a powerful, linear fusion beam. The composition features a stylized armored forearm and fist in profile, emitting a straight, sharp streak of energy extending horizontally. Bold simple shapes, lineless design, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background. Flat colors only, no glow, no gradients, no shading. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:19:57.344Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "4 Energy damage, 50 ft line, placed with its edge within 5 ft of you, Finesse Save, half damage on a successful save.",
+  "xpCost": 51,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "The suit fires a fusion beam in a long line.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "wrist-rockets",
+      "referenceId": "baee55da-8754-4203-9004-0d3d93b319d1",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

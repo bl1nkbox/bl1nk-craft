@@ -1,0 +1,42 @@
+{
+  "$craft": {
+    "referenceId": "019f0052-9bff-76a0-bb68-efed718efc22"
+  },
+  "name": "Utility Drone",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/b0b89e4c-e708-43fd-ab31-16e6dc15affc",
+    "generation": {
+      "prompt": "A bold graphic symbol of a Utility Drone, depicted as a stylized, minimalist mechanical eye and a hovering chassis with small stabilizing fins, centered within a thick, weathered olive-green square outline. Below the symbol, a Roman numeral \"X\" is centered in the same olive-green tone. The background is a solid, deep void black. The composition is a flat, high-impact poster design. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T19:11:33.769Z"
+    }
+  },
+  "range": "5 ft",
+  "effect": "Spend 1 Energy to deploy one utility drone in an empty adjacent space for 1 minute. Its stat block is Utility Drone in Creatures/Summons. It has 3 Health, Defense 9, flies 30ft and cannot attack. It acts on your turn and does what you tell it, such as carrying or moving an object up to 10 lb.",
+  "xpCost": 4,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "medic-module",
+      "referenceId": "019f0052-a3a6-7f94-a3cf-6bac4fdd72d4",
+      "fileTypeSlug": "energy-feat"
+    },
+    {
+      "slug": "blaster-module",
+      "referenceId": "019f0052-a5ff-7330-8d81-4c7bc8793bf7",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Base noncombat drone.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Energy"
+}

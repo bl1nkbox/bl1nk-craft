@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "5404fa8e-4421-4ca2-9f74-05241207d82e"
+  },
+  "name": "Earthen Armor",
+  "tags": [
+    "geomancy",
+    "earth",
+    "defence"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/d369083d-0304-43f8-a0b5-14e860d30134",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized suit of heavy plate armor composed of jagged, geometric rock formations and crystalline shards. Lineless design using bold, simple shapes. High contrast two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat colors only, no gradients, no glow, minimal detail focusing on the silhouette of stony defense.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain +2 Defense and resistance to Physical damage.",
+  "xpCost": 16,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You pull earth and stone around yourself as plate.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "stone-skin",
+      "referenceId": "a3d520d1-b94e-41ba-b503-c3ee4f81acd2",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

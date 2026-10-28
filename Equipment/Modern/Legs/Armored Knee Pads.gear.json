@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "978654e3-e669-4df6-91dc-d9ee348ad298"
+  },
+  "cost": 150,
+  "kind": "Worn",
+  "name": "Armored Knee Pads",
+  "slot": "Legs",
+  "stat": "Might",
+  "tags": [
+    "armor-piece",
+    "legs"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/5937dccc-e756-4abf-9af0-af9cd1ddacf6",
+    "generation": {
+      "prompt": "Anime digital art, product-shot render of a pair of tactical armored knee pads centered on a plain black background. The gear features matte black polymer hard-shell caps with a rugged, impact-resistant texture and reinforced heavy-duty black nylon straps with industrial buckles. Clean dark ink linework, bold flat color blocks, and high-contrast cel shading. Dimensional form with sharp highlights on the polymer edges, professional equipment illustration, high contrast, no background elements.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:45:54.016Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +1 Endurance.",
+  "rarity": "Uncommon",
+  "setting": "Modern",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A pair of black polymer knee pads with hard-shell caps and reinforced nylon straps.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 1,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

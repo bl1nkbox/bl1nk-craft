@@ -1,0 +1,41 @@
+{
+  "$craft": {
+    "referenceId": "019fd804-9420-7236-afbb-0fbdebd60f01"
+  },
+  "name": "Kinetic Ram V",
+  "tags": [
+    "combat",
+    "melee",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/4329eecc-9be8-4d6a-bf3a-8e28db3f6dab",
+    "generation": {
+      "prompt": "A minimalist vector icon depicting a powerful kinetic impact. The central image features a stylized, heavy armored shoulder or fist slamming forward into a shockwave of energy, representing a devastating ramming attack. The composition is centered and symmetrical, emphasizing raw force and momentum. Flat vector icon, lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "6 Physical damage, melee, attack roll. On hit, Might Save or the target is knocked Prone until the end of its next turn.",
+  "xpCost": 47,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "kinetic-ram-vi",
+      "referenceId": "019fd804-9420-7236-afbb-13a44985cc6f",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Kinetic Ram V: an Energy-powered feat. 6 Physical damage, melee, attack roll. On hit, Might Save or the target is knocked Prone until the end of its next turn. Costs 8 Energy per use.",
+  "resourceCost": 8,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "kinetic-ram-iv",
+      "referenceId": "019fd804-9420-7236-afbb-030fd8f8b2e0",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

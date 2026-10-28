@@ -1,0 +1,18 @@
+{
+  "deck": {
+    "slug": "standard-52-card-deck",
+    "referenceId": "019f5d98-87f0-74ac-be5c-d4c1c5ac3e9e",
+    "fileTypeSlug": "deck"
+  },
+  "name": "4 of Diamonds",
+  "rank": "4",
+  "suit": "Diamonds",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/1b5cdb2f-15bd-40c5-bd5a-634933d73569/images/b8d75042-a93e-4200-a60d-b01e2300935f",
+    "generation": {
+      "prompt": "A luxury fantasy playing card illustration for the 4 of Diamonds. The composition features four ornate, gemstone-cut diamonds arranged symmetrically, reimagined as floating crystalline shards of polished diamond and iridescent quartz. The shards are intricately faceted, refracting a spectrum of light and casting soft, prismatic glows. \n\nThe background is a rich, textured parchment with subtle gold-leaf filigree and elegant arcane flourishes in the corners. The art style is high-detail hand-drawn fantasy illustration with crisp black ink linework and soft, layered watercolor textures. A vibrant palette of brilliant whites, shimmering silvers, and deep royal gold accents. Soft drop shadows provide depth to the crystals, making them appear to hover above the card surface. High resolution, symmetrical layout, ornate border, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-13T22:48:17.161Z"
+    }
+  }
+}

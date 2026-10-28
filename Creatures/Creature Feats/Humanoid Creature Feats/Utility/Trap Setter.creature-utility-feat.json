@@ -1,0 +1,23 @@
+{
+  "$craft": {
+    "referenceId": "019f5e5f-0039-746e-9412-053c81786d59"
+  },
+  "name": "Trap Setter",
+  "rank": "C",
+  "effect": "Snares and deadfalls",
+  "featRank": 0.3,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "Wire, weight, and spite. Its territory is a test everyone else takes blind.",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, set a concealed snare in a 5-ft space within 5 ft; the first enemy to enter it saves vs 9 or is Restrained (save vs 9 ends).",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

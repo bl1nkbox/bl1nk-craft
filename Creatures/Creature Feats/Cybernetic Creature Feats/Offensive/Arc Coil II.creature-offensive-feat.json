@@ -1,0 +1,30 @@
+{
+  "$craft": {
+    "referenceId": "019f5e5f-0039-746e-9410-af56adfdf13f"
+  },
+  "name": "Arc Coil II",
+  "rank": "D",
+  "effect": "+1 Wit",
+  "featRank": 0.15,
+  "upgradesTo": [
+    {
+      "slug": "arc-coil-iii",
+      "referenceId": "019f5e5f-0039-746e-9410-b232f331a4dc",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ],
+  "description": "A capacitor bank grafted along the spine discharges through a shoulder-mounted coil. High-mark coils hit hard enough to lock a human body rigid.",
+  "witIncrease": 1,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, 1 target within 20 ft, 2d6+Wit to hit, 2 Lightning damage.",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "arc-coil-i",
+      "referenceId": "019f5e5f-0039-746e-9410-ab90ecc3920e",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ],
+  "healthIncrease": 0,
+  "finesseIncrease": 0
+}

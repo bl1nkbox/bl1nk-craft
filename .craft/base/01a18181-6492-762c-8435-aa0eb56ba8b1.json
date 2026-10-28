@@ -1,0 +1,36 @@
+{
+  "name": "Shield",
+  "tags": [
+    "protection"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/35457d3d-fb8d-4045-9ee3-56cb742dbda2",
+    "generation": {
+      "prompt": "A flat vector icon of a stylized magical shield barrier, depicted as a bold, curved semi-circle or hexagonal dome protecting a central point. The design uses lineless, simple geometric shapes to convey strength and protection. High contrast, two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no gradients, no glow, no shading. Minimalist aesthetic, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain +3 Defense and resistance to Fire damage.",
+  "xpCost": 19,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "greater-ward",
+      "referenceId": "5a18b6d8-61d1-44cb-9fd9-5fcb3df038b0",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You can raise a barrier out of nothing that turns blows, shots and fire.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "ward",
+      "referenceId": "79803098-67fe-4b86-b50a-b6488dd3d3fd",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "8fddbfeb-b6e1-47db-94af-2e69edc93fca"
+  },
+  "name": "Cataclysmic Eruption",
+  "tags": [
+    "geomancy",
+    "earth",
+    "area"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/0ed4cdbd-1e5d-40b2-85a4-d018c9dbfb41",
+    "generation": {
+      "prompt": "Flat vector icon of a cataclysmic earth eruption. A single, bold indigo-violet symbol depicting the ground violently splitting open with jagged fissures and shards of rock bursting upward. Lineless design using simple, high-contrast shapes. Solid indigo-violet graphic centered on a near-black background. Flat color only, no gradients, no glow, no shading. Minimalist geometric composition, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "4 Physical damage, 25 ft cube, 30 ft range, Might Save, half damage on a successful save. Targets that fail are also Prone until the end of their next turn.",
+  "xpCost": 45,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "The ground tears open across a wide area.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "stone-spike",
+      "referenceId": "11c9b40b-fb91-4125-96c3-61154db4c689",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

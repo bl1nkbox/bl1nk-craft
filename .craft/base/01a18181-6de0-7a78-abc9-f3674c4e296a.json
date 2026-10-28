@@ -1,0 +1,27 @@
+{
+  "name": "Mending V",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/2ffc5a10-5426-408a-a077-18c264ce4db6",
+    "generation": {
+      "prompt": "A bold graphic symbol representing the \"Mending V\" mana ability, centered within a stylized blue square outline against a solid black background. The symbol consists of a central warm off-white sphere of healing energy, radiating outward with sharp, geometric shards and interlocking concentric circles that evoke a sense of restoration and magical circuitry. Below the symbol, a clean Roman numeral \"V\" is placed in a warm off-white tone. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, and dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:54:49.838Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Restore 10 Health, 30 ft range.",
+  "xpCost": 47,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Mending V: a Mana-powered feat. Restore 10 Health, 30 ft range. Costs 5 Mana per use.",
+  "resourceCost": 5,
+  "actionEconomy": "2 Actions",
+  "prerequisites": [
+    {
+      "slug": "mending-iv",
+      "referenceId": "019edd4d-5bc4-74cc-aba4-ae085ca7086f",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

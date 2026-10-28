@@ -1,0 +1,43 @@
+{
+  "$craft": {
+    "referenceId": "019f0053-2c2b-7874-a0a9-bbf67e9fd483"
+  },
+  "name": "Ice Coffin",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/a9101946-e8ca-48cd-aa1a-1a81d129b26a",
+    "generation": {
+      "prompt": "A bold graphic symbol representing \"Ice Coffin,\" featuring a stylized, sharp-edged crystalline coffin or a jagged frost-shard enclosure. The design is composed of aggressive, geometric shards of ice radiating outward from a central point, evoking a sense of sudden entrapment and cold energy. The symbol is centered within a thick, stylized denim-blue square outline, set against a solid black background. Below the symbol, a bold Roman numeral \"X\" is positioned. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:57:05.605Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 2 Mana and make a Wit attack against one creature within 30ft. On hit, deal 1 Cold damage and the target is Restrained until the start of your next turn.",
+  "xpCost": 14,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "whiteout-bind",
+      "referenceId": "019f0053-349d-7598-b9ed-6230a8969747",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Short restraint.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "frozen-ground",
+      "referenceId": "019f0053-1db8-7704-b54c-c77f9f33f1ea",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Mana"
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Piercing Strike III",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/29506113-9d79-46cb-b981-876874be44ec",
+    "generation": {
+      "prompt": "A stylized, minimalist icon representing a powerful lunging attack. The composition features a sharp, elongated spearhead or rapier blade slicing diagonally across the frame, creating a sense of extreme velocity and piercing force. The image is a flat vector graphic consisting only of a solid indigo-violet symbol set against a near-black background. No glow, no gradients, and no shading; only stark, two-tone contrast. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "10 ft Reach",
+  "effect": "4 Physical damage, melee (lunging 10 ft reach), attack roll.",
+  "xpCost": 8,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "piercing-strike-iv",
+      "referenceId": "019edd28-1709-71b8-89d7-8817228e4390",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "efficient-piercing-strike",
+      "referenceId": "019edd2d-1844-73f8-9f35-f370013d804e",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Piercing Strike III: a Stamina-powered feat. 4 Physical damage, melee (lunging 10 ft reach), attack roll. Costs 4 Stamina per use.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "piercing-strike-ii",
+      "referenceId": "019edd28-0295-73a8-8897-11f2540480dd",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

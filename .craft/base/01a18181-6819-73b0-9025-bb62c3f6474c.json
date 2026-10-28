@@ -1,0 +1,16 @@
+{
+  "name": "Shield Projector",
+  "rank": "C",
+  "effect": "Projected barrier",
+  "featRank": 0.4,
+  "upgradesTo": [],
+  "description": "A palm-mounted emitter throws up a plane of coherent light. It holds until it doesn't.",
+  "witIncrease": 0,
+  "actionEconomy": "1 Action (1/encounter)",
+  "activeAbility": "1 Action, project a hard-light barrier: gain 4 temporary HP (1/encounter).",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0
+}

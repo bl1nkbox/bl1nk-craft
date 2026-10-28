@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "4a9453f5-5d80-4ac9-bc78-db6606ff270f"
+  },
+  "cost": 15,
+  "kind": "Worn",
+  "name": "Reinforced Work Trousers",
+  "slot": "Legs",
+  "stat": "Might",
+  "tags": [
+    "legs",
+    "worn"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/8a97cd3e-431a-4d0c-a8ab-c81507b1a15b",
+    "generation": {
+      "prompt": "Anime digital art, product-shot render of a pair of heavy-duty reinforced work trousers centered on a plain black background. The trousers are crafted from thick, dark charcoal canvas with double-fronted panels on the thighs and integrated kneepad pockets. Heavy-duty ochre stitching accents the seams. The fabric shows realistic creases and a rugged, durable texture. Clean dark ink linework, bold flat color blocks, and sharp cel shading create high contrast and dimensional form. No mannequin, no person, just the trousers isolated in the center of the frame.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:45:54.016Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "",
+  "rarity": "Common",
+  "setting": "Modern",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "Double-fronted workwear with a kneepad pocket, built for people who kneel on concrete.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

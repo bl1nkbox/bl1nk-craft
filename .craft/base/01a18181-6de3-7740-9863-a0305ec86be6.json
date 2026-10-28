@@ -1,0 +1,39 @@
+{
+  "name": "Duelist Finish",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/32139c87-25a1-4a92-a4a4-91636f94d11f",
+    "generation": {
+      "prompt": "A bold graphic symbol representing a \"Duelist Finish,\" featuring a stylized, explosive burst of sharp, crystalline shards and jagged lightning-like zig-zags radiating from a central crimson core. The composition is centered and symmetrical, evoking a sudden, lethal strike. The symbol is encased within a weathered, thick red square outline, all set against a solid, deep black background. Below the central icon, a large, stark Roman numeral \"X\" is positioned in a warm off-white tone. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:46:00.091Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "Free Action, Once per turn: before making a Finesse melee attack against a creature that is Prone, Restrained, Sundered, or has dropped a held item this turn, spend 3 Stamina. On hit, deal +3 Physical damage.",
+  "xpCost": 22,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "High-tier finisher that needs setup and uses one attack modifier.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 3,
+  "actionEconomy": "Free Action, Once per turn",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "disarming-line",
+      "referenceId": "019f0052-608c-7518-b2be-d0f394101221",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "steel-rhythm",
+      "referenceId": "019f0052-645a-78e8-bf3b-46087c5eb5f8",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Stamina"
+}

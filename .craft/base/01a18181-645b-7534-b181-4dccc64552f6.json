@@ -1,0 +1,31 @@
+{
+  "name": "Deep Freeze",
+  "tags": [
+    "cold",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/9873cb6c-4c82-471f-80f2-dc2cdd5aee66",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized, jagged snowflake encased within a sharp, geometric ice crystal, representing a flash-freeze. Lineless design using bold simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shadows. Minimalist symbolic composition, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "4 Cold damage, 25 ft cube, 30 ft range, Might Save, half damage on a successful save. Targets that fail are also Restrained until the end of their next turn.",
+  "xpCost": 45,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You drop the temperature of a whole place to something nothing living should endure.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "cryokinesis",
+      "referenceId": "3cbf993b-eec8-43f1-a45e-799227178c86",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

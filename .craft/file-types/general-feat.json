@@ -1,0 +1,724 @@
+{
+  "fileTypeId": "01a18181-6039-7b9c-9740-96f7762f73c4",
+  "slug": "general-feat",
+  "name": "General Feat",
+  "contentType": "json",
+  "designation": null,
+  "schemaHash": "d8672a44-e607-baaa-5578-5d7d56d025ef",
+  "schema": {
+    "type": "object",
+    "required": [
+      "name"
+    ],
+    "properties": {
+      "name": {
+        "type": "string",
+        "title": "Name",
+        "minLength": 1
+      },
+      "tags": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "description": "Lowercase-hyphenated keywords for searching, e.g. cooking, social, close-combat."
+      },
+      "image": {
+        "type": "object",
+        "title": "Image",
+        "format": "image",
+        "properties": {
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "focalPoint": {
+            "type": "object",
+            "properties": {
+              "x": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              },
+              "y": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              }
+            }
+          },
+          "generation": {
+            "type": "object",
+            "properties": {
+              "error": {
+                "type": "string"
+              },
+              "prompt": {
+                "type": "string"
+              },
+              "status": {
+                "enum": [
+                  "generating",
+                  "success",
+                  "error"
+                ],
+                "type": "string"
+              },
+              "startedAt": {
+                "type": "string"
+              },
+              "finishedAt": {
+                "type": "string"
+              }
+            }
+          },
+          "overlayUrl": {
+            "type": "string",
+            "format": "uri"
+          }
+        }
+      },
+      "effect": {
+        "type": "string",
+        "default": "",
+        "description": "What the feat does in play, with exact numbers."
+      },
+      "xpCost": {
+        "type": "number",
+        "default": 0,
+        "description": "XP cost to learn this feat."
+      },
+      "upgradesTo": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "general-feat"
+        },
+        "description": "The named power or powers this one leads on to. Empty if it is the end of its chain."
+      },
+      "description": {
+        "type": "string",
+        "title": "Description",
+        "format": "textarea"
+      },
+      "lieIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Bonus to Influence (Lie) only."
+      },
+      "witIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Permanent bonus to the owner's Wit. Only General Feats grant these."
+      },
+      "manaIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Permanent bonus to the owner's Mana. Only General Feats grant these."
+      },
+      "resourceCost": {
+        "type": "number"
+      },
+      "actionEconomy": {
+        "type": "string",
+        "default": "Passive",
+        "description": "How it is used: 1 Action, 2 Actions, Passive, or Free Action, Once per turn (movement feats, and quick defenses like Sidestep Weave). No per-rest or per-day limits, except the Legendary capstones."
+      },
+      "mightIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Permanent bonus to the owner's Might. Only General Feats grant these."
+      },
+      "prerequisites": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "general-feat"
+        },
+        "description": "The power or powers a character must already have before taking this one. Empty for a base power."
+      },
+      "speedIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Permanent bonus to the owner's Speed. Only General Feats grant these."
+      },
+      "energyIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Permanent bonus to the owner's Energy. Only General Feats grant these."
+      },
+      "healthIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Permanent bonus to the owner's Health. Only General Feats grant these."
+      },
+      "actionsIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Permanent bonus to the owner's Actions. Only General Feats grant these."
+      },
+      "defenseIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Permanent bonus to the owner's Defense. Only General Feats grant these."
+      },
+      "finesseIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Permanent bonus to the owner's Finesse. Only General Feats grant these."
+      },
+      "resolveIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Permanent bonus to the owner's Resolve. Only General Feats grant these."
+      },
+      "staminaIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Permanent bonus to the owner's Stamina. Only General Feats grant these."
+      },
+      "stealthIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Permanent bonus to the owner's Stealth. Only General Feats grant these."
+      },
+      "witSaveIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Permanent bonus to the owner's Wit Save. Only General Feats grant these."
+      },
+      "exertionIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Permanent bonus to the owner's Exertion. Only General Feats grant these."
+      },
+      "mobilityIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Permanent bonus to the owner's Mobility. Only General Feats grant these."
+      },
+      "persuadeIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Bonus to Influence (Persuade) only."
+      },
+      "resourceCategory": {
+        "type": "string"
+      },
+      "awarenessIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Permanent bonus to the owner's Awareness. Only General Feats grant these."
+      },
+      "enduranceIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Permanent bonus to the owner's Endurance. Only General Feats grant these."
+      },
+      "influenceIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Bonus applied to ALL THREE Influence skills (Lie, Persuade, Intimidate)."
+      },
+      "knowledgeIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Permanent bonus to the owner's Knowledge. Only General Feats grant these."
+      },
+      "mightSaveIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Permanent bonus to the owner's Might Save. Only General Feats grant these."
+      },
+      "precisionIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Permanent bonus to the owner's Precision. Only General Feats grant these."
+      },
+      "initiativeIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Permanent bonus to the owner's Initiative. Only General Feats grant these."
+      },
+      "intimidateIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Bonus to Influence (Intimidate) only."
+      },
+      "finesseSaveIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Permanent bonus to the owner's Finesse Save. Only General Feats grant these."
+      }
+    }
+  },
+  "layout": {
+    "root": "page",
+    "elements": {
+      "body": {
+        "type": "Card",
+        "props": {
+          "title": null,
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-6 md:p-8 border shadow-xl",
+          "borderColor": "#2b3a5c",
+          "description": null
+        },
+        "children": [
+          "body-stack"
+        ]
+      },
+      "hero": {
+        "type": "ImageHeader",
+        "props": {
+          "src": {
+            "$state": "/image"
+          },
+          "title": {
+            "$state": "/name"
+          },
+          "subtitle": {
+            "$state": "/description"
+          },
+          "className": null,
+          "aspectRatio": "video"
+        },
+        "visible": {
+          "$state": "/image"
+        },
+        "children": []
+      },
+      "page": {
+        "type": "Stack",
+        "props": {
+          "gap": "lg",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": "rgba(16,21,35,.72)",
+          "justify": "start",
+          "rounded": "xl",
+          "className": "min-h-screen p-4 md:p-8",
+          "direction": "vertical"
+        },
+        "children": [
+          "hero",
+          "body"
+        ]
+      },
+      "ab-tags": {
+        "type": "BadgeList",
+        "props": {
+          "color": "#9CA3AF",
+          "items": {
+            "$state": "/tags"
+          },
+          "variant": "outline"
+        },
+        "visible": {
+          "$state": "/tags"
+        },
+        "children": []
+      },
+      "cost-grid": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 2,
+          "color": "#F8F8FC",
+          "items": [
+            [
+              "XP Cost",
+              {
+                "$state": "/xpCost"
+              }
+            ],
+            [
+              "Action",
+              {
+                "$state": "/actionEconomy"
+              }
+            ]
+          ],
+          "bgColor": "rgba(16,21,35,.72)",
+          "className": null
+        },
+        "children": []
+      },
+      "body-stack": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": null,
+          "justify": "start",
+          "rounded": "xl",
+          "className": null,
+          "direction": "vertical"
+        },
+        "children": [
+          "cost-grid",
+          "effect-card",
+          "bonus-collapsible",
+          "description-card",
+          "chain-collapsible",
+          "ab-tags"
+        ]
+      },
+      "effect-card": {
+        "type": "Card",
+        "props": {
+          "title": "Effect",
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#2b3a5c",
+          "description": null
+        },
+        "visible": {
+          "$state": "/effect"
+        },
+        "children": [
+          "effect-text"
+        ]
+      },
+      "effect-text": {
+        "type": "Markdown",
+        "props": {
+          "color": null,
+          "content": {
+            "$state": "/effect"
+          },
+          "className": null
+        },
+        "visible": {
+          "$state": "/effect"
+        },
+        "children": []
+      },
+      "prereq-card": {
+        "type": "Card",
+        "props": {
+          "title": "Requires",
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#2b3a5c",
+          "description": null
+        },
+        "children": [
+          "prereq-grid"
+        ]
+      },
+      "prereq-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "md",
+          "items": {
+            "$state": "/prerequisites"
+          },
+          "label": null,
+          "columns": 3,
+          "className": null,
+          "fileTypeSlug": "general-feat",
+          "pageTypeSlug": null,
+          "metadataFields": [],
+          "referenceField": null
+        },
+        "children": []
+      },
+      "upgrade-card": {
+        "type": "Card",
+        "props": {
+          "title": "Leads To",
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#2b3a5c",
+          "description": null
+        },
+        "children": [
+          "upgrade-grid"
+        ]
+      },
+      "upgrade-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "md",
+          "items": {
+            "$state": "/upgradesTo"
+          },
+          "label": null,
+          "columns": 3,
+          "className": null,
+          "fileTypeSlug": "general-feat",
+          "pageTypeSlug": null,
+          "metadataFields": [],
+          "referenceField": null
+        },
+        "children": []
+      },
+      "core-bonus-grid": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 4,
+          "color": "#F8F8FC",
+          "items": [
+            [
+              "Might",
+              {
+                "$state": "/mightIncrease"
+              }
+            ],
+            [
+              "Finesse",
+              {
+                "$state": "/finesseIncrease"
+              }
+            ],
+            [
+              "Wit",
+              {
+                "$state": "/witIncrease"
+              }
+            ],
+            [
+              "Health",
+              {
+                "$state": "/healthIncrease"
+              }
+            ],
+            [
+              "Mana",
+              {
+                "$state": "/manaIncrease"
+              }
+            ],
+            [
+              "Energy",
+              {
+                "$state": "/energyIncrease"
+              }
+            ],
+            [
+              "Stamina",
+              {
+                "$state": "/staminaIncrease"
+              }
+            ],
+            [
+              "Defense",
+              {
+                "$state": "/defenseIncrease"
+              }
+            ],
+            [
+              "Speed",
+              {
+                "$state": "/speedIncrease"
+              }
+            ],
+            [
+              "Initiative",
+              {
+                "$state": "/initiativeIncrease"
+              }
+            ],
+            [
+              "Actions",
+              {
+                "$state": "/actionsIncrease"
+              }
+            ]
+          ],
+          "bgColor": "rgba(16,21,35,.72)",
+          "className": null
+        },
+        "children": []
+      },
+      "description-card": {
+        "type": "Card",
+        "props": {
+          "title": "Description",
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#E8A33D",
+          "description": null
+        },
+        "visible": {
+          "$state": "/description"
+        },
+        "children": [
+          "description-text"
+        ]
+      },
+      "description-text": {
+        "type": "Markdown",
+        "props": {
+          "color": null,
+          "content": {
+            "$state": "/description"
+          },
+          "className": null
+        },
+        "visible": {
+          "$state": "/description"
+        },
+        "children": []
+      },
+      "skill-bonus-grid": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 4,
+          "color": "#F8F8FC",
+          "items": [
+            [
+              "Exertion",
+              {
+                "$state": "/exertionIncrease"
+              }
+            ],
+            [
+              "Endurance",
+              {
+                "$state": "/enduranceIncrease"
+              }
+            ],
+            [
+              "Mobility",
+              {
+                "$state": "/mobilityIncrease"
+              }
+            ],
+            [
+              "Stealth",
+              {
+                "$state": "/stealthIncrease"
+              }
+            ],
+            [
+              "Precision",
+              {
+                "$state": "/precisionIncrease"
+              }
+            ],
+            [
+              "Awareness",
+              {
+                "$state": "/awarenessIncrease"
+              }
+            ],
+            [
+              "Knowledge",
+              {
+                "$state": "/knowledgeIncrease"
+              }
+            ],
+            [
+              "Influence",
+              {
+                "$state": "/influenceIncrease"
+              }
+            ],
+            [
+              "Lie",
+              {
+                "$state": "/lieIncrease"
+              }
+            ],
+            [
+              "Persuade",
+              {
+                "$state": "/persuadeIncrease"
+              }
+            ],
+            [
+              "Intimidate",
+              {
+                "$state": "/intimidateIncrease"
+              }
+            ],
+            [
+              "Resolve",
+              {
+                "$state": "/resolveIncrease"
+              }
+            ],
+            [
+              "Might Save",
+              {
+                "$state": "/mightSaveIncrease"
+              }
+            ],
+            [
+              "Finesse Save",
+              {
+                "$state": "/finesseSaveIncrease"
+              }
+            ],
+            [
+              "Wit Save",
+              {
+                "$state": "/witSaveIncrease"
+              }
+            ],
+            [
+              "Initiative",
+              {
+                "$state": "/initiativeIncrease"
+              }
+            ],
+            [
+              "Speed (ft)",
+              {
+                "$state": "/speedIncrease"
+              }
+            ]
+          ],
+          "bgColor": "rgba(16,21,35,.72)",
+          "className": null
+        },
+        "children": []
+      },
+      "bonus-collapsible": {
+        "type": "Collapsible",
+        "props": {
+          "title": "Permanent Bonuses",
+          "className": null,
+          "defaultOpen": false
+        },
+        "children": [
+          "core-bonus-grid",
+          "skill-bonus-grid"
+        ]
+      },
+      "chain-collapsible": {
+        "type": "Collapsible",
+        "props": {
+          "title": "Chain",
+          "className": null,
+          "defaultOpen": true
+        },
+        "children": [
+          "prereq-card",
+          "upgrade-card"
+        ]
+      }
+    }
+  },
+  "imageStyleInstructions": "Fantasy digital art, lineless, bold flat shapes, high contrast. Ability icon: a single bold symbol for the skill or talent, centered on a plain flat background. Two-tone palette, these exact colors only: a solid #6366F1 indigo symbol on a flat #0F1115 near-black background. Flat color only, no gradients, no glow, no rim light, no third color.",
+  "showCoverImage": true,
+  "creationFlow": null
+}

@@ -1,0 +1,33 @@
+{
+  "name": "Kinetic Shove",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/7dde3451-7d4b-4899-91fb-4c637f72a335",
+    "generation": {
+      "prompt": "A bold graphic symbol representing \"Kinetic Shove,\" depicted as a central radiating burst of explosive kinetic energy and sharp, directional force-lines pushing outward from a core point. The composition is centered within a thick, stylized denim-blue square frame against a solid black background. A clean, serif Roman numeral \"X\" is positioned centered below the symbol. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, and dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:59:07.237Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 1 Mana and make a Wit attack against a creature within 30ft. On hit, push it up to 15ft in a straight line or knock it Prone until the end of its next turn. Choose one effect before rolling.",
+  "xpCost": 6,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "crushing-grip",
+      "referenceId": "019effd6-959a-7304-9815-e584d8f27415",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Standard control option priced like a condition/range feat.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "force-hand",
+      "referenceId": "019effd6-81cf-7664-8df5-28334a39db72",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

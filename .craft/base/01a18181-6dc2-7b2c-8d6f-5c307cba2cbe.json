@@ -1,0 +1,20 @@
+{
+  "name": "Hive Coordination",
+  "rank": "A",
+  "effect": "Allies within 30 ft gain +1 to attack rolls and cannot be surprised",
+  "featRank": 0.5,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "A command-grade node. Nearby units stop behaving like individuals and start behaving like fingers of one hand.",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

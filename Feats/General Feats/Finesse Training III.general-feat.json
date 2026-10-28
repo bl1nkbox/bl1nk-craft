@@ -1,0 +1,63 @@
+{
+  "$craft": {
+    "referenceId": "019edd1c-2b00-73bc-8237-478ff97c3ff4"
+  },
+  "name": "Finesse Training III",
+  "tags": [
+    "combat"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/60b73681-cf11-4b27-9fa1-1d17c65fcb1d",
+    "generation": {
+      "prompt": "A stylized, minimal vector icon representing extreme precision and combat finesse. The image features a single, elegant rapier blade piercing through the center of a perfect circle, symbolizing a critical strike and masterful timing. The composition is centered and symmetrical, utilizing only two colors: a solid indigo-violet for the symbol and a deep near-black for the background. No glow, no gradients, no shading. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:38:24.815Z"
+    }
+  },
+  "effect": "Passive. Permanent +1 Mobility, +1 Precision, +1 Finesse Save and +1 Initiative.",
+  "xpCost": 16,
+  "upgradesTo": [
+    {
+      "slug": "finesse-mastery",
+      "referenceId": "019edd1c-37a2-7cf4-a0f2-8784ba87a09f",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "description": "Footwork and hand drills that make the body quicker for good.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "finesse-training-ii",
+      "referenceId": "019edd1c-18e6-768c-a839-b5afdcb71475",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 1,
+  "persuadeIncrease": 0,
+  "resourceCategory": "None",
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 1,
+  "initiativeIncrease": 1,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 1
+}

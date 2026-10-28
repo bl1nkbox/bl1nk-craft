@@ -1,0 +1,43 @@
+{
+  "$craft": {
+    "referenceId": "019f0052-56ff-7d24-89a2-fbd83f9c8d1a"
+  },
+  "name": "Guarded Footwork",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/80df2de2-7dc0-4a5c-8f5c-c15eed2f17fa",
+    "generation": {
+      "prompt": "A bold graphic symbol representing \"Guarded Footwork,\" depicting a stylized, grounded set of footprints or a heavy boot imprint centered within a sharp, radiating sunburst of geometric shards. The design conveys stability and immovable defense. The symbol is centered inside a thick, distressed red square outline against a solid black background. Below the symbol, a bold Roman numeral \"X\" is placed. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:46:00.091Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Spend 1 Stamina to gain +2 Defense until the start of your next turn. If you move this turn, the bonus becomes +1 instead.",
+  "xpCost": 6,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "steel-rhythm",
+      "referenceId": "019f0052-645a-78e8-bf3b-46087c5eb5f8",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Defensive stance that rewards holding ground.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 1,
+  "actionEconomy": "Free Action, Once per turn",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "measured-cut",
+      "referenceId": "019f0052-4c02-7650-b1b2-798663b99e92",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Stamina"
+}

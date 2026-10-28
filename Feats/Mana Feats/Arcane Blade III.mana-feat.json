@@ -1,0 +1,45 @@
+{
+  "$craft": {
+    "referenceId": "019fd804-9420-7236-afbb-6eadf923532b"
+  },
+  "name": "Arcane Blade III",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/ade4afb2-d8db-4ebc-b506-f392f2a01bfc",
+    "generation": {
+      "prompt": "A minimalist, stylized icon of a sleek sword blade infused with magical energy, depicted as a sharp silhouette. The composition is centered and symmetrical, focusing on the geometric elegance of the blade. A solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:32:11.057Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "4 Magic damage, melee, attack roll.",
+  "xpCost": 11,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "arcane-blade-iv",
+      "referenceId": "019fd804-9420-7236-afbb-70af097b62cb",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "efficient-arcane-blade",
+      "referenceId": "019fd804-9421-772e-87d5-34983ed425e7",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Arcane Blade III: a Mana-powered feat. 4 Magic damage, melee, attack roll. Costs 4 Mana per use.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "arcane-blade-ii",
+      "referenceId": "019fd804-9420-7236-afbb-6b4c81bc81e6",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

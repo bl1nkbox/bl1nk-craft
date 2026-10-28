@@ -1,0 +1,40 @@
+{
+  "$craft": {
+    "referenceId": "019fd804-9421-772e-87d5-1e106681acd3"
+  },
+  "name": "Arcane Blade Sweep (2 targets)",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/7deaa6cb-c7f0-4dbd-a567-f1dcbc667bab",
+    "generation": {
+      "prompt": "A minimalist vector icon depicting a stylized sword blade slicing through the air in a wide, sweeping crescent arc. Two sharp, symmetrical energy streaks radiate from the central blade, representing the strike hitting two targets. The composition is centered and balanced, utilizing bold, simplified geometric shapes. No text, no labels, no watermarks. Flat vector icon, lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:32:11.057Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "3 Magic damage, up to 2 targets, melee, attack roll.",
+  "xpCost": 7,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "arcane-blade-sweep-3-targets",
+      "referenceId": "019fd804-9421-772e-87d5-224c143134b5",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Arcane Blade Sweep (2 targets): a Mana-powered feat. 3 Magic damage, up to 2 targets, melee, attack roll. Costs 3 Mana per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "arcane-blade-ii",
+      "referenceId": "019fd804-9420-7236-afbb-6b4c81bc81e6",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

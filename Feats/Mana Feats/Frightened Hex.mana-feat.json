@@ -1,0 +1,34 @@
+{
+  "$craft": {
+    "referenceId": "019edd4c-ca55-7744-9ae5-8d483c9b222a"
+  },
+  "name": "Frightened Hex",
+  "tags": [
+    "combat",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/9a2c9b43-eb77-4472-b29c-704740afb9ab",
+    "generation": {
+      "prompt": "A minimalist symbolic representation of a \"Frightened Hex,\" featuring a stylized, wide-eyed screaming mask or a fractured eye radiating jagged, sharp energy waves to represent a psychic shock. The composition is centered and symmetrical, capturing the essence of a mental curse and fear. Flat vector icon, lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:32:11.057Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Wit Save or Frightened until the end of its next turn, 30 ft range.",
+  "xpCost": 4,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "greater-frightened-hex",
+      "referenceId": "019edd4d-0d3e-7928-8619-03479f61bf36",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Frightened Hex: a Mana-powered feat. Wit Save or Frightened until the end of its next turn, 30 ft range. Costs 1 Mana per use.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

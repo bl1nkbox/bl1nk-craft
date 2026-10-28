@@ -1,0 +1,38 @@
+{
+  "name": "Greater Shroud Step",
+  "tags": [
+    "necromancy",
+    "death",
+    "movement"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/ec2f08e9-cbb5-4526-b83f-3d010711cec4",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized silhouette of a boot stepping out of a swirling void of shadow, representing a long-distance teleport. Lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients. Minimalist composition, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Teleport up to 90 ft to a space you can see. Alternatively teleport up to 30 ft through a wall to a space you cannot see.",
+  "xpCost": 20,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "spectral-form",
+      "referenceId": "9ba0d428-512f-4d72-a6dd-6f9ff8dc2532",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You step through shadow much further.",
+  "resourceCost": 3,
+  "actionEconomy": "Free Action, Once per turn",
+  "prerequisites": [
+    {
+      "slug": "shroud-step",
+      "referenceId": "ee675340-ba9c-47e4-96a6-7a04501bf6db",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

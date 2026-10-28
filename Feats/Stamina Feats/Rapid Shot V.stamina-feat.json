@@ -1,0 +1,36 @@
+{
+  "$craft": {
+    "referenceId": "019fd804-9421-772e-87d5-f7bb4410c623"
+  },
+  "name": "Rapid Shot V",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/00cd4a64-17ab-493b-a9c6-3ccb65c9131c",
+    "generation": {
+      "prompt": "A bold graphic symbol representing \"Rapid Shot V,\" centered within a stylized red square frame against a solid black background. The symbol is a high-energy, explosive burst of sharp, jagged shards and kinetic lines radiating from a central red focal point, evoking the speed and impact of a projectile. Below the central icon, a large, weathered Roman numeral \"V\" is rendered in a warm off-white tone. The composition is symmetrical and aggressive, using sharp angles to convey velocity. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-08-06T17:38:08.367Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "6 Physical damage, 30 ft range, attack roll. After the attack you may immediately move 5 ft for free.",
+  "xpCost": 30,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "rapid-shot-vi",
+      "referenceId": "019fd804-9421-772e-87d5-f8426d756477",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Rapid Shot V: a Stamina-powered feat. 6 Physical damage, 30 ft range, attack roll. After the attack you may immediately move 5 ft for free. Costs 6 Stamina per use.",
+  "resourceCost": 6,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "rapid-shot-iv",
+      "referenceId": "019fd804-9421-772e-87d5-e895cd941127",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

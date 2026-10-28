@@ -1,0 +1,19 @@
+{
+  "$craft": {
+    "referenceId": "019f5dbe-482a-7830-9410-bbb98c68556d"
+  },
+  "name": "Ruin",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/1b5cdb2f-15bd-40c5-bd5a-634933d73569/images/af3bef7b-79dc-4979-a7b1-0d3aaee86b2a",
+    "focalPoint": {
+      "x": 0.5129667652024588,
+      "y": 0.19663889543487725
+    },
+    "generation": {
+      "prompt": "A poignant character illustration of a fallen noble experiencing total ruin. A solitary figure stands in a desolate, windswept wasteland, dressed in once-magnificent velvet and silk robes that are now frayed, torn, and caked in grey dust. The character looks down at their open, empty palms in a gesture of profound loss, their expression one of hollow shock. Beside them lies a single, glowing magical amulet—the only item they have left. In the background, the shimmering, ghostly outline of a grand estate is fading into a translucent mist, dissolving into the wind. High-detail hand-drawn style with crisp black ink linework, soft layered watercolor textures, and a muted palette of deep purples and ash greys contrasted by the vivid glow of the amulet. Soft drop shadows and atmospheric depth, evoking a mood of tragedy and emptiness. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-13T23:15:56.174Z"
+    }
+  },
+  "description": "All forms of wealth that you carry or own, other than magic items, are lost to you. Portable property vanishes. Businesses, buildings, and land you own are lost in a way that alters reality the least."
+}

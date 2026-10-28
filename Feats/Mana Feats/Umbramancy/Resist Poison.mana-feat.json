@@ -1,0 +1,29 @@
+{
+  "$craft": {
+    "referenceId": "43b0da68-f8db-466e-82e4-b52b7833abde"
+  },
+  "name": "Resist Poison",
+  "tags": [
+    "umbramancy",
+    "shadow",
+    "defence"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/0179711c-40c4-4083-83d8-7432083b5895",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized shield intertwined with a swirling void vortex, symbolizing protection against necrotic decay. Lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Passive. You have resistance to Poison damage.",
+  "xpCost": 8,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Poison and rot do you less harm.",
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "019ee1ad-c77b-70b8-ae59-6425ef43877c"
+  },
+  "name": "Mighty",
+  "genre": "Universal",
+  "rarity": "Common",
+  "playsLike": "You are one of the strongest people anyone has met. You lift, break and hit harder than everyone else.\n\nStarting feats: Overhead Smash and Heavy Hauler.\n\nThis archetype uses the Enhanced Strength and Power Strike branches.",
+  "description": "The mighty are known for raw strength. They move what others cannot and they end fights with a single heavy blow.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "overhead-smash",
+      "referenceId": "01a0dcf4-8db3-70e6-abd6-49f631a7e45e",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "heavy-hauler",
+      "referenceId": "01a0dcf4-8db3-70e6-abd6-451abeab9db6",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 2,
+  "speedIncrease": 0,
+  "archetypeBonus": "+2 Might, +10 Stamina, +1 Exertion",
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 10,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 1,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

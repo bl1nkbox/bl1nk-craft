@@ -1,0 +1,32 @@
+{
+  "name": "Perfect Form",
+  "tags": [
+    "close-combat-mastery",
+    "technique",
+    "transformation"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/0b5f51f8-2423-4dd2-9e83-0ef076b972c2",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized human silhouette in a precise, disciplined martial arts stance, representing technical mastery and perfect form. The figure is composed of bold, simple shapes with a strong sense of balance and poise. Lineless design, high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain +2 Defense, +2 on attack rolls, +2 damage on attacks and damaging feats and +2 on saves.",
+  "xpCost": 51,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You enter a state of complete technical mastery.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "anticipatory-movement",
+      "referenceId": "b13a1ca9-cb98-4697-96ad-8faeebbf01e6",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

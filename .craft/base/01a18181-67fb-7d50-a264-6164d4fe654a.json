@@ -1,0 +1,5 @@
+{
+  "content": "Resolve criticals and fumbles the moment the dice show them.\n\n1. Double 6s = critical: attacks deal double damage after reductions; non-combat rolls gain a bonus effect or extra information.\n2. Double 1s = fumble: the action fails and something extra goes wrong.\n\nexception: keep fumbles entertaining and consequential, never character-ending.\n",
+  "name": "Double 6s rolled, double 1s rolled, crit, fumble",
+  "description": "Trigger: Double 6s rolled, double 1s rolled, crit, fumble"
+}

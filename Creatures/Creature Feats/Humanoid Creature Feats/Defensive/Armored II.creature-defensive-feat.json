@@ -1,0 +1,31 @@
+{
+  "$craft": {
+    "referenceId": "019f5e5f-0039-746e-9411-737eb3d8b4f8"
+  },
+  "name": "Armored II",
+  "rank": "D",
+  "effect": "+1 Defense, +2 HP",
+  "featRank": 0.45,
+  "upgradesTo": [
+    {
+      "slug": "armored-iii",
+      "referenceId": "019f5e5f-0039-746e-9411-7461ee0084fa",
+      "fileTypeSlug": "creature-defensive-feat"
+    }
+  ],
+  "description": "Worn protection, from boiled leather and scrap plate up to powered composite harness.",
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "armored-i",
+      "referenceId": "019f5e5f-0039-746e-9411-6e7bc5927883",
+      "fileTypeSlug": "creature-defensive-feat"
+    }
+  ],
+  "healthIncrease": 2,
+  "defenseIncrease": 1,
+  "finesseIncrease": 0
+}

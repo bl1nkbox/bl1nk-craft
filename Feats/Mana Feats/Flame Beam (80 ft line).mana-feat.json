@@ -1,0 +1,30 @@
+{
+  "$craft": {
+    "referenceId": "019edd4f-267f-7c80-8693-20eb23719b79"
+  },
+  "name": "Flame Beam (80 ft line)",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/119f7c6a-c7e6-4bdd-bace-a14fcc821d3d",
+    "generation": {
+      "prompt": "A stylized graphic icon representing a powerful \"Flame Beam\" ability. Centered in the composition is a concentrated burst of energy erupting into a long, aggressive linear beam of fire and plasma that pierces through the frame. The design features sharp, geometric shards and radiating streaks of energy. The entire emblem is contained within a thick, stylized denim-blue square border. Below the central symbol, a bold Roman numeral \"X\" is positioned. The background is a solid, deep black. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:54:49.838Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Fire damage, 80 ft line, 30 ft range, Might Save, half damage on a successful save. Targets that fail are also Burning for up to 3 turns.",
+  "xpCost": 35,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Flame Beam (80 ft line): a Mana-powered feat. 2 Fire damage, 80 ft line, 30 ft range, Might Save, half damage on a successful save. Targets that fail are also Burning for up to 3 turns. Costs 2 Mana per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "flame-beam-50-ft-line",
+      "referenceId": "019edd4e-f976-7604-987e-872cc4be7fdb",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

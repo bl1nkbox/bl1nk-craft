@@ -1,0 +1,41 @@
+{
+  "$craft": {
+    "referenceId": "835cfacc-5e51-4255-8430-21845560e59f"
+  },
+  "name": "Forceful Repulsion",
+  "tags": [
+    "enhanced-durability",
+    "durability",
+    "area"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/55a2aa43-54d8-47b9-837d-4bbea12409a8",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized shockwave emanating from a central point of impact. The design features bold, simple, concentric expanding arcs and sharp geometric shards flying outward to represent forceful repulsion. Lineless, high contrast composition. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "3 Physical damage, 15 ft cube, placed with its edge within 5 ft of you, Might Save, half damage on a successful save. Targets that fail are also Prone until the end of their next turn.",
+  "xpCost": 32,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "ramming-shockwave",
+      "referenceId": "12dfe94b-892d-45d5-b525-6be0cf18b50d",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "You push everything away from you hard.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "concussive-clap",
+      "referenceId": "4387da3b-a5d5-4859-a044-5eb98263698e",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

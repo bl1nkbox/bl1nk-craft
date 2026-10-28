@@ -1,0 +1,41 @@
+{
+  "$craft": {
+    "referenceId": "019fd804-9420-7236-afbb-4d662d588de2"
+  },
+  "name": "Shock Gauntlet Sweep (2 targets)",
+  "tags": [
+    "combat",
+    "melee",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/01ead63f-aaf0-4f4f-86bc-94153c62a785",
+    "generation": {
+      "prompt": "A stylized, minimalist vector icon depicting a heavy armored gauntlet performing a wide, sweeping horizontal strike. Arcane lightning bolts crackle and radiate outward from the fist in two directions, symbolizing a dual-target attack. The composition is a centered, bold silhouette. Solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "3 Lightning damage, up to 2 targets, melee, attack roll. Targets hit must pass a Might Save or be Shocked until the start of your next turn.",
+  "xpCost": 7,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "shock-gauntlet-sweep-3-targets",
+      "referenceId": "019fd804-9420-7236-afbb-50fc5f1e30da",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Shock Gauntlet Sweep (2 targets): an Energy-powered feat. 3 Lightning damage, up to 2 targets, melee, attack roll. Targets hit must pass a Might Save or be Shocked until the start of your next turn. Costs 3 Energy per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "shock-gauntlet-ii",
+      "referenceId": "019fd804-9420-7236-afbb-40abf784616f",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

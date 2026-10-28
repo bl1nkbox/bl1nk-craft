@@ -1,0 +1,31 @@
+{
+  "name": "Arcane Detonation (30 ft cube)",
+  "tags": [
+    "combat",
+    "ranged"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/00910e69-dd73-4f18-960a-530c06d184bd",
+    "generation": {
+      "prompt": "A stylized, geometric representation of a magical explosion contained within a perfect 30-foot cube. The composition features a centralized, fracturing crystalline core radiating sharp, angular shards and energy bolts that define the cubic boundary. No text, no labels, no watermarks. Flat vector icon, lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:32:11.057Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "3 Magic damage, 30 ft cube, 30 ft range, Wit Save, half damage on a successful save.",
+  "xpCost": 36,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Arcane Detonation (30 ft cube): a Mana-powered feat. 3 Magic damage, 30 ft cube, 30 ft range, Wit Save, half damage on a successful save. Costs 3 Mana per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "arcane-burst-20-ft-cube",
+      "referenceId": "019edd4b-9868-7e58-a575-ed5c2a21fc26",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

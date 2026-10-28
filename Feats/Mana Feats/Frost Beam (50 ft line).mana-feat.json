@@ -1,0 +1,36 @@
+{
+  "$craft": {
+    "referenceId": "019edd4e-fb5c-734c-9ec7-ef2ab9e1c770"
+  },
+  "name": "Frost Beam (50 ft line)",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/9b213218-b11a-449c-a55c-913b4a18bb68",
+    "generation": {
+      "prompt": "A stylized graphic symbol representing a \"Frost Beam\" ability. The center features a brilliant, frozen white core emitting a sharp, jagged linear blast of ice and crystalline shards that stretch outward in a piercing line. The composition is centered and symmetrical, framed within a thick, stylized denim-blue square outline. The entire emblem is set against a solid, deep black void. Below the central symbol, a bold Roman numeral \"X\" is centered. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:54:49.838Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Cold damage, 50 ft line, 30 ft range, Might Save, half damage on a successful save. Targets that fail are chilled, losing half their movement until the start of your next turn.",
+  "xpCost": 25,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "frost-beam-80-ft-line",
+      "referenceId": "019edd4f-2e35-705c-8361-392d0c1738e3",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Frost Beam (50 ft line): a Mana-powered feat. 2 Cold damage, 50 ft line, 30 ft range, Might Save, half damage on a successful save. Targets that fail are chilled, losing half their movement until the start of your next turn. Costs 2 Mana per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "frost-beam-30-ft-line",
+      "referenceId": "019edd4c-1816-7268-91a4-43850b5657c0",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "01b67960-f503-4a12-bb87-6daeba20d09e"
+  },
+  "name": "Swimmer",
+  "tags": [
+    "movement",
+    "water"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/e2e89d47-df4b-491c-ac4e-e0908e6aba6c",
+    "generation": {
+      "prompt": "A flat vector icon of a stylized human silhouette swimming through water, depicted in a powerful, streamlined freestyle stroke. The composition uses bold, simple shapes and high contrast to emphasize movement and strength. Lineless design. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat colors only, no glow, no gradients, no shading. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Passive. Permanent +1 Exertion.",
+  "xpCost": 4,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "diver",
+      "referenceId": "2896e4e3-9408-42d1-bdfa-2f976df82524",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "You are strong and comfortable in water.",
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "prerequisites": [],
+  "exertionIncrease": 1,
+  "resourceCategory": "Stamina"
+}

@@ -1,0 +1,39 @@
+{
+  "name": "Execution Protocol",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/8f61e377-83a3-4ad1-bf53-f20778c30af7",
+    "generation": {
+      "prompt": "A bold graphic symbol representing \"Execution Protocol,\" featuring a stylized, high-velocity energy projectile or a lethal crosshair shattering a target, rendered as a sharp, aggressive geometric icon. The symbol is centered within a stylized olive green square frame, with a large Roman numeral \"X\" positioned centrally below the icon. The entire composition is set against a solid, void-black background. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T19:11:33.769Z"
+    }
+  },
+  "range": "Weapon",
+  "effect": "Free Action, Once per turn: before making an Energy or ranged weapon attack against a creature below half Health, spend 3 Energy. On hit, deal +3 Energy damage.",
+  "xpCost": 22,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Capstone finisher that requires a wounded target.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 3,
+  "actionEconomy": "Free Action, Once per turn",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "piercing-beam",
+      "referenceId": "019f0052-834d-7b10-b25f-73b2007602d8",
+      "fileTypeSlug": "energy-feat"
+    },
+    {
+      "slug": "pinning-fire",
+      "referenceId": "019f0052-8d3f-7230-87bc-e973c4398522",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Energy"
+}

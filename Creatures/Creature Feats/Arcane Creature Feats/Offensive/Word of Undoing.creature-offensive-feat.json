@@ -1,0 +1,18 @@
+{
+  "$craft": {
+    "referenceId": "019f5e5f-0039-746e-9410-17732b7c57ba"
+  },
+  "name": "Word of Undoing",
+  "rank": "S+",
+  "effect": "+3 Wit",
+  "featRank": 0.5,
+  "upgradesTo": [],
+  "description": "A syllable that predates language, spoken at one person. Whatever holds them together briefly forgets its job.",
+  "witIncrease": 3,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, 1 target within 60 ft, Wit save vs 13; on a failure it takes 9 Magic damage, on a success 4.",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "finesseIncrease": 0
+}

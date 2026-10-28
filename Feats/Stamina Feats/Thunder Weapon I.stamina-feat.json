@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "019edd2c-ec7a-76c4-a653-e4cb3e7decf6"
+  },
+  "name": "Thunder Weapon I",
+  "tags": [
+    "combat",
+    "melee",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/0cfe3832-c662-401d-86c6-ab6a671f41ec",
+    "generation": {
+      "prompt": "A stylized graphic icon of a heavy combat blade integrated with a crackling shock capacitor. The design features a sharp sword silhouette entwined with jagged, electric lightning bolts and geometric energy conduits. Minimalist composition, two-tone palette with a solid indigo-violet symbol set against a near-black background. Flat vector style, no gradients, no glows. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "Rig your weapon with a crackling shock capacitor, 2 Lightning damage, melee, attack roll.",
+  "xpCost": 4,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "thunder-weapon-ii",
+      "referenceId": "019edd2c-f90b-75fc-b098-8e6db08dd72c",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Thunder Weapon I: a Stamina-powered feat. Rig your weapon with a crackling shock capacitor, 2 Lightning damage, melee, attack roll. Costs 2 Stamina per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

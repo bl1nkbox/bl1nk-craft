@@ -1,0 +1,15 @@
+{
+  "name": "Rampage",
+  "rank": "B",
+  "effect": "+2 Might",
+  "featRank": 0.25,
+  "upgradesTo": [],
+  "description": "",
+  "witIncrease": 0,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, 1 target within 5 ft, 2d6+Might, 4 Physical damage; if this drops the target, it may move up to 15 ft.",
+  "mightIncrease": 2,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "finesseIncrease": 0
+}

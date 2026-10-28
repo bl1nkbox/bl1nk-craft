@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "f11b77b7-63f3-434c-b0b2-cbb47cdf19ec"
+  },
+  "cost": 4000,
+  "kind": "Worn",
+  "name": "Gecko Kicks",
+  "slot": "Feet",
+  "stat": "Might",
+  "tags": [
+    "feet",
+    "footwear"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/febc9178-50ee-4b00-9b3f-4ac298b1225a",
+    "generation": {
+      "prompt": "Anime digital art of high-tech cyberpunk sneakers called \"Gecko Kicks,\" centered on a plain black background. The footwear features a sleek, futuristic silhouette with a mix of matte carbon-fiber plating and neon-accented synthetic fabrics. Specialized, iridescent gecko-grip textured pads are visible on the soles and sides of the shoes, designed for vertical climbing. Clean dark ink linework, bold cel shading, and high-contrast flat color blocks. Product-shot framing, focusing on the dimensional form and industrial materials. No text, logos, or watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:49:03.982Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "You can climb walls and ceilings at full Speed. 1 Action: one target within 5 ft, Might Save or Prone until the end of its next turn.",
+  "rarity": "Very Rare",
+  "setting": "Cyberpunk",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "High-tech sneakers with textured gecko-grip pads on the soles and sides, built for climbing and jumping.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

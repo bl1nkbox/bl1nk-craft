@@ -1,0 +1,15 @@
+{
+  "name": "Nip",
+  "rank": "F",
+  "effect": "+1 Finesse",
+  "featRank": 0.1,
+  "upgradesTo": [],
+  "description": "",
+  "witIncrease": 0,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, 1 target within 5 ft, 2d6+Finesse, 1 Physical damage.",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "finesseIncrease": 1
+}

@@ -1,0 +1,751 @@
+{
+  "fileTypeId": "01a18181-603f-7c38-88b2-a366c0a5fe3b",
+  "slug": "archetype",
+  "name": "Archetype",
+  "contentType": "json",
+  "designation": null,
+  "schemaHash": "bbbb2f00-5d43-85b3-e0cb-1ade167b2650",
+  "schema": {
+    "type": "object",
+    "required": [
+      "name"
+    ],
+    "properties": {
+      "name": {
+        "type": "string",
+        "title": "Name",
+        "minLength": 1
+      },
+      "genre": {
+        "enum": [
+          "Universal",
+          "Fantasy",
+          "Modern",
+          "Cyberpunk",
+          "Sci-Fi"
+        ],
+        "type": "string",
+        "default": "Universal",
+        "description": "The kind of world this archetype belongs to. Universal archetypes fit any world."
+      },
+      "image": {
+        "type": "object",
+        "title": "Image",
+        "format": "image",
+        "properties": {
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "focalPoint": {
+            "type": "object",
+            "properties": {
+              "x": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              },
+              "y": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              }
+            }
+          },
+          "generation": {
+            "type": "object",
+            "properties": {
+              "error": {
+                "type": "string"
+              },
+              "prompt": {
+                "type": "string"
+              },
+              "status": {
+                "enum": [
+                  "generating",
+                  "success",
+                  "error"
+                ],
+                "type": "string"
+              },
+              "startedAt": {
+                "type": "string"
+              },
+              "finishedAt": {
+                "type": "string"
+              }
+            }
+          },
+          "overlayUrl": {
+            "type": "string",
+            "format": "uri"
+          }
+        }
+      },
+      "rarity": {
+        "enum": [
+          "Everyday Common",
+          "Common",
+          "Uncommon",
+          "Rare",
+          "Legendary"
+        ],
+        "type": "string",
+        "default": "Common",
+        "description": "How common this kind of person is in the world. It does not change how strong the archetype is. Every archetype gets the same size of bonus."
+      },
+      "playsLike": {
+        "type": "string",
+        "title": "Plays Like",
+        "format": "textarea",
+        "description": "What choosing this archetype means at the table. The kinds of problems this character solves easily, the kinds they don't, and the feat branches it uses."
+      },
+      "description": {
+        "type": "string",
+        "title": "Description",
+        "format": "textarea"
+      },
+      "lieIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Influence (Lie) bonus granted by this archetype."
+      },
+      "witIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Wit bonus granted by this archetype."
+      },
+      "manaIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Mana bonus granted by this archetype."
+      },
+      "starterFeats": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "general-feat"
+        },
+        "description": "The feats this archetype offers free at character creation. The player picks two. Anyone can learn them later with XP."
+      },
+      "mightIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Might bonus granted by this archetype."
+      },
+      "speedIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Speed bonus granted by this archetype."
+      },
+      "archetypeBonus": {
+        "type": "string",
+        "default": "",
+        "description": "One-line summary of every number bonus, e.g. \"+2 Wit, +20 Mana, +3 Wit Save\"."
+      },
+      "energyIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Energy bonus granted by this archetype."
+      },
+      "healthIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Health bonus granted by this archetype."
+      },
+      "defenseIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Defense bonus granted by this archetype."
+      },
+      "finesseIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Finesse bonus granted by this archetype."
+      },
+      "resolveIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Resolve bonus granted by this archetype."
+      },
+      "staminaIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Stamina bonus granted by this archetype."
+      },
+      "stealthIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Stealth bonus granted by this archetype."
+      },
+      "witSaveIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Wit Save bonus granted by this archetype."
+      },
+      "exertionIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Exertion bonus granted by this archetype."
+      },
+      "mobilityIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Mobility bonus granted by this archetype."
+      },
+      "persuadeIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Influence (Persuade) bonus granted by this archetype."
+      },
+      "awarenessIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Awareness bonus granted by this archetype."
+      },
+      "enduranceIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Endurance bonus granted by this archetype."
+      },
+      "influenceIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Influence bonus granted by this archetype."
+      },
+      "knowledgeIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Knowledge bonus granted by this archetype."
+      },
+      "mightSaveIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Might Save bonus granted by this archetype."
+      },
+      "precisionIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Precision bonus granted by this archetype."
+      },
+      "initiativeIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Initiative bonus granted by this archetype."
+      },
+      "intimidateIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Influence (Intimidate) bonus granted by this archetype."
+      },
+      "finesseSaveIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Finesse Save bonus granted by this archetype."
+      }
+    }
+  },
+  "layout": {
+    "root": "page",
+    "elements": {
+      "body": {
+        "type": "Card",
+        "props": {
+          "title": null,
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-6 md:p-8 border shadow-xl",
+          "borderColor": "#2b3a5c",
+          "description": null
+        },
+        "children": [
+          "body-stack"
+        ]
+      },
+      "hero": {
+        "type": "ImageHeader",
+        "props": {
+          "src": {
+            "$state": "/image"
+          },
+          "title": {
+            "$state": "/name"
+          },
+          "subtitle": {
+            "$state": "/description"
+          },
+          "className": null,
+          "aspectRatio": "video"
+        },
+        "visible": {
+          "$state": "/image"
+        },
+        "children": []
+      },
+      "page": {
+        "type": "Stack",
+        "props": {
+          "gap": "lg",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": "rgba(16,21,35,.72)",
+          "justify": "start",
+          "rounded": "xl",
+          "className": "min-h-screen p-4 md:p-8",
+          "direction": "vertical"
+        },
+        "children": [
+          "hero",
+          "body"
+        ]
+      },
+      "body-stack": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": null,
+          "justify": "start",
+          "rounded": "xl",
+          "className": null,
+          "direction": "vertical"
+        },
+        "children": [
+          "rarity-badge",
+          "arch-bonus-badge",
+          "arch-bonuses",
+          "powers-card",
+          "description-card",
+          "playsLike-card"
+        ]
+      },
+      "bonus-stack": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": null,
+          "justify": "start",
+          "rounded": "xl",
+          "className": null,
+          "direction": "vertical"
+        },
+        "children": [
+          "bonus-stats-head",
+          "bonus-stats-grid",
+          "bonus-pools-head",
+          "bonus-pools-grid",
+          "bonus-combat-head",
+          "bonus-combat-grid",
+          "bonus-saves-head",
+          "bonus-saves-grid",
+          "bonus-skills-head",
+          "bonus-skills-grid"
+        ]
+      },
+      "powers-card": {
+        "type": "Card",
+        "props": {
+          "title": "Starting Feats (pick two)",
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#E8A33D",
+          "description": null
+        },
+        "children": [
+          "starter-grid"
+        ]
+      },
+      "arch-bonuses": {
+        "type": "Collapsible",
+        "props": {
+          "title": "Bonuses",
+          "className": null,
+          "defaultOpen": false
+        },
+        "children": [
+          "bonus-stack"
+        ]
+      },
+      "rarity-badge": {
+        "type": "Badge",
+        "props": {
+          "text": {
+            "$state": "/rarity"
+          },
+          "color": "#ff6b5e",
+          "variant": "outline",
+          "className": null
+        },
+        "visible": {
+          "$state": "/rarity"
+        },
+        "children": []
+      },
+      "starter-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "md",
+          "items": {
+            "$state": "/starterFeats"
+          },
+          "label": null,
+          "columns": 3,
+          "className": null,
+          "fileTypeSlug": "general-feat",
+          "pageTypeSlug": null,
+          "metadataFields": [],
+          "referenceField": null
+        },
+        "children": []
+      },
+      "playsLike-card": {
+        "type": "Card",
+        "props": {
+          "title": "Plays Like",
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#E8A33D",
+          "description": null
+        },
+        "visible": {
+          "$state": "/playsLike"
+        },
+        "children": [
+          "playsLike-text"
+        ]
+      },
+      "playsLike-text": {
+        "type": "Markdown",
+        "props": {
+          "color": null,
+          "content": {
+            "$state": "/playsLike"
+          },
+          "className": null
+        },
+        "visible": {
+          "$state": "/playsLike"
+        },
+        "children": []
+      },
+      "arch-bonus-badge": {
+        "type": "Badge",
+        "props": {
+          "text": {
+            "$state": "/archetypeBonus"
+          },
+          "color": "#E8A33D",
+          "variant": "outline",
+          "className": null
+        },
+        "visible": {
+          "$state": "/archetypeBonus"
+        },
+        "children": []
+      },
+      "bonus-pools-grid": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 4,
+          "color": "#F8F8FC",
+          "items": [
+            [
+              "Health",
+              {
+                "$state": "/healthIncrease"
+              }
+            ],
+            [
+              "Mana",
+              {
+                "$state": "/manaIncrease"
+              }
+            ],
+            [
+              "Energy",
+              {
+                "$state": "/energyIncrease"
+              }
+            ],
+            [
+              "Stamina",
+              {
+                "$state": "/staminaIncrease"
+              }
+            ]
+          ],
+          "bgColor": "rgba(16,21,35,.72)",
+          "className": null
+        },
+        "children": []
+      },
+      "bonus-pools-head": {
+        "type": "Heading",
+        "props": {
+          "text": "Health and Pools",
+          "color": "#E8A33D",
+          "level": "h4"
+        },
+        "children": []
+      },
+      "bonus-saves-grid": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 3,
+          "color": "#F8F8FC",
+          "items": [
+            [
+              "Might Save",
+              {
+                "$state": "/mightSaveIncrease"
+              }
+            ],
+            [
+              "Finesse Save",
+              {
+                "$state": "/finesseSaveIncrease"
+              }
+            ],
+            [
+              "Wit Save",
+              {
+                "$state": "/witSaveIncrease"
+              }
+            ]
+          ],
+          "bgColor": "rgba(16,21,35,.72)",
+          "className": null
+        },
+        "children": []
+      },
+      "bonus-saves-head": {
+        "type": "Heading",
+        "props": {
+          "text": "Saves",
+          "color": "#E8A33D",
+          "level": "h4"
+        },
+        "children": []
+      },
+      "bonus-stats-grid": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 3,
+          "color": "#F8F8FC",
+          "items": [
+            [
+              "Might",
+              {
+                "$state": "/mightIncrease"
+              }
+            ],
+            [
+              "Finesse",
+              {
+                "$state": "/finesseIncrease"
+              }
+            ],
+            [
+              "Wit",
+              {
+                "$state": "/witIncrease"
+              }
+            ]
+          ],
+          "bgColor": "rgba(16,21,35,.72)",
+          "className": null
+        },
+        "children": []
+      },
+      "bonus-stats-head": {
+        "type": "Heading",
+        "props": {
+          "text": "Stats",
+          "color": "#E8A33D",
+          "level": "h4"
+        },
+        "children": []
+      },
+      "description-card": {
+        "type": "Card",
+        "props": {
+          "title": "Description",
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#E8A33D",
+          "description": null
+        },
+        "visible": {
+          "$state": "/description"
+        },
+        "children": [
+          "description-text"
+        ]
+      },
+      "description-text": {
+        "type": "Markdown",
+        "props": {
+          "color": null,
+          "content": {
+            "$state": "/description"
+          },
+          "className": null
+        },
+        "visible": {
+          "$state": "/description"
+        },
+        "children": []
+      },
+      "bonus-combat-grid": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 3,
+          "color": "#F8F8FC",
+          "items": [
+            [
+              "Speed",
+              {
+                "$state": "/speedIncrease"
+              }
+            ],
+            [
+              "Initiative",
+              {
+                "$state": "/initiativeIncrease"
+              }
+            ],
+            [
+              "Defense",
+              {
+                "$state": "/defenseIncrease"
+              }
+            ]
+          ],
+          "bgColor": "rgba(16,21,35,.72)",
+          "className": null
+        },
+        "children": []
+      },
+      "bonus-combat-head": {
+        "type": "Heading",
+        "props": {
+          "text": "Speed, Initiative and Defense",
+          "color": "#E8A33D",
+          "level": "h4"
+        },
+        "children": []
+      },
+      "bonus-skills-grid": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 4,
+          "color": "#F8F8FC",
+          "items": [
+            [
+              "Exertion",
+              {
+                "$state": "/exertionIncrease"
+              }
+            ],
+            [
+              "Endurance",
+              {
+                "$state": "/enduranceIncrease"
+              }
+            ],
+            [
+              "Mobility",
+              {
+                "$state": "/mobilityIncrease"
+              }
+            ],
+            [
+              "Stealth",
+              {
+                "$state": "/stealthIncrease"
+              }
+            ],
+            [
+              "Precision",
+              {
+                "$state": "/precisionIncrease"
+              }
+            ],
+            [
+              "Awareness",
+              {
+                "$state": "/awarenessIncrease"
+              }
+            ],
+            [
+              "Knowledge",
+              {
+                "$state": "/knowledgeIncrease"
+              }
+            ],
+            [
+              "Resolve",
+              {
+                "$state": "/resolveIncrease"
+              }
+            ],
+            [
+              "Influence",
+              {
+                "$state": "/influenceIncrease"
+              }
+            ],
+            [
+              "Influence (Lie)",
+              {
+                "$state": "/lieIncrease"
+              }
+            ],
+            [
+              "Influence (Persuade)",
+              {
+                "$state": "/persuadeIncrease"
+              }
+            ],
+            [
+              "Influence (Intimidate)",
+              {
+                "$state": "/intimidateIncrease"
+              }
+            ]
+          ],
+          "bgColor": "rgba(16,21,35,.72)",
+          "className": null
+        },
+        "children": []
+      },
+      "bonus-skills-head": {
+        "type": "Heading",
+        "props": {
+          "text": "Skills",
+          "color": "#E8A33D",
+          "level": "h4"
+        },
+        "children": []
+      }
+    }
+  },
+  "imageStyleInstructions": "Fantasy digital art, lineless, bold flat shapes, high contrast. Ability icon: a single bold symbol for the fighting style, centered on a plain flat background. Two-tone palette, these exact colors only: a solid #6366F1 indigo symbol on a flat #0F1115 near-black background. Flat color only, no gradients, no glow, no rim light, no third color.",
+  "showCoverImage": true,
+  "creationFlow": null
+}

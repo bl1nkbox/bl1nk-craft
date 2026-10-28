@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "7e1bddb0-fccf-4249-a690-4e5223fb528d"
+  },
+  "name": "Adaptive Healing Factor",
+  "tags": [
+    "ultimate-specimen",
+    "specimen",
+    "healing"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/01229089-bc1c-4d44-b398-9557d7d7f429",
+    "generation": {
+      "prompt": "A flat vector icon of a stylized human torso silhouette, centered and minimalist. A bold, jagged crack across the chest is being fused back together by interlocking geometric shards, symbolizing rapid cellular regeneration and adaptive healing. Lineless design, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Restore 4 Health to yourself. The target is no longer Bleeding.",
+  "xpCost": 25,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "indomitable-will",
+      "referenceId": "0b18957b-a0c8-415e-87be-eed430bb75a4",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Your body closes wounds as fast as they open.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

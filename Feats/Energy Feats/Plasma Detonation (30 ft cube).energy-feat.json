@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "019edd55-3cd3-708c-8c20-64c5ff207184"
+  },
+  "name": "Plasma Detonation (30 ft cube)",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/327aaab2-9bbd-4f17-8028-411a08e6c2d3",
+    "generation": {
+      "prompt": "A minimalist vector icon depicting a stylized plasma explosion. The composition features a central, explosive burst of energy expanding into a perfect cubic silhouette, with jagged, energetic shards radiating from the core to signify a powerful detonation. The image uses a strict two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat colors only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "3 Fire damage, 30 ft cube, 30 ft range, Might Save, half damage on a successful save. Targets that fail are also Burning until the end of their next turn.",
+  "xpCost": 61,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Plasma Detonation (30 ft cube): an Energy-powered feat. 3 Fire damage, 30 ft cube, 30 ft range, Might Save, half damage on a successful save. Targets that fail are also Burning until the end of their next turn. Costs 5 Energy per use.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "plasma-burst-20-ft-cube",
+      "referenceId": "019edd51-e48f-7ea0-887a-c30ef97651e9",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

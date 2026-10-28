@@ -1,0 +1,34 @@
+{
+  "$craft": {
+    "referenceId": "019edd2b-e7ed-7f7c-a6bf-9dd409838c9a"
+  },
+  "name": "Greater Restrained Blow",
+  "tags": [
+    "combat",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/55455df9-c118-4160-8a60-9591746e4637",
+    "generation": {
+      "prompt": "A minimalist, powerful graphic illustration depicting two stylized hands locked in a crushing grapple. One hand firmly grips the wrist and forearm of another, symbolizing an unbreakable hold and total restraint. The composition is a tight, centered close-up focusing on the tension of the grip. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "Wrench the target into a hold they can't break, Might Save or Restrained for 3 turns, melee.",
+  "xpCost": 22,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Greater Restrained Blow: a Stamina-powered feat. Wrench the target into a hold they can't break, Might Save or Restrained for 3 turns, melee. Costs 1 Stamina per use.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "restrained-blow",
+      "referenceId": "019edd2b-2a6d-70ac-867b-1aab2ac1b977",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

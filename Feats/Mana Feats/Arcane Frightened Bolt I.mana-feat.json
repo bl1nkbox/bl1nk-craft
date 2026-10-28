@@ -1,0 +1,41 @@
+{
+  "$craft": {
+    "referenceId": "019edd4c-3d11-77c8-8b3f-ded1651c76ce"
+  },
+  "name": "Arcane Frightened Bolt I",
+  "tags": [
+    "combat",
+    "ranged",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/7ccaadd0-9e34-4f8c-bc7a-fdc850ffc70c",
+    "generation": {
+      "prompt": "A stylized vector icon representing a magical projectile of fear. The image features a sharp, jagged arcane bolt of energy shaped like a stylized lightning strike combined with a wide, staring eye at its core, symbolizing the \"frightened\" effect. The composition is centered and symmetrical, conveying a sense of focused magical power. Flat vector icon, lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:32:11.057Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "1 Magic damage, 30 ft range, attack roll. On hit applies Frightened until the end of its next turn.",
+  "xpCost": 4,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "arcane-frightened-bolt-ii",
+      "referenceId": "019edd4c-4614-781c-a376-e5e31c551191",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Arcane Frightened Bolt I: a Mana-powered feat. 1 Magic damage, 30 ft range, attack roll. On hit applies Frightened until the end of its next turn. Costs 2 Mana per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "arcane-bolt-i",
+      "referenceId": "019edd47-f912-79e4-9c59-96c2521e9cc5",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

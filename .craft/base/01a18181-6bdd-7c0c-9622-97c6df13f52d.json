@@ -1,0 +1,33 @@
+{
+  "name": "Guard Summon",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/3f625320-cf75-43c9-83fd-0f50b645cc04",
+    "generation": {
+      "prompt": "A graphic icon representing a \"Guard Summon,\" featuring a stylized, heavy armored shield and a spear crossed in a symmetrical, geometric arrangement. The composition is centered and bold, encased within a thick, stylized denim blue square outline against a solid black background. Below the central symbol, a clean Roman numeral \"X\" is centered. The design uses sharp, angular shapes and a flat, poster-like aesthetic with high-contrast shadow blocks. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:57:59.383Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 10 Mana to summon a guard companion instead of a lesser companion, for 1 minute. Its stat block is Guard Summon in Creatures/Summons. It has 10 Health, Defense 10, Might +2, Finesse +0, Wit +0, 30ft move, and a melee attack for 1 Physical damage. While it is adjacent to an ally, that ally gains +1 Defense. It acts on your turn and does what you tell it. You can have one Guard Summon at a time. When you unlock Named Contract, you can have up to two.",
+  "xpCost": 8,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "warding-bond",
+      "referenceId": "019effdc-49e7-7bc0-a5b0-6fdb80be87c2",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Defensive branch of the summon tree.",
+  "resourceCost": 10,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "lesser-summon",
+      "referenceId": "019effdc-36c4-7a70-af14-139b08469796",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

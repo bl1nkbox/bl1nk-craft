@@ -1,0 +1,27 @@
+{
+  "name": "Marksman VI",
+  "rank": "S",
+  "effect": "+2 Finesse",
+  "featRank": 0.4,
+  "upgradesTo": [
+    {
+      "slug": "marksman-vii",
+      "referenceId": "019f5e5f-0039-746e-9411-c00b73309f8b",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ],
+  "description": "Bow, crossbow, or rifle — a shooter who hits what they aim at. The best of them stop treating cover as a real thing.",
+  "witIncrease": 0,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, 1 target within 80 ft, 2d6+Finesse to hit, 6 Physical damage; ignores cover.",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "marksman-v",
+      "referenceId": "019f5e5f-0039-746e-9411-b937bef6655a",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ],
+  "healthIncrease": 0,
+  "finesseIncrease": 2
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Phantom Terrain",
+  "tags": [
+    "reality-warping",
+    "reality",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/d327cdc3-bc2d-4194-8b44-bb16bbe53f49",
+    "generation": {
+      "prompt": "A flat vector icon of a surreal, fragmented landscape, featuring a floating isometric bridge and floating geometric pillars that dissolve into shards. The composition uses bold, simple shapes to represent a phantom architectural structure. Lineless design, high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat colors only, no gradients, no glow, no shadows. Minimalist representation of reality-warping terrain. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "60 ft",
+  "effect": "Create illusory walls, ground or cover filling a 20 ft cube within 60 ft for 1 minute. It looks and feels solid, but creatures and objects pass straight through it.",
+  "xpCost": 16,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You build terrain that is not there and people take the routes you invented.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

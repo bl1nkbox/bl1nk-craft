@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "01a0dcfe-ee31-73c9-8911-73774a1547b6"
+  },
+  "name": "Swarm Drone",
+  "rank": {
+    "slug": "summon-rank-i",
+    "referenceId": "019f2949-064e-7b34-8612-d9f762110406",
+    "fileTypeSlug": "creature-rank"
+  },
+  "tags": [
+    "summoned"
+  ],
+  "rawWit": 0,
+  "rawMight": -1,
+  "rawFinesse": 0,
+  "description": "A small drone built to work in a group. It strikes harder when another drone is next to its target. The Drone Swarm Operator feat summons three at a time.",
+  "utilityFeat": [
+    {
+      "slug": "uplink-node-i",
+      "referenceId": "019f5e5f-0039-746e-9411-53b45ed3eb28",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "rawHealthMax": 0,
+  "currentHealth": 3,
+  "defensiveFeat": [],
+  "offensiveFeat": [
+    {
+      "slug": "servo-blade-i",
+      "referenceId": "019f5e5f-0039-746e-9410-f7e68b24fffb",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ]
+}

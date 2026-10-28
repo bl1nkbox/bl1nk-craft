@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "140ee5f8-ea6c-4341-b46f-fa4adf0c9df0"
+  },
+  "cost": 150,
+  "kind": "Worn",
+  "name": "Focus Ring",
+  "slot": "Hands",
+  "stat": "Might",
+  "tags": [
+    "hands",
+    "ring"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/21ba6cf3-f308-4f69-867a-aee3a5d46c31",
+    "generation": {
+      "prompt": "Anime digital art of a Focus Ring, centered on a plain black background. The ring is a wide, brushed gunmetal band with a matte metallic texture and clean dark ink linework. A glowing amber gemstone is embedded in a flush setting, sitting perfectly level with the surface of the metal for a streamlined, modern profile. High contrast cel shading with bold flat color blocks, highlighting the golden warmth of the amber against the cold grey of the gunmetal. Product-shot framing, dimensional form, sharp edges, high-quality object render.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:45:54.016Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +1 Awareness.",
+  "rarity": "Uncommon",
+  "setting": "Modern",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "Brushed gunmetal band holding an amber gemstone in a flush setting. The stone sits level with the metal so it never catches on gloves.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 1,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

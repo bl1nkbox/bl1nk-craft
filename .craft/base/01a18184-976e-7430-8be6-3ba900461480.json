@@ -1,0 +1,16 @@
+{
+  "name": "Comet",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/1b5cdb2f-15bd-40c5-bd5a-634933d73569/images/da2f241e-415f-407c-a0f9-f3a77a6b7e3d",
+    "focalPoint": {
+      "x": 0.49221987756404834,
+      "y": 0.2511560255040421
+    },
+    "generation": {
+      "prompt": "A dynamic, full-body character portrait of a determined warrior embodying the \"Comet\" essence. The warrior is captured in a powerful, forward-lunging strike, their weapon trailing a luminous, streaking wake of stardust and pale blue celestial fire, mimicking the tail of a comet. They wear battle-worn leather and steel armor with intricate celestial engravings. The background is a moody, swirling void of deep indigo and violet nebula clouds, highlighting the character's radiant energy. \n\nThe art style features high-detail hand-drawn quality with crisp black ink linework and soft, layered watercolor textures. A vibrant yet grounded color palette of deep cosmic purples contrasted with brilliant white and electric blue highlights. Soft drop shadows provide depth to the figure, creating a polished TTRPG illustration feel. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-13T23:15:56.174Z"
+    }
+  },
+  "description": "The next time you enter combat against one or more Hostile creatures, you can select one of them as your foe when you roll Initiative. If you reduce your foe to 0 Hit Points during that combat, you have Advantage on Death Saving Throws for 1 year. If someone else reduces your chosen foe to 0 Hit Points or you don't choose a foe, this card has no effect."
+}

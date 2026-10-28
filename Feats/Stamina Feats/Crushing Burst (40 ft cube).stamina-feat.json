@@ -1,0 +1,34 @@
+{
+  "$craft": {
+    "referenceId": "019edd2d-6ccb-7a34-abe2-a90fbc2b3876"
+  },
+  "name": "Crushing Burst (40 ft cube)",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/55e5e2d8-89d5-4f11-8ba3-baed4dd71822",
+    "generation": {
+      "prompt": "A stylized, minimalist representation of a powerful kinetic shockwave. A central focal point of impact radiating jagged, geometric shock-lines outward in a cubic expansion, symbolizing a crushing force of energy. The composition is a centered, symmetrical icon depicting raw physical power and pressure. No text, no labels, no watermarks. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "3 Physical damage, 40 ft cube, melee range, Might Save, half damage on a successful save. Targets that fail have their movement halved until the end of their next turn.",
+  "xpCost": 64,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Crushing Burst (40 ft cube): a Stamina-powered feat. 3 Physical damage, 40 ft cube, melee range, Might Save, half damage on a successful save. Targets that fail have their movement halved until the end of their next turn. Costs 5 Stamina per use.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "crushing-burst-25-ft-cube",
+      "referenceId": "019edd2d-3b25-7674-a0b7-fdcd468f7b37",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

@@ -1,0 +1,29 @@
+{
+  "$craft": {
+    "referenceId": "1bd56cbb-9358-421b-8a1f-3fd8691940a9"
+  },
+  "name": "Flight",
+  "tags": [
+    "super-soldier",
+    "peak",
+    "movement"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/af6eb562-dc0a-411a-8d84-3e0bef8a0e2f",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized human silhouette ascending vertically into the air, arms slightly outstretched, depicting the concept of flight. Lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background. Flat color only, no glow, no gradients. Minimalist composition, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute you can fly at your Speed.",
+  "xpCost": 15,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You leave the ground under your own power.",
+  "resourceCost": 3,
+  "actionEconomy": "Free Action, Once per turn",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

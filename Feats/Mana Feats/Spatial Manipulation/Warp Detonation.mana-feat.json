@@ -1,0 +1,41 @@
+{
+  "$craft": {
+    "referenceId": "694267d5-fdaf-4ef4-845b-27261589503c"
+  },
+  "name": "Warp Detonation",
+  "tags": [
+    "spatial-manipulation",
+    "space",
+    "area"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/6852c259-7e24-4915-a781-b67a537b3d12",
+    "generation": {
+      "prompt": "Flat vector icon of a spatial collapse, featuring a singular, bold indigo-violet symbol of a shattering cube being sucked into a central void point. Lineless design using simple geometric shapes to represent imploding space and distortion. High contrast composition with the solid indigo-violet symbol centered on a near-black background. Flat colors only, no glow, no gradients, no shading. Minimalist graphic representation of a \"Warp Detonation\". no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "60 ft",
+  "effect": "3 Magic damage, 20 ft cube, 60 ft range, Finesse Save, half damage on a successful save. Targets that fail are also Prone until the end of their next turn.",
+  "xpCost": 30,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "horizon-collapse",
+      "referenceId": "76c6a2f5-9693-491e-a5aa-9fe585d450d2",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You collapse a volume of space in on itself.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "warp-gust",
+      "referenceId": "93373f47-7477-4dc9-9906-799b191ad980",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

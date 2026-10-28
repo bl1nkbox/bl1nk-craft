@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "076f0b09-9851-4c59-83cc-737a9d7b732c"
+  },
+  "name": "Bodyguard",
+  "genre": "Modern",
+  "rarity": "Common",
+  "playsLike": "Your job is to keep someone alive. You stand where the danger is so they do not have to.\n\nStarting feats: Body Shield and Crowd Sweep.\n\nThis archetype uses the Enhanced Durability and Weapon Mastery branches.",
+  "description": "Bodyguards protect executives, celebrities and politicians. They watch every crowd and every doorway. When shots are fired, they move toward them.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "body-shield",
+      "referenceId": "01a0dcf4-8db3-70e6-abd4-7855eb9abfbb",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "crowd-sweep",
+      "referenceId": "01a0dcf4-8db3-70e6-abd4-7f5b1c9a7970",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 1,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Might, +5 Health, +10 Stamina, +1 Awareness",
+  "energyIncrease": 0,
+  "healthIncrease": 5,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 10,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 1,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

@@ -1,0 +1,30 @@
+{
+  "$craft": {
+    "referenceId": "019edd2c-6eaa-79a4-95da-de0112cf0b0b"
+  },
+  "name": "Sprint",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/4830eb19-0d4d-4f10-afa8-227c40fa6fd1",
+    "generation": {
+      "prompt": "A bold graphic symbol representing \"Sprint,\" depicting a stylized, explosive burst of motion and kinetic energy radiating from a central core. The design features sharp, aggressive shards and jagged lightning-like streaks that evoke extreme speed and acceleration. The symbol is centered within a thick, distressed red square outline against a solid black background. Below the symbol, a bold Roman numeral \"X\" is centered. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:46:00.091Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Push your body to a dead run. Double your speed (extra Move each turn) for 1 minute.",
+  "xpCost": 15,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "sprint-sustained",
+      "referenceId": "019edd2c-a849-7d28-8e25-1cf8726555f4",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Sprint: a Stamina-powered feat. Push your body to a dead run. Double your speed (extra Move each turn) for 1 minute. Costs 3 Stamina per use.",
+  "resourceCost": 3,
+  "actionEconomy": "Free Action, Once per turn",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

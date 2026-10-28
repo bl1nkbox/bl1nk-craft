@@ -1,0 +1,32 @@
+{
+  "name": "Corrosive Spread (3 targets)",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/1cf6c031-3f99-4bcb-a033-5c3e591a9daf",
+    "generation": {
+      "prompt": "A minimalist vector icon representing \"Corrosive Spread,\" featuring a central burst of three jagged, caustic liquid splashes radiating outward from a single point. The composition is symmetrical and aggressive, symbolizing a chemical attack hitting multiple targets. The imagery consists of sharp, clean silhouettes of corrosive acid droplets and eroding patterns. No text, no labels, no watermarks. Only purple and black. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Acid damage, up to 3 targets, 30 ft range, attack roll. Targets hit must pass a Finesse Save or have their Defense reduced by 1 until the start of your next turn.",
+  "xpCost": 11,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Corrosive Spread (3 targets): an Energy-powered feat. 2 Acid damage, up to 3 targets, 30 ft range, attack roll. Targets hit must pass a Finesse Save or have their Defense reduced by 1 until the start of your next turn. Costs 2 Energy per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "corrosive-spread-2-targets",
+      "referenceId": "019edd52-f8cb-748c-91e5-d4e0b1717854",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

@@ -1,0 +1,70 @@
+{
+  "$craft": {
+    "referenceId": "e33a5b14-532f-4b6f-ad61-dbba155f816b"
+  },
+  "cost": 4000,
+  "kind": "Worn",
+  "name": "Chrome Reflex Cyberarms",
+  "slot": "Hands",
+  "stat": "Might",
+  "tags": [
+    "hands"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/2ddf5e08-efe4-4bde-8a72-68456f2f2a7d",
+    "generation": {
+      "prompt": "Anime digital art of a pair of Chrome Reflex Cyberarms, centered as a product shot against a plain black background. The cybernetic arms are crafted from high-polish mirror chrome and matte black carbon-fiber plating, featuring exposed silver hydraulic pistons and intricate wiring at the joints. Clean dark ink linework with bold cel shading and high-contrast flat color blocks. The lighting emphasizes the sharp, metallic edges and the sleek, aerodynamic form of the limbs. Dimensional 3D rendering with a focus on futuristic materials and industrial cyberpunk precision. No text, no logos, no background elements.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:49:03.982Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +1 Finesse, +2 Precision.",
+  "rarity": "Very Rare",
+  "setting": "Cyberpunk",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A pair of polished chrome and carbon-fiber cyberarms with exposed hydraulic pistons, built for speed.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 1,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 2,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

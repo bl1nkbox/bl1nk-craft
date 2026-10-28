@@ -1,0 +1,31 @@
+{
+  "name": "Greater Goading Blow",
+  "tags": [
+    "combat",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/a03c56d0-a6d2-4064-8eb2-15fa93a92e0f",
+    "generation": {
+      "prompt": "A stylized, minimalist vector icon representing a \"Greater Goading Blow.\" The composition features a bold, aggressive silhouette of a gauntleted fist striking a stylized shield or armor plate, creating a sharp impact spark that symbolizes provocation and challenge. The image uses only two colors: a solid indigo-violet for the symbol and a near-black for the background. No gradients, no glow, no shading. Flat vector icon, lineless, bold simple shapes, high contrast, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "A contemptuous hit no pride can ignore, Wit Save or the target can only attack you for 3 turns, melee.",
+  "xpCost": 22,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Greater Goading Blow: a Stamina-powered feat. A contemptuous hit no pride can ignore, Wit Save or the target can only attack you for 3 turns, melee. Costs 1 Stamina per use.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "goading-blow",
+      "referenceId": "019edd2b-3cfa-7888-a855-23e736882739",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

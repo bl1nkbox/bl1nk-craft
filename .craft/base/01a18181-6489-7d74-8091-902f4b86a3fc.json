@@ -1,0 +1,32 @@
+{
+  "name": "Fire Teleport",
+  "tags": [
+    "pyromancy",
+    "fire",
+    "movement"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/e81c39d7-b614-43ea-9c39-b0303ac7bf3c",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized flame silhouette morphing into a teleportation portal or a shifting spark, bold simple shapes, lineless. A single solid indigo-violet symbol centered on a near-black background. High contrast, flat color only, no glow, no gradients, no shading. Minimalist geometric design representing fire and movement. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Teleport up to 90 ft to a space you can see. Alternatively step into an open flame and come out of another flame up to 300 ft away.",
+  "xpCost": 20,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You become flame for a moment and reappear somewhere else.",
+  "resourceCost": 3,
+  "actionEconomy": "Free Action, Once per turn",
+  "prerequisites": [
+    {
+      "slug": "flicker-step",
+      "referenceId": "c958fc95-5088-47ec-b87e-7187c59ebfcb",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

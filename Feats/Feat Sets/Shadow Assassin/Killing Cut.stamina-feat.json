@@ -1,0 +1,40 @@
+{
+  "$craft": {
+    "referenceId": "019effd6-3896-7cb0-84a6-a5db8d1068c5"
+  },
+  "name": "Killing Cut",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/b86ee872-932e-4ae8-91c7-9a64d4d37ac1",
+    "generation": {
+      "prompt": "A minimalist vector icon depicting a lethal ambush. A single, sharp blade edge slicing diagonally through a stylized silhouette of a target, capturing the moment of a precise, hidden strike. The composition is a stark, centered symbol focusing on the clean line of the weapon's edge. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "Spend 1 Stamina and make a Finesse melee attack. On hit, deal weapon damage +1 Physical damage.",
+  "xpCost": 6,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "silent-execution",
+      "referenceId": "019effd6-44ef-7d74-a71e-93e8a1b13359",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "A precise cut aimed at a vital spot.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "shadow-entry",
+      "referenceId": "019effd6-2e6d-789c-9140-df85866c35f5",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

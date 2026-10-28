@@ -1,0 +1,33 @@
+{
+  "name": "Corrosive Beam (30 ft line)",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/f06e964e-c338-47ab-824a-591a512edb98",
+    "generation": {
+      "prompt": "A bold graphic symbol representing a Corrosive Beam, featuring a sharp, stylized linear blast of caustic acid energy tearing across the center. The design is composed of aggressive, jagged geometric shards and piercing lines that suggest a high-velocity chemical stream. The symbol is centered within a weathered, olive green square border. Below the central icon, a bold Roman numeral \"X\" is placed. The entire composition is set against a solid, deep black background. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T19:10:34.291Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Acid damage, 30 ft line, 30 ft range, Finesse Save, half damage on a successful save. Targets that fail have their Defense reduced by 1 until the start of your next turn.",
+  "xpCost": 25,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "corrosive-beam-50-ft-line",
+      "referenceId": "019edd54-8454-7094-b46d-030a40643a02",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Corrosive Beam (30 ft line): an Energy-powered feat. 2 Acid damage, 30 ft line, 30 ft range, Finesse Save, half damage on a successful save. Targets that fail have their Defense reduced by 1 until the start of your next turn. Costs 2 Energy per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "corrosive-shot-ii",
+      "referenceId": "019edd52-c605-7a90-823e-cb29673e4c43",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

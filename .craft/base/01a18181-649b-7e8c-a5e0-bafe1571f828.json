@@ -1,0 +1,38 @@
+{
+  "name": "Hand of Thephtos",
+  "tags": [
+    "summoning",
+    "summoning",
+    "area"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/dd694064-a467-4b99-a577-8430a0e6d38c",
+    "generation": {
+      "prompt": "Flat vector icon of a colossal divine hand descending vertically from above, palm open and fingers spread, capturing the moment of impact. Lineless design with bold, simple shapes. High contrast composition featuring a solid indigo-violet symbol of the hand against a near-black background. Flat colors only, no gradients, no glow, no shading. Minimalist geometric representation of power and crushing force. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "4 Magic damage, 20 ft cube, 30 ft range, Might Save, half damage on a successful save. Targets that fail are also Prone until the end of their next turn.",
+  "xpCost": 40,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "the-devourer",
+      "referenceId": "7738559c-7832-44d0-b470-2a76f9b84e82",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "An enormous hand comes down out of the sky and crushes everything at the point of impact.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "arm-of-kunhaal",
+      "referenceId": "fcbca772-650f-4309-8cb5-449ffcbf7d0a",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

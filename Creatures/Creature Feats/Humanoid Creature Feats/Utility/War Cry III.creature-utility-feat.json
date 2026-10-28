@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "019f5e5f-0039-746e-9412-10d23db88647"
+  },
+  "name": "War Cry III",
+  "rank": "C",
+  "effect": "Rallying shout",
+  "featRank": 0.3,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [
+    {
+      "slug": "war-cry-iv",
+      "referenceId": "019f5e5f-0039-746e-9412-16ac5157358b",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "description": "A voice that turns a mob into a unit. Higher tiers carry across whole battlefields and put iron in broken lines.",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, allies within 20 ft gain +1 to attack rolls until the start of its next turn.",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "war-cry-ii",
+      "referenceId": "019f5e5f-0039-746e-9412-0c89fc3d26ea",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

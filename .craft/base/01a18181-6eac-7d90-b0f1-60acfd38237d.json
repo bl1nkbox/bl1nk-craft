@@ -1,0 +1,40 @@
+{
+  "name": "Suppressive Tag",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/46cb555d-770a-488d-b371-caf009a84876",
+    "generation": {
+      "prompt": "A stylized graphic symbol representing a \"Suppressive Tag\" energy attack. The central icon consists of a high-contrast, sharp-edged target reticle and a jagged energy bolt slicing through it, evoking a sense of sudden impact and restriction. The symbol is enclosed within a weathered, olive-green square border. Below the symbol, a bold Roman numeral \"X\" is centered. The entire composition is set against a solid, deep black background. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T19:11:33.769Z"
+    }
+  },
+  "range": "60 ft",
+  "effect": "Spend 1 Energy and make a Wit attack against a creature within 60ft. On hit, deal 1 Energy damage and the target's movement is reduced by 15ft until the start of your next turn.",
+  "xpCost": 6,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "pinning-fire",
+      "referenceId": "019f0052-8d3f-7230-87bc-e973c4398522",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Energy control without creating a new condition.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "target-lock",
+      "referenceId": "019f0052-6f1e-7464-802f-2fd0212c4807",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Energy"
+}

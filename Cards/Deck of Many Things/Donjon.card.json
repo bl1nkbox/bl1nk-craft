@@ -1,0 +1,19 @@
+{
+  "$craft": {
+    "referenceId": "019f5dbe-0a8f-74bc-b228-2fa253811e95"
+  },
+  "name": "Donjon",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/1b5cdb2f-15bd-40c5-bd5a-634933d73569/images/8e032a7d-41b8-40cf-aecd-90144ff2e0af",
+    "focalPoint": {
+      "x": 0.47406635088043925,
+      "y": 0.27452050981939846
+    },
+    "generation": {
+      "prompt": "A high-detail, hand-drawn illustration of a tragic figure trapped in suspended animation within a shimmering, extradimensional sphere of translucent arcane energy. The character is frozen in a look of sudden shock, floating weightlessly in a void of swirling nebulae and deep violets. Outside the sphere, floating in the vacuum, are the metallic remnants of their gear—a discarded sword and a glowing ancient artifact—left behind in the physical realm. \n\nStyle: Mike Schley inspired TTRPG art, featuring crisp black ink linework and soft, layered watercolor textures. A vibrant yet grounded palette of deep indigo, ethereal gold, and spectral teal. Soft drop shadows provide depth against the cosmic backdrop. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-13T23:15:56.174Z"
+    }
+  },
+  "description": "You disappear and become entombed in a state of suspended animation in an extradimensional sphere. Everything you're wearing and carrying disappears with you except for Artifacts, which stay behind in the space you occupied when you disappeared. You remain imprisoned until you are found and removed from the sphere. You can't be located by any Divination magic, but a Wish spell can reveal the location of your prison. You draw no more cards."
+}

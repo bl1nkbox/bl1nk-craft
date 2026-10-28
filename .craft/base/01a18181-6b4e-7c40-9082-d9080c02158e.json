@@ -1,0 +1,31 @@
+{
+  "name": "Arcane Spread (3 targets)",
+  "tags": [
+    "combat",
+    "ranged"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/b7d31ce8-7709-444c-8fc1-93f7008bbe3a",
+    "generation": {
+      "prompt": "A minimalist conceptual icon representing a magic spell. A central burst of arcane energy splitting into three distinct, symmetrical bolts of power radiating outwards. The composition is centered and balanced, symbolizing a multi-target magical strike. No text, no labels, no watermarks. Flat vector icon, lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:32:11.057Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Magic damage, up to 3 targets, 30 ft range, attack roll.",
+  "xpCost": 11,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Arcane Spread (3 targets): a Mana-powered feat. 2 Magic damage, up to 3 targets, 30 ft range, attack roll. Costs 2 Mana per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "arcane-spread-2-targets",
+      "referenceId": "019edd4b-2214-7294-a004-35e56cb5c8f0",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

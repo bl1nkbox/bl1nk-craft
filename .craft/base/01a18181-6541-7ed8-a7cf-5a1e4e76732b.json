@@ -1,0 +1,64 @@
+{
+  "name": "Long Shot",
+  "tags": [
+    "weapon-mastery",
+    "ranged"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/f651d7f5-812c-4cd6-91a5-9a31c4cdf99a",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized magical projectile in flight, depicting a sharp, aerodynamic dart or bolt following a curved, arcing trajectory line to indicate a seeking motion. Lineless design using bold, simple geometric shapes. High contrast two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat colors only, no gradients, no glow, no shading. Minimalist composition, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "90 ft",
+  "effect": "3 Physical damage, 90 ft range, attack roll.",
+  "xpCost": 17,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "focused-barrage",
+      "referenceId": "acf7b02f-edf9-4ded-9497-839e919b2488",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "penetrating-shot",
+      "referenceId": "07f7a1ef-4678-40a4-bc57-c3f7ae1b29df",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "ricochet-shot",
+      "referenceId": "fbf12684-faf8-42a2-8f2d-fb99d615b6fb",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "You take a slow, careful shot at a target far away.",
+  "lieIncrease": 0,
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "precision-aim",
+      "referenceId": "cf07ccd4-a84b-463a-8ef5-f0ac5847b4a4",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "speedIncrease": 0,
+  "resolveIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "resourceCategory": "Stamina",
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

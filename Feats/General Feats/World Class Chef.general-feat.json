@@ -1,0 +1,56 @@
+{
+  "$craft": {
+    "referenceId": "3586d412-7488-4546-bb02-dd1aac602e5b"
+  },
+  "name": "World Class Chef",
+  "tags": [
+    "cooking",
+    "renown"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/c780908b-1ab8-4409-bd4c-8b22a70def0d",
+    "generation": {
+      "prompt": "A flat vector icon of a professional chef's toque hat crossed with a sleek kitchen knife, centered composition. Lineless design using bold, simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist geometric style, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:00:49.550Z"
+    }
+  },
+  "effect": "Passive. Permanent +3 Knowledge, +2 Influence (Persuade) and +2 Precision. A meal you cook is accepted as payment for a favour.",
+  "xpCost": 33,
+  "upgradesTo": [],
+  "description": "You are one of the names people who care about food actually know.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "expert-chef",
+      "referenceId": "bc6c6e76-6261-4be1-8d20-77a3c53fafbd",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 2,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 3,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 2,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

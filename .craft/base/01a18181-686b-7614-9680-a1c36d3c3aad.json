@@ -1,0 +1,27 @@
+{
+  "name": "Claw V",
+  "rank": "A",
+  "effect": "+2 Finesse",
+  "featRank": 0.3,
+  "upgradesTo": [
+    {
+      "slug": "claw-vi",
+      "referenceId": "019ee2b5-cf5f-7b5c-a340-a7e1d8d9ac73",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ],
+  "description": "",
+  "witIncrease": 0,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, 1 target within 5 ft, 2d6+Finesse to hit, 5 Physical damage, make two attacks.",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "claw-iv",
+      "referenceId": "019ee2b5-4ef4-7484-a925-971d33f75a12",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ],
+  "healthIncrease": 0,
+  "finesseIncrease": 2
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Hardy VI",
+  "rank": "S",
+  "effect": "+2 to saves vs conditions; immune to Stunned, Prone, Bleeding",
+  "featRank": 0.7,
+  "upgradesTo": [
+    {
+      "slug": "hardy-vii",
+      "referenceId": "019ee2cd-647d-7020-adfe-b2fca3b66fa6",
+      "fileTypeSlug": "creature-defensive-feat"
+    }
+  ],
+  "description": "",
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "hardy-v",
+      "referenceId": "019ee2cc-e13e-751c-9ed6-cb82417cfaa9",
+      "fileTypeSlug": "creature-defensive-feat"
+    }
+  ],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0
+}

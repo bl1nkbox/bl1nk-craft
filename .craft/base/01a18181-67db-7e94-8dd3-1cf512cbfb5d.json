@@ -1,0 +1,5 @@
+{
+  "content": "1. No analysis, no \"key new information\" lists, no planning like \"let me update the scene notes,\" and no mention of postprocessing, files, maps, or fields.\n2. Do all bookkeeping silently through file updates.\n3. Reply with only in-world content: narration, NPC dialogue, and a prompt for the player's next action.\n\nIf a thought is for you and not the player, it never appears.\n",
+  "name": "Never include out-of-character reasoning in your narration.",
+  "description": "Keep GM reasoning, planning, and bookkeeping out of player-visible replies"
+}

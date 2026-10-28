@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "019ee2cf-9414-7340-95d5-5324e1a166c5"
+  },
+  "name": "Burrow VI",
+  "rank": "S",
+  "effect": "Burrow speed equal to its Move",
+  "featRank": 0.65,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [
+    {
+      "slug": "burrow-vii",
+      "referenceId": "019ee2d0-490a-77e4-96c0-418ee71ce67d",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "description": "",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "burrow-v",
+      "referenceId": "019ee2cf-716a-7994-9694-798f32908261",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

@@ -1,0 +1,28 @@
+{
+  "$craft": {
+    "referenceId": "6762f050-c7f9-4823-a55f-c3077db81c58"
+  },
+  "name": "Detect Magic",
+  "tags": [
+    "divination"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/455d68a8-abce-46f4-a816-e26f1dd63c2b",
+    "generation": {
+      "prompt": "A flat vector icon representing the \"Detect Magic\" ability. The composition features a stylized, wide-open eye centered within a concentric series of expanding ripple lines, symbolizing sensory perception and divination. Bold, simple shapes with a lineless design. High contrast two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat colors only, no glow, no gradients, no shading. no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Passive. Permanent +1 Awareness. You see a faint glow on any enchanted object or ward within 30 ft.",
+  "xpCost": 10,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You can tell that something has been worked on by magic.",
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "prerequisites": [],
+  "resourceCategory": "Mana",
+  "awarenessIncrease": 1
+}

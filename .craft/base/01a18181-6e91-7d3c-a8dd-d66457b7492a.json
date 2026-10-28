@@ -1,0 +1,37 @@
+{
+  "name": "Arcane Blade V",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/760eec27-a683-4b37-838c-b7b412c41958",
+    "generation": {
+      "prompt": "A minimalist, stylized vector icon of a sleek longsword silhouette, where the blade is composed of sharp, geometric shards of magical energy. The sword is positioned diagonally, cutting through the frame with a sense of kinetic power. The composition is centered and balanced, focusing on the stark silhouette of the weapon against a deep, void-like backdrop. No text, no labels, no watermarks. Flat vector icon, lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:32:11.057Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "6 Magic damage, melee, attack roll.",
+  "xpCost": 47,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "arcane-blade-vi",
+      "referenceId": "019fd804-9421-772e-87d5-28cbcd1763e2",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Arcane Blade V: a Mana-powered feat. 6 Magic damage, melee, attack roll. Costs 8 Mana per use.",
+  "resourceCost": 8,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "arcane-blade-iv",
+      "referenceId": "019fd804-9420-7236-afbb-70af097b62cb",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

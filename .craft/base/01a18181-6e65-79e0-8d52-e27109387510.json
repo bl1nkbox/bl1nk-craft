@@ -1,0 +1,32 @@
+{
+  "name": "Shock Gauntlet VI",
+  "tags": [
+    "combat",
+    "melee",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/b775ed58-29b4-4656-a7c8-68ca8caf5ed9",
+    "generation": {
+      "prompt": "A stylized vector icon of a heavy mechanical gauntlet clenched in a powerful fist, electricity coursing through the plating in sharp, jagged bolts. The design is a minimalist silhouette focusing on the aggressive geometry of the armor and the energy surges. Centered composition, symmetrical balance, no text, no labels, no watermarks. Flat vector icon, lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "7 Lightning damage, melee, attack roll. On hit, Might Save or the target is Shocked until the start of your next turn.",
+  "xpCost": 83,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Shock Gauntlet VI: an Energy-powered feat. 7 Lightning damage, melee, attack roll. On hit, Might Save or the target is Shocked until the start of your next turn. Costs 9 Energy per use.",
+  "resourceCost": 9,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "shock-gauntlet-v",
+      "referenceId": "019fd804-9420-7236-afbb-5725dbd8d9ec",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

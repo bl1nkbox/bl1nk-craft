@@ -1,0 +1,29 @@
+{
+  "$craft": {
+    "referenceId": "554ac6db-37cd-43f1-94d5-d84e120448aa"
+  },
+  "name": "Spectral Prison",
+  "tags": [
+    "necromancy",
+    "death",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/21a49d0b-73bc-4d3b-96a8-c4daab4382e5",
+    "generation": {
+      "prompt": "Flat vector icon of a spectral prison, consisting of a stylized, geometric cage of interlocking ethereal bars trapping a simplified humanoid silhouette. Lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "One target, 30 ft range, Might Save or Restrained for 1 minute.",
+  "xpCost": 24,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You cage a target in spectral energy.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

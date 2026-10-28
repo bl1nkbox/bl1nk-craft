@@ -1,0 +1,32 @@
+{
+  "name": "Toxin Dart",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/ad2c081c-49c0-497a-beee-7570d112b24a",
+    "generation": {
+      "prompt": "A stylized graphic symbol of a sharp, lethal toxin dart piercing through a target, depicted as a high-contrast geometric icon. The dart is sleek and metallic with a glowing drop of neon poison at the tip, shattering a circular target into sharp, fragmented shards. The entire composition is centered within a thick, distressed olive-green square border. Below the central icon, a bold Roman numeral \"X\" is centered. The background is a solid, void-like black. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T19:11:33.769Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 1 Energy and make a Wit attack against one creature within 30ft. On hit, deal 1 Poison damage.",
+  "xpCost": 2,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "smoke-ampoule",
+      "referenceId": "019f006b-d310-7530-86ff-2b96f4188807",
+      "fileTypeSlug": "energy-feat"
+    },
+    {
+      "slug": "corrosive-dose",
+      "referenceId": "019f006b-dc5a-724c-8c0b-97cd24b15fa6",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Entry toxin shot.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Energy"
+}

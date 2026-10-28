@@ -1,0 +1,40 @@
+{
+  "$craft": {
+    "referenceId": "019effd6-44ef-7d74-a71e-93e8a1b13359"
+  },
+  "name": "Silent Execution",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/a07178b9-8f57-47d1-88fe-ba0c06dafe13",
+    "generation": {
+      "prompt": "A minimalist vector icon depicting a stylized assassin's blade piercing downward into a silhouette of a throat or shoulder, symbolizing a lethal ambush strike. The composition is a stark, centered symbol of a jagged dagger and a single droplet of blood falling from the edge. High-contrast composition using only two colors: a solid indigo-violet for the symbol and a deep near-black for the background. No gradients, no glow, no shading, completely flat design. Anime digital art, lineless, bold flat shapes, high contrast, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "Spend 2 Stamina and make a Finesse melee attack. On hit, deal weapon damage +2 Physical damage and the target makes a Might Save or becomes Bleeding until the end of its next turn.",
+  "xpCost": 12,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "no-witnesses",
+      "referenceId": "019effd6-4d99-7d70-b276-ce7080f2bb7a",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "A quiet strike that leaves the target bleeding.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "killing-cut",
+      "referenceId": "019effd6-3896-7cb0-84a6-a5db8d1068c5",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

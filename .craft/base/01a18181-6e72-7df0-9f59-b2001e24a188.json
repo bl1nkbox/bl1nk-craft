@@ -1,0 +1,32 @@
+{
+  "name": "Street Spirit",
+  "rank": {
+    "slug": "summon-rank-ii",
+    "referenceId": "019f294a-6e81-700c-ae4e-c0ecdbd45706",
+    "fileTypeSlug": "creature-rank"
+  },
+  "tags": [
+    "summoned"
+  ],
+  "rawWit": 1,
+  "rawMight": 0,
+  "rawFinesse": 2,
+  "description": "A glowing spirit of the city streets. It floats above the ground and throws bolts of light. It is summoned by the Neon Spirit feat.",
+  "utilityFeat": [
+    {
+      "slug": "levitation",
+      "referenceId": "019f5e5f-0039-746e-9410-30f72706701b",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "rawHealthMax": -4,
+  "currentHealth": 6,
+  "defensiveFeat": [],
+  "offensiveFeat": [
+    {
+      "slug": "hex-bolt-ii",
+      "referenceId": "019f5e5f-0039-746e-940f-c8a9ed1f3253",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ]
+}

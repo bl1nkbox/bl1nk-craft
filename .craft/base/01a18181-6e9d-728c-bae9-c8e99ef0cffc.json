@@ -1,0 +1,33 @@
+{
+  "name": "Smoke Ampoule",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/e9ce2ecb-f5b0-4092-938e-da3372002e9d",
+    "generation": {
+      "prompt": "A bold graphic symbol of a shattering alchemical glass ampoule, releasing a violent burst of thick, opaque smoke. The image is centered within a weathered, stylized olive-green square border against a solid black background. Directly below the symbol, a bold Roman numeral \"X\" is integrated into the bottom of the frame. The composition is explosive and dynamic, with sharp shards of glass flying outward. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T19:11:33.769Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 1 Energy to create a 10ft cube smoke cloud within 30ft until the start of your next turn. Creatures outside the cloud cannot see through it unless they pass a Wit Save.",
+  "xpCost": 6,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "antidote-kit",
+      "referenceId": "019f006b-e12d-7180-9306-338f9acde495",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Alchemical concealment.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "toxin-dart",
+      "referenceId": "019f006b-d070-7568-b99c-c4cda9301fac",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "af945749-c7f0-444d-9ac7-24941ee2f077"
+  },
+  "name": "Rapid Reconstruction",
+  "tags": [
+    "vitakinesis",
+    "life",
+    "healing"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/95d7a18f-edf9-4709-994c-36e8e3e7117c",
+    "generation": {
+      "prompt": "A flat vector icon representing \"Rapid Reconstruction.\" The image features a stylized human silhouette's chest and shoulder, where jagged, broken shards of the body are being pulled back together by intersecting geometric lines and stitching patterns, symbolizing cellular healing and vitakinesis. Lineless design with bold, simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Restore 4 Health to yourself. The target is no longer Bleeding.",
+  "xpCost": 25,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You rebuild your own damaged tissue quickly.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "minor-regeneration",
+      "referenceId": "c14106d0-7832-4014-a8ae-dc89f2c1d56e",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

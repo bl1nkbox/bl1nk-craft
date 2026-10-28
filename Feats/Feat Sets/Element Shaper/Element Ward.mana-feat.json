@@ -1,0 +1,43 @@
+{
+  "$craft": {
+    "referenceId": "019f0052-e678-7f74-8df7-546a04817416"
+  },
+  "name": "Element Ward",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/6258985b-62d9-415b-91f7-b042d51c40ec",
+    "generation": {
+      "prompt": "A stylized, graphic symbol representing an \"Element Ward,\" centered within a bold denim blue square outline against a solid black background. The symbol consists of a central warm off-white sphere, surrounded by sharp, intersecting shards and jagged lightning-like bolts in a high-contrast arrangement. The shards are colored in deep red, olive green, and asphalt gray, radiating outward like a protective elemental barrier. Below the symbol, a sharp Roman numeral \"X\" is rendered in off-white. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:59:07.237Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Spend 1 Mana to gain resistance to Fire, Cold, Lightning, or Acid until the start of your next turn. Choose the type when you use the feat.",
+  "xpCost": 6,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "element-mantle",
+      "referenceId": "019f0052-effb-7164-bf0f-b1da6fad897c",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Defensive elemental branch.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "element-bolt",
+      "referenceId": "019f0052-ded4-7e44-b72b-a16e248c9c70",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Mana"
+}

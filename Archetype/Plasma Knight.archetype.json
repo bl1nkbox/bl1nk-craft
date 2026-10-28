@@ -1,0 +1,53 @@
+{
+  "$craft": {
+    "referenceId": "6736e8ad-6c15-429f-a653-afedc077fd1b"
+  },
+  "name": "Plasma Knight",
+  "genre": "Sci-Fi",
+  "rarity": "Uncommon",
+  "playsLike": "You fight with a plasma sword. It cuts through armor and sets people on fire, and you can knock blaster bolts away with it.\n\nStarting feats, pick two: Ignite Saber, Bolt Deflect or Bulkhead Cut.\n\nThis archetype uses the Plasma Blade and Plasma Shot branches.",
+  "description": "Plasma knights belong to old orders of sworn duelists that still guard some colonies and noble houses. Their swords are handed down and never sold.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "ignite-saber",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-c1e22b091fc8",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "bolt-deflect",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-b827e913aa85",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "bulkhead-cut",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-bd9f2d21c981",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 1,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Might, +5 Health, +10 Energy, +1 Finesse Save, +1 Precision",
+  "energyIncrease": 10,
+  "healthIncrease": 5,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 1,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 1
+}

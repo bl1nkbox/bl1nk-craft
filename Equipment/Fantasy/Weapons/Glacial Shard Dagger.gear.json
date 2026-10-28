@@ -1,0 +1,72 @@
+{
+  "$craft": {
+    "referenceId": "9055329b-bc46-4505-867b-cb0ba336e3b1"
+  },
+  "cost": 5000,
+  "kind": "Weapon",
+  "name": "Glacial Shard Dagger",
+  "slot": "Held",
+  "stat": "Wit",
+  "tags": [
+    "held",
+    "melee",
+    "weapon"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/de4de4b7-833e-4403-a7c5-7bf7233583be",
+    "generation": {
+      "prompt": "Anime digital art of a Glacial Shard Dagger, centered on a plain black background. The blade is a single, sharp, translucent icicle of unmelting magical ice, featuring deep-etched pale blue frost runes that glow with a faint light. The hilt is wrapped in worn, weathered brown leather with visible grain and stitching. High contrast cel shading, clean dark ink linework, and bold flat color blocks. Product-shot framing, dimensional form, sharp edges, crystalline textures, high-quality object render.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:47:23.976Z"
+    }
+  },
+  "range": "5 ft",
+  "damage": 3,
+  "effect": "While equipped: +2 damage to melee Mana Feats. On a hit, Finesse Save or Restrained until the end of its next turn.",
+  "rarity": "Very Rare",
+  "setting": "Fantasy",
+  "costUnit": {
+    "slug": "gold",
+    "referenceId": "01a022d5-5bc7-72cd-bfe9-23b21c54cf5e",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "Cold",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A dagger carved from a single unmelting icicle, etched with pale blue frost runes and hilted in weathered leather.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 2,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

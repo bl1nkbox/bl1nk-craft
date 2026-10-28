@@ -1,0 +1,27 @@
+{
+  "name": "Corrosive Beam (50 ft line)",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/005f1ef0-ee0a-4c9b-9d9d-6512265bd9ae",
+    "generation": {
+      "prompt": "A bold, graphic symbol representing a \"Corrosive Beam,\" depicted as a sharp, jagged streak of acid-green energy tearing through a stylized target or geometric focal point. The symbol is centered within a distressed, olive-green square border, with a prominent Roman numeral \"X\" positioned centered below the symbol. The entire composition is set against a solid, deep black background. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T19:10:34.291Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Acid damage, 50 ft line, 30 ft range, Finesse Save, half damage on a successful save. Targets that fail have their Defense reduced by 1 until the start of your next turn.",
+  "xpCost": 45,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Corrosive Beam (50 ft line): an Energy-powered feat. 2 Acid damage, 50 ft line, 30 ft range, Finesse Save, half damage on a successful save. Targets that fail have their Defense reduced by 1 until the start of your next turn. Costs 4 Energy per use.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "corrosive-beam-30-ft-line",
+      "referenceId": "019edd54-4d88-7768-acea-5b3b1ec895e3",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

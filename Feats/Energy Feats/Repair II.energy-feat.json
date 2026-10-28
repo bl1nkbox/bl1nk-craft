@@ -1,0 +1,41 @@
+{
+  "$craft": {
+    "referenceId": "019edd55-d1d8-7784-807a-29a0ac6ad808"
+  },
+  "name": "Repair II",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/34a93c2d-e5e3-4d9b-9714-eb8358082380",
+    "generation": {
+      "prompt": "A bold graphic symbol representing the \"Repair II\" energy ability, centered on a solid black background. The symbol consists of a stylized, fragmented mechanical wrench and a glowing energy spark, intersecting in a dynamic explosion of geometric shards. The entire composition is enclosed within a weathered, olive green square frame with notched corners. Centered at the bottom of the frame, the Roman numeral \"II\" is rendered in a heavy, industrial block font. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T19:10:34.291Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Restore 4 Health, 30 ft range.",
+  "xpCost": 5,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "repair-iii",
+      "referenceId": "019edd55-d6a9-7e68-95fc-da4c06cb8754",
+      "fileTypeSlug": "energy-feat"
+    },
+    {
+      "slug": "group-repair-2-allies",
+      "referenceId": "019edd55-eb38-7d08-8da9-f96b19b83551",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Repair II: an Energy-powered feat. Restore 4 Health, 30 ft range. Costs 2 Energy per use.",
+  "resourceCost": 2,
+  "actionEconomy": "2 Actions",
+  "prerequisites": [
+    {
+      "slug": "repair-i",
+      "referenceId": "019edd55-ca60-73f0-87ff-46264728a465",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

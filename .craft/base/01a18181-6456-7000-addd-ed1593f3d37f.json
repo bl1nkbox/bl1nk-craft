@@ -1,0 +1,32 @@
+{
+  "name": "Frostbite Grip",
+  "tags": [
+    "cryomancy",
+    "ice",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/f0dbba37-4514-40bd-95e2-dd8ff7f5a989",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized fist clutching a jagged shard of ice, representing a freezing strike. The design uses bold, simple, lineless shapes with high contrast. A solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist composition focusing on the sharp geometry of the ice and the strength of the grip. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "3 Cold damage, melee, attack roll. On a hit, Might Save or Bleeding until the end of its next turn.",
+  "xpCost": 7,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Your strike freezes into the wound.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "icy-touch",
+      "referenceId": "9ff0db14-47dc-4f3f-9d66-4244778b970a",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

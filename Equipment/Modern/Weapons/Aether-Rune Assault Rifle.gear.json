@@ -1,0 +1,72 @@
+{
+  "$craft": {
+    "referenceId": "0e7da380-a3ed-4ec0-9003-b114aa9a4484"
+  },
+  "cost": 1000,
+  "kind": "Weapon",
+  "name": "Aether-Rune Assault Rifle",
+  "slot": "Held",
+  "stat": "Wit",
+  "tags": [
+    "held",
+    "ranged",
+    "weapon"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/d65d8b6f-285a-4cfc-bba2-4aa8d1b18f81",
+    "generation": {
+      "prompt": "Anime digital art of a tactical Aether-Rune Assault Rifle, centered on a plain black background. The rifle features a modern military design with a matte grey receiver and olive-drab accents. Deeply etched into the barrel shroud are glowing cyan aether runes, emanating a soft neon light. The weapon has clean dark ink linework, bold cel shading, and high-contrast flat color blocks. Product-shot framing, showcasing a three-dimensional form with realistic material textures of brushed metal and polymer. No background elements, no text, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:43:14.826Z"
+    }
+  },
+  "range": "60 ft",
+  "damage": 2,
+  "effect": "While equipped: +1 damage to ranged Mana Feats. On a hit, Might Save or Prone until the end of its next turn.",
+  "rarity": "Rare",
+  "setting": "Modern",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "Magic",
+  "weaponType": "Ranged",
+  "defenseStat": "Finesse",
+  "description": "Tactical assault rifle in grey and olive with aether runes cut along the barrel shroud. Cyan pigment fills the runes and the handguard stays cold under the hand.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 1,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

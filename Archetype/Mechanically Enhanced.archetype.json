@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "019f6220-7406-7482-9462-0fb6eacf9871"
+  },
+  "name": "Mechanically Enhanced",
+  "genre": "Universal",
+  "rarity": "Common",
+  "playsLike": "Part of your body is a machine. It hits harder than flesh and carries tools you always have on hand.\n\nStarting feats: Piston Punch and Built-In Toolkit.\n\nThis archetype uses the Tactical Equipment, Power Armor, Repair, Kinetic Shot, Pulse Shot and Shock Shot branches.",
+  "description": "These people have mechanical parts built into their bodies. Some chose it and some needed it to live, and all of them have to keep it running.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "piston-punch",
+      "referenceId": "01a0dcf4-8db3-70e6-abd6-41beab63c621",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "built-in-toolkit",
+      "referenceId": "01a0dcf4-8db3-70e6-abd6-3fab2f1bad73",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 1,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Might, +10 Energy, +1 Exertion, +1 Endurance, +1 Knowledge",
+  "energyIncrease": 10,
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 1,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 1,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 1,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

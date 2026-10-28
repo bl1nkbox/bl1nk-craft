@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "019ee1ad-c3a7-70c0-8fbe-c32dea74331e"
+  },
+  "name": "Bruiser",
+  "genre": "Universal",
+  "rarity": "Common",
+  "playsLike": "You are big, strong and hard to stop. You charge in first and think about it later.\n\nStarting feats: Barreling Charge and Granite Jaw.\n\nThis archetype uses the Crushing Strike, Iron Brute and Brutal Strike branches.",
+  "description": "Bruisers are the heavy hitters of any crew. They are not known for careful plans, but few people want to stand in their way.",
+  "lieIncrease": 0,
+  "witIncrease": -1,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "barreling-charge",
+      "referenceId": "01a0dcf4-8db3-70e6-abd6-16c38608a46a",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "granite-jaw",
+      "referenceId": "01a0dcf4-8db3-70e6-abd6-1b6887a53309",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 2,
+  "speedIncrease": 0,
+  "archetypeBonus": "+2 Might, -1 Wit, +5 Health, +10 Stamina, +1 Might Save, +1 Influence (Intimidate)",
+  "energyIncrease": 0,
+  "healthIncrease": 5,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 10,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 1,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 1,
+  "finesseSaveIncrease": 0
+}

@@ -1,0 +1,44 @@
+{
+  "$craft": {
+    "referenceId": "019f2988-0943-7ba0-8615-934a2c22076d"
+  },
+  "name": "Guard Summon",
+  "rank": {
+    "slug": "summon-rank-ii",
+    "referenceId": "019f294a-6e81-700c-ae4e-c0ecdbd45706",
+    "fileTypeSlug": "creature-rank"
+  },
+  "notes": "Its Guarding Presence feat gives an ally next to it +1 Defense.",
+  "rawWit": 0,
+  "rawMight": -1,
+  "rawFinesse": -2,
+  "description": "Summoned Guard about the size of a human. This summon takes the form of whatever the summoner wants. ",
+  "utilityFeat": [
+    {
+      "slug": "guarding-presence",
+      "referenceId": "01a0de62-c91b-74c8-b6e0-19b41c1223e8",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "rawHealthMax": -2,
+  "currentHealth": 10,
+  "defensiveFeat": [
+    {
+      "slug": "natural-armor-iv",
+      "referenceId": "019ee2cc-9c46-7748-86ec-47b5c84f84ac",
+      "fileTypeSlug": "creature-defensive-feat"
+    },
+    {
+      "slug": "bulk-i",
+      "referenceId": "019ee2cb-5e43-70fc-a5c8-545a2667c34a",
+      "fileTypeSlug": "creature-defensive-feat"
+    }
+  ],
+  "offensiveFeat": [
+    {
+      "slug": "slam-i",
+      "referenceId": "019ee2b1-b306-7b3c-a710-26beb94d53be",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ]
+}

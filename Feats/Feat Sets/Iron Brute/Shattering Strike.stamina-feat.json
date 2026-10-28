@@ -1,0 +1,47 @@
+{
+  "$craft": {
+    "referenceId": "019f000e-84dd-7250-818e-4c367da6b087"
+  },
+  "name": "Shattering Strike",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/1548c287-2de8-4778-b378-b4dc878a8d44",
+    "generation": {
+      "prompt": "A stylized, minimalist icon of a heavy warhammer colliding with a suit of plate armor, captured at the moment of impact. The armor is violently fracturing into sharp, geometric shards that explode outward from the point of contact. The composition is centered and powerful, focusing on the force of the \"Shattering Strike.\" Flat vector icon, lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "Spend 1 Stamina and make a Might melee attack. On hit, deal weapon damage and the target suffers Sunder until the start of your next turn.",
+  "xpCost": 8,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "wrecking-swing",
+      "referenceId": "019f000e-3b03-7e64-a753-96854e3a43d4",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "A blow aimed at armor plates and straps.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "heavy-drive",
+      "referenceId": "019f000e-237d-78e4-8087-81ed9cfb3007",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Stamina"
+}

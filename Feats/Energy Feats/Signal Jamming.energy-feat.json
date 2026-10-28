@@ -1,0 +1,27 @@
+{
+  "$craft": {
+    "referenceId": "9a8811a9-aeab-44e9-b481-789ca746d7ad"
+  },
+  "name": "Signal Jamming",
+  "tags": [
+    "radio"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/56a3049c-6523-4856-81d3-909d9e75be9f",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized radio tower being struck by a jagged, intersecting bolt of interference, symbolizing signal disruption. Bold simple shapes, lineless composition, high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat colors only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:19:57.344Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute no radio, phone or wireless signal works within 60 ft of you, including your own.",
+  "xpCost": 10,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You know how to take communications away from people.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Energy"
+}

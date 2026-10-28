@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "be4b7069-3275-44dc-9135-2522d642f7ca"
+  },
+  "name": "Hellscape",
+  "tags": [
+    "pyromancy",
+    "fire",
+    "area"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/7720683b-1eb5-447a-8c11-143ffe3049c0",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized explosion of flames radiating outward from a central point, representing a pyromantic shockwave. The composition uses bold, simple shapes to depict licking tongues of fire and sharp heat ripples expanding in a circular pattern. Lineless design, high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat colors only, no glow, no gradients, no shading. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "4 Fire damage, 25 ft cube, placed with its edge within 5 ft of you, Finesse Save, half damage on a successful save. Targets that fail are also Burning until the end of their next turn.",
+  "xpCost": 33,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Fire rolls out from you in every direction and sets light to everything it touches.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "fireball-burst",
+      "referenceId": "fe31a07e-74c0-4539-92ca-40527db961d5",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

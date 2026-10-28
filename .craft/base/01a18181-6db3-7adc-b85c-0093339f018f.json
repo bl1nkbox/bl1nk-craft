@@ -1,0 +1,15 @@
+{
+  "name": "Concussion Mortar",
+  "rank": "C",
+  "effect": "+1 Wit",
+  "featRank": 0.2,
+  "upgradesTo": [],
+  "description": "A stubby back-mounted tube lobs a shockwave charge. Center prefers targets alive, stunned, and easy to carry.",
+  "witIncrease": 1,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, 10-ft radius within 40 ft, each creature saves vs 9 for half, 3 Physical damage; failed saves are knocked Prone.",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "finesseIncrease": 0
+}

@@ -1,0 +1,47 @@
+{
+  "$craft": {
+    "referenceId": "019f006e-4a6e-7b78-9773-342faf9f101e"
+  },
+  "name": "Anchor Lock",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/e33b7e78-13d4-4799-befe-36e65c4c7b52",
+    "generation": {
+      "prompt": "A stylized vector symbol representing the \"Anchor Lock\" ability. The composition features a heavy, industrial anchor intertwined with thick, restrictive chains that form a perfect circle, symbolizing a lockdown stance and unbreakable stability. The design is minimalist and symmetrical, centered on a deep black void. Only two colors are used: a solid, vibrant indigo-violet for the symbol and a near-black for the background. No glow, no gradients, no shading. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "15 ft",
+  "effect": "Spend 2 Stamina to anchor yourself and one Restrained creature within 15 ft until the end of your next turn. For the duration, you cannot move, and the anchored creature cannot be pushed, pulled, or teleported.",
+  "xpCost": 12,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "iron-web",
+      "referenceId": "019f006e-519f-7310-a44e-5ef1923bad61",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Lockdown stance with movement tradeoff.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "grapple-reel",
+      "referenceId": "019f006e-38f6-7914-b95e-bc017549078b",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Stamina"
+}

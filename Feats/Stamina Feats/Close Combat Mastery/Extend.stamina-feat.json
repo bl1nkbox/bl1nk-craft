@@ -1,0 +1,29 @@
+{
+  "$craft": {
+    "referenceId": "2c70e4e4-4196-4b4c-a30e-59f1029b2d9c"
+  },
+  "name": "Extend",
+  "tags": [
+    "close-combat-mastery",
+    "technique",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/9bc6f43a-98f5-46b9-a72a-729060460d27",
+    "generation": {
+      "prompt": "A flat vector icon depicting a stylized human arm and hand extending unnaturally far, stretching forward in a bold, linear motion to symbolize increased reach. The composition uses simple, lineless shapes to create a clean silhouette of an elongated limb. High contrast, two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat colors only, no gradients, no glow, no shading. Minimalist geometric design. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, your melee attacks reach targets up to 10 ft away.",
+  "xpCost": 15,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Your reach is longer than it should be.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

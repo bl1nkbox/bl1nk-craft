@@ -1,0 +1,21 @@
+{
+  "$craft": {
+    "referenceId": "019f5d97-bcbf-7f48-a545-c5a26b011151"
+  },
+  "deck": {
+    "slug": "standard-52-card-deck",
+    "referenceId": "019f5d98-87f0-74ac-be5c-d4c1c5ac3e9e",
+    "fileTypeSlug": "deck"
+  },
+  "name": "4 of Spades",
+  "rank": "4",
+  "suit": "Spades",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/1b5cdb2f-15bd-40c5-bd5a-634933d73569/images/b39e60a2-83c2-4a56-9c7f-e7db0938a8f6",
+    "generation": {
+      "prompt": "A high-detail fantasy playing card illustration for the 4 of Spades, designed in a classic D&D fantasy art style. The composition features four ornate, stylized spade symbols arranged symmetrically, reimagined as mystical obsidian gemstones engraved with arcane silver runes. The cards are framed by an intricate, hand-drawn border of intertwined gothic thorns and silver filigree. The background is a rich, weathered vellum parchment with soft watercolor washes of deep indigo and charcoal. Lighting is moody and atmospheric, casting soft drop shadows beneath the gemstones to create a sense of physical depth. The overall aesthetic combines crisp black ink linework with layered textures, evoking a luxurious, ancient deck of cards found in a wizard's study. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-13T22:48:46.767Z"
+    }
+  }
+}

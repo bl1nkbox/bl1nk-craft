@@ -1,0 +1,72 @@
+{
+  "$craft": {
+    "referenceId": "6f219776-6e74-4e0e-8016-8cf9ba290e67"
+  },
+  "cost": 5000,
+  "kind": "Weapon",
+  "name": "Frostbrand Saber",
+  "slot": "Held",
+  "stat": "Wit",
+  "tags": [
+    "held",
+    "melee",
+    "weapon"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/16b89487-d81d-4551-9793-e08aa5059d52",
+    "generation": {
+      "prompt": "Anime digital art of a Frostbrand Saber, centered as a product shot on a plain black background. The weapon features a curved saber blade crafted from translucent, clear glacial ice with internal crystalline fractures. The blade is locked into a hilt of heavy, matte dark steel. Intricate white frost and frozen rime crystals cling to the guard and the base of the blade. Clean dark ink linework, bold cel shading, and high contrast. Flat color blocks of deep charcoal steel and brilliant iridescent cyan ice. Dimensional form with sharp edges and crisp highlights.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:47:23.976Z"
+    }
+  },
+  "range": "5 ft",
+  "damage": 3,
+  "effect": "While equipped: +2 damage to melee Mana Feats.",
+  "rarity": "Very Rare",
+  "setting": "Fantasy",
+  "costUnit": {
+    "slug": "gold",
+    "referenceId": "01a022d5-5bc7-72cd-bfe9-23b21c54cf5e",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "Cold",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "Saber with a blade of clear glacial ice locked into a dark steel hilt. The ice never melts and frost gathers on the guard once it is drawn.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 2,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

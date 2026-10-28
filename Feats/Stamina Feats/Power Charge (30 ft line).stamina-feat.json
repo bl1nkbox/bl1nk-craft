@@ -1,0 +1,30 @@
+{
+  "$craft": {
+    "referenceId": "019edd2a-529b-7cb8-b7d8-6fe0fe8e8649"
+  },
+  "name": "Power Charge (30 ft line)",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/9a3d1971-6a3e-419e-8c1c-18ea27170e25",
+    "generation": {
+      "prompt": "A bold graphic symbol representing a \"Power Beam\" attack, centered within a stylized red square outline against a solid black background. The symbol features a blinding, concentrated core of energy erupting into a piercing, linear blast of jagged shards and sharp geometric rays that stretch horizontally across the frame. Below the central beam, a large, weathered Roman numeral \"X\" is positioned. The composition is symmetrical and aggressive. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:46:00.091Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "Dash 30 ft in a straight line, striking everything in your path. 3 Physical damage, 30 ft line, Might Save, half damage on a successful save. Targets that fail are knocked back 5 ft.",
+  "xpCost": 24,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Power Charge (30 ft line): a Stamina-powered feat. Dash 30 ft in a straight line, striking everything in your path. 3 Physical damage, 30 ft line, Might Save, half damage on a successful save. Targets that fail are knocked back 5 ft. Costs 3 Stamina per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "power-strike-ii",
+      "referenceId": "019edd27-be63-704c-af78-63bb9a915d5a",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

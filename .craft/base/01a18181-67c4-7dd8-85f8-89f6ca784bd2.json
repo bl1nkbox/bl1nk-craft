@@ -1,0 +1,33 @@
+{
+  "name": "Frost Bolt IV",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/38494d94-a531-4d72-8733-984cbf228f68",
+    "generation": {
+      "prompt": "A graphic symbol representing a \"Frost Bolt\" spell: a central, glowing crystalline sphere of ice emitting sharp, jagged shards and frozen lightning bolts that pierce outward in a radial, explosive pattern. The symbol is encased within a thick, stylized denim-blue square outline, set against a solid black void. Beneath the symbol, a bold Roman numeral \"IV\" is centered. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:57:05.605Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "4 Cold damage, 30 ft range, attack roll. On hit, Might Save or the target is chilled, losing half its movement until the start of your next turn.",
+  "xpCost": 23,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "frost-bolt-v",
+      "referenceId": "019edd48-6723-7374-9a20-1b490a17542f",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Frost Bolt IV: a Mana-powered feat. 4 Cold damage, 30 ft range, attack roll. On hit, Might Save or the target is chilled, losing half its movement until the start of your next turn. Costs 4 Mana per use.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "frost-bolt-iii",
+      "referenceId": "019edd48-5b8d-7904-afae-b5fb11449784",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

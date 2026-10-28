@@ -1,0 +1,38 @@
+{
+  "name": "Freezing Blow",
+  "tags": [
+    "cryomancy",
+    "ice",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/edd7560e-6c02-4c4b-a4cd-8040659b5f60",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized clenched fist striking downward, surrounded by sharp, jagged crystalline ice shards and geometric frost fractures. Lineless design with bold, simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat colors only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "4 Cold damage, melee, attack roll. On a hit, Might Save or Restrained and Stunned until the end of its next turn.",
+  "xpCost": 15,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "restraining-ice",
+      "referenceId": "5ff3d600-0000-4d9d-8b0a-6643ed009a42",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Your strike puts deep cold through the whole body.",
+  "resourceCost": 6,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "numbing-strike",
+      "referenceId": "657a0a2a-b284-4469-92d2-ed8e1b11e2ef",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

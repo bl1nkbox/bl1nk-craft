@@ -1,0 +1,36 @@
+{
+  "$craft": {
+    "referenceId": "019edd4e-f09b-76b8-b71c-70f78f0b7367"
+  },
+  "name": "Arcane Beam (50 ft line)",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/d32ac882-3b22-4bb7-8f96-8507cab95473",
+    "generation": {
+      "prompt": "A bold, graphic illustration of a powerful Arcane Beam blast. A central, concentrated point of blinding off-white light erupts into a violent, linear surge of magical energy that streaks across the composition. The beam is flanked by sharp, jagged shards of energy and kinetic sparks in red and olive green, creating a sense of high-velocity impact. The composition is framed within a thick, stylized denim blue square outline, set against a solid, void-black background. Below the blast, a stark, cream-colored Roman numeral \"X\" sits centered. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:54:49.838Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Magic damage, 50 ft line, 30 ft range, Wit Save, half damage on a successful save.",
+  "xpCost": 25,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "arcane-beam-80-ft-line",
+      "referenceId": "019edd4f-1d39-7bd8-ac2d-997f46948bd3",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Arcane Beam (50 ft line): a Mana-powered feat. 2 Magic damage, 50 ft line, 30 ft range, Wit Save, half damage on a successful save. Costs 2 Mana per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "arcane-beam-30-ft-line",
+      "referenceId": "019edd4c-07d6-7ef0-9ed2-9db560ae1922",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

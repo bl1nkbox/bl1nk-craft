@@ -1,0 +1,5 @@
+{
+  "content": "When a Creature is created, build it by the Creature Building rule.\n\n1. Set `rank`, the raw stats and the feats. The sheet computes `Character Power`. That number is its Creature Power and its Threat Points.\n2. Give it at least 1 Offensive feat.\n3. Make it as strong as the story reasonably calls for.\n\nexception: for encounters, use the Encounter Power & Rank Balancing rule. Party Power times the difficulty is the Threat Point budget. Spend it on creatures by adding up their `Character Power`.\n",
+  "name": "Tool: Create Creature",
+  "description": "Trigger: A Creature is created or an encounter is being planned"
+}

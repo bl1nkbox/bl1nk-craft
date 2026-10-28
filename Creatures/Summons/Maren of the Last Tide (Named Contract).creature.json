@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "019f62b6-b4ae-74bb-98ec-0c32661e2dd6"
+  },
+  "name": "Maren of the Last Tide (Named Contract)",
+  "rank": {
+    "slug": "summon-rank-iii",
+    "referenceId": "019f2952-1f06-7128-a4d6-4448ce65e66b",
+    "fileTypeSlug": "creature-rank"
+  },
+  "rawWit": 2,
+  "rawMight": -2,
+  "rawFinesse": -1,
+  "description": "A drowned queen from the deep's cold shelf, hair moving as if underwater even on dry land. Maren fights like the sea does — she drags enemies out of position, batters them with grave-cold hexes, and lets the veil she wears turn aside what comes back. Ask her nothing about the tide she is last of.",
+  "utilityFeat": [
+    {
+      "slug": "amphibious",
+      "referenceId": "019ee2d1-c074-7b6c-bd30-d11f71574841",
+      "fileTypeSlug": "creature-utility-feat"
+    },
+    {
+      "slug": "cold-blooded",
+      "referenceId": "019ee2d1-dd47-76b8-8ebc-53fadcba4e8b",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "rawHealthMax": -2,
+  "currentHealth": 19,
+  "defensiveFeat": [
+    {
+      "slug": "warding-veil-iv",
+      "referenceId": "019f5e5f-0039-746e-940f-9d5609888258",
+      "fileTypeSlug": "creature-defensive-feat"
+    }
+  ],
+  "offensiveFeat": [
+    {
+      "slug": "force-lash",
+      "referenceId": "019f5e5f-0039-746e-940f-bd63c83a0488",
+      "fileTypeSlug": "creature-offensive-feat"
+    },
+    {
+      "slug": "hex-bolt-iv",
+      "referenceId": "019f5e5f-0039-746e-940f-d1d277ab4955",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ]
+}

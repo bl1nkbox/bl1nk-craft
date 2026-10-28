@@ -1,0 +1,27 @@
+{
+  "name": "Phase Jump",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/5fa41096-b19d-4775-a75d-148f7daabad8",
+    "generation": {
+      "prompt": "A bold graphic symbol representing \"Phase Jump\" teleportation, centered on a solid black background. The symbol depicts a stylized, shattering crystalline rift or a folding geometric aperture, conveying a sudden displacement of space. The icon is framed within a weathered, olive green square outline. Positioned centrally below the symbol, inside the bottom edge of the green frame, is a bold Roman numeral \"X\". Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T19:10:34.291Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Teleport up to 30 ft.",
+  "xpCost": 10,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "phase-jump-far",
+      "referenceId": "019edd56-3879-7be0-b835-e249bb9e9d97",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Phase Jump: an Energy-powered feat. Teleport up to 30 ft. Costs 3 Energy per use.",
+  "resourceCost": 3,
+  "actionEconomy": "Free Action, Once per turn",
+  "prerequisites": [],
+  "resourceCategory": "Energy"
+}

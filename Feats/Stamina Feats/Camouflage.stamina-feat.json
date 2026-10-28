@@ -1,0 +1,30 @@
+{
+  "$craft": {
+    "referenceId": "019edd2c-5442-791c-8f80-1b84ece2f7d3"
+  },
+  "name": "Camouflage",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/36ef19c5-2f13-4dd0-8d55-edad2a915acb",
+    "generation": {
+      "prompt": "A bold graphic symbol representing \"Camouflage,\" depicting a stylized, fragmented eye merging into a ripple of shimmering, refractive shards that blend into a dark void. The symbol is centered within a weathered, thick red square border against a solid black background. Below the symbol, a sharp Roman numeral \"X\" is rendered in a warm off-white tone. The composition is a flat, centered icon with high contrast and aggressive, angular geometry. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:48:19.284Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Blend into your surroundings with cover, shadow, and total stillness. You are Hidden for 1 minute.",
+  "xpCost": 15,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "camouflage-sustained",
+      "referenceId": "019edd2c-9827-7674-afeb-2ad1b46b6a29",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Camouflage: a Stamina-powered feat. Blend into your surroundings with cover, shadow, and total stillness. You are Hidden for 1 minute. Costs 3 Stamina per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Power Strike VI",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/be8e7ebc-a917-4b12-a0a8-b82bd14baee9",
+    "generation": {
+      "prompt": "A powerful, stylized silhouette of a warrior delivering a crushing melee blow, capturing the exact moment of impact. The composition focuses on a clenched fist or a heavy weapon striking a target, with bold, explosive kinetic lines radiating outward to represent a forceful knock-back. The imagery is a minimalist vector icon centered on a near-black background. Only two colors: deep indigo-violet for the symbol and solid black for the void. No glow, no gradients, no shading. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "7 Physical damage, melee, attack roll. On hit, Might Save or the target is knocked back 5 ft.",
+  "xpCost": 44,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Power Strike VI: a Stamina-powered feat. 7 Physical damage, melee, attack roll. On hit, Might Save or the target is knocked back 5 ft. Costs 7 Stamina per use.",
+  "resourceCost": 7,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "power-strike-v",
+      "referenceId": "019edd27-d181-71e4-b481-1a350af2c7c7",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

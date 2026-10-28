@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "cb83f904-6f34-4842-a485-f69095bc6b5a"
+  },
+  "cost": 4000,
+  "kind": "Worn",
+  "name": "Focus Vest",
+  "slot": "Back",
+  "stat": "Might",
+  "tags": [
+    "back",
+    "cloak"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/d4f3f9dc-9abc-474e-8cfc-5d1935b4fa37",
+    "generation": {
+      "prompt": "Anime digital art of a \"Focus Vest,\" a sleek, tactical ballistic vest made of heavy-duty matte black nylon and reinforced ballistic fabric. The vest features low-profile utility pockets, integrated webbing, and a sharp, streamlined silhouette designed for modern urban combat. Clean dark ink linework with bold cel shading and high-contrast flat color blocks. The garment is rendered with dimensional form, showcasing the texture of the heavy fabric and the precise stitching of the pockets. Product-shot framing, the vest is positioned dead-center on a plain, solid black background with no other elements in frame. High contrast, crisp edges, professional object render.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:47:23.976Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +2 Wit Save, +2 Resolve.",
+  "rarity": "Very Rare",
+  "setting": "Modern",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A sleek vest of heavy nylon and ballistic fabric with low-profile utility pockets, favored for keeping its wearer sharp under pressure.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 2,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 2,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

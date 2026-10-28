@@ -1,0 +1,43 @@
+{
+  "name": "Battlefield Master",
+  "tags": [
+    "combat",
+    "social"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/22fc3694-550d-4fdf-b8bb-49c9cd20f932",
+    "generation": {
+      "prompt": "A minimalist vector icon representing a \"Battlefield Master,\" featuring a stylized silhouette of a commanding general's armored gauntlet pointing forward, surrounded by three abstract geometric arrows radiating outward to symbolize tactical command and ally coordination. The composition is centered and symmetrical. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 3 Stamina to choose up to three allies within 30ft. Each ally picks one benefit. The choices are to move up to 15ft immediately, to gain +2 on attack rolls until the start of your next turn, or to gain +1 damage on attacks and damaging feats until the start of your next turn.",
+  "xpCost": 22,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Capstone command action with explicit options.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "defensive-formation",
+      "referenceId": "019f006e-73b6-7360-8099-d5ad5d329406",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "press-advantage",
+      "referenceId": "019f006e-7ada-70d8-8f53-e1e12079d89e",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Stamina"
+}

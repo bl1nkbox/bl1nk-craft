@@ -1,0 +1,33 @@
+{
+  "name": "Power Shot Spread (2 targets)",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/fd2c5a21-bc76-48fd-b188-1df8e7223c02",
+    "generation": {
+      "prompt": "A bold graphic symbol representing a \"Power Shot Spread,\" depicting a central explosive impact point with sharp, jagged shards and kinetic energy lines radiating outward in a wide, diverging V-shape to signify a multi-target attack. The symbol is centered within a thick, weathered red square border against a solid black background. Below the symbol, a large, stylized Roman numeral \"X\" is rendered in an off-white, distressed tone. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-08-06T17:38:08.367Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "3 Physical damage, up to 2 targets, 30 ft range, attack roll. Targets hit must pass a Might Save or be knocked back 5 ft.",
+  "xpCost": 8,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "power-shot-spread-3-targets",
+      "referenceId": "019fd804-9421-772e-87d5-d35dd94b8ea1",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Power Shot Spread (2 targets): a Stamina-powered feat. 3 Physical damage, up to 2 targets, 30 ft range, attack roll. Targets hit must pass a Might Save or be knocked back 5 ft. Costs 3 Stamina per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "power-shot-ii",
+      "referenceId": "019fd804-9421-772e-87d5-c2c04d42ca4c",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

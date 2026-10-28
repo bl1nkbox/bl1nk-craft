@@ -1,0 +1,36 @@
+{
+  "name": "Resonant Note",
+  "tags": [
+    "control",
+    "social"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/35200477-64ab-457f-8626-f2254b05ee44",
+    "generation": {
+      "prompt": "A stylized, abstract visual representation of a \"Resonant Note\" sonic attack. The composition features a single, sharp musical note symbol shattering into concentric, expanding ripple waves that emanate outward like a sonic boom. The imagery is minimalist and centered, emphasizing vibration and frequency. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:32:11.057Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 1 Mana and make a Wit attack against one creature within 30ft. On hit, deal 1 Magic damage.",
+  "xpCost": 2,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "silence-tone",
+      "referenceId": "019f006b-a62e-79c0-82ea-d512e57f9cb4",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "rally-chord",
+      "referenceId": "019f006b-a867-7528-a4ce-f9c63d01d884",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Basic sonic magic attack.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

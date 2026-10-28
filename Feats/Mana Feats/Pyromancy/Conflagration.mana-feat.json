@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "84b22f97-38b2-4a9b-ad90-c267bfc3d2d9"
+  },
+  "name": "Conflagration",
+  "tags": [
+    "pyromancy",
+    "fire",
+    "area"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/f9f8be87-7b99-4fe2-b719-4ff2a76e19cf",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized conflagration, depicting a wide, sweeping cone of stylized flames erupting forward. Lineless, bold simple shapes with high contrast. A solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "5 Fire damage, 40 ft cone, placed with its edge within 5 ft of you, Finesse Save, half damage on a successful save. Targets that fail are also Burning until the end of their next turn.",
+  "xpCost": 55,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You unleash a wide wave of fire across everything in front of you.",
+  "resourceCost": 6,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "fireball-burst",
+      "referenceId": "fe31a07e-74c0-4539-92ca-40527db961d5",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

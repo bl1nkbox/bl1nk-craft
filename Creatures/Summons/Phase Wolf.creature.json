@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "01a0dcfe-ee31-73c9-8911-49e3664cb241"
+  },
+  "name": "Phase Wolf",
+  "rank": {
+    "slug": "summon-rank-i",
+    "referenceId": "019f2949-064e-7b34-8612-d9f762110406",
+    "fileTypeSlug": "creature-rank"
+  },
+  "tags": [
+    "summoned"
+  ],
+  "rawWit": 0,
+  "rawMight": -1,
+  "rawFinesse": 0,
+  "description": "A wolf that is only half real. It can run straight through walls and doors. It is summoned by the Phase Wolf feat.",
+  "utilityFeat": [
+    {
+      "slug": "phasing",
+      "referenceId": "019ee2d3-dac5-7ce0-a723-e0a140c0d122",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "rawHealthMax": 0,
+  "currentHealth": 3,
+  "defensiveFeat": [],
+  "offensiveFeat": [
+    {
+      "slug": "bite-i",
+      "referenceId": "019ee2b1-9c93-7474-99a7-2b368653a118",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ]
+}

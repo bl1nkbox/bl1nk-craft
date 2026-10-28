@@ -1,0 +1,132 @@
+{
+  "pot": 0,
+  "game": {
+    "slug": "blackjack",
+    "referenceId": "019f5dfd-8629-7418-a822-5243876aae6f",
+    "fileTypeSlug": "game"
+  },
+  "name": "Blackjack Table",
+  "shoe": [
+    "♣️ 5",
+    "♣️ 6",
+    "♣️ 7",
+    "♣️ 8",
+    "♣️ 9",
+    "♣️ 10",
+    "♣️ J",
+    "♣️ Q",
+    "♣️ K",
+    "♦️ A",
+    "♦️ 2",
+    "♦️ 3",
+    "♦️ 5",
+    "♦️ 6",
+    "♦️ 7",
+    "♦️ 8",
+    "♦️ 9",
+    "♦️ 10",
+    "♦️ J",
+    "♦️ Q",
+    "♦️ K",
+    "♥️ A",
+    "♥️ 2",
+    "♥️ 3",
+    "♥️ 4",
+    "♥️ 5",
+    "♥️ 6",
+    "♥️ 8",
+    "♥️ 9",
+    "♥️ 10",
+    "♥️ J",
+    "♥️ Q",
+    "♥️ K",
+    "♠️ A",
+    "♠️ 2",
+    "♠️ 3",
+    "♠️ 4",
+    "♠️ 5",
+    "♠️ 6",
+    "♠️ 7",
+    "♠️ 8",
+    "♠️ 9",
+    "♠️ 10",
+    "♠️ J",
+    "♠️ Q",
+    "♠️ K"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/019e517e-193f-718c-adb4-79778aa237ce/images/50ea90f7-58c3-4e16-8f4b-0df8c4505946"
+  },
+  "dealer": {
+    "hand": [
+      "♦️ 2",
+      "♣️ 5",
+      "♣️ K"
+    ],
+    "status": "out",
+    "character": {
+      "slug": "tilly",
+      "referenceId": "019f2a74-783e-7178-9c8e-3335e0e64125",
+      "fileTypeSlug": "character"
+    },
+    "handTotal": 17,
+    "hiddenCard": ""
+  },
+  "players": [
+    {
+      "bet": 0,
+      "hand": [
+        "♥️ A",
+        "♠️ 8"
+      ],
+      "chips": 400,
+      "status": "out",
+      "character": {
+        "slug": "destin-strand",
+        "referenceId": "019fb052-5c4c-7d14-9d11-a0da7b9f7642",
+        "fileTypeSlug": "character"
+      },
+      "handTotal": 19
+    }
+  ],
+  "gamePhase": "Resolution",
+  "cardsDealt": 5,
+  "description": "A live Blackjack game in progress. Players compete against the dealer to reach 21.",
+  "discardPile": [
+    "♦️ 2",
+    "♦️ 4",
+    "♦️ 5",
+    "♦️ 6",
+    "♦️ 7",
+    "♣️ A",
+    "♣️ 2",
+    "♣️ 3",
+    "♣️ 4",
+    "♣️ 5",
+    "♣️ 6",
+    "♣️ 7",
+    "♦️ 8",
+    "♦️ 9",
+    "♦️ 10",
+    "♦️ J",
+    "♦️ Q",
+    "♠️ A",
+    "♥️ 5",
+    "♦️ 2",
+    "♠️ 4",
+    "♣️ 7",
+    "♣️ 3",
+    "♣️ 5",
+    "♣️ 6",
+    "♣️ 7",
+    "♣️ 8",
+    "♣️ 9",
+    "♣️ 10",
+    "♣️ J",
+    "♣️ Q",
+    "♣️ K"
+  ],
+  "lowCardsDealt": 7,
+  "numberOfDecks": 6,
+  "highCardsDealt": 6
+}

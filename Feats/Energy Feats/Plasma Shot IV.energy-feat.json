@@ -1,0 +1,41 @@
+{
+  "$craft": {
+    "referenceId": "019edd51-a402-7538-8795-1c078c285412"
+  },
+  "name": "Plasma Shot IV",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/7b2353f5-623b-4df0-a7a3-3c8a602beff0",
+    "generation": {
+      "prompt": "A minimalist vector icon representing a concentrated plasma projectile. The composition features a sleek, stylized energy bolt or orb of plasma frozen in mid-flight, trailing sharp, geometric energy streaks to imply high-velocity movement and heat. The imagery is a single, bold indigo-violet symbol centered on a near-black background. No gradients, no glow, no shading; only flat, solid colors. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "4 Fire damage, 30 ft range, attack roll. On hit, Finesse Save or Burning until the end of its next turn.",
+  "xpCost": 23,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "plasma-shot-v",
+      "referenceId": "019edd51-a9d0-7354-bf7c-b6d349d9c74d",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Plasma Shot IV: an Energy-powered feat. 4 Fire damage, 30 ft range, attack roll. On hit, Finesse Save or Burning until the end of its next turn. Costs 4 Energy per use.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "plasma-shot-iii",
+      "referenceId": "019edd51-9a68-7a0c-807d-a51b22506003",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

@@ -1,0 +1,72 @@
+{
+  "$craft": {
+    "referenceId": "f66a6a8c-354e-4ba5-a74e-5b546d3962b9"
+  },
+  "cost": 5000,
+  "kind": "Weapon",
+  "name": "Ion Cannon",
+  "slot": "Held",
+  "stat": "Finesse",
+  "tags": [
+    "held",
+    "ranged",
+    "weapon"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/b29dd3c8-ce93-40d2-a51e-d4ef8d18a446",
+    "generation": {
+      "prompt": "Anime digital art, product shot of a heavy-barreled Ion Cannon centered on a plain black background. The weapon features a massive, industrial matte-grey barrel with integrated bulky capacitors and glowing energy conduits running along the underside. A sturdy mechanical bipod is deployed at the front for stability. High-contrast cel shading, clean dark ink linework, and bold flat color blocks. The energy conduits pulse with a vibrant electric blue light, casting sharp highlights on the metallic surfaces. Dimensional form, sci-fi aesthetic, sharp edges, high contrast, no text.",
+      "status": "success",
+      "finishedAt": "2026-09-17T17:19:07.128Z"
+    }
+  },
+  "range": "60 ft",
+  "damage": 3,
+  "effect": "While equipped: +2 damage to ranged Energy Feats.",
+  "rarity": "Very Rare",
+  "setting": "Sci-Fi",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "Energy",
+  "weaponType": "Ranged",
+  "defenseStat": "Finesse",
+  "description": "Heavy-barreled cannon with capacitors built into the body and energy conduits fed along the underside. It needs a brace or a bipod to aim.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 2,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

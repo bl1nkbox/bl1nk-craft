@@ -1,0 +1,31 @@
+{
+  "$craft": {
+    "referenceId": "019ee2cd-132c-7884-bfc4-e24571593688"
+  },
+  "name": "Natural Armor VI",
+  "rank": "S",
+  "effect": "+3 Defense",
+  "featRank": 0.7,
+  "upgradesTo": [
+    {
+      "slug": "natural-armor-vii",
+      "referenceId": "019ee2cd-54df-7990-96ab-6fa9fafe968f",
+      "fileTypeSlug": "creature-defensive-feat"
+    }
+  ],
+  "description": "",
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "natural-armor-v",
+      "referenceId": "019ee2cc-dab1-75e0-bbb6-aa6921a81e2f",
+      "fileTypeSlug": "creature-defensive-feat"
+    }
+  ],
+  "healthIncrease": 0,
+  "defenseIncrease": 3,
+  "finesseIncrease": 0
+}

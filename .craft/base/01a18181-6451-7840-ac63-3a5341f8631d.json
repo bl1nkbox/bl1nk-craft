@@ -1,0 +1,37 @@
+{
+  "name": "Temporal Distortion Field",
+  "tags": [
+    "chronokinesis",
+    "time",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/20037c3d-6adf-405f-80a4-b3b3883da6a6",
+    "generation": {
+      "prompt": "A flat vector icon representing a Temporal Distortion Field. The composition features a stylized, abstract hourglass merged with a concentric ripple pattern, symbolizing time slowing down within a localized zone. Bold, simple shapes with clean edges and no linework. High contrast, two-tone palette: a solid indigo-violet symbol set against a solid near-black background. Flat color only, no gradients, no glow, no shading. Minimalist geometric design. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Magic damage, 20 ft cube, 30 ft range, Finesse Save, half damage on a successful save. Targets that fail are also Restrained until the end of their next turn.",
+  "xpCost": 22,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "temporal-stasis",
+      "referenceId": "9231ed49-4b2d-45ac-b87b-ca0116f9382c",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "temporal-vortex",
+      "referenceId": "8c258b00-d09f-4875-b73b-e918e0e5e53a",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You slow time inside an area.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

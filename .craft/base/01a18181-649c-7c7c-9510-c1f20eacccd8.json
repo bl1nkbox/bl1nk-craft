@@ -1,0 +1,32 @@
+{
+  "name": "Protective Shell",
+  "tags": [
+    "summoning",
+    "summoning",
+    "defence"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/282f37f0-1378-4490-a900-c64491b0f111",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized humanoid silhouette encased in a geometric, segmented crystalline shell. A thick, singular tethering line spirals around the figure, binding the protective plates together. Lineless design with bold, simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no gradients, no glow, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain +2 Defense, resistance to Magic damage and resistance to Physical damage.",
+  "xpCost": 22,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "A tether wraps you in a hardened shell that turns aside blows and magic alike.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "resistive-aura",
+      "referenceId": "d73339d0-80ed-4fd7-be7e-7230e94e4b92",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

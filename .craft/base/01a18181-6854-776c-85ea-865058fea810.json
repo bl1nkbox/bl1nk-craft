@@ -1,0 +1,28 @@
+{
+  "name": "Bulk VI",
+  "rank": "S",
+  "effect": "+16 HP",
+  "featRank": 0.9,
+  "upgradesTo": [
+    {
+      "slug": "bulk-vii",
+      "referenceId": "019ee2cd-46e1-7550-8f07-c0f71a9c4c29",
+      "fileTypeSlug": "creature-defensive-feat"
+    }
+  ],
+  "description": "",
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "bulk-v",
+      "referenceId": "019ee2cc-cced-71d8-bc00-1f1a0396a861",
+      "fileTypeSlug": "creature-defensive-feat"
+    }
+  ],
+  "healthIncrease": 16,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0
+}

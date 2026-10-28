@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "26fa5e8b-62fa-4be7-b541-75602229dec4"
+  },
+  "name": "Apex Form",
+  "tags": [
+    "enhanced-strength",
+    "strength",
+    "transformation"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/7be76756-9339-4741-a897-6910a9822b71",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized, powerful clenched fist emerging from the bottom of the frame, symbolizing peak strength and transformation. Lineless design with bold, simple geometric shapes. High contrast composition featuring a solid indigo-violet symbol set against a near-black background. Flat colors only, no gradients, no glow, no shading. Minimalist and impactful graphic representation of \"Apex Form.\" No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain +2 Defense, +1 on attack rolls, +2 damage on attacks and damaging feats, resistance to Physical damage and +2 on Might rolls to lift, carry or break things.",
+  "xpCost": 45,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Your strength reaches its absolute ceiling.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "impenetrable-bulwark",
+      "referenceId": "23e2e293-7f54-4067-ad34-3c1a0ad92dff",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

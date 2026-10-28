@@ -1,0 +1,32 @@
+{
+  "name": "Peak Human Form",
+  "tags": [
+    "super-soldier",
+    "peak",
+    "transformation"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/c0d376bf-c43c-4247-8a24-44e68a3b479e",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized human silhouette in a powerful, dynamic athletic pose, emphasizing peak physical strength and agility. Lineless design with bold, simple shapes. High contrast, two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat colors only, no glow, no gradients, no shading. Minimalist representation of a super-soldier's form. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain +2 Defense, +1 on attack rolls, +2 damage on attacks and damaging feats, +15 ft Speed and resistance to Physical damage.",
+  "xpCost": 45,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Every part of your body runs at its absolute limit at once.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "super-senses",
+      "referenceId": "67452ef0-e328-41ad-94dc-7c6155aa33a1",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

@@ -1,0 +1,34 @@
+{
+  "$craft": {
+    "referenceId": "d2c8f9c3-acc7-4eb3-a8c7-53e83c3260fd"
+  },
+  "name": "Greater Telekinesis",
+  "tags": [
+    "telekinesis",
+    "psychic"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/b90a86d8-e400-4e79-aac3-f844afd23609",
+    "generation": {
+      "prompt": "Flat vector icon of a powerful psychic manifestation. The image features a central, stylized human hand seen from above, fingers splayed, with bold geometric shards of stone and metal swirling violently around it, suggesting a crushing, telekinetic force. Lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "60 ft",
+  "effect": "5 Magic damage, 60 ft range, attack roll. On a hit, Might Save or Restrained and Prone until the end of its next turn.",
+  "xpCost": 53,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You can lift, hold and tear apart almost anything by deciding to.",
+  "resourceCost": 7,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "telekinesis",
+      "referenceId": "5184ff31-50b6-4990-950c-159a101ec6ae",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

@@ -1,0 +1,21 @@
+{
+  "$craft": {
+    "referenceId": "019f5d97-bcb4-79c8-9f3f-e2453fcc4300"
+  },
+  "deck": {
+    "slug": "standard-52-card-deck",
+    "referenceId": "019f5d98-87f0-74ac-be5c-d4c1c5ac3e9e",
+    "fileTypeSlug": "deck"
+  },
+  "name": "3 of Spades",
+  "rank": "3",
+  "suit": "Spades",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/1b5cdb2f-15bd-40c5-bd5a-634933d73569/images/9d2d5c12-1678-471e-bdae-7f10e73b8d52",
+    "generation": {
+      "prompt": "A high-detail fantasy illustration for a playing card, depicting the 3 of Spades. The central artwork features three menacing, armored skeletal warriors emerging from a swirling void of obsidian smoke, their rusted swords crossing in a symmetrical, heraldic composition. The style is a blend of high-detail hand-drawn cartography and classic fantasy art, featuring crisp black ink linework and rich, layered watercolor textures. A palette of deep midnight purples, cold steel greys, and sharp silver highlights creates a moody, gothic atmosphere. The characters are rendered with intricate detail on their weathered bone and pitted iron armor. Soft drop shadows provide depth against a parchment-textured background. The composition is centered and balanced for a playing card layout. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-13T22:40:43.006Z"
+    }
+  }
+}

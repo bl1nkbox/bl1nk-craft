@@ -1,0 +1,72 @@
+{
+  "$craft": {
+    "referenceId": "2c1e6bff-c6ea-44bb-b2ae-a4f44a074730"
+  },
+  "cost": 1000,
+  "kind": "Weapon",
+  "name": "Neutron Rifle",
+  "slot": "Held",
+  "stat": "Finesse",
+  "tags": [
+    "held",
+    "ranged",
+    "weapon"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/2beab8f4-8635-4b3c-80f3-d0abcdb15959",
+    "generation": {
+      "prompt": "Anime digital art of a Neutron Rifle, a futuristic angular sci-fi weapon centered on a plain black background. The rifle is composed of matte gray and olive drab plating with clean dark ink linework. A glowing red energy core is seated prominently behind the grip, casting a sharp crimson light. The weapon features a tactical adjustable stock with a visible locking lever. Product-shot framing, cel shading with bold flat color blocks and high contrast, dimensional form with detailed mechanical components. No text, no background elements.",
+      "status": "success",
+      "finishedAt": "2026-09-17T17:19:07.128Z"
+    }
+  },
+  "range": "60 ft",
+  "damage": 2,
+  "effect": "While equipped: +1 damage to ranged Energy Feats. On a hit, Might Save or Poisoned until the end of its next turn.",
+  "rarity": "Rare",
+  "setting": "Sci-Fi",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "Energy",
+  "weaponType": "Ranged",
+  "defenseStat": "Finesse",
+  "description": "Angular rifle in gray and olive with a red energy core seated behind the grip. The stock is adjustable and locks with a lever.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 1,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

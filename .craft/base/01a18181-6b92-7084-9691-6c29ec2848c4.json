@@ -1,0 +1,31 @@
+{
+  "name": "Mass Stunned Blow",
+  "tags": [
+    "combat",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/0dea3dac-2d87-4aa5-9519-abeb33b78930",
+    "generation": {
+      "prompt": "A minimalist vector icon depicting a stylized martial artist performing a rapid, fluid double-strike. The composition focuses on two precision hand-strikes hitting pressure points on two opposing silhouettes, symbolizing a simultaneous nerve blow. The design uses only two colors: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "Nerve strikes thrown in one fluid combination, Finesse Save or Stunned until the end of their next turn, up to 2 targets, melee.",
+  "xpCost": 10,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Mass Stunned Blow: a Stamina-powered feat. Nerve strikes thrown in one fluid combination, Finesse Save or Stunned until the end of their next turn, up to 2 targets, melee. Costs 1 Stamina per use.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "stunned-blow",
+      "referenceId": "019edd2b-1811-7834-bfd0-f43614645191",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

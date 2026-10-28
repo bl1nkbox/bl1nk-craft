@@ -1,0 +1,42 @@
+{
+  "$craft": {
+    "referenceId": "019f0053-011e-7314-b1be-ca791cac0516"
+  },
+  "name": "Element Sovereign",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/f493ad0c-1fb1-42cf-8c01-6d495868ea76",
+    "generation": {
+      "prompt": "A bold graphic symbol representing \"Element Sovereign,\" centered on a solid black background. The symbol is a dynamic, abstract fusion of four elemental forces—jagged lightning bolts, swirling fluid arcs, sharp crystalline shards, and flickering flame tongues—all converging into a singular, powerful central core. The entire composition is enclosed within a stylized, thick denim-blue square outline. The design utilizes sharp, aggressive angles and a sense of explosive energy emanating from the center. No text, no labels, no watermarks. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:59:07.237Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Spend 3 Mana and choose Fire, Cold, Lightning, or Acid. For 1 minute you have resistance to that damage type, and you deal +1 damage of that type on attacks and damaging feats.",
+  "xpCost": 22,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You call one element into your body for a minute. You resist it and your hits carry it.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "element-mantle",
+      "referenceId": "019f0052-effb-7164-bf0f-b1da6fad897c",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "element-lance",
+      "referenceId": "019f0052-fa92-7230-b0b8-4f512d7f6506",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Mana"
+}

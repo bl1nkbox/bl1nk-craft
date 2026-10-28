@@ -1,0 +1,27 @@
+{
+  "name": "Corrosion Beam (50 ft line)",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/28527e57-23fa-4fb1-9a42-db177d301646",
+    "generation": {
+      "prompt": "A bold graphic symbol representing a \"Corrosion Beam,\" featuring a stylized, jagged beam of corrosive energy blasting forward from a central circular core. The beam is composed of sharp, aggressive shards and splinters of acid-green and deep red, creating a sense of violent chemical erosion and directional force. The entire symbol is centered within a thick, stylized denim blue square outline, set against a solid, void-black background. Below the symbol, a clean, classic Roman numeral \"X\" is positioned. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:54:49.838Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Acid damage, 50 ft line, 30 ft range, Might Save, half damage on a successful save. Targets that fail have their Defense reduced by 1 until the start of your next turn.",
+  "xpCost": 25,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Corrosion Beam (50 ft line): a Mana-powered feat. 2 Acid damage, 50 ft line, 30 ft range, Might Save, half damage on a successful save. Targets that fail have their Defense reduced by 1 until the start of your next turn. Costs 2 Mana per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "corrosion-beam-30-ft-line",
+      "referenceId": "019edd4c-285e-7654-8bc8-7b057a61e5ff",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

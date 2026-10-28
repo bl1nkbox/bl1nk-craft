@@ -1,0 +1,42 @@
+{
+  "$craft": {
+    "referenceId": "019f000c-7d92-75c4-996d-4fcc3f14c3df"
+  },
+  "name": "Personal Barrier",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/9bcd552d-8a01-4888-af52-663e94ceabd5",
+    "generation": {
+      "prompt": "A graphic illustration of a \"Personal Barrier,\" depicted as a stylized geometric symbol of a glowing spherical energy shield protecting a central core. The symbol is composed of sharp, interlocking shards and concentric rings of force, radiating outward in a defensive burst. The entire emblem is centered within a bold, stylized denim-blue square outline, set against a stark, solid black background. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:59:07.237Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Spend 1 Mana to gain +2 Defense until the start of your next turn.",
+  "xpCost": 2,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "barrier-dome",
+      "referenceId": "019f000c-8b62-7884-875a-b58fa0a590f6",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "ward-ally",
+      "referenceId": "019f000c-92f5-7f5c-9de4-c06f83f2627d",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Core active defense.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 1,
+  "actionEconomy": "Free Action, Once per turn",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Mana"
+}

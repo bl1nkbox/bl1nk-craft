@@ -1,0 +1,36 @@
+{
+  "name": "Restrained Hex",
+  "tags": [
+    "combat",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/fb67639d-dc70-4d0d-90f3-04f6cf07ccdb",
+    "generation": {
+      "prompt": "A minimalist conceptual icon representing a \"Restrained Hex.\" The composition features a stylized human silhouette or a clenched fist being tightly bound by jagged, geometric magical chains and interlocking arcane shackles. The focus is on the tension of the restraint, using sharp angles and clean silhouettes to convey a feeling of immobilization and control. Centered composition, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:32:11.057Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Might Save or Restrained until the end of its next turn, 30 ft range.",
+  "xpCost": 4,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "greater-restrained-hex",
+      "referenceId": "019edd4d-12de-773c-a39c-0aaaa72668f6",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "mass-restrained-hex",
+      "referenceId": "019edd4d-2f4f-790c-89bb-6f1ae35e0dff",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Restrained Hex: a Mana-powered feat. Might Save or Restrained until the end of its next turn, 30 ft range. Costs 1 Mana per use.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "9d5e5732-450f-47be-b3f5-0e48806f8d06"
+  },
+  "cost": 750,
+  "kind": "Worn",
+  "name": "Overdrive Helm",
+  "slot": "Head",
+  "stat": "Might",
+  "tags": [
+    "head",
+    "headwear"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/f9ff0ba4-725a-4888-974b-cfae4159de54",
+    "generation": {
+      "prompt": "Anime digital art of the Overdrive Helm, a heavy sci-fi plated combat helmet centered on a plain black background. The helmet features a glowing, narrow red visor and exposed, glowing circuitry conduits running across the crown of the head. The design is bulky, with reinforced plating extending down to a heavy, thick neck guard. Clean dark ink linework, bold cel shading, and high-contrast flat color blocks. Product-shot framing, dimensional form, emphasizing the matte metallic texture of the armor and the luminescence of the red energy conduits. No text, logos, or watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T17:32:31.603Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +1 Might.",
+  "rarity": "Rare",
+  "setting": "Sci-Fi",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "Plated combat helmet with a red visor and circuitry conduits running bare across the crown. Heavy on the neck, and it muffles sound.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 1,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

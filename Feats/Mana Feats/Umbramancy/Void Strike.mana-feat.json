@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "56d90450-523f-4d99-85ff-dfc554ff15db"
+  },
+  "name": "Void Strike",
+  "tags": [
+    "umbramancy",
+    "shadow",
+    "ranged"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/e72417ce-3ccb-4000-8639-7ac2481bce90",
+    "generation": {
+      "prompt": "A flat vector icon of \"Void Strike,\" depicting a stylized, sharp bolt of void energy piercing through a simplified humanoid silhouette. The composition is centered and minimalist, using bold simple shapes and clean linework. The design is lineless with high contrast, featuring a solid indigo-violet symbol set against a near-black background. Flat color only, no gradients, no glow, no shadows. no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "60 ft",
+  "effect": "5 Magic damage, 60 ft range, attack roll. On a hit, Wit Save or Frightened until the end of its next turn.",
+  "xpCost": 51,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You put raw void energy through one target.",
+  "resourceCost": 6,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "shadow-blast",
+      "referenceId": "5b0db99b-997e-457a-a3aa-c3e3a4f2a185",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Rogue",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/1b5cdb2f-15bd-40c5-bd5a-634933d73569/images/5fc59548-da8b-4284-8dd5-b4e037b18a4c",
+    "focalPoint": {
+      "x": 0.5207468480668627,
+      "y": 0.2784145905386245
+    },
+    "generation": {
+      "prompt": "A cinematic character portrait of a mysterious betrayal. A cloaked figure stands in a dimly lit medieval alleyway, their face obscured by a deep cowl and a jagged metal mask, leaving only a pair of piercing, predatory eyes visible. The figure is poised in a menacing crouch, a serrated obsidian dagger gleaming with a faint, toxic green luminescence. In the background, the silhouette of a bustling city street is blurred by a thick, swirling fog. High-contrast chiaroscuro lighting casts long, dramatic shadows, emphasizing a mood of paranoia and impending danger. Rich textures of worn leather, tarnished silver, and damp cobblestones. Digital painting with a gritty, dark fantasy aesthetic, sharp focus on the weapon and eyes, moody atmospheric depth. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-13T23:15:56.174Z"
+    }
+  },
+  "description": "An NPC of the DM's choice becomes Hostile toward you. You don't know the identity of this NPC until they or someone else reveals it. Nothing less than a Wish spell or divine intervention can end the NPC's hostility toward you."
+}

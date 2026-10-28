@@ -1,0 +1,38 @@
+{
+  "name": "Suppress Poison",
+  "tags": [
+    "vitakinesis",
+    "life",
+    "healing"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/1e77fdcc-76f5-4308-9665-142678325881",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized hand pressing down upon a jagged, crystalline poison droplet, symbolizing the neutralization of toxins. Lineless design using bold simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "Touch",
+  "effect": "Restore 4 Health to one creature you touch. The target is no longer Poisoned.",
+  "xpCost": 25,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "revitalizing-touch",
+      "referenceId": "5984fe60-cb93-45b1-b388-fbb79c4cb924",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You neutralise toxins inside somebody by touch.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "antidote",
+      "referenceId": "b500a52d-4b29-44cb-93cd-0bb6800079ab",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

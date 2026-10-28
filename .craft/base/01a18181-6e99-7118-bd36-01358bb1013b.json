@@ -1,0 +1,33 @@
+{
+  "name": "Frost Restrained Bolt I",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/0181913f-8d7b-4d22-8850-dff799578b9e",
+    "generation": {
+      "prompt": "A graphic symbol representing a \"Frost Restrained Bolt,\" centered within a stylized denim blue square outline against a solid black background. The symbol consists of a central glowing orb of cold energy, from which sharp, jagged crystalline shards and frozen bolts of ice explode outward in a dynamic, radial composition. The shards are a mix of warm off-white and pale blue, creating a sense of freezing kinetic energy. Below the symbol, a clean Roman numeral \"I\" is centered. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:54:49.838Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "1 Cold damage, 30 ft range, attack roll. On hit applies Restrained until the end of its next turn.",
+  "xpCost": 4,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "frost-restrained-bolt-ii",
+      "referenceId": "019edd4c-5f4b-7b8c-93ba-94f323d7f79c",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Frost Restrained Bolt I: a Mana-powered feat. 1 Cold damage, 30 ft range, attack roll. On hit applies Restrained until the end of its next turn. Costs 2 Mana per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "frost-bolt-i",
+      "referenceId": "019edd48-4f02-7904-8358-894e9656a088",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

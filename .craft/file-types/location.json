@@ -1,0 +1,334 @@
+{
+  "fileTypeId": "01a18181-602b-702c-9b21-c4520cfbcba7",
+  "slug": "location",
+  "name": "Location",
+  "contentType": "json",
+  "designation": "location",
+  "schemaHash": "0ce3f19f-495b-0558-86d3-1c1f3d1322cb",
+  "schema": {
+    "type": "object",
+    "required": [
+      "name"
+    ],
+    "properties": {
+      "name": {
+        "type": "string",
+        "title": "Name",
+        "minLength": 1
+      },
+      "type": {
+        "type": "string"
+      },
+      "image": {
+        "type": "object",
+        "title": "Image",
+        "format": "image",
+        "properties": {
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "focalPoint": {
+            "type": "object",
+            "properties": {
+              "x": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              },
+              "y": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              }
+            }
+          },
+          "generation": {
+            "type": "object",
+            "properties": {
+              "error": {
+                "type": "string"
+              },
+              "prompt": {
+                "type": "string"
+              },
+              "status": {
+                "enum": [
+                  "generating",
+                  "success",
+                  "error"
+                ],
+                "type": "string"
+              },
+              "startedAt": {
+                "type": "string"
+              },
+              "finishedAt": {
+                "type": "string"
+              }
+            }
+          },
+          "overlayUrl": {
+            "type": "string",
+            "format": "uri"
+          }
+        }
+      },
+      "notes": {
+        "type": "string"
+      },
+      "threat": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "atmosphere": {
+        "type": "string"
+      },
+      "dangerLevel": {
+        "type": "number"
+      },
+      "description": {
+        "type": "string",
+        "title": "Description",
+        "format": "textarea"
+      }
+    }
+  },
+  "layout": {
+    "root": "page",
+    "elements": {
+      "hero": {
+        "type": "ImageHeader",
+        "props": {
+          "src": {
+            "$state": "/image"
+          },
+          "title": {
+            "$state": "/name"
+          },
+          "subtitle": {
+            "$state": "/type"
+          },
+          "className": null,
+          "aspectRatio": "video"
+        },
+        "children": []
+      },
+      "page": {
+        "type": "Stack",
+        "props": {
+          "gap": "lg",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": "rgba(8,11,20,.5)",
+          "justify": "start",
+          "rounded": "xl",
+          "className": "min-h-screen p-4 md:p-8",
+          "direction": "vertical"
+        },
+        "children": [
+          "hero",
+          "overview-grid",
+          "description-card",
+          "danger-threat-card"
+        ]
+      },
+      "notes-card": {
+        "type": "Card",
+        "props": {
+          "title": "Notes",
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#2b3a5c",
+          "description": null
+        },
+        "children": [
+          "notes-text"
+        ]
+      },
+      "notes-text": {
+        "type": "Markdown",
+        "props": {
+          "color": "#F8F8FC",
+          "content": {
+            "$state": "/notes"
+          },
+          "className": null
+        },
+        "children": []
+      },
+      "overview-grid": {
+        "type": "Grid",
+        "props": {
+          "gap": "md",
+          "bgColor": null,
+          "columns": 2,
+          "rounded": null,
+          "className": null
+        },
+        "children": [
+          "atmosphere-card",
+          "notes-card"
+        ]
+      },
+      "threat-badges": {
+        "type": "BadgeList",
+        "props": {
+          "color": "#9CA3AF",
+          "items": {
+            "$state": "/threat"
+          },
+          "options": null,
+          "variant": "secondary",
+          "className": null,
+          "fileTypeSlug": null,
+          "pageTypeSlug": null
+        },
+        "children": []
+      },
+      "threat-heading": {
+        "type": "Heading",
+        "props": {
+          "text": "Threats",
+          "color": "#F8F8FC",
+          "level": "h3",
+          "className": null
+        },
+        "children": []
+      },
+      "threat-section": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": null,
+          "justify": "start",
+          "rounded": null,
+          "className": null,
+          "direction": "vertical"
+        },
+        "visible": {
+          "$state": "/threat"
+        },
+        "children": [
+          "threat-heading",
+          "threat-badges"
+        ]
+      },
+      "atmosphere-card": {
+        "type": "Card",
+        "props": {
+          "title": "Atmosphere",
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#2b3a5c",
+          "description": null
+        },
+        "children": [
+          "atmosphere-text"
+        ]
+      },
+      "atmosphere-text": {
+        "type": "Markdown",
+        "props": {
+          "color": "#F8F8FC",
+          "content": {
+            "$state": "/atmosphere"
+          },
+          "className": null
+        },
+        "children": []
+      },
+      "description-card": {
+        "type": "Card",
+        "props": {
+          "title": "Description",
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#2b3a5c",
+          "description": null
+        },
+        "children": [
+          "description-text"
+        ]
+      },
+      "description-text": {
+        "type": "Markdown",
+        "props": {
+          "color": "#F8F8FC",
+          "content": {
+            "$state": "/description"
+          },
+          "className": null
+        },
+        "children": []
+      },
+      "dangerlevel-scale": {
+        "type": "Progress",
+        "props": {
+          "max": 10,
+          "color": "#8B5CF6",
+          "label": "Danger Level",
+          "value": {
+            "$state": "/dangerLevel"
+          },
+          "className": null,
+          "showValue": true,
+          "trackColor": "rgba(5,8,16,.6)"
+        },
+        "visible": {
+          "$state": "/dangerLevel"
+        },
+        "children": []
+      },
+      "danger-threat-card": {
+        "type": "Card",
+        "props": {
+          "title": "Danger & Threats",
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#2b3a5c",
+          "description": "Scale: 1 = safe, 10 = lethal"
+        },
+        "children": [
+          "danger-threat-stack"
+        ]
+      },
+      "danger-threat-stack": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": null,
+          "justify": "start",
+          "rounded": null,
+          "className": null,
+          "direction": "vertical"
+        },
+        "children": [
+          "dangerlevel-scale",
+          "threat-section"
+        ]
+      }
+    }
+  },
+  "imageStyleInstructions": "Fantasy digital art, lineless, bold flat shapes, high contrast. Scenic cover art: wide establishing shot of the place, strong sense of scale and mood. Palette, these exact colors only: flat #0F1115 near-black ground, lit by #6366F1 indigo with #4C4A9E deep-indigo shadows and cool desaturated mid-tones, plus one warm #E8A33D amber rim light along a single edge covering no more than 10% of the frame. No fourth hue, no glow, no gradient washes.",
+  "showCoverImage": true,
+  "creationFlow": null
+}

@@ -1,0 +1,41 @@
+{
+  "$craft": {
+    "referenceId": "ae29f112-2ff8-4f90-8176-923be38c4aa9"
+  },
+  "name": "Gravity Inversion",
+  "tags": [
+    "reality-warping",
+    "reality",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/2d80834c-2f37-4577-be11-e4e8811d030f",
+    "generation": {
+      "prompt": "Flat vector icon of a gravity inversion symbol, featuring a bold, lineless composition of an upward-pointing arrow intersecting a series of concentric semi-circles and floating geometric shards, conveying a sudden upward force. High contrast, two-tone palette consisting of a solid indigo-violet symbol centered on a near-black background. Simple bold shapes, flat color only, no gradients, no glow, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "3 Physical damage, 15 ft cube, 30 ft range, Might Save, half damage on a successful save. Targets that fail are also Prone until the end of their next turn.",
+  "xpCost": 23,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "gravity-shift",
+      "referenceId": "2ea7b2d8-ac81-4847-bf2f-844537f8d3de",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You turn gravity upside down inside a column, throwing everything in it against the ceiling and back down.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "gravity-well",
+      "referenceId": "03d87378-804c-4dc5-b1ce-c7f199e47bc4",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

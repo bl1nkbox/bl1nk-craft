@@ -1,0 +1,23 @@
+{
+  "$craft": {
+    "referenceId": "019ee2d5-10a1-7330-8653-6c17681c0ce2"
+  },
+  "name": "Cataclysmic Presence",
+  "rank": "S+",
+  "effect": "Mass fear + stun",
+  "featRank": 0.75,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, all enemies within 40 ft save vs 13 or Frightened and Stunned (1 turn).",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

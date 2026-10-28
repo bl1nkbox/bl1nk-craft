@@ -1,0 +1,30 @@
+{
+  "$craft": {
+    "referenceId": "019edd4e-0a3e-7a60-ba21-a75555ea89f5"
+  },
+  "name": "Mirage",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/ac01e346-758e-45d4-aa4c-790b3e758cca",
+    "generation": {
+      "prompt": "A bold graphic symbol representing \"Mirage,\" depicting a shimmering, fractured mirror or a stylized refracting prism that splits into echoing, ghost-like silhouettes. The design is centered and symmetrical, composed of sharp, geometric shards and concentric rings that suggest a ripple of distorted reality. The symbol is encased within a thick, stylized blue square outline, set against a solid, deep black background. Below the symbol, a clean Roman numeral \"X\" is centered. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:54:49.838Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Create a minor illusion (disguise self or a 5 ft cube) for 1 minute.",
+  "xpCost": 10,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "mirage-sustained",
+      "referenceId": "019edd4e-3a25-7f24-9702-8720ba3920de",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Mirage: a Mana-powered feat. Create a minor illusion (disguise self or a 5 ft cube) for 1 minute. Costs 3 Mana per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

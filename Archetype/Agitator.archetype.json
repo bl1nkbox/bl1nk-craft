@@ -1,0 +1,53 @@
+{
+  "$craft": {
+    "referenceId": "9b0cda74-88dd-434f-9acd-c4d0de85e492"
+  },
+  "name": "Agitator",
+  "genre": "Cyberpunk",
+  "rarity": "Uncommon",
+  "playsLike": "You hijack billboards and speakers and turn the crowd against the corporations. People listen when you talk.\n\nStarting feats, pick two: Hijack Screens, Rousing Speech or Street Mob.\n\nThis archetype uses the Charmed Field and Frightened Field branches.",
+  "description": "Agitators stir up the poor districts against the megacorps that own them. They broadcast from stolen screens and can fill a street with angry people in an hour.",
+  "lieIncrease": 0,
+  "witIncrease": 1,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "hijack-screens",
+      "referenceId": "01a0dcf4-8db3-70e6-abd3-035d0a9847d7",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "rousing-speech",
+      "referenceId": "01a0dcf4-8db3-70e6-abd3-07b1e9ae1a95",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "street-mob",
+      "referenceId": "01a0dcf4-8db3-70e6-abd3-0898659d9829",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Wit, +10 Energy, +1 Influence, +1 Influence (Persuade)",
+  "energyIncrease": 10,
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 1,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 1,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

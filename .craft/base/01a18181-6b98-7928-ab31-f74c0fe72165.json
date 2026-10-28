@@ -1,0 +1,31 @@
+{
+  "name": "Rallying Cry (3 allies)",
+  "tags": [
+    "toughness",
+    "endurance"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/2b3631d7-06fb-44fe-912d-e34dabf264ba",
+    "generation": {
+      "prompt": "A flat vector icon depicting a stylized warrior's silhouette in a powerful, shouting pose with a wide-open mouth and an arm raised high to signal a charge. Radiating from the figure are three sharp, symmetrical sonic wave arcs that symbolize the rallying cry reaching three allies. The composition is centered and minimalist, focusing on the energy of leadership and toughness. No text, no labels, no watermarks. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "A rallying shout that pulls the whole line together, up to 3 allies gain +1 on attack rolls and saves until the start of your next turn, melee.",
+  "xpCost": 20,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Rallying Cry (3 allies): a Stamina-powered feat. A rallying shout that pulls the whole line together, up to 3 allies gain +1 on attack rolls and saves until the start of your next turn, melee. Costs 3 Stamina per use.",
+  "resourceCost": 3,
+  "actionEconomy": "2 Actions",
+  "prerequisites": [
+    {
+      "slug": "second-wind-iii",
+      "referenceId": "019edd2c-11ef-7aa8-a709-967e9449c81c",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

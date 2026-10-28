@@ -1,0 +1,36 @@
+{
+  "$craft": {
+    "referenceId": "019edd4b-a60a-73c0-bc3b-b0bbde8854ad"
+  },
+  "name": "Flame Burst (10 ft cube)",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/1c03fb57-cdb6-4f9b-a7f2-742202016276",
+    "generation": {
+      "prompt": "A stylized graphic symbol representing \"Flame Burst,\" depicting a centralized explosion of sharp, geometric fire shards and radiating energy spikes bursting outward from a core circle. The symbol is enclosed within a clean, square blue outline, set against a solid black background. A bold Roman numeral \"X\" is positioned centered beneath the symbol. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:54:49.838Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Fire damage, 10 ft cube, 30 ft range, Might Save, half damage on a successful save. Targets that fail are also Burning for up to 3 turns.",
+  "xpCost": 10,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "flame-burst-20-ft-cube",
+      "referenceId": "019edd4b-b173-7dd8-a442-0cd14c9d2782",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Flame Burst (10 ft cube): a Mana-powered feat. 2 Fire damage, 10 ft cube, 30 ft range, Might Save, half damage on a successful save. Targets that fail are also Burning for up to 3 turns. Costs 2 Mana per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "flame-bolt-ii",
+      "referenceId": "019edd48-2c5c-7a58-b9ff-5c71bd412479",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

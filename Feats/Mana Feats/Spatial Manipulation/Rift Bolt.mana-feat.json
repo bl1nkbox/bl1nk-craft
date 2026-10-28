@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "b8022170-1a85-47fc-8324-859c9aaefe1b"
+  },
+  "name": "Rift Bolt",
+  "tags": [
+    "spatial-manipulation",
+    "space",
+    "ranged"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/efe61d54-c594-4bc4-a72c-8fb8b980a9f5",
+    "generation": {
+      "prompt": "Flat vector icon of a \"Rift Bolt,\" featuring a sharp, stylized beam of spatial energy slicing through a fractured void. The composition uses bold, simple shapes to depict a jagged streak of power tearing through a geometric tear in space. High contrast, lineless design. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat colors only, no glow, no gradients, no shading. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "60 ft",
+  "effect": "2 Magic damage, 60 ft range, attack roll.",
+  "xpCost": 7,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "shunt-strike",
+      "referenceId": "bbd808d0-21e1-4596-8370-e885a16cecb2",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You project a beam of spatial energy at one target.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

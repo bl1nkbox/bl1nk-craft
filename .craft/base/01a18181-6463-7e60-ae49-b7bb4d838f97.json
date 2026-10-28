@@ -1,0 +1,31 @@
+{
+  "name": "Fire Spark",
+  "tags": [
+    "fire",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/fc6c04ea-90ce-4779-9162-f9514ac2dbc6",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized spark of fire, depicted as a sharp, minimalist flame with dynamic trailing streaks to suggest a projectile being thrown. Lineless design using bold, simple geometric shapes. High contrast composition featuring a solid indigo-violet symbol centered on a near-black background. Flat colors only, no gradients, no glow, no shading. no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Fire damage, 30 ft range, attack roll.",
+  "xpCost": 5,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "firestorm",
+      "referenceId": "2f4be3f7-8b3b-4a8d-a477-688d63a6cc97",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You can call a small flame and throw it at what you want burned.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

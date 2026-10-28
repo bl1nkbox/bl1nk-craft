@@ -1,0 +1,33 @@
+{
+  "name": "Chief Engineer",
+  "tags": [
+    "engineering",
+    "leadership"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/5273aac1-4002-4520-a3b0-68322e86cafd",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized gear intertwined with a command baton or a laurel wreath, symbolizing technical mastery and leadership. Lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:19:57.344Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Passive. Permanent +3 Knowledge and +1 Influence (Persuade).",
+  "xpCost": 16,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You run the whole system and everyone defers to you about it.",
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "prerequisites": [
+    {
+      "slug": "engineer",
+      "referenceId": "f9a8a431-f371-47eb-bd46-f08c77ab7197",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "persuadeIncrease": 1,
+  "resourceCategory": "Energy",
+  "knowledgeIncrease": 3
+}

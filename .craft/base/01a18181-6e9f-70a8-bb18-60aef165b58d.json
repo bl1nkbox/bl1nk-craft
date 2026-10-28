@@ -1,0 +1,32 @@
+{
+  "name": "Bonded Beast",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/27cb4dbf-8d20-4e52-b473-6a78b81e1e9a",
+    "generation": {
+      "prompt": "A powerful, loyal wolf-like creature with thick, rugged fur and a lean, muscular build, standing in a protective, alert stance. The beast has sharp claws and a predatory silhouette, radiating a sense of fierce devotion and strength. Set against a stark, solid black background, the creature is framed within a stylized red square outline. Below the creature, a bold Roman numeral \"X\" is centered. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no accidental text, no logo, watermark, label, or typography.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:48:19.284Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Call your trained beast companion to a space within 30ft for 1 minute. Its stat block is Bonded Beast in Creatures/Summons. It has 8 Health, Defense 9, Might +2, Finesse +1, Wit -1, 40ft move, and a bite or claw attack for 1 Physical damage. It acts on your turn and does what you tell it. You can only have one bonded beast at a time.",
+  "xpCost": 12,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "pack-flank",
+      "referenceId": "019effdc-bcfb-7018-ae3b-2cd9ebde5a42",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "guard-animal",
+      "referenceId": "019effdc-bf25-7e6c-a511-237761ad65ac",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "A physical companion with fixed combat stats.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

@@ -1,0 +1,36 @@
+{
+  "$craft": {
+    "referenceId": "019edd4b-3633-7ccc-940f-f8f439d383f0"
+  },
+  "name": "Flame Spread (2 targets)",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/f8227033-738c-4e7b-ba9b-b229482785e5",
+    "generation": {
+      "prompt": "A bold graphic symbol representing \"Flame Spread,\" depicting two diverging, sharp jagged streaks of fire erupting from a central circular core, evoking a dual-target magical blast. The composition is centered and symmetrical, enclosed within a stylized denim-blue square outline. Below the central symbol, a bold Roman numeral \"X\" is prominently displayed. The entire image is set against a solid, deep black background. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:54:49.838Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Fire damage, up to 2 targets, 30 ft range, attack roll. Targets hit must pass a Finesse Save or be Burning for up to 3 turns.",
+  "xpCost": 7,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "flame-spread-3-targets",
+      "referenceId": "019edd4b-3df0-7e4c-a6f5-5c18993f68eb",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Flame Spread (2 targets): a Mana-powered feat. 2 Fire damage, up to 2 targets, 30 ft range, attack roll. Targets hit must pass a Finesse Save or be Burning for up to 3 turns. Costs 2 Mana per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "flame-bolt-ii",
+      "referenceId": "019edd48-2c5c-7a58-b9ff-5c71bd412479",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

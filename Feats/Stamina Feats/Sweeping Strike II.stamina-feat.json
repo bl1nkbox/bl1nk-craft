@@ -1,0 +1,60 @@
+{
+  "$craft": {
+    "referenceId": "019edd28-2835-740c-ac62-9c73f255a733"
+  },
+  "name": "Sweeping Strike II",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/d3cbed02-87a5-48ed-9bc3-d7291bd326f5",
+    "generation": {
+      "prompt": "A minimalist vector icon depicting a stylized warrior's blade performing a wide, powerful horizontal arc. The composition focuses on a sharp, curved blade silhouette cutting across the frame, conveying momentum and a sweeping motion. Two-tone palette: a solid indigo-violet symbol on a near-black background. Flat color only, no glow, no gradients, no shading. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "3 Physical damage, melee, attack roll. On hit, Finesse Save or the target suffers Sunder until the start of your next turn.",
+  "xpCost": 4,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "sweeping-strike-iii",
+      "referenceId": "019edd28-337e-778c-a2ec-82eb2e7f1145",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "sweeping-throw",
+      "referenceId": "019edd28-cb07-7160-ad72-7d6d0e4116bf",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "sweeping-spread-2-targets",
+      "referenceId": "019edd29-a795-7630-84c4-afd7cc52d4e3",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "sweeping-burst-10-ft-cube",
+      "referenceId": "019edd2a-1e49-77f0-892b-98109784434d",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "sweeping-charge-30-ft-line",
+      "referenceId": "019edd2a-6bd1-712c-af0f-ecdbc230a563",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Sweeping Strike II: a Stamina-powered feat. 3 Physical damage, melee, attack roll. On hit, Finesse Save or the target suffers Sunder until the start of your next turn. Costs 3 Stamina per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "sweeping-strike-i",
+      "referenceId": "019edd28-2396-728c-b84a-346634c8a2d5",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

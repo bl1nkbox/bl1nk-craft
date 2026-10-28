@@ -1,0 +1,30 @@
+{
+  "$craft": {
+    "referenceId": "019edd4f-2e35-705c-8361-392d0c1738e3"
+  },
+  "name": "Frost Beam (80 ft line)",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/46ce5367-891a-4e49-b129-0e773884bd39",
+    "generation": {
+      "prompt": "A bold graphic illustration of a \"Frost Beam\" mana ability. A central, brilliant off-white core erupts into a powerful, linear blast of freezing energy and jagged ice shards that streak outward in a sharp, focused line. The composition is symmetrical and explosive, with crystalline shards of ice and frozen fragments radiating from the center. The entire scene is contained within a stylized, thick denim-blue square border, set against a solid, deep black background. No text, no labels, no watermarks. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:54:49.838Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Cold damage, 80 ft line, 30 ft range, Might Save, half damage on a successful save. Targets that fail are chilled, losing half their movement until the start of your next turn.",
+  "xpCost": 35,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Frost Beam (80 ft line): a Mana-powered feat. 2 Cold damage, 80 ft line, 30 ft range, Might Save, half damage on a successful save. Targets that fail are chilled, losing half their movement until the start of your next turn. Costs 2 Mana per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "frost-beam-50-ft-line",
+      "referenceId": "019edd4e-fb5c-734c-9ec7-ef2ab9e1c770",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

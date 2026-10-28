@@ -1,0 +1,23 @@
+{
+  "$craft": {
+    "referenceId": "019ee2d1-c074-7b6c-bd30-d11f71574841"
+  },
+  "name": "Amphibious",
+  "rank": "F",
+  "effect": "Breathes air and water; swim speed equal to its Move",
+  "featRank": 0.1,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

@@ -1,0 +1,30 @@
+{
+  "$craft": {
+    "referenceId": "019edd2a-6bd1-712c-af0f-ecdbc230a563"
+  },
+  "name": "Sweeping Charge (30 ft line)",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/31cb2eb0-b91a-4051-a3f7-49d886cdda5a",
+    "generation": {
+      "prompt": "A bold graphic illustration of a powerful \"Sweeping Beam\" attack. A central focal point erupts into a violent, linear explosion of kinetic energy and physical force, extending outward in a sharp, destructive 30-foot line. The composition is symmetrical and aggressive, featuring jagged shards of energy and shockwaves slicing through the air. The energy is depicted as a piercing beam of force with high-contrast impact lines. Set against a solid black background, the entire scene is enclosed within a stylized, thick red square border. At the bottom center, a bold Roman numeral \"X\" is positioned. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:48:19.284Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "Dash 30 ft in a straight line, striking everything in your path. 3 Physical damage, 30 ft line, Might Save, half damage on a successful save. Targets that fail are left open. The next ally to attack them before your next turn has Advantage.",
+  "xpCost": 24,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Sweeping Charge (30 ft line): a Stamina-powered feat. Dash 30 ft in a straight line, striking everything in your path. 3 Physical damage, 30 ft line, Might Save, half damage on a successful save. Targets that fail are left open. The next ally to attack them before your next turn has Advantage. Costs 3 Stamina per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "sweeping-strike-ii",
+      "referenceId": "019edd28-2835-740c-ac62-9c73f255a733",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

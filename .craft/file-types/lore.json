@@ -1,0 +1,412 @@
+{
+  "fileTypeId": "01a18181-602c-77c4-8304-f40cc856432a",
+  "slug": "lore",
+  "name": "Lore",
+  "contentType": "json",
+  "designation": null,
+  "schemaHash": "a81e1b30-f03e-f5cf-8a0f-3b28fad97c07",
+  "schema": {
+    "type": "object",
+    "required": [
+      "name"
+    ],
+    "properties": {
+      "name": {
+        "type": "string",
+        "title": "Name",
+        "minLength": 1
+      },
+      "tags": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "type": {
+        "type": "string"
+      },
+      "image": {
+        "type": "object",
+        "title": "Image",
+        "format": "image",
+        "properties": {
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "focalPoint": {
+            "type": "object",
+            "properties": {
+              "x": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              },
+              "y": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              }
+            }
+          },
+          "generation": {
+            "type": "object",
+            "properties": {
+              "error": {
+                "type": "string"
+              },
+              "prompt": {
+                "type": "string"
+              },
+              "status": {
+                "enum": [
+                  "generating",
+                  "success",
+                  "error"
+                ],
+                "type": "string"
+              },
+              "startedAt": {
+                "type": "string"
+              },
+              "finishedAt": {
+                "type": "string"
+              }
+            }
+          },
+          "overlayUrl": {
+            "type": "string",
+            "format": "uri"
+          }
+        }
+      },
+      "description": {
+        "type": "string",
+        "title": "Description",
+        "format": "textarea"
+      }
+    }
+  },
+  "layout": {
+    "root": "page",
+    "elements": {
+      "body": {
+        "type": "Card",
+        "props": {
+          "title": null,
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#2b3a5c",
+          "description": null
+        },
+        "children": [
+          "body-stack"
+        ]
+      },
+      "card": {
+        "type": "Card",
+        "props": {
+          "title": null,
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": null,
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#2b3a5c",
+          "description": null
+        },
+        "children": [
+          "grid"
+        ]
+      },
+      "grid": {
+        "type": "Grid",
+        "props": {
+          "gap": "md",
+          "bgColor": null,
+          "columns": 3,
+          "rounded": null,
+          "className": null
+        },
+        "children": [
+          "title-block",
+          "type-section",
+          "tags-section"
+        ]
+      },
+      "hero": {
+        "type": "ImageHeader",
+        "props": {
+          "src": {
+            "$state": "/image"
+          },
+          "title": {
+            "$state": "/name"
+          },
+          "subtitle": {
+            "$state": "/type"
+          },
+          "className": null,
+          "aspectRatio": "video"
+        },
+        "visible": {
+          "$state": "/image"
+        },
+        "children": []
+      },
+      "page": {
+        "type": "Stack",
+        "props": {
+          "gap": "lg",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": "rgba(8,11,20,.5)",
+          "justify": "start",
+          "rounded": "xl",
+          "className": "min-h-screen p-4 md:p-8",
+          "direction": "vertical"
+        },
+        "children": [
+          "hero-frame",
+          "card",
+          "body"
+        ]
+      },
+      "type-text": {
+        "type": "Markdown",
+        "props": {
+          "color": "#F8F8FC",
+          "content": {
+            "$state": "/type"
+          },
+          "className": null
+        },
+        "children": []
+      },
+      "body-stack": {
+        "type": "Stack",
+        "props": {
+          "gap": "lg",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": null,
+          "justify": "start",
+          "rounded": "xl",
+          "className": null,
+          "direction": "vertical"
+        },
+        "children": [
+          "separator-top",
+          "content-grid"
+        ]
+      },
+      "hero-frame": {
+        "type": "Card",
+        "props": {
+          "title": null,
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#2b3a5c",
+          "description": null
+        },
+        "visible": {
+          "$state": "/image"
+        },
+        "children": [
+          "hero"
+        ]
+      },
+      "type-badge": {
+        "type": "Badge",
+        "props": {
+          "text": {
+            "$state": "/type"
+          },
+          "color": "#9CA3AF",
+          "variant": "outline",
+          "className": null
+        },
+        "visible": {
+          "$state": "/type"
+        },
+        "children": []
+      },
+      "main-column": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": null,
+          "justify": "start",
+          "rounded": "xl",
+          "className": "col-span-2",
+          "direction": "vertical"
+        },
+        "children": [
+          "description-section"
+        ]
+      },
+      "tags-badges": {
+        "type": "BadgeList",
+        "props": {
+          "color": "#9CA3AF",
+          "items": {
+            "$state": "/tags"
+          },
+          "options": null,
+          "variant": "secondary",
+          "className": null,
+          "fileTypeSlug": null,
+          "pageTypeSlug": null
+        },
+        "children": []
+      },
+      "title-block": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "wrap": false,
+          "align": "start",
+          "bgColor": "rgba(8,11,20,.5)",
+          "justify": "start",
+          "rounded": "xl",
+          "className": "border-2 p-6",
+          "direction": "vertical"
+        },
+        "children": [
+          "name-heading",
+          "type-badge"
+        ]
+      },
+      "content-grid": {
+        "type": "Grid",
+        "props": {
+          "gap": "lg",
+          "bgColor": null,
+          "columns": 1,
+          "rounded": "xl",
+          "className": null
+        },
+        "children": [
+          "main-column",
+          "sidebar-column"
+        ]
+      },
+      "name-heading": {
+        "type": "Heading",
+        "props": {
+          "text": {
+            "$state": "/name"
+          },
+          "color": "#F8F8FC",
+          "level": "h1",
+          "className": null
+        },
+        "children": []
+      },
+      "tags-section": {
+        "type": "Card",
+        "props": {
+          "title": "Tags",
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#2b3a5c",
+          "description": null
+        },
+        "visible": {
+          "$state": "/tags"
+        },
+        "children": [
+          "tags-badges"
+        ]
+      },
+      "type-section": {
+        "type": "Card",
+        "props": {
+          "title": "Classification",
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#2b3a5c",
+          "description": null
+        },
+        "visible": {
+          "$state": "/type"
+        },
+        "children": [
+          "type-text"
+        ]
+      },
+      "separator-top": {
+        "type": "Separator",
+        "props": {
+          "className": null,
+          "orientation": "horizontal"
+        },
+        "children": []
+      },
+      "sidebar-column": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": null,
+          "justify": "start",
+          "rounded": "xl",
+          "className": "col-span-1",
+          "direction": "vertical"
+        },
+        "children": []
+      },
+      "description-text": {
+        "type": "Markdown",
+        "props": {
+          "color": "#F8F8FC",
+          "content": {
+            "$state": "/description"
+          },
+          "className": null
+        },
+        "visible": {
+          "$state": "/description"
+        },
+        "children": []
+      },
+      "description-section": {
+        "type": "Card",
+        "props": {
+          "title": "Lore",
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#2b3a5c",
+          "description": "The record, legend, or historical account."
+        },
+        "visible": {
+          "$state": "/description"
+        },
+        "children": [
+          "description-text"
+        ]
+      }
+    }
+  },
+  "imageStyleInstructions": "Fantasy digital art, lineless, bold flat shapes, high contrast. Cover art: evocative scene illustrating the subject, painterly composition. Palette, these exact colors only: flat #0F1115 near-black ground, lit by #6366F1 indigo with #4C4A9E deep-indigo shadows and cool desaturated mid-tones, plus one warm #E8A33D amber rim light along a single edge covering no more than 10% of the frame. No fourth hue, no glow, no gradient washes.",
+  "showCoverImage": true,
+  "creationFlow": null
+}

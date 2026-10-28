@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "05118e25-ab9f-49dd-976c-b6ecad2a54dc"
+  },
+  "name": "Concussive Eruption",
+  "tags": [
+    "enhanced-durability",
+    "durability",
+    "area"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/20166954-7470-4d11-a2d7-aacf9877fe3c",
+    "generation": {
+      "prompt": "A flat vector icon of a concussive eruption. The composition features a central point of impact with bold, stylized shockwaves radiating outward in symmetrical, sharp geometric shards and expanding arcs to represent a powerful omnidirectional blast. Lineless, bold simple shapes with high contrast. Two-tone palette: the symbol is a solid indigo-violet on a near-black background. Flat color only, no glow, no gradients, no shading. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "4 Physical damage, 25 ft cube, placed with its edge within 5 ft of you, Might Save, half damage on a successful save. Targets that fail are also Prone until the end of their next turn.",
+  "xpCost": 56,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You release concussive force in every direction at once.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "ramming-shockwave",
+      "referenceId": "12dfe94b-892d-45d5-b525-6be0cf18b50d",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

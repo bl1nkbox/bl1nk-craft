@@ -1,0 +1,32 @@
+{
+  "name": "Efficient Venom Bolt",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/0b621cf9-1e80-4ad3-9a5e-3878ac8e9611",
+    "generation": {
+      "prompt": "A minimalist graphic symbol representing a concentrated bolt of poison. The composition features a sharp, stylized projectile arrow surging forward, trailing a droplet of caustic venom. The design is a clean, geometric icon centered on a void. Flat vector icon, lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:32:11.057Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "3 Poison damage, 30 ft range, attack roll. On hit, Might Save or Poisoned until the end of its next turn.",
+  "xpCost": 17,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Efficient Venom Bolt: a Mana-powered feat. 3 Poison damage, 30 ft range, attack roll. On hit, Might Save or Poisoned until the end of its next turn. Costs 0 Mana per use.",
+  "resourceCost": 0,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "venom-bolt-iii",
+      "referenceId": "019edd4a-a793-7558-b77b-7ca335f43d96",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

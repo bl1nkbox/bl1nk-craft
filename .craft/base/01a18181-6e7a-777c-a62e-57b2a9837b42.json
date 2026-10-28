@@ -1,0 +1,45 @@
+{
+  "name": "Jack-of-All",
+  "genre": "Universal",
+  "rarity": "Common",
+  "playsLike": "You are a little good at everything. You pick up new skills fast and you fill whatever gap the team has.\n\nStarting feats: Patchwork Talent and Improvised Expertise.\n\nThis archetype uses the Might Training, Finesse Training and Wit Training branches.",
+  "description": "Jacks-of-all have done a bit of every kind of work. They are not the toughest in a fight, but they always know how to try something.",
+  "lieIncrease": 0,
+  "witIncrease": 1,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "patchwork-talent",
+      "referenceId": "01a0dcf4-8db3-70e6-abd6-32d24b49a000",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "improvised-expertise",
+      "referenceId": "01a0dcf4-8db3-70e6-abd6-2e5864480fa4",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 1,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Might, +1 Finesse, +1 Wit, +1 Awareness",
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 1,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 1,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

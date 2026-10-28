@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "019edd56-7618-7348-ad24-d0eaf5562c90"
+  },
+  "name": "Efficient Cryo Shot",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/d445ff7f-66d9-41a1-8d37-1568ffd30bbf",
+    "generation": {
+      "prompt": "A minimalist graphic icon representing a \"Cryo Shot.\" The composition features a stylized, sharp crystalline projectile or a frozen bolt of energy piercing through the center of the frame, surrounded by abstract, geometric shards of ice. The design is centered and symmetrical, evoking precision and cold energy. High contrast, using only a solid indigo-violet for the symbol against a deep near-black background. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "3 Cold damage, 30 ft range, attack roll. On hit, Might Save or the target is Restrained until the start of your next turn.",
+  "xpCost": 17,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Efficient Cryo Shot: an Energy-powered feat. 3 Cold damage, 30 ft range, attack roll. On hit, Might Save or the target is Restrained until the start of your next turn. Costs 0 Energy per use.",
+  "resourceCost": 0,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "cryo-shot-iii",
+      "referenceId": "019edd52-00e9-72cc-b54e-a784ce001c06",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

@@ -1,0 +1,38 @@
+{
+  "name": "Personal Time Warp",
+  "tags": [
+    "chronokinesis",
+    "time",
+    "movement"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/2e675fd2-a708-4141-afa7-6794a07fb04a",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized humanoid silhouette in a dynamic sprinting pose, leaning forward with sharp, sweeping motion lines trailing behind to symbolize extreme speed and temporal acceleration. Lineless design using bold, simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol set against a solid near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain +1 on attack rolls and +30 ft Speed.",
+  "xpCost": 22,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "temporal-acceleration",
+      "referenceId": "da7e9fd3-79d7-4343-9516-36ab479183b6",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You run faster than everyone around you.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "haste-step",
+      "referenceId": "8b7d981e-e216-4114-882a-8900ad197ab6",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

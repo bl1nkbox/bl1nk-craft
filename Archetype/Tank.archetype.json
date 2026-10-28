@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "019ee1ad-cfe1-792c-ae61-04ee9dcb0678"
+  },
+  "name": "Tank",
+  "genre": "Universal",
+  "rarity": "Common",
+  "playsLike": "You stand in front and take the hits so your allies do not have to. You make enemies look at you.\n\nStarting feats: Brazen Challenge and Planted Stance.\n\nThis archetype uses the Enhanced Durability, Iron Brute and Goading Blow branches.",
+  "description": "Tanks are built to last. They wear heavy gear, hold their ground and pull danger away from the people behind them.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "brazen-challenge",
+      "referenceId": "01a0dcf4-8db3-70e6-abd6-64aa6c35b63f",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "planted-stance",
+      "referenceId": "01a0dcf4-8db3-70e6-abd6-69d2ef9739ab",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "archetypeBonus": "+10 Health, +10 Stamina, +1 Defense, +1 Might Save, +1 Endurance, +1 Resolve",
+  "energyIncrease": 0,
+  "healthIncrease": 10,
+  "defenseIncrease": 1,
+  "finesseIncrease": 0,
+  "resolveIncrease": 1,
+  "staminaIncrease": 10,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 1,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 1,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

@@ -1,0 +1,30 @@
+{
+  "$craft": {
+    "referenceId": "019edd55-f3f3-70b4-ba64-933d426e4c15"
+  },
+  "name": "Group Repair (3 allies)",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/f1b0eb2a-7ac9-4e95-add6-f9b1ee41675b",
+    "generation": {
+      "prompt": "A bold graphic symbol representing \"Group Repair,\" featuring three interlocking stylized gear-teeth or crystalline shards radiating outward from a central core of shimmering energy. The composition is centered and symmetrical, evoking a sense of mechanical restoration and collective healing. The symbol is encased within a stylized olive green square outline, set against a solid, deep black background. Below the symbol, a bold Roman numeral \"X\" is centered. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T19:10:34.291Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Restore 6 Health, up to 3 targets, 30 ft range.",
+  "xpCost": 17,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Group Repair (3 allies): an Energy-powered feat. Restore 6 Health, up to 3 targets, 30 ft range. Costs 3 Energy per use.",
+  "resourceCost": 3,
+  "actionEconomy": "2 Actions",
+  "prerequisites": [
+    {
+      "slug": "repair-iii",
+      "referenceId": "019edd55-d6a9-7e68-95fc-da4c06cb8754",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

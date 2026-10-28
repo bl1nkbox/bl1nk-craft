@@ -1,0 +1,40 @@
+{
+  "$craft": {
+    "referenceId": "019edd4a-6709-7c54-a3e9-256ff769d027"
+  },
+  "name": "Corrosion Bolt I",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/ff4ebc1f-28e6-4bae-bd03-a1bfb83f1ba4",
+    "generation": {
+      "prompt": "A minimalist vector icon representing a \"Corrosion Bolt.\" The central focus is a sharp, jagged bolt of acid energy striking a piece of heavy plate armor, causing a visible notch of decay and erosion where the energy connects. The composition is centered and symmetrical, utilizing clean, sharp edges to convey a sense of piercing magical force. No text, no labels, no watermarks. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:32:11.057Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "1 Acid damage, 30 ft range, attack roll. On hit, Finesse Save or the target suffers Sunder until the start of your next turn.",
+  "xpCost": 2,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "corrosion-bolt-ii",
+      "referenceId": "019edd4a-740d-7cc0-b7da-850f23a0e7fd",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "corrosion-sunder-bolt-i",
+      "referenceId": "019edd4c-8ed8-79ac-8e2d-f6b82e72dc34",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Corrosion Bolt I: a Mana-powered feat. 1 Acid damage, 30 ft range, attack roll. On hit, Finesse Save or the target suffers Sunder until the start of your next turn. Costs 1 Mana per use.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

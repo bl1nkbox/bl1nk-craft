@@ -1,0 +1,47 @@
+{
+  "$craft": {
+    "referenceId": "019f006e-3ff4-7934-9453-0cb00d2a013c"
+  },
+  "name": "Sweeping Chain",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/6111a02e-81f9-4847-ac44-e51e255e676c",
+    "generation": {
+      "prompt": "A minimalist vector icon representing \"Sweeping Chain.\" A single, stylized heavy iron chain curving in a dynamic, wide sweeping arc across the frame, suggesting a powerful low-hitting strike. The design uses bold, flat shapes with a clean silhouette. The image is strictly two-tone: a solid indigo-violet symbol set against a near-black background. No gradients, no glow, no shadows, and no other colors. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "10 ft cube",
+  "effect": "Spend 2 Stamina and make a Finesse attack against each creature in a 10ft cube. On hit, deal 1 Physical damage and knock the target Prone until the end of its next turn.",
+  "xpCost": 14,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "iron-web",
+      "referenceId": "019f006e-519f-7310-a44e-5ef1923bad61",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Short cone control.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "trip-chain",
+      "referenceId": "019f006e-362c-7124-aafd-4d2a0a54bdfb",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Stamina"
+}

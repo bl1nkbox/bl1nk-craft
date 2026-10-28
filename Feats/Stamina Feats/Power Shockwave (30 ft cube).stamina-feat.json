@@ -1,0 +1,34 @@
+{
+  "$craft": {
+    "referenceId": "019edd2a-f9f2-7d2c-83f3-57a18b763bbc"
+  },
+  "name": "Power Shockwave (30 ft cube)",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/7edf97e4-4cb6-4f37-9379-b5f2db1d098c",
+    "generation": {
+      "prompt": "A dynamic, stylized composition depicting a powerful impact. A single, muscular fist slams violently into the ground at the center of the frame, triggering a massive, expanding concussive shockwave that ripples outward in sharp, geometric fragments. The ground cracks in jagged, radial patterns, conveying immense physical force and kinetic energy. The image is a minimalist, high-contrast composition using only two colors: deep indigo-violet for the action and a near-black for the background and shadows. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:01:23.042Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "Slam the ground and send a concussive wave rolling outward, 4 Physical damage, 30 ft cube, melee range, Might Save, half damage on a successful save. Targets that fail are knocked back 5 ft.",
+  "xpCost": 58,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Power Shockwave (30 ft cube): a Stamina-powered feat. Slam the ground and send a concussive wave rolling outward, 4 Physical damage, 30 ft cube, melee range, Might Save, half damage on a successful save. Targets that fail are knocked back 5 ft. Costs 6 Stamina per use.",
+  "resourceCost": 6,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "power-burst-20-ft-cube",
+      "referenceId": "019edd29-e6a8-73dc-a9c0-00aa1fa7e5db",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

@@ -1,0 +1,45 @@
+{
+  "name": "Paramedic",
+  "genre": "Modern",
+  "rarity": "Common",
+  "playsLike": "You keep people alive until help arrives, and usually you are the help. You work fast in the worst places.\n\nStarting feats: Trauma Kit and Casualty Carry.\n\nThis archetype uses the Tactical Equipment and Alchemist Toxicologist branches.",
+  "description": "Paramedics ride ambulances, rescue helicopters and fire trucks. They have seen every kind of injury and they do not panic. People who go down near a paramedic tend to get back up.",
+  "lieIncrease": 0,
+  "witIncrease": 1,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "trauma-kit",
+      "referenceId": "01a0dcf4-8db3-70e6-abd4-b85ff481be22",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "casualty-carry",
+      "referenceId": "01a0dcf4-8db3-70e6-abd4-b56f1192d735",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Wit, +10 Energy, +2 Knowledge, +1 Resolve",
+  "energyIncrease": 10,
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 1,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 2,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

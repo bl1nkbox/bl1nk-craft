@@ -1,0 +1,18 @@
+{
+  "$craft": {
+    "referenceId": "019f5e5f-0039-746e-9410-ed685898e388"
+  },
+  "name": "Purge Nova",
+  "rank": "S+",
+  "effect": "+3 Wit",
+  "featRank": 0.5,
+  "upgradesTo": [],
+  "description": "The frame dumps its entire power core in one arc-flash. Center triggers it when a node is compromised — conversion is cheaper than retreat.",
+  "witIncrease": 3,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, 30-ft radius, each creature saves vs 13 for half, 7 Lightning damage; failed saves are Stunned until the end of their next turn.",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "finesseIncrease": 0
+}

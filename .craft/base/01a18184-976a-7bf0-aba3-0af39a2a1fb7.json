@@ -1,0 +1,18 @@
+{
+  "deck": {
+    "slug": "standard-52-card-deck",
+    "referenceId": "019f5d98-87f0-74ac-be5c-d4c1c5ac3e9e",
+    "fileTypeSlug": "deck"
+  },
+  "name": "7 of Hearts",
+  "rank": "7",
+  "suit": "Hearts",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/1b5cdb2f-15bd-40c5-bd5a-634933d73569/images/0be4fb51-46ee-493e-a89f-add28bd0b9eb",
+    "generation": {
+      "prompt": "A high-fantasy illustration for a playing card, depicting the 7 of Hearts. The central art features a romantic and whimsical scene: a graceful elven maiden and a brave human knight sharing a tender moment in a sun-dappled ancient forest. They are surrounded by floating crimson heart-shaped petals and glowing woodland sprites. The composition is framed within a classic playing card border, with a stylized \"7\" and a heart symbol in the corners. The art style is high-detail hand-drawn fantasy with crisp black ink linework, soft layered watercolor textures, and a vibrant, grounded color palette. Rich golds, deep reds, and lush forest greens dominate the scene. Elegant, flowing lines and soft drop shadows provide depth and a tactile, painted feel. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-13T22:40:43.006Z"
+    }
+  }
+}

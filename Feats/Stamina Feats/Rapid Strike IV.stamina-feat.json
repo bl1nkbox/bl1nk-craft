@@ -1,0 +1,40 @@
+{
+  "$craft": {
+    "referenceId": "019edd28-8123-7f44-8502-97eaf5a48031"
+  },
+  "name": "Rapid Strike IV",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/0f766a0b-60f0-4974-b89e-4e923178cf26",
+    "generation": {
+      "prompt": "A minimalist vector icon representing a lightning-fast melee attack. The composition features a stylized, sharp blade slashing diagonally across the frame, leaving behind three parallel motion streaks to indicate extreme speed and immediate repositioning. The design is a singular, bold indigo-violet symbol centered on a solid near-black background. No glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "5 Physical damage, melee, attack roll. After the attack you may immediately move 5 ft for free.",
+  "xpCost": 16,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "rapid-strike-v",
+      "referenceId": "019edd28-8810-776c-8fd7-57306cdeeb4c",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Rapid Strike IV: a Stamina-powered feat. 5 Physical damage, melee, attack roll. After the attack you may immediately move 5 ft for free. Costs 5 Stamina per use.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "rapid-strike-iii",
+      "referenceId": "019edd28-7693-7748-bd29-4fc49d792704",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

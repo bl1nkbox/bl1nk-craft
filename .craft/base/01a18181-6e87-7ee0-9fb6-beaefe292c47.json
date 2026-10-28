@@ -1,0 +1,45 @@
+{
+  "name": "Smuggler",
+  "genre": "Sci-Fi",
+  "rarity": "Common",
+  "playsLike": "You move cargo that nobody is supposed to have. You talk your way past patrols and flash your way out when talking fails.\n\nStarting feats: False Hold and Flash Charge.\n\nThis archetype uses the Cloak Field, Holo-Decoy and Stunned Field branches.",
+  "description": "Smugglers run goods past customs, blockades and corporate checkpoints. Most of them are honest about one thing only, which is getting paid.",
+  "lieIncrease": 2,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "false-hold",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-ef9492c543b5",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "flash-charge",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-f1bbe5f11459",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Finesse, +10 Energy, +2 Stealth, +2 Influence (Lie)",
+  "energyIncrease": 10,
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 1,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 2,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

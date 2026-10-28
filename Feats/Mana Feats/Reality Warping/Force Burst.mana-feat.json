@@ -1,0 +1,29 @@
+{
+  "$craft": {
+    "referenceId": "03aca483-7429-4937-ba5b-456c7e758161"
+  },
+  "name": "Force Burst",
+  "tags": [
+    "reality-warping",
+    "reality",
+    "area"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/914c6e5c-19e9-48bc-b35f-d4f8cf5d3bb5",
+    "generation": {
+      "prompt": "A flat vector icon representing a \"Force Burst\" magic ability. The composition features a bold, stylized shockwave erupting in a straight, powerful line from a single point of origin, depicted as a series of expanding, sharp geometric shards and concentric arcs. Lineless design using bold, simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat colors only, no glow, no gradients, no shading. Minimalist and graphic. no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "2 Magic damage, 20 ft line, placed with its edge within 5 ft of you, Finesse Save, half damage on a successful save.",
+  "xpCost": 7,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You send raw force out in a line.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

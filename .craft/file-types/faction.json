@@ -1,0 +1,508 @@
+{
+  "fileTypeId": "01a18181-6032-75a4-af60-1c03eec901b4",
+  "slug": "faction",
+  "name": "Faction",
+  "contentType": "json",
+  "designation": null,
+  "schemaHash": "d3fa23cf-1484-912a-dd38-08d164a75ec9",
+  "schema": {
+    "type": "object",
+    "required": [
+      "name"
+    ],
+    "properties": {
+      "name": {
+        "type": "string",
+        "title": "Name",
+        "minLength": 1
+      },
+      "image": {
+        "type": "object",
+        "title": "Image",
+        "format": "image",
+        "properties": {
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "focalPoint": {
+            "type": "object",
+            "properties": {
+              "x": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              },
+              "y": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              }
+            }
+          },
+          "generation": {
+            "type": "object",
+            "properties": {
+              "error": {
+                "type": "string"
+              },
+              "prompt": {
+                "type": "string"
+              },
+              "status": {
+                "enum": [
+                  "generating",
+                  "success",
+                  "error"
+                ],
+                "type": "string"
+              },
+              "startedAt": {
+                "type": "string"
+              },
+              "finishedAt": {
+                "type": "string"
+              }
+            }
+          },
+          "overlayUrl": {
+            "type": "string",
+            "format": "uri"
+          }
+        }
+      },
+      "details": {
+        "type": "string",
+        "title": "Details",
+        "format": "textarea"
+      },
+      "influence": {
+        "type": "number"
+      },
+      "reputation": {
+        "type": "number"
+      },
+      "description": {
+        "type": "string",
+        "title": "Description",
+        "format": "textarea"
+      },
+      "factionLeader": {
+        "type": "string"
+      }
+    }
+  },
+  "layout": {
+    "root": "page",
+    "elements": {
+      "body": {
+        "type": "Card",
+        "props": {
+          "title": null,
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-6 md:p-8 border shadow-xl",
+          "borderColor": "#2b3a5c",
+          "description": null
+        },
+        "children": [
+          "body-stack"
+        ]
+      },
+      "hero": {
+        "type": "ImageHeader",
+        "props": {
+          "src": {
+            "$state": "/image"
+          },
+          "title": {
+            "$state": "/name"
+          },
+          "subtitle": {
+            "$state": "/description"
+          },
+          "className": null,
+          "aspectRatio": "video"
+        },
+        "visible": {
+          "$state": "/image"
+        },
+        "children": []
+      },
+      "page": {
+        "type": "Stack",
+        "props": {
+          "gap": "lg",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": "rgba(8,11,20,.5)",
+          "justify": "start",
+          "rounded": "xl",
+          "className": "min-h-screen p-4 md:p-8",
+          "direction": "vertical"
+        },
+        "children": [
+          "hero",
+          "body"
+        ]
+      },
+      "body-stack": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": null,
+          "justify": "start",
+          "rounded": "xl",
+          "className": "p-2",
+          "direction": "vertical"
+        },
+        "children": [
+          "description-card",
+          "details-card",
+          "factionleader-card",
+          "reputation-card",
+          "influence-card"
+        ]
+      },
+      "details-card": {
+        "type": "Card",
+        "props": {
+          "title": null,
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#2b3a5c",
+          "description": null
+        },
+        "visible": {
+          "$state": "/details"
+        },
+        "children": [
+          "details-stack"
+        ]
+      },
+      "details-text": {
+        "type": "Markdown",
+        "props": {
+          "color": "#F8F8FC",
+          "content": {
+            "$state": "/details"
+          },
+          "className": null
+        },
+        "visible": {
+          "$state": "/details"
+        },
+        "children": []
+      },
+      "details-stack": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": null,
+          "justify": "start",
+          "rounded": "xl",
+          "className": null,
+          "direction": "vertical"
+        },
+        "children": [
+          "details-heading",
+          "details-text"
+        ]
+      },
+      "influence-card": {
+        "type": "Card",
+        "props": {
+          "title": null,
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#2b3a5c",
+          "description": null
+        },
+        "visible": {
+          "$state": "/influence"
+        },
+        "children": [
+          "influence-section"
+        ]
+      },
+      "influence-text": {
+        "type": "Markdown",
+        "props": {
+          "color": "#F8F8FC",
+          "content": {
+            "$state": "/influence"
+          },
+          "className": null
+        },
+        "children": []
+      },
+      "details-heading": {
+        "type": "Heading",
+        "props": {
+          "text": "Details",
+          "color": "#F8F8FC",
+          "level": "h3",
+          "className": null
+        },
+        "children": []
+      },
+      "reputation-card": {
+        "type": "Card",
+        "props": {
+          "title": null,
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#2b3a5c",
+          "description": null
+        },
+        "visible": {
+          "$state": "/reputation"
+        },
+        "children": [
+          "reputation-section"
+        ]
+      },
+      "reputation-text": {
+        "type": "Markdown",
+        "props": {
+          "color": "#F8F8FC",
+          "content": {
+            "$state": "/reputation"
+          },
+          "className": null
+        },
+        "children": []
+      },
+      "description-card": {
+        "type": "Card",
+        "props": {
+          "title": null,
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#2b3a5c",
+          "description": null
+        },
+        "visible": {
+          "$state": "/description"
+        },
+        "children": [
+          "description-stack"
+        ]
+      },
+      "description-text": {
+        "type": "Markdown",
+        "props": {
+          "color": "#F8F8FC",
+          "content": {
+            "$state": "/description"
+          },
+          "className": null
+        },
+        "visible": {
+          "$state": "/description"
+        },
+        "children": []
+      },
+      "description-stack": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": null,
+          "justify": "start",
+          "rounded": "xl",
+          "className": null,
+          "direction": "vertical"
+        },
+        "children": [
+          "description-heading",
+          "description-text"
+        ]
+      },
+      "influence-heading": {
+        "type": "Heading",
+        "props": {
+          "text": "Influence",
+          "color": "#F8F8FC",
+          "level": "h3",
+          "className": null
+        },
+        "children": []
+      },
+      "influence-section": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": null,
+          "justify": "start",
+          "rounded": "xl",
+          "className": null,
+          "direction": "vertical"
+        },
+        "visible": {
+          "$state": "/influence"
+        },
+        "children": [
+          "influence-heading",
+          "influence-text",
+          "influence-progress"
+        ]
+      },
+      "factionleader-card": {
+        "type": "Card",
+        "props": {
+          "title": null,
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#2b3a5c",
+          "description": null
+        },
+        "visible": {
+          "$state": "/factionLeader"
+        },
+        "children": [
+          "factionleader-section"
+        ]
+      },
+      "factionleader-text": {
+        "type": "Markdown",
+        "props": {
+          "color": "#F8F8FC",
+          "content": {
+            "$state": "/factionLeader"
+          },
+          "className": null
+        },
+        "children": []
+      },
+      "influence-progress": {
+        "type": "Progress",
+        "props": {
+          "max": 100,
+          "color": "#F8F8FC",
+          "label": null,
+          "value": {
+            "$state": "/influence"
+          },
+          "className": null,
+          "showValue": true,
+          "trackColor": "rgba(5,8,16,.6)"
+        },
+        "children": []
+      },
+      "reputation-heading": {
+        "type": "Heading",
+        "props": {
+          "text": "Reputation",
+          "color": "#F8F8FC",
+          "level": "h3",
+          "className": null
+        },
+        "children": []
+      },
+      "reputation-section": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": null,
+          "justify": "start",
+          "rounded": "xl",
+          "className": null,
+          "direction": "vertical"
+        },
+        "visible": {
+          "$state": "/reputation"
+        },
+        "children": [
+          "reputation-heading",
+          "reputation-text",
+          "reputation-progress"
+        ]
+      },
+      "description-heading": {
+        "type": "Heading",
+        "props": {
+          "text": "Description",
+          "color": "#F8F8FC",
+          "level": "h3",
+          "className": null
+        },
+        "children": []
+      },
+      "reputation-progress": {
+        "type": "Progress",
+        "props": {
+          "max": 100,
+          "color": "#8B5CF6",
+          "label": null,
+          "value": {
+            "$state": "/reputation"
+          },
+          "className": null,
+          "showValue": true,
+          "trackColor": "rgba(5,8,16,.6)"
+        },
+        "children": []
+      },
+      "factionleader-heading": {
+        "type": "Heading",
+        "props": {
+          "text": "Faction Leader",
+          "color": "#F8F8FC",
+          "level": "h3",
+          "className": null
+        },
+        "children": []
+      },
+      "factionleader-section": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": null,
+          "justify": "start",
+          "rounded": "xl",
+          "className": null,
+          "direction": "vertical"
+        },
+        "visible": {
+          "$state": "/factionLeader"
+        },
+        "children": [
+          "factionleader-heading",
+          "factionleader-text"
+        ]
+      }
+    }
+  },
+  "imageStyleInstructions": "Fantasy digital art, lineless, bold flat shapes, high contrast. Faction cover art: emblem or banner with a strong silhouette, or an iconic group scene. Palette, these exact colors only: flat #0F1115 near-black ground, lit by #6366F1 indigo with #4C4A9E deep-indigo shadows and cool desaturated mid-tones, plus one warm #E8A33D amber rim light along a single edge covering no more than 10% of the frame. No fourth hue, no glow, no gradient washes.",
+  "showCoverImage": true,
+  "creationFlow": null
+}

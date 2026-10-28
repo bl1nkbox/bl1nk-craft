@@ -1,0 +1,44 @@
+{
+  "name": "Spark Shot",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/89264375-682f-4ef3-bba8-fd6064e5f49c",
+    "generation": {
+      "prompt": "A stylized vector icon of a sharp, jagged lightning bolt striking downward, representing a precise electrical discharge. The composition is centered and symmetrical, utilizing a minimalist geometric approach to convey speed and power. The imagery consists only of a solid indigo-violet symbol set against a deep, near-black background. No glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 1 Energy and make a Wit attack against one creature within 30ft. On hit, deal 1 Lightning damage.",
+  "xpCost": 2,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "static-step",
+      "referenceId": "019f0053-4165-7acc-9aa9-2e87ae779670",
+      "fileTypeSlug": "energy-feat"
+    },
+    {
+      "slug": "arc-jump",
+      "referenceId": "019f0053-4f6f-7cd0-8840-7f8970034a39",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Entry lightning attack.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Energy"
+}

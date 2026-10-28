@@ -1,0 +1,16 @@
+{
+  "name": "Blood Ward",
+  "rank": "B",
+  "effect": "Once per round, reduce one instance of damage taken by 2 (min 0); +3 HP",
+  "featRank": 0.7,
+  "upgradesTo": [],
+  "description": "Runes under the skin flare and spend a little of the creature's own substance to blunt what is coming.",
+  "witIncrease": 0,
+  "actionEconomy": "Passive (1/round)",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 3,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0
+}

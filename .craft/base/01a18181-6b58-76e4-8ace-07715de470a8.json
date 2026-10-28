@@ -1,0 +1,27 @@
+{
+  "name": "Flame Spread (3 targets)",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/d904d5d9-dcb0-4c54-b94b-06a91590c76f",
+    "generation": {
+      "prompt": "A bold graphic illustration of a mystical fire spell, depicting a singular point of intense heat erupting into three sharp, jagged arcs of flame that streak outward like kinetic bolts. The composition is centered and explosive, utilizing sharp angles and dynamic shards of light. The scene is set against a solid black background, enclosed within a stylized, thick denim-blue square border. Below the central fiery symbol, a bold, off-white Roman numeral \"X\" is positioned. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:57:05.605Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Fire damage, up to 3 targets, 30 ft range, attack roll. Targets hit must pass a Finesse Save or be Burning for up to 3 turns.",
+  "xpCost": 11,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Flame Spread (3 targets): a Mana-powered feat. 2 Fire damage, up to 3 targets, 30 ft range, attack roll. Targets hit must pass a Finesse Save or be Burning for up to 3 turns. Costs 2 Mana per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "flame-spread-2-targets",
+      "referenceId": "019edd4b-3633-7ccc-940f-f8f439d383f0",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

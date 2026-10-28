@@ -1,0 +1,58 @@
+{
+  "$craft": {
+    "referenceId": "97b6e3d8-fb5c-4faa-992a-555435d81934"
+  },
+  "name": "Captain",
+  "genre": "Sci-Fi",
+  "rarity": "Rare",
+  "playsLike": "You command a starship and its crew. You give orders that make your people better, and your ship answers when you call it down.\n\nStarting feats, pick two: Bridge Orders, Orbital Strike, Rally the Crew or Helm Link.\n\nThis archetype uses the Drone Handler and Tactical Equipment branches.",
+  "description": "Captains hold command of warships, freighters and survey vessels. Their crews follow them into places no sane person would go, and their ships stay in orbit to back them up.",
+  "lieIncrease": 0,
+  "witIncrease": 1,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "bridge-orders",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-4eac379db8e0",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "orbital-strike",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-5635bff79c6a",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "rally-the-crew",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-5978593c262d",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "helm-link",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-533c0e738fa0",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Wit, +5 Health, +10 Energy, +2 Initiative, +1 Resolve",
+  "energyIncrease": 10,
+  "healthIncrease": 5,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 1,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 2,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

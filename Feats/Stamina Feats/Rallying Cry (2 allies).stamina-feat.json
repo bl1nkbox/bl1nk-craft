@@ -1,0 +1,34 @@
+{
+  "$craft": {
+    "referenceId": "019edd2c-27b1-7e68-bf6b-eb7a40e8ce96"
+  },
+  "name": "Rallying Cry (2 allies)",
+  "tags": [
+    "toughness",
+    "endurance"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/ae20408e-ba4e-4be0-a541-6d0d8374308d",
+    "generation": {
+      "prompt": "A powerful, stylized silhouette of a warrior leader in a dynamic shouting pose, head tilted back and arm raised high, commanding a squad. Flanking the leader are two combatant silhouettes in ready stances, their weapons poised for a melee strike. The composition is centered and symmetrical, focusing on the energy of the command. Two-tone palette: solid indigo-violet symbols on a near-black background, flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "Bark orders that snap the squad back into focus, up to 2 allies gain +1 on attack rolls until the start of your next turn, melee.",
+  "xpCost": 8,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Rallying Cry (2 allies): a Stamina-powered feat. Bark orders that snap the squad back into focus, up to 2 allies gain +1 on attack rolls until the start of your next turn, melee. Costs 2 Stamina per use.",
+  "resourceCost": 2,
+  "actionEconomy": "2 Actions",
+  "prerequisites": [
+    {
+      "slug": "second-wind-ii",
+      "referenceId": "019edd2c-09d4-75f8-a63f-cbc6f2bdb218",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

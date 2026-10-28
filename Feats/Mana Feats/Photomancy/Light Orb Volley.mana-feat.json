@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "ee32180e-8e9e-446e-bce3-f327460ef6f9"
+  },
+  "name": "Light Orb Volley",
+  "tags": [
+    "photomancy",
+    "light",
+    "ranged"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/8a5cc920-c1a0-48e1-9726-1b555d91627f",
+    "generation": {
+      "prompt": "Flat vector icon of a \"Light Orb Volley,\" featuring three distinct, perfectly circular spheres of light arranged in a dynamic, forward-moving arc. The composition is minimalist, using bold simple shapes to suggest rapid projectile motion. Lineless design with high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat colors only, no gradients, no glow, no shading. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "60 ft",
+  "effect": "1 Fire damage, up to 3 targets, 60 ft range, attack roll.",
+  "xpCost": 10,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You throw several orbs of light at once.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "photon-dart",
+      "referenceId": "6e5c46f3-5593-44eb-82f0-c0b6b64b2db8",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

@@ -1,0 +1,29 @@
+{
+  "$craft": {
+    "referenceId": "019ee2d2-690a-79fc-b709-62dc5a97f6cb"
+  },
+  "name": "Large",
+  "rank": "C",
+  "effect": "This creature is Large; +1 Might; +3 HP",
+  "featRank": 0.3,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [
+    {
+      "slug": "huge",
+      "referenceId": "019ee2d3-a3eb-7714-b3cf-105ed26713b3",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "description": "",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 1,
+  "prerequisites": [],
+  "healthIncrease": 3,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

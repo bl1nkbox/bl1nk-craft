@@ -1,0 +1,46 @@
+{
+  "$craft": {
+    "referenceId": "019f000d-ea25-7a4c-b2a8-242f77450595"
+  },
+  "name": "Combat Mutation",
+  "tags": [
+    "combat",
+    "toughness"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/7eaea245-c2aa-489f-98fe-8c492e1cd3b8",
+    "generation": {
+      "prompt": "A flat vector icon depicting a mutated hand with jagged bone spikes and lethal claws erupting from the knuckles and fingertips. The composition is a stark, centered silhouette of the weaponized limb, emphasizing sharp angles and aggressive forms. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "Passive. Your body grows claws, hardened fists, or bone spikes (your choice). Your unarmed melee attacks deal 1 Physical damage and use Might or Finesse, your choice on each attack.",
+  "xpCost": 4,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "armored-flesh",
+      "referenceId": "019f000d-f66e-737c-9749-d83cdffe55a6",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "elastic-reach",
+      "referenceId": "019f000d-fd71-7084-a4ec-4175f31e8ffc",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Baseline body weapon with clear damage.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Stamina"
+}

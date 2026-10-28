@@ -1,0 +1,38 @@
+{
+  "name": "Power Shot III",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/114cc965-30bf-40b3-8018-068d26791e53",
+    "generation": {
+      "prompt": "A bold graphic symbol representing a \"Power Shot,\" featuring a centralized red circular core radiating explosive, jagged shards of off-white and denim blue energy. The shards blast outward like a shattered star or a high-impact kinetic shockwave, suggesting immense physical force and knockback. Below the symbol is a clean, stylized Roman numeral \"III\". The entire composition is framed within a thick, distressed red square border, set against a solid, deep black background. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-08-06T17:38:08.367Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "4 Physical damage, 30 ft range, attack roll. On hit, Might Save or the target is knocked back 5 ft.",
+  "xpCost": 10,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "power-shot-iv",
+      "referenceId": "019fd804-9421-772e-87d5-cb07e7a97082",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "efficient-power-shot",
+      "referenceId": "019fd804-9421-772e-87d5-946b3acddf9c",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Power Shot III: a Stamina-powered feat. 4 Physical damage, 30 ft range, attack roll. On hit, Might Save or the target is knocked back 5 ft. Costs 4 Stamina per use.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "power-shot-ii",
+      "referenceId": "019fd804-9421-772e-87d5-c2c04d42ca4c",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

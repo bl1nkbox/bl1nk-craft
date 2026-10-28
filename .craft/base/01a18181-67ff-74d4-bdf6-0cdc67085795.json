@@ -1,0 +1,5 @@
+{
+  "content": "Resolve feat attacks and saves with the sheet's calculated fields.\n\n1. To-Hit: roll `manaToHitChance`, `staminaToHitChance`, or `energyToHitChance` per the feat's pool.\n2. Save DC: `manaFeatSaveDC`, `staminaFeatSaveDC`, or `energyFeatSaveDC`.\n3. Damage: add the field for the feat's pool + `featRange` (e.g. `manaFeatDamageIncreaseMelee`); Melee & Ranged = the higher field.\n\nexception: no character file — To-Hit 2d6 + Wit (Mana/Energy) or higher of Might/Finesse (Stamina); Save DC 6 + same.\n",
+  "name": "A feature or feat is used that requires an attack roll or saving throw.",
+  "description": ""
+}

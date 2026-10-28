@@ -1,0 +1,31 @@
+{
+  "name": "Sweeping Strike VI",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/110c4de0-ffd6-4751-bfce-981ad67f6ebd",
+    "generation": {
+      "prompt": "A stylized, minimalist vector icon depicting a wide, sweeping arc of a blade cutting through the air. The composition focuses on the dynamic motion of a curved sword strike, slicing horizontally across the frame to represent a melee area attack. The imagery is stripped down to a bold, symbolic silhouette. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "7 Physical damage, melee, attack roll. On hit, Finesse Save or the target suffers Sunder until the start of your next turn.",
+  "xpCost": 44,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Sweeping Strike VI: a Stamina-powered feat. 7 Physical damage, melee, attack roll. On hit, Finesse Save or the target suffers Sunder until the start of your next turn. Costs 7 Stamina per use.",
+  "resourceCost": 7,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "sweeping-strike-v",
+      "referenceId": "019edd28-4635-7120-a7b4-c5154fd6bcbb",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

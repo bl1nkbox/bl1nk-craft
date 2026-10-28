@@ -1,0 +1,30 @@
+{
+  "$craft": {
+    "referenceId": "16295b52-e0eb-4343-8fc0-e4342db09251"
+  },
+  "name": "Reflex Booster",
+  "tags": [
+    "implant",
+    "reflexes"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/674853c2-da54-4d15-95e2-3ae32ff03a8b",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized human nervous system focusing on a singular, sharp lightning-bolt synapse firing between a robotic eye and a mechanical limb. Lineless design with bold, simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:19:57.344Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Passive. Permanent +1 Initiative and +1 Finesse Save.",
+  "xpCost": 8,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "An implant sharpens the gap between seeing and moving.",
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "prerequisites": [],
+  "resourceCategory": "Energy",
+  "initiativeIncrease": 1,
+  "finesseSaveIncrease": 1
+}

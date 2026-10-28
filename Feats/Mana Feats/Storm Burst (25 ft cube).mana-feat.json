@@ -1,0 +1,36 @@
+{
+  "$craft": {
+    "referenceId": "019edd4e-a601-72ac-883d-50d8f48e8fe5"
+  },
+  "name": "Storm Burst (25 ft cube)",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/7fedcbe4-4d47-4ee2-84c3-39bb417f0a1d",
+    "generation": {
+      "prompt": "A bold graphic symbol representing \"Storm Burst,\" featuring a centralized, glowing off-white orb of energy from which jagged, explosive lightning bolts erupt outward in all directions. The composition is symmetrical and explosive, centered within a stylized denim blue square frame. The lightning bolts vary in color, including red, olive green, and warm off-white, cutting across a deep black void. Below the central symbol, a prominent Roman numeral \"X\" is rendered in a clean, off-white serif font. The overall mood is one of sudden, concentrated power. No text, no labels, no watermarks. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:57:05.605Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Lightning damage, 25 ft cube, 30 ft range, Might Save, half damage on a successful save. Targets that fail are jolted, suffering Disadvantage on their next attack before the end of their next turn.",
+  "xpCost": 25,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "storm-burst-40-ft-cube",
+      "referenceId": "019edd4e-d2e3-7790-b73a-c9f4abcbedcb",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Storm Burst (25 ft cube): a Mana-powered feat. 2 Lightning damage, 25 ft cube, 30 ft range, Might Save, half damage on a successful save. Targets that fail are jolted, suffering Disadvantage on their next attack before the end of their next turn. Costs 2 Mana per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "storm-burst-20-ft-cube",
+      "referenceId": "019edd4b-cee4-778c-9009-08d41021d3ab",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

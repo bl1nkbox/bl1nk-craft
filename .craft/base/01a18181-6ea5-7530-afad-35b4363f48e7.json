@@ -1,0 +1,40 @@
+{
+  "name": "Frozen Ground",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/5bc1fa32-881d-489e-94de-60af69315566",
+    "generation": {
+      "prompt": "A bold graphic symbol representing \"Frozen Ground\" centered within a stylized denim-blue square outline against a solid black background. The symbol consists of sharp, crystalline ice shards and jagged frost geometric shapes exploding outward from a central circular core, evoking a sudden flash-freeze effect. Below the symbol, a clean Roman numeral \"X\" is centered. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, and dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:57:05.605Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 1 Mana to cover a 10ft cube of ground within 30ft in ice until the start of your next turn. It is difficult terrain. A creature entering it for the first time on its turn must pass a Finesse Save or fall Prone until the end of its next turn.",
+  "xpCost": 8,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "ice-coffin",
+      "referenceId": "019f0053-2c2b-7874-a0a9-bbf67e9fd483",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Area control with a clear check.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "frost-pin",
+      "referenceId": "019f0053-0a2e-72e0-a2f5-f0e2a41fd2ca",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Mana"
+}

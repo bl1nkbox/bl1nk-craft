@@ -1,0 +1,41 @@
+{
+  "$craft": {
+    "referenceId": "019fd804-9421-772e-87d5-e65607776873"
+  },
+  "name": "Rapid Shot III",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/d1a6718d-cf0a-425c-ac52-6ea876ed7a8a",
+    "generation": {
+      "prompt": "A bold graphic symbol representing a high-velocity projectile strike, centered within a stylized red square outline against a solid black background. The symbol consists of sharp, explosive shards and jagged lightning-like streaks radiating from a central red core, evoking extreme speed and kinetic energy. Below the symbol, the Roman numeral \"III\" is rendered in a weathered, off-white font. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-08-06T17:38:08.367Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "4 Physical damage, 30 ft range, attack roll. After the attack you may immediately move 5 ft for free.",
+  "xpCost": 10,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "rapid-shot-iv",
+      "referenceId": "019fd804-9421-772e-87d5-e895cd941127",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "efficient-rapid-shot",
+      "referenceId": "019fd804-9421-772e-87d5-9a8d65e8200c",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Rapid Shot III: a Stamina-powered feat. 4 Physical damage, 30 ft range, attack roll. After the attack you may immediately move 5 ft for free. Costs 4 Stamina per use.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "rapid-shot-ii",
+      "referenceId": "019fd804-9421-772e-87d5-e385c895c666",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

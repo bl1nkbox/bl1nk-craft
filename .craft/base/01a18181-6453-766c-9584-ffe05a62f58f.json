@@ -1,0 +1,31 @@
+{
+  "name": "Cryokinesis",
+  "tags": [
+    "cold",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/725f48ad-db29-45c2-a8b9-fbec0202024c",
+    "generation": {
+      "prompt": "A flat vector icon of a stylized frost crystal shard piercing through a geometric ring of ice, symbolizing a long-range freezing strike. Lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat colors only, no gradients, no glow, no shadows. Minimalist composition, clean edges. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "3 Cold damage, 30 ft range, attack roll. On a hit, Might Save or Restrained until the end of its next turn.",
+  "xpCost": 13,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "deep-freeze",
+      "referenceId": "b68e3097-0e9a-4eba-8d52-a656d9515cbb",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You send cold across a distance and lock it around what it touches.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

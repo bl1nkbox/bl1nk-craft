@@ -1,0 +1,52 @@
+{
+  "$craft": {
+    "referenceId": "019edd1b-8e32-7868-9fee-2f62f8247686"
+  },
+  "name": "Iron Will",
+  "tags": [
+    "enhanced-durability",
+    "durability",
+    "defence"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/7a9ae5ff-8e48-4291-b016-f9f936dc3c02",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized human profile silhouette, viewed from the side. Inside the head, a solid, unbreakable iron chain forms a perfect, tight circle, symbolizing mental fortitude and an impenetrable mind. Lineless design with bold, simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "effect": "Passive. Permanent +1 Wit Save and +1 Resolve.",
+  "xpCost": 8,
+  "upgradesTo": [],
+  "description": "Your mind holds against anything meant to break it.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 1,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 1,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "resourceCategory": "None",
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

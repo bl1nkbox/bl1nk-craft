@@ -1,0 +1,5 @@
+{
+  "content": "When a character helps another with a check outside combat:\n\n1. Each helper must help in a plausible way. Each one gives the lead character +1 on the roll, up to +2 from two helpers.\n2. Each helper shares any consequence of a fumble.\n3. In combat, helping is the Help action instead. It costs the helper 1 Action and gives one ally within 5 ft +2 on their next roll.\n",
+  "name": "Assisted Checks",
+  "description": ""
+}

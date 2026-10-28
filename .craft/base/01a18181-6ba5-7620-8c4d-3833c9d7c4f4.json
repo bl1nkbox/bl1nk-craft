@@ -1,0 +1,38 @@
+{
+  "name": "Frost Grasp II",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/61e31495-423d-477d-8c66-95d6ee1d72f3",
+    "generation": {
+      "prompt": "A bold graphic symbol representing \"Frost Grasp II,\" featuring a stylized, sharp-edged crystalline hand or frozen claw clutching a sphere of ice. The design is composed of jagged, explosive shards and concentric circular rings that suggest a pulse of freezing energy. The entire emblem is centered within a stylized, thick denim-blue square frame. Below the symbol, the Roman numeral \"II\" is displayed in a clean, sharp serif font. The background is a solid, deep black. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-08-06T17:33:40.539Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "3 Cold damage, melee, attack roll. On hit, Might Save or the target is chilled, losing half its movement until the start of your next turn.",
+  "xpCost": 5,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "frost-grasp-iii",
+      "referenceId": "019fd804-9421-772e-87d5-73381c3df708",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "frost-grasp-sweep-2-targets",
+      "referenceId": "019fd804-9421-772e-87d5-7af597f9272a",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Frost Grasp II: a Mana-powered feat. 3 Cold damage, melee, attack roll. On hit, Might Save or the target is chilled, losing half its movement until the start of your next turn. Costs 3 Mana per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "frost-grasp-i",
+      "referenceId": "019fd804-9421-772e-87d5-6ae16c1b85fe",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

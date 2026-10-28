@@ -1,0 +1,32 @@
+{
+  "name": "Weakening Sigil",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/7174dff4-a224-41c4-beee-57c60c58cbae",
+    "generation": {
+      "prompt": "A graphic, abstract illustration of a \"Weakening Sigil\" centered on a solid black background. The sigil is a sharp, aggressive arcane symbol composed of intersecting jagged shards and interlocking geometric lines that evoke a sense of draining energy and brittle decay. The symbol is enclosed within a bold, stylized denim-blue square frame. The composition is centered and symmetrical, focusing on the tension of the curse. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:57:05.605Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 1 Mana and contest your Wit vs one creature's Wit within 30ft. On a win, the target has -1 on all attack rolls and checks before the end of its next turn.",
+  "xpCost": 4,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "pain-rune",
+      "referenceId": "019f006b-1f33-7658-a46a-fca7902a2f95",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "coward-rune",
+      "referenceId": "019f006b-2896-7c98-8db0-807bd8ce2c63",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Basic curse penalty.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

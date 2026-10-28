@@ -1,0 +1,14 @@
+{
+  "code": "C",
+  "name": "Summon Rank III",
+  "baseWit": 0,
+  "featMax": 5,
+  "featMin": 3,
+  "baseMove": 30,
+  "baseMight": 3,
+  "baseHealth": 15,
+  "baseActions": 1,
+  "baseFinesse": 3,
+  "description": "The stat block for strong summons, the strongest thing most summoners can call. Health 15, Defense 11, Might +3, Finesse +3, Wit 0, Move 30 ft. Basic attack is 1 Action against 1 target within 5 ft, 2d6 + Might to hit, 3 Physical damage. A summon lasts 1 minute. It acts on its summoner's turn and does what the summoner tells it. Feats that say Summon Rank III use this block.",
+  "threatValue": 3.6
+}

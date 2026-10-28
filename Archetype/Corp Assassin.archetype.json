@@ -1,0 +1,53 @@
+{
+  "$craft": {
+    "referenceId": "3015fcde-111b-42c1-90c5-19c482caf80e"
+  },
+  "name": "Corp Assassin",
+  "genre": "Cyberpunk",
+  "rarity": "Uncommon",
+  "playsLike": "You vanish with light-bending camo and strike from where no one is looking. One cut, then gone.\n\nStarting feats, pick two: Optic Camo, Neck Spike or Thermal Eyes.\n\nThis archetype uses the Cloak Field and Phase Jump branches.",
+  "description": "Corp assassins remove problems for the boards that own the city. They carry optic camo and thermal eyes, and their targets rarely see them coming.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "optic-camo",
+      "referenceId": "01a0dcf4-8db3-70e6-abd3-39a85ed32714",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "neck-spike",
+      "referenceId": "01a0dcf4-8db3-70e6-abd3-34f7ee8745b0",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "thermal-eyes",
+      "referenceId": "01a0dcf4-8db3-70e6-abd3-3e4fd5d4d134",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Finesse, +10 Energy, +2 Stealth, +1 Precision",
+  "energyIncrease": 10,
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 1,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 2,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 1,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

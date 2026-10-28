@@ -1,0 +1,38 @@
+{
+  "name": "Venom Spread (2 targets)",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/589da6c5-98a0-4fb9-83f5-640b1adfdedc",
+    "generation": {
+      "prompt": "A stylized, symbolic representation of a dual-pronged magical attack. Two sharp, fluid arcs of liquid venom spraying outward from a central point, forming a symmetrical V-shape. The design is a minimalist vector icon focusing on the flow and lethal sharpness of the poison. No text, no labels, no watermarks. Two-tone palette: solid indigo-violet symbols on a near-black background, flat color only, no glow, no gradients. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:33:55.824Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Poison damage, up to 2 targets, 30 ft range, attack roll. Targets hit must pass a Might Save or be Poisoned until the end of their next turn.",
+  "xpCost": 7,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "venom-spread-3-targets",
+      "referenceId": "019edd4b-7e29-7554-a0f2-fc6612d528cd",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Venom Spread (2 targets): a Mana-powered feat. 2 Poison damage, up to 2 targets, 30 ft range, attack roll. Targets hit must pass a Might Save or be Poisoned until the end of their next turn. Costs 2 Mana per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "venom-bolt-ii",
+      "referenceId": "019edd4a-9d9e-7de4-baa7-b2dad6757579",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

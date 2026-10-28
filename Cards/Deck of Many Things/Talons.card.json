@@ -1,0 +1,19 @@
+{
+  "$craft": {
+    "referenceId": "019f5dbe-5703-7e38-847c-3b951874cc47"
+  },
+  "name": "Talons",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/1b5cdb2f-15bd-40c5-bd5a-634933d73569/images/5923bc94-0f17-44ac-aa0e-1081a6fe5c61",
+    "focalPoint": {
+      "x": 0.5285269309312666,
+      "y": 0.1304395232080342
+    },
+    "generation": {
+      "prompt": "A high-detail character portrait of a gaunt, menacing figure known as \"Talons,\" depicted in the style of Mike Schley. The character has long, spindly fingers ending in obsidian-black claws that emit a faint, shimmering distortion field. He is dressed in tattered, neutral-toned rags and weathered leather, standing in a void of swirling gray ash. Around his feet, several ornate magic items—a glowing sword, a jeweled amulet, and a shimmering cloak—are actively disintegrating into fine crystalline dust and fading embers. Crisp black ink linework with soft, layered watercolor textures. The lighting is dramatic and moody, with a cold palette punctuated by the vibrant sparks of decaying magic. Composition is a dynamic three-quarter length shot, focusing on the destructive aura of the claws. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-13T23:15:56.174Z"
+    }
+  },
+  "description": "Every magic item you wear or carry disintegrates. Artifacts in your possession vanish instead."
+}

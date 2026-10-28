@@ -1,0 +1,72 @@
+{
+  "$craft": {
+    "referenceId": "d89a2230-5dfc-44b3-89be-cd807bec56b0"
+  },
+  "cost": 5000,
+  "kind": "Weapon",
+  "name": "Warp-Storm Minigun",
+  "slot": "Held",
+  "stat": "Finesse",
+  "tags": [
+    "held",
+    "ranged",
+    "weapon"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/2681af51-5d58-4c4a-a0bd-2f1566b84559",
+    "generation": {
+      "prompt": "Anime digital art of a Warp-Storm Minigun, centered as a product shot on a plain black background. The weapon is a heavy rotary minigun constructed from matte grey and olive-drab steel with a rugged tan polymer foregrip. Vibrant, glowing blue warp energy crackles and surges through the barrel shroud, with motion blur suggesting the barrels are spinning up. Clean dark ink linework, bold cel shading, and high-contrast flat color blocks. Professional gear render with dimensional form and industrial sci-fi detailing.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:36:22.116Z"
+    }
+  },
+  "range": "60 ft",
+  "damage": 3,
+  "effect": "While equipped: +2 Initiative, +2 damage to ranged Energy Feats.",
+  "rarity": "Very Rare",
+  "setting": "Sci-Fi",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "Lightning",
+  "weaponType": "Ranged",
+  "defenseStat": "Finesse",
+  "description": "Rotary minigun of grey and olive steel with a tan foregrip. Blue warp energy runs through the barrel shroud as the barrels spin up.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 2,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 2,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

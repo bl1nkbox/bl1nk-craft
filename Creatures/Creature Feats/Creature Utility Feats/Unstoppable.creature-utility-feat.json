@@ -1,0 +1,28 @@
+{
+  "$craft": {
+    "referenceId": "019ee2d5-1c80-7be4-8b9b-44a4e24483a8"
+  },
+  "name": "Unstoppable",
+  "rank": "S+",
+  "effect": "Immune to Stunned, Restrained, Prone, and forced movement; +10 HP",
+  "featRank": 0.75,
+  "moveBonus": 0,
+  "immunities": [
+    "Stunned",
+    "Restrained",
+    "Prone",
+    "Forced movement"
+  ],
+  "upgradesTo": [],
+  "description": "",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 10,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

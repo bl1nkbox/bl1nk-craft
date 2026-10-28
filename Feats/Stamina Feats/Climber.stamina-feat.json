@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "66dc35cf-8320-4bab-95af-52702cc6e947"
+  },
+  "name": "Climber",
+  "tags": [
+    "movement",
+    "climbing"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/3809fff8-02e1-472e-ac4b-410a796816a2",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized silhouette of a climber scaling a steep vertical cliff face. The composition uses bold, simple shapes and high contrast, featuring a single solid indigo-violet symbol against a near-black background. Lineless design with flat colors only, no gradients, no glow. Minimalist representation of a figure clinging to a jagged rock edge. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Passive. Permanent +1 Exertion.",
+  "xpCost": 4,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "free-runner",
+      "referenceId": "16fe6075-1569-449f-b5e2-4f0d3028e34a",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "You go up things other people walk around.",
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "prerequisites": [],
+  "exertionIncrease": 1,
+  "resourceCategory": "Stamina"
+}

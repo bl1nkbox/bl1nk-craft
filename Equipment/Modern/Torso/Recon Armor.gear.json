@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "6d488aa5-4004-471e-aef1-60d34150d34c"
+  },
+  "cost": 250,
+  "kind": "Armor",
+  "name": "Recon Armor",
+  "slot": "Torso",
+  "stat": "Might",
+  "tags": [
+    "armor",
+    "torso"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/7e76eb65-8940-425e-8f04-2dc560c4bdfb",
+    "generation": {
+      "prompt": "Anime digital art of a modern Recon Armor ballistic vest, centered as a product shot on a plain black background. The armor is a sleek, matte charcoal grey lightweight vest featuring reinforced composite utility plating on the chest and shoulders. It is equipped with several modular tactical pouches and nylon webbing straps. High contrast cel shading, clean dark ink linework, and bold flat color blocks. The design emphasizes agility and stealth with a streamlined, ergonomic silhouette. Dimensional form with a focus on synthetic fabric textures and hard-surface plating. No background elements, no characters, no text.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:43:14.826Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +1 Defense, +1 Stealth, Defense uses Finesse.",
+  "rarity": "Uncommon",
+  "setting": "Modern",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A lightweight ballistic vest with reinforced utility plating and modular pouches, built for stealth and agility.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 1,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 1,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": true,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

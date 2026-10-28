@@ -1,0 +1,58 @@
+{
+  "name": "Venom Bolt II",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/6acf54fd-7152-40e7-8eeb-636a3f4c28bb",
+    "generation": {
+      "prompt": "A stylized graphic icon representing a magical projectile of poison. The composition features a sharp, jagged bolt of toxic energy streaking diagonally across the frame, leaving a trail of stylized droplets and caustic vapor. The design is a minimalist symbolic representation of a \"Venom Bolt,\" emphasizing speed and lethality through sleek, aggressive geometry. No text, no labels, no watermarks. Flat vector icon, lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:32:11.057Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Poison damage, 30 ft range, attack roll. On hit, Might Save or Poisoned until the end of its next turn.",
+  "xpCost": 5,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "venom-bolt-iii",
+      "referenceId": "019edd4a-a793-7558-b77b-7ca335f43d96",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "venom-lance",
+      "referenceId": "019edd4a-da22-70d0-81b0-f55f4c4ccbd3",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "venom-spread-2-targets",
+      "referenceId": "019edd4b-7434-70b0-937b-d9e7b4044b97",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "venom-burst-10-ft-cube",
+      "referenceId": "019edd4b-ee93-77b8-9e12-ff8640eaec57",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "venom-beam-30-ft-line",
+      "referenceId": "019edd4c-34e7-7e30-8ae7-5f66f84ef418",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Venom Bolt II: a Mana-powered feat. 2 Poison damage, 30 ft range, attack roll. On hit, Might Save or Poisoned until the end of its next turn. Costs 2 Mana per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "venom-bolt-i",
+      "referenceId": "019edd4a-94e1-72cc-a600-13081e561193",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

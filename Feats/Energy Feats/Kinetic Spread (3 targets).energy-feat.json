@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "019edd53-74ce-7d44-9c96-ed75b10a7241"
+  },
+  "name": "Kinetic Spread (3 targets)",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/19d6f4cf-77df-4426-ac35-0d6d39f6bf7d",
+    "generation": {
+      "prompt": "A minimalist conceptual icon representing \"Kinetic Spread.\" A central focal point erupts into three symmetrical, expanding shockwave arcs that push outward with forceful momentum. The composition is centered and balanced, symbolizing a kinetic energy burst hitting multiple targets simultaneously. A stark two-tone palette featuring a solid indigo-violet symbol set against a near-black background. Flat vector style, no gradients, no glow, no shading, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Physical damage, up to 3 targets, 30 ft range, attack roll. Targets hit must pass a Might Save or be knocked Prone until the end of their next turn.",
+  "xpCost": 11,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Kinetic Spread (3 targets): an Energy-powered feat. 2 Physical damage, up to 3 targets, 30 ft range, attack roll. Targets hit must pass a Might Save or be knocked Prone until the end of their next turn. Costs 2 Energy per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "kinetic-spread-2-targets",
+      "referenceId": "019edd53-5925-7c0c-8733-c397c17ae67b",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

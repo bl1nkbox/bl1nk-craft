@@ -1,0 +1,32 @@
+{
+  "name": "Elemental Bulwark",
+  "tags": [
+    "enhanced-durability",
+    "durability",
+    "defence"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/7f718aac-5901-4a3a-8f2b-6011d4127548",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized shield centered in the frame, symbolizing an elemental bulwark. The shield is composed of bold, simple shapes, featuring a central emblem that merges a flame, a snowflake, and a lightning bolt into one unified geometric symbol. Lineless design, high contrast. Two-tone palette: the entire symbol is a solid indigo-violet on a near-black background. Flat color only, no gradients, no glow, no shading. Minimalist aesthetic, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain resistance to Fire damage, resistance to Cold damage and resistance to Lightning damage.",
+  "xpCost": 27,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "adaptive-resistance",
+      "referenceId": "3215c814-42b2-43ce-a853-84740545e33a",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "You brace against elemental harm.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

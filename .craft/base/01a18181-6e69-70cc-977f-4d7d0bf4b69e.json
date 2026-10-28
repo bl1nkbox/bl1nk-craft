@@ -1,0 +1,38 @@
+{
+  "name": "Arise (Shadow Mage)",
+  "tags": [
+    "necromancy",
+    "death",
+    "summon"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/6e3c9042-d245-460a-ae37-0cfb6508dbb5",
+    "generation": {
+      "prompt": "Flat vector icon of a spectral mage silhouette emerging from a horizontal line representing the ground. The figure is depicted in a commanding pose, draped in tattered robes, holding a staff. Bold, simple, lineless shapes. High contrast two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no shading. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Summon 1 Summon Rank II shadow mage within 30 ft for 1 minute. It uses the Shadow Mage creature file. It acts on your turn and does what you tell it.",
+  "xpCost": 20,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "arise-wraith-soldier",
+      "referenceId": "fc90d040-e789-439e-8ca3-e9c069a3cffd",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You raise a corpse as a shadow that still casts.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "arise-shadow-warrior",
+      "referenceId": "3fbaa8a6-da18-408c-ada7-abec4052f923",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

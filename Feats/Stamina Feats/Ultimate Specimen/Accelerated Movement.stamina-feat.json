@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "a7cdb736-6959-4c65-a6e3-f635c0bc79d6"
+  },
+  "name": "Accelerated Movement",
+  "tags": [
+    "ultimate-specimen",
+    "specimen",
+    "movement"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/18c68c73-a72c-4988-8202-73d7edfcc66d",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized human silhouette in a dynamic, aggressive sprinting pose, captured mid-stride to represent extreme speed. Use bold, simple, lineless shapes with high contrast. The composition features a solid indigo-violet symbol set against a near-black background. Flat color only, no gradients, no glow, no shading. Minimalist geometric design focusing on the momentum of the figure. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute your Speed is doubled, and you jump twice as far and as high as normal.",
+  "xpCost": 15,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "enhanced-physique",
+      "referenceId": "2b09bc14-d76c-485d-8aa6-95ab6e0fbc23",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Your body runs far faster than it should.",
+  "resourceCost": 3,
+  "actionEconomy": "Free Action, Once per turn",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "019edd54-c2a1-7cf0-838d-e8b77c6238b1"
+  },
+  "name": "Pulse Stunned Shot II",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/05fa2017-b41f-4e17-ab62-ef2482e8235e",
+    "generation": {
+      "prompt": "A minimalist vector icon representing a \"Pulse Stunned Shot.\" The composition features a stylized, futuristic projectile or energy bolt frozen in mid-flight, emitting sharp, radiating shockwave rings that symbolize a stunning impact. The design is centered and symmetrical, focusing on clean geometric forms and an aggressive, forward-moving silhouette. High contrast, two-tone color scheme: solid indigo-violet shapes set against a deep near-black background. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Energy damage, 30 ft range, attack roll. On hit applies Stunned until the end of its next turn.",
+  "xpCost": 9,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Pulse Stunned Shot II: an Energy-powered feat. 2 Energy damage, 30 ft range, attack roll. On hit applies Stunned until the end of its next turn. Costs 3 Energy per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "pulse-stunned-shot-i",
+      "referenceId": "019edd54-ba20-7004-8330-d8fcf05aa8c6",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

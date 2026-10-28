@@ -1,0 +1,53 @@
+{
+  "$craft": {
+    "referenceId": "1c208cec-f7a3-4b66-b565-6bc2716d6486"
+  },
+  "name": "Blademaster",
+  "genre": "Fantasy",
+  "rarity": "Rare",
+  "playsLike": "You have spent your life with a sword in your hand. You cut through a ring of enemies and slip past them before they can close.\n\nStarting feats, pick two: Whirling Steel, Parry Stance or Blade Dance.\n\nThis archetype uses the Blade Adept, Bloodbound Duelist, Perfect Soldier and Rapid Strike branches.",
+  "description": "Blademasters are swordsmen of legend who have given decades to a single weapon. Schools keep their names for centuries and young duelists travel far to test them. Few ever meet one and win.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "whirling-steel",
+      "referenceId": "01a0dcf4-8db3-70e6-abd3-dd332149bd7b",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "parry-stance",
+      "referenceId": "01a0dcf4-8db3-70e6-abd3-d85eeb2c9bd1",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "blade-dance",
+      "referenceId": "01a0dcf4-8db3-70e6-abd3-d77e6764bc6c",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Finesse, +10 Stamina, +1 Initiative, +1 Finesse Save, +1 Mobility, +2 Precision, +1 Awareness",
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 1,
+  "resolveIncrease": 0,
+  "staminaIncrease": 10,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 1,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 1,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 2,
+  "initiativeIncrease": 1,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 1
+}

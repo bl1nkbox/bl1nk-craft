@@ -1,0 +1,34 @@
+{
+  "$craft": {
+    "referenceId": "019edd2b-3cfa-7888-a855-23e736882739"
+  },
+  "name": "Goading Blow",
+  "tags": [
+    "combat",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/90726180-42f7-4723-aedf-2f4c5698be5b",
+    "generation": {
+      "prompt": "A minimalist vector icon depicting a stylized gauntlet delivering a contemptuous, sharp strike against a shield, symbolizing a provocative challenge and combat control. The composition is centered and bold, focusing on the impact and the aggressive posture of the blow. Two-tone palette: a solid indigo-violet symbol set against a near-black background. No glow, no gradients, flat color only. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "An insulting, contemptuous hit that demands an answer, Wit Save or the target can only attack you until the start of your next turn, melee.",
+  "xpCost": 8,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "greater-goading-blow",
+      "referenceId": "019edd2b-f07b-7148-935e-519f9b86aa0e",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Goading Blow: a Stamina-powered feat. An insulting, contemptuous hit that demands an answer, Wit Save or the target can only attack you until the start of your next turn, melee. Costs 1 Stamina per use.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

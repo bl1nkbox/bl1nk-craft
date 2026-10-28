@@ -1,0 +1,41 @@
+{
+  "$craft": {
+    "referenceId": "3a53814b-005b-44aa-918d-0bf57778875c"
+  },
+  "name": "Resist Air Pressure",
+  "tags": [
+    "aeromancy",
+    "air",
+    "defence"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/18c6d244-2280-409c-be13-faf2bdb3402c",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized human silhouette standing firm and immovable, centered in the frame. Surrounding the figure are bold, symmetrical swirling wind currents that flatten and stop abruptly against an invisible circular barrier. Lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Passive. Permanent +1 Might Save. You cannot be pushed, pulled or lifted off your feet by wind.",
+  "xpCost": 10,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "redirecting-winds",
+      "referenceId": "3a736b4a-8c88-41ef-bb98-abed57f384b2",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "elemental-form-air",
+      "referenceId": "3b97f282-5315-46b6-b703-81af833484b1",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You hold the air around you steady.",
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "prerequisites": [],
+  "resourceCategory": "Mana",
+  "mightSaveIncrease": 1
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Biting Cloud",
+  "tags": [
+    "nature",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/cb0a6bee-1388-46b9-b664-f34ec9329bca",
+    "generation": {
+      "prompt": "A stylized graphic representation of a \"Biting Cloud,\" featuring a dense, swirling mass of predatory insects and jagged mandibles forming a circular vortex. The composition is a centered, symmetrical emblem where the swarm shapes coalesce into a menacing, organic storm. The imagery focuses on sharp, angular silhouettes of biting insects and stinging appendages. No text, no labels, no watermarks. Flat vector icon, lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:32:11.057Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 1 Mana to fill a 10ft cube within 30ft with biting insects. Make a Wit attack against each creature inside. On hit, deal 1 Poison damage.",
+  "xpCost": 8,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "clinging-swarm",
+      "referenceId": "019f006b-8e0f-7988-ad4b-ffc5f63a0ff7",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "A cloud of biting insects.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "minor-swarm",
+      "referenceId": "019f006b-7b83-728c-889a-7c05df92088c",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

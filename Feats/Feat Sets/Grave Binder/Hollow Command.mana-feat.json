@@ -1,0 +1,36 @@
+{
+  "$craft": {
+    "referenceId": "019effdc-8143-7d6c-b444-beb92a2586e3"
+  },
+  "name": "Hollow Command",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/94fdcf67-7e9e-44c8-9b85-a08e6a15c912",
+    "generation": {
+      "prompt": "A bold graphic symbol representing \"Hollow Command,\" featuring a stylized skeletal hand gripping a floating, fractured necrotic orb that pulses with dark energy. The composition is centered and symmetrical, contained within a thick, stylized denim-blue square outline against a solid black background. Below the central symbol, a stark off-white Roman numeral \"X\" is positioned. The art is composed of flat, simplified shapes and high-contrast shadow blocks. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T19:07:35.949Z"
+    }
+  },
+  "range": "Self",
+  "effect": "When your undead minion hits a creature affected by your Dread Mark, you can use Hollow Command as a Free Action. The attack deals +1 Magic damage and the mark lasts 1 additional turn, to a maximum total duration of 1 minute.",
+  "xpCost": 14,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "bone-champion",
+      "referenceId": "019effdc-8a93-7298-92d9-8a558cc8b308",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Minion damage upgrade tied to an existing mark.",
+  "resourceCost": 1,
+  "actionEconomy": "Free Action, Once per turn",
+  "prerequisites": [
+    {
+      "slug": "dread-mark",
+      "referenceId": "019effdc-763a-7e78-b8db-b3b066572d22",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

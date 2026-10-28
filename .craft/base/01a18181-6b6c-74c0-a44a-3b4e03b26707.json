@@ -1,0 +1,58 @@
+{
+  "name": "Kinetic Shot II",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/70939352-d3d6-4fef-ae93-2d20068f06fc",
+    "generation": {
+      "prompt": "A minimalist graphic icon representing a \"Kinetic Shot,\" featuring a stylized, high-velocity projectile or energy bolt impacting a surface with a powerful shockwave of concentric circular ripples. The composition is centered and symmetrical, focusing on the raw force of a physical impact and kinetic displacement. Two-tone palette: a solid indigo-violet symbol on a near-black background. Flat vector style, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Physical damage, 30 ft range, attack roll. On hit, Might Save or the target is knocked Prone until the end of its next turn.",
+  "xpCost": 5,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "kinetic-shot-iii",
+      "referenceId": "019edd53-2d6b-7144-8bfb-e56f680ffc39",
+      "fileTypeSlug": "energy-feat"
+    },
+    {
+      "slug": "kinetic-lance",
+      "referenceId": "019edd53-4cb6-776c-857b-3ba42f6cb7a6",
+      "fileTypeSlug": "energy-feat"
+    },
+    {
+      "slug": "kinetic-spread-2-targets",
+      "referenceId": "019edd53-5925-7c0c-8733-c397c17ae67b",
+      "fileTypeSlug": "energy-feat"
+    },
+    {
+      "slug": "kinetic-burst-10-ft-cube",
+      "referenceId": "019edd53-77e2-72b8-ac4e-428c35ebdfcb",
+      "fileTypeSlug": "energy-feat"
+    },
+    {
+      "slug": "kinetic-beam-30-ft-line",
+      "referenceId": "019edd54-5692-7d54-bdae-7c4212793c58",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Kinetic Shot II: an Energy-powered feat. 2 Physical damage, 30 ft range, attack roll. On hit, Might Save or the target is knocked Prone until the end of its next turn. Costs 2 Energy per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "kinetic-shot-i",
+      "referenceId": "019edd53-1d87-75dc-bd3a-fbb122d75d74",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

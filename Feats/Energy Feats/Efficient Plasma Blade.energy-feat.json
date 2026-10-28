@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "019fd804-9420-7236-afba-e6e7b3f4744f"
+  },
+  "name": "Efficient Plasma Blade",
+  "tags": [
+    "combat",
+    "melee",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/0808592c-e5bc-436d-89bb-df4c8a638746",
+    "generation": {
+      "prompt": "A minimalist, high-contrast vector icon of a futuristic plasma blade. The composition features a sleek, sharp energy sword edge slicing diagonally across the frame, rendered as a solid indigo-violet silhouette. The background is a deep, near-black void. The design uses bold, flat shapes to convey a sense of lethal precision and high-tech energy, with no gradients, no glow, and no shading. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "4 Fire damage, melee, attack roll. On hit, Finesse Save or Burning until the end of its next turn.",
+  "xpCost": 17,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Efficient Plasma Blade: an Energy-powered feat. 4 Fire damage, melee, attack roll. On hit, Finesse Save or Burning until the end of its next turn. Costs 0 Energy per use.",
+  "resourceCost": 0,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "plasma-blade-iii",
+      "referenceId": "019fd804-9420-7236-afbb-1fe86565b769",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

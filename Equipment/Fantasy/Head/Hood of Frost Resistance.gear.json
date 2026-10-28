@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "809fe5c1-cd3b-455c-94e1-c47e329c1d9b"
+  },
+  "cost": 25000,
+  "kind": "Worn",
+  "name": "Hood of Frost Resistance",
+  "slot": "Head",
+  "stat": "Might",
+  "tags": [
+    "head",
+    "headwear"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/1a611dbe-5a64-4970-a680-d6b0e69bf7b2",
+    "generation": {
+      "prompt": "Anime digital art of a Hood of Frost Resistance, centered on a plain black background. The item is a heavy, oversized charcoal-grey wool hood with a thick, quilted inner lining. Elegant silver snowflake embroidery circles the opening of the hood. Clean dark ink linework, cel shading, and bold flat color blocks with high contrast. Product-shot framing, showcasing the dimensional form and the tactile contrast between the coarse wool and the shimmering silver thread. No text, logos, or watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:36:22.116Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +2 Might. Resistance to Cold damage.",
+  "rarity": "Legendary",
+  "setting": "Fantasy",
+  "costUnit": {
+    "slug": "gold",
+    "referenceId": "01a022d5-5bc7-72cd-bfe9-23b21c54cf5e",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "Heavy charcoal wool hood embroidered with silver snowflakes around the opening. The wool stays dry to the touch and the lining is quilted thick.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 2,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

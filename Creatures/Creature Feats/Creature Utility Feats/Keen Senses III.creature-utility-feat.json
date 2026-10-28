@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "019ee2cf-3a27-7904-97b7-ee0b1f196a29"
+  },
+  "name": "Keen Senses III",
+  "rank": "C",
+  "effect": "+1 Wit; advantage to notice; cannot be surprised",
+  "featRank": 0.3,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [
+    {
+      "slug": "keen-senses-iv",
+      "referenceId": "019ee2cf-5a59-7800-8cfb-e8d5449fb36b",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "description": "",
+  "resistances": [],
+  "witIncrease": 1,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "keen-senses-ii",
+      "referenceId": "019ee2ce-c571-7f0c-9f0f-70128a99fb3a",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

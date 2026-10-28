@@ -1,0 +1,22 @@
+{
+  "name": "Arcane Avatar",
+  "rank": "S+",
+  "effect": "+2 Wit, +10 HP; Resist Magic; once per encounter, when reduced to 0 HP it discorporates and reforms with 10 HP at the start of the next round",
+  "featRank": 0.75,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "It is less a creature than a place where raw magic is currently standing. Destroying the shape does not, immediately, destroy the idea.",
+  "resistances": [
+    "Magic"
+  ],
+  "witIncrease": 2,
+  "actionEconomy": "Passive (1/encounter)",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 10,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

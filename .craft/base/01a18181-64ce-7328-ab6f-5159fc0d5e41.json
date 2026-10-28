@@ -1,0 +1,36 @@
+{
+  "name": "Resonant Dominion",
+  "tags": [
+    "control",
+    "social"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/71c0ee53-2829-4e07-b018-b0f1eebce307",
+    "generation": {
+      "prompt": "A minimalist graphic symbol representing \"Resonant Dominion,\" featuring a central stylized tuning fork emitting powerful, concentric sonic ripples that expand outward like a shockwave. The composition is symmetrical and centered, evoking authority and acoustic control. The design is a flat vector icon consisting of a solid indigo-violet symbol set against a stark, near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:32:11.057Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 3 Mana and choose up to three creatures within 30ft. Contest your Wit vs each target's Wit. On a win, choose one effect for that target: push 15ft, knock Prone, or Frighten until the end of your next turn.",
+  "xpCost": 22,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Capstone sound control with a per-target choice.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "shatter-note",
+      "referenceId": "019f006b-ac01-7bf8-8166-0f0ed2457b1a",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "courage-chorus",
+      "referenceId": "019f006b-b3cb-7364-9fed-3040082a0bf3",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

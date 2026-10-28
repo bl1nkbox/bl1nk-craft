@@ -1,0 +1,43 @@
+{
+  "name": "Fireball Burst",
+  "tags": [
+    "pyromancy",
+    "fire",
+    "area"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/e4def7a6-62c8-4ce5-8241-ab418bbc0609",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized fireball explosion, depicting a central blast point with symmetrical, sharp geometric shards and radiating flame streaks expanding outward. Lineless, bold simple shapes, high contrast composition. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "60 ft",
+  "effect": "3 Fire damage, 20 ft cube, 60 ft range, Finesse Save, half damage on a successful save.",
+  "xpCost": 28,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "hellscape",
+      "referenceId": "be4b7069-3275-44dc-9135-2522d642f7ca",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "conflagration",
+      "referenceId": "84b22f97-38b2-4a9b-ad90-c267bfc3d2d9",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You set off an explosion at a point you choose.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "fire-burst",
+      "referenceId": "c83c2bd0-b829-43d1-8e93-fb014611e5de",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

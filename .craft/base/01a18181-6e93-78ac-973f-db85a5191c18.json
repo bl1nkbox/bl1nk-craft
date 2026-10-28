@@ -1,0 +1,32 @@
+{
+  "name": "Flame Bolt I",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/0815915d-2045-4df0-8da8-6726341baed4",
+    "generation": {
+      "prompt": "A stylized, graphic symbol representing a \"Flame Bolt,\" featuring a sharp, aggressive fireball bolt composed of jagged, lightning-like shards and concentric energy rings. The symbol is centered within a bold, thick denim-blue square outline, set against a solid black background. Below the symbol, a clean Roman numeral \"I\" is centered. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:57:05.605Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "1 Fire damage, 30 ft range, attack roll. On hit, Finesse Save or Burning for up to 3 turns.",
+  "xpCost": 2,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "flame-bolt-ii",
+      "referenceId": "019edd48-2c5c-7a58-b9ff-5c71bd412479",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "flame-burning-bolt-i",
+      "referenceId": "019edd4c-4aa2-7460-98cf-a94c371f3256",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Flame Bolt I: a Mana-powered feat. 1 Fire damage, 30 ft range, attack roll. On hit, Finesse Save or Burning for up to 3 turns. Costs 1 Mana per use.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

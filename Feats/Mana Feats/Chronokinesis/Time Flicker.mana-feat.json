@@ -1,0 +1,29 @@
+{
+  "$craft": {
+    "referenceId": "f84bfb97-6def-41b8-8ca4-670125a20593"
+  },
+  "name": "Time Flicker",
+  "tags": [
+    "chronokinesis",
+    "time",
+    "defence"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/44582e17-8bac-4953-b809-2b15d04ac44f",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized hourglass fractured into multiple offset, echoing silhouettes to represent chronokinesis and flickering time. Lineless, bold simple shapes with high contrast. A solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain +2 Defense and +15 ft Speed.",
+  "xpCost": 16,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You flicker in and out of the moment.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

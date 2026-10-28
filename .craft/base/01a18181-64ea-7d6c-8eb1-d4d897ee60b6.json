@@ -1,0 +1,31 @@
+{
+  "name": "Driver",
+  "tags": [
+    "vehicles"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/dffad6d7-d9ee-42ed-bdef-3f7c787b0170",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized steering wheel centered in the frame, lineless, bold simple shapes, high contrast. A solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:19:57.344Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Passive. Permanent +1 Mobility.",
+  "xpCost": 4,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "stunt-driver",
+      "referenceId": "8cba33e5-d2be-4394-9758-ccc204bb426f",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "You drive well and you are calm about it.",
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "prerequisites": [],
+  "mobilityIncrease": 1,
+  "resourceCategory": "Energy"
+}

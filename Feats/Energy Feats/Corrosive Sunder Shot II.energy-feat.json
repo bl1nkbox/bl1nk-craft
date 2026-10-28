@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "019edd55-0bdb-700c-8aed-1b4d7caca8db"
+  },
+  "name": "Corrosive Sunder Shot II",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/a45ab975-576c-40f1-93fc-90db4a8efb4a",
+    "generation": {
+      "prompt": "A minimalist vector icon depicting a stylized projectile of corrosive energy striking a heavy metallic armor plate, causing it to crack and dissolve. The composition is a centered, symmetrical shot focusing on the impact point. Use only a two-tone palette of solid indigo-violet on a near-black background. No gradients, no glows, and no shadows. Flat color only, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Acid damage, 30 ft range, attack roll. On hit applies Sunder until the end of its next turn.",
+  "xpCost": 9,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Corrosive Sunder Shot II: an Energy-powered feat. 2 Acid damage, 30 ft range, attack roll. On hit applies Sunder until the end of its next turn. Costs 3 Energy per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "corrosive-sunder-shot-i",
+      "referenceId": "019edd55-00ec-733c-8006-7d154f604001",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

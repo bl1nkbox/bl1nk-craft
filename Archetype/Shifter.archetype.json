@@ -1,0 +1,53 @@
+{
+  "$craft": {
+    "referenceId": "dcbd5a72-8df4-4ebc-b2d5-2b3bdd49dda8"
+  },
+  "name": "Shifter",
+  "genre": "Modern",
+  "rarity": "Uncommon",
+  "playsLike": "You turn into animals. You fight as a wolf or a bear and scout as a crow or a rat.\n\nStarting feats, pick two: Beast Shape, Small Shape or Hound Nose.\n\nThis archetype uses the Shapeshift, Beast Caller and Adaptive Body branches.",
+  "description": "Shifters can pull their bodies into animal forms and back again. The gift often runs in families that keep it secret. City parks and rooftops hide more of them than anyone knows.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "beast-shape",
+      "referenceId": "01a0dcf4-8db3-70e6-abd4-e9a9b0867cd5",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "small-shape",
+      "referenceId": "01a0dcf4-8db3-70e6-abd4-f162ff3429a3",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "hound-nose",
+      "referenceId": "01a0dcf4-8db3-70e6-abd4-ef58a5d4866b",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 1,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Might, +5 Health, +10 Stamina, +1 Endurance, +1 Awareness",
+  "energyIncrease": 0,
+  "healthIncrease": 5,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 10,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 1,
+  "enduranceIncrease": 1,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

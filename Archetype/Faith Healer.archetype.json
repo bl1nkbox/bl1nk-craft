@@ -1,0 +1,53 @@
+{
+  "$craft": {
+    "referenceId": "1141681e-6cdf-40f5-9e3d-10f978f577ef"
+  },
+  "name": "Faith Healer",
+  "genre": "Modern",
+  "rarity": "Uncommon",
+  "playsLike": "You heal with your hands. Wounds close, poison fades and the people around you get back on their feet.\n\nStarting feats, pick two: Laying Hands, Prayer Circle or Pain Sense.\n\nThis archetype uses the Vitalist Healer, Mending and Lightbearer branches.",
+  "description": "Faith healers can mend flesh with a touch. Some believe their gift comes from God and some think it is science nobody understands yet. Hospitals, churches and criminals all want them on call.",
+  "lieIncrease": 0,
+  "witIncrease": 1,
+  "manaIncrease": 15,
+  "starterFeats": [
+    {
+      "slug": "laying-hands",
+      "referenceId": "01a0dcf4-8db3-70e6-abd4-9156a78156d6",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "prayer-circle",
+      "referenceId": "01a0dcf4-8db3-70e6-abd4-9899468e9152",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "pain-sense",
+      "referenceId": "01a0dcf4-8db3-70e6-abd4-94ce09c97ca7",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Wit, +15 Mana, +2 Resolve, +1 Influence (Persuade)",
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 2,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 1,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

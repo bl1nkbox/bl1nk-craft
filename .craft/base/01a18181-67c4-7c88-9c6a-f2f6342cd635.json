@@ -1,0 +1,31 @@
+{
+  "name": "Lasting Field of Embers",
+  "tags": [
+    "combat",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/dbdc8d43-e169-46fb-a089-551709419046",
+    "generation": {
+      "prompt": "A minimalist vector icon representing a \"Lasting Field of Embers.\" The composition features a stylized, expanding shockwave of jagged, geometric flame shards radiating outward from a central point, symbolizing a 30ft area of effect. The design is an abstract, symmetrical symbol of persistent fire and energy. The image uses only a strict two-tone palette: a solid indigo-violet for the embers and a deep near-black for the background. No gradients, no glows, and no shading. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Might Save or Burning for 3 turns. The flames can't be extinguished early, 30 ft range.",
+  "xpCost": 16,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Lasting Field of Embers: an Energy-powered feat. Might Save or Burning for 3 turns. The flames can't be extinguished early, 30 ft range. Costs 1 Energy per use.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "field-of-embers",
+      "referenceId": "019edd55-abfd-7c48-864d-702ee30b6832",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

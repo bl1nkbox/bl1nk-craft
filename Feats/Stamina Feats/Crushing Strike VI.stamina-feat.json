@@ -1,0 +1,34 @@
+{
+  "$craft": {
+    "referenceId": "019edd28-9564-7510-aac1-949b070902c6"
+  },
+  "name": "Crushing Strike VI",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/eae90e8f-8230-4ea4-95e1-9cf78bc1a3b2",
+    "generation": {
+      "prompt": "A minimalist vector icon representing a devastating physical blow. The composition features a stylized, heavy gauntlet or a massive warhammer slamming downward with immense force, creating a sharp, geometric shockwave that splits the frame. The design uses bold, simple shapes to convey power and impact. No text, no labels, no watermarks. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "7 Physical damage, melee, attack roll. On hit, Might Save or the target's movement is halved until the end of its next turn.",
+  "xpCost": 44,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Crushing Strike VI: a Stamina-powered feat. 7 Physical damage, melee, attack roll. On hit, Might Save or the target's movement is halved until the end of its next turn. Costs 7 Stamina per use.",
+  "resourceCost": 7,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "crushing-strike-v",
+      "referenceId": "019edd27-f2e6-7c8c-aba9-d40db196924f",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

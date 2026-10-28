@@ -1,0 +1,15 @@
+{
+  "name": "Missile Pod",
+  "rank": "A",
+  "effect": "+2 Wit",
+  "featRank": 0.3,
+  "upgradesTo": [],
+  "description": "Shoulder-rack micro-missiles with networked guidance. Center only mounts these on frames it considers expendable.",
+  "witIncrease": 2,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, 15-ft radius within 60 ft, each creature saves vs 11 for half, 5 Fire damage.",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "finesseIncrease": 0
+}

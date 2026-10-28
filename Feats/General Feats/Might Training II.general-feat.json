@@ -1,0 +1,64 @@
+{
+  "$craft": {
+    "referenceId": "019edd1b-d46e-7a30-ae11-351bde8ae4f4"
+  },
+  "name": "Might Training II",
+  "tags": [
+    "combat",
+    "strength"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/d09fbf47-d5f4-4490-ba35-f48253106359",
+    "generation": {
+      "prompt": "A stylized, minimalist icon representing raw physical strength and combat prowess. The central image features a powerful, clenched fist striking downward or a heavy stylized weight, rendered as a bold graphic symbol. The composition is centered and symmetrical, evoking a sense of disciplined power and martial training. Flat vector icon, lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:38:24.815Z"
+    }
+  },
+  "effect": "Passive. Permanent +2 Might Save and +1 Influence (Intimidate).",
+  "xpCost": 12,
+  "upgradesTo": [
+    {
+      "slug": "might-training-iii",
+      "referenceId": "019edd1b-defe-76fc-b4a4-b054dec5fca1",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "description": "Hard conditioning that makes the body stronger for good.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "might-training-i",
+      "referenceId": "019edd1b-cc37-7930-abcb-e6f6b99b8788",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "resourceCategory": "None",
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 2,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 1,
+  "finesseSaveIncrease": 0
+}

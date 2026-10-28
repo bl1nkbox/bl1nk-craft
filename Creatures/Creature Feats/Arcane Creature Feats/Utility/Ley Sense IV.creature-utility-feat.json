@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "019f5e5f-0039-746e-9410-4395932359ae"
+  },
+  "name": "Ley Sense IV",
+  "rank": "B",
+  "effect": "+1 Wit; senses the arcane — detects magic and magic-touched creatures within 60 ft; cannot be surprised",
+  "featRank": 0.4,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [
+    {
+      "slug": "ley-sense-v",
+      "referenceId": "019f5e5f-0039-746e-9410-44fbf14a59c3",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "description": "It feels the world's thin places the way other things feel wind. At higher attunement, it feels intentions arriving before they do.",
+  "resistances": [],
+  "witIncrease": 1,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "ley-sense-iii",
+      "referenceId": "019f5e5f-0039-746e-9410-3fdbc7527032",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

@@ -1,0 +1,29 @@
+{
+  "$craft": {
+    "referenceId": "f0988fb1-95c5-4bcb-953e-32ed812828ac"
+  },
+  "name": "Dread Gaze",
+  "tags": [
+    "necromancy",
+    "death",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/72b93c15-bfd4-4004-82d3-219796c74efd",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized, wide-open staring eye, the pupil shaped like a vertical slit or a crack in a tombstone. Bold simple shapes, lineless design. High contrast two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist composition symbolizing necromancy and fear. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Up to 3 targets, 30 ft range, Wit Save or Frightened for 1 minute.",
+  "xpCost": 30,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You look at everything around you and it is afraid.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

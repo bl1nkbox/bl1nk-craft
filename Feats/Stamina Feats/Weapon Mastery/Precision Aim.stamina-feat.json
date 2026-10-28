@@ -1,0 +1,56 @@
+{
+  "$craft": {
+    "referenceId": "cf07ccd4-a84b-463a-8ef5-f0ac5847b4a4"
+  },
+  "name": "Precision Aim",
+  "tags": [
+    "weapon-mastery",
+    "ranged"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/f69a770d-0713-4c39-b0e3-d0e97f1799ea",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized crosshair overlaid upon a sharp, conjured spectral arrowhead, symbolizing precision and magical weaponry. Lineless design using bold, simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain +1 on attack rolls.",
+  "xpCost": 10,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "honed-edge",
+      "referenceId": "a2f0e820-30ee-476c-b368-d02531d55572",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "long-shot",
+      "referenceId": "cfab5929-01d8-4a4c-8664-d32a5ef48f8f",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "You slow your breathing and your aim steadies.",
+  "lieIncrease": 0,
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "speedIncrease": 0,
+  "resolveIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "resourceCategory": "Stamina",
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

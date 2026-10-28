@@ -1,0 +1,32 @@
+{
+  "name": "Escort Drone",
+  "rank": {
+    "slug": "summon-rank-ii",
+    "referenceId": "019f294a-6e81-700c-ae4e-c0ecdbd45706",
+    "fileTypeSlug": "creature-rank"
+  },
+  "tags": [
+    "summoned"
+  ],
+  "rawWit": 1,
+  "rawMight": 0,
+  "rawFinesse": 2,
+  "description": "A small armed drone that flies beside its owner and fires a laser. It comes from the Escort Drone feat. If it is destroyed, its owner builds a new one in a day.",
+  "utilityFeat": [
+    {
+      "slug": "flight",
+      "referenceId": "019ee2d2-753e-71cc-82cb-2a31922c4f2b",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "rawHealthMax": -4,
+  "currentHealth": 6,
+  "defensiveFeat": [],
+  "offensiveFeat": [
+    {
+      "slug": "laser-shot",
+      "referenceId": "01a0dcfe-ee31-73c9-8911-2ec726f0db5e",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ]
+}

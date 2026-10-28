@@ -1,0 +1,41 @@
+{
+  "$craft": {
+    "referenceId": "019edd4a-8854-7484-a15c-c17b9b59dc7d"
+  },
+  "name": "Corrosion Bolt V",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/9f785324-b495-4f62-9bdb-525fdb2a0ad7",
+    "generation": {
+      "prompt": "A minimalist vector icon of a jagged, caustic bolt of acid energy striking a piece of crumbling plate armor. The composition focuses on the moment of impact, with the bolt depicted as a sharp, stylized streak of energy causing the armor to dissolve into geometric fragments. Solid indigo-violet symbol centered on a near-black background, flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:32:11.057Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "5 Acid damage, 30 ft range, attack roll. On hit, Finesse Save or the target suffers Sunder until the start of your next turn.",
+  "xpCost": 47,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "corrosion-bolt-vi",
+      "referenceId": "019edd4a-9314-76f0-92f4-ed410ff59468",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Corrosion Bolt V: a Mana-powered feat. 5 Acid damage, 30 ft range, attack roll. On hit, Finesse Save or the target suffers Sunder until the start of your next turn. Costs 7 Mana per use.",
+  "resourceCost": 7,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "corrosion-bolt-iv",
+      "referenceId": "019edd4a-804e-7e88-b658-ac5357ad81c7",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

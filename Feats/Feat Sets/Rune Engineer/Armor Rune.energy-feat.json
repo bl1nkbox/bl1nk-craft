@@ -1,0 +1,36 @@
+{
+  "$craft": {
+    "referenceId": "019f006b-f5fd-72b0-bb9c-049fc3b39b46"
+  },
+  "name": "Armor Rune",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/5855393b-4fc0-435b-9a55-4b71354b787d",
+    "generation": {
+      "prompt": "A stylized graphic symbol of a protective Armor Rune, depicting a minimalist geometric shield intertwined with a sharp, angular Norse-inspired rune. The symbol is centered within a thick, distressed olive green square border on a solid black background. Below the symbol, a bold Roman numeral \"X\" is integrated into the bottom edge of the frame. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no accidental text, no logo, watermark, label, or typography.",
+      "status": "success",
+      "finishedAt": "2026-07-10T19:11:33.769Z"
+    }
+  },
+  "range": "5 ft",
+  "effect": "Spend 1 Energy to place a rune on yourself or one adjacent ally for 1 minute. The target gains +1 Defense until the run bearer is hit or the duration ends.",
+  "xpCost": 8,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "overclock-rune",
+      "referenceId": "019f006c-0414-7580-8147-25b3e6afd043",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Simple defensive buff.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "quick-rune",
+      "referenceId": "019f006b-f062-78d0-a1ad-e2d544a246ea",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

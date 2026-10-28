@@ -1,0 +1,36 @@
+{
+  "$craft": {
+    "referenceId": "019edd4b-c8c4-7198-b8d1-e8986eb84164"
+  },
+  "name": "Storm Burst (10 ft cube)",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/565662e9-832e-4e32-a0fd-f621328018a0",
+    "generation": {
+      "prompt": "A powerful, stylized explosion of jagged lightning bolts radiating from a central orb of blinding white energy, forming a dynamic, symmetrical burst. The lightning arcs are sharp and angular, cutting through the darkness in a concentrated storm. The entire composition is centered within a thick, stylized denim-blue square frame. Below the symbol, a bold Roman numeral \"X\" is centered. The background is a void of solid, deep black. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:54:49.838Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Lightning damage, 10 ft cube, 30 ft range, Might Save, half damage on a successful save. Targets that fail are jolted, suffering Disadvantage on their next attack before the end of their next turn.",
+  "xpCost": 10,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "storm-burst-20-ft-cube",
+      "referenceId": "019edd4b-cee4-778c-9009-08d41021d3ab",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Storm Burst (10 ft cube): a Mana-powered feat. 2 Lightning damage, 10 ft cube, 30 ft range, Might Save, half damage on a successful save. Targets that fail are jolted, suffering Disadvantage on their next attack before the end of their next turn. Costs 2 Mana per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "storm-bolt-ii",
+      "referenceId": "019edd4a-42ba-71cc-93f9-ef607a135ca5",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

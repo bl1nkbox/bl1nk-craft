@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "501dd376-7ce6-4b36-b9ef-c6b3bdf7831a"
+  },
+  "name": "Unmake",
+  "tags": [
+    "reality-warping",
+    "reality",
+    "ranged"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/2ffb530b-4dc4-4f5a-bc5a-0e8561724515",
+    "generation": {
+      "prompt": "A flat vector icon of a stylized geometric cube or sphere actively unraveling, with its edges splitting into fragmented, drifting shards and peeling threads to represent the dissolution of reality. Bold, simple shapes with a stark composition. Lineless design, high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shadows. no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "4 Magic damage, 30 ft range, attack roll. On a hit, Might Save or Sunder until the end of its next turn.",
+  "xpCost": 25,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "erase",
+      "referenceId": "019f629a-73a4-770d-b56a-a20344bf3c3d",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You start unravelling a thing's hold on being real and it comes apart at the seams.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

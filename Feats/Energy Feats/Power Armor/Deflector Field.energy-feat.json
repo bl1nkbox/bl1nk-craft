@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "61c12654-885c-42f3-b7da-4d670c04f147"
+  },
+  "name": "Deflector Field",
+  "tags": [
+    "power-armor",
+    "armor",
+    "defence"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/cf231517-f822-4aa8-a895-2fb580f34ed7",
+    "generation": {
+      "prompt": "Flat vector icon of a Deflector Field, depicting a stylized shoulder plate of power armor protected by a curved, semi-circular energy dome. Bold simple shapes show a projectile glancing off the shield's edge in a sharp angle. Lineless design, high contrast, two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:19:57.344Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain +2 Defense.",
+  "xpCost": 10,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "integrated-shield",
+      "referenceId": "7f47b676-51fd-453d-a01d-f711e969e7fb",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "A small field sits over the plate and turns incoming fire aside.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Energy"
+}

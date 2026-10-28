@@ -1,0 +1,21 @@
+{
+  "$craft": {
+    "referenceId": "019f5d97-bc8b-77c0-a46f-420dc247e99b"
+  },
+  "deck": {
+    "slug": "standard-52-card-deck",
+    "referenceId": "019f5d98-87f0-74ac-be5c-d4c1c5ac3e9e",
+    "fileTypeSlug": "deck"
+  },
+  "name": "2 of Spades",
+  "rank": "2",
+  "suit": "Spades",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/1b5cdb2f-15bd-40c5-bd5a-634933d73569/images/e03cbd28-9261-47cd-85af-f0f3a5a73fa8",
+    "generation": {
+      "prompt": "A high-detail fantasy playing card illustration for the 2 of Spades. The central artwork features two mirrored, stoic guards of a gothic citadel, clad in ornate midnight-blue plate armor with silver filigree. They stand back-to-back in a symmetrical pose, holding long halberds that cross to form a subtle spade shape. The background is a moody, atmospheric stone courtyard under a twilight sky. The art style is a blend of hand-drawn cartography and classic fantasy illustration, featuring crisp black ink linework, soft layered watercolor textures, and a vibrant yet grounded palette of deep indigo, slate grey, and polished silver. Intricate border ornamentation inspired by medieval manuscripts frames the scene. Soft drop shadows and rich textures create depth and materiality. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-13T22:40:43.006Z"
+    }
+  }
+}

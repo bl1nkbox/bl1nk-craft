@@ -1,0 +1,52 @@
+{
+  "$craft": {
+    "referenceId": "019edd1b-5268-70ac-85c0-1a6d4aee5fad"
+  },
+  "name": "Streetwise",
+  "tags": [
+    "social",
+    "underworld"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/f95a9075-a471-411c-98d8-29c023c920f4",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized city skyline silhouette viewed from a low angle, with a single wide-brimmed fedora or a clandestine eye peering through a narrow alleyway gap between the buildings. Lineless design, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. Minimalist composition representing urban underworld intuition. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:00:49.550Z"
+    }
+  },
+  "effect": "Passive. Permanent +1 Awareness. You know where the underworld does business in any city within an hour of arriving.",
+  "xpCost": 10,
+  "upgradesTo": [],
+  "description": "You know how the underside of a city works.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "resourceCategory": "None",
+  "awarenessIncrease": 1,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

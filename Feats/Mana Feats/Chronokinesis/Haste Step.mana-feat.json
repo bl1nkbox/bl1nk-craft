@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "8b7d981e-e216-4114-882a-8900ad197ab6"
+  },
+  "name": "Haste Step",
+  "tags": [
+    "chronokinesis",
+    "time",
+    "movement"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/4e0aacb7-90fe-45dd-a9e0-7455f5479322",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized human silhouette in a dynamic sprinting pose, appearing as a series of three overlapping, staggered echo-shapes to represent rapid movement and time acceleration. Bold simple shapes, lineless, high contrast. A solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist representation of chronokinesis and speed. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Move up to 30 ft, turning as often as you like. This movement is in addition to your normal Move.",
+  "xpCost": 5,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "personal-time-warp",
+      "referenceId": "e20276a8-e870-4841-9af5-d663afb01851",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You run your own timeline fast for a moment.",
+  "resourceCost": 2,
+  "actionEconomy": "Free Action, Once per turn",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

@@ -1,0 +1,59 @@
+{
+  "name": "Expert Chef",
+  "tags": [
+    "cooking",
+    "profession"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/115cf927-4b56-4d5a-8138-2c98204bd464",
+    "generation": {
+      "prompt": "A flat vector icon of a chef's toque and a crossed knife and whisk, arranged in a symmetrical heraldic composition. Bold, simple shapes and lineless design. High contrast two-tone palette featuring a solid indigo-violet symbol centered on a near-black background. Flat colors only, no gradients, no glow, no shadows. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:00:49.550Z"
+    }
+  },
+  "effect": "Passive. Permanent +2 Knowledge. A hot meal you prepare restores 1 Health to everyone who eats it.",
+  "xpCost": 14,
+  "upgradesTo": [
+    {
+      "slug": "world-class-chef",
+      "referenceId": "3586d412-7488-4546-bb02-dd1aac602e5b",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "description": "You run a kitchen and people come specifically for your food.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "chef",
+      "referenceId": "42babc9d-a24e-4cb0-9d80-6b909b0771da",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 2,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

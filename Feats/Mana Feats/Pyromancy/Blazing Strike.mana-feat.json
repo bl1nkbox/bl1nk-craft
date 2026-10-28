@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "c6b52b63-d0e6-406e-990c-eceadd5bb12b"
+  },
+  "name": "Blazing Strike",
+  "tags": [
+    "pyromancy",
+    "fire",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/44b7dd95-790d-4a7e-be1d-b4a0862dbc62",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized sword blade slicing diagonally through the air, leaving a sharp, jagged trail of flames in its wake. Lineless design using bold, simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist geometric composition representing a fiery melee strike. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "4 Fire damage, melee, attack roll. On a hit, Finesse Save or Burning for 1 minute.",
+  "xpCost": 33,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Your strike carries enough heat to set the target alight.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "lingering-flames",
+      "referenceId": "f415c5fc-0edc-4d7a-b61b-a475839f4ee4",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

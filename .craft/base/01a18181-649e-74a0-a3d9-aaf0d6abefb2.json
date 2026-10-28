@@ -1,0 +1,26 @@
+{
+  "name": "Vulnerability Link",
+  "tags": [
+    "summoning",
+    "summoning",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/cb778f44-311b-4c0b-a988-bccd0f4aee56",
+    "generation": {
+      "prompt": "Flat vector icon of a Vulnerability Link magic ability, lineless bold simple shapes, high contrast. The composition features a stylized humanoid silhouette connected to a spectral, jagged entity by a thick, taut tethering line. The tether is pulling violently, creating a visible crack or breach in the humanoid's chest armor to represent a sundered guard. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. Minimalist geometric design, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "One target, 30 ft range, Might Save or Sunder for 1 minute.",
+  "xpCost": 24,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You link a target to a tethered entity and it tears the target's guard open.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

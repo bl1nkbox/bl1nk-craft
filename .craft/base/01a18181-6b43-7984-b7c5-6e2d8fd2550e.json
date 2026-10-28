@@ -1,0 +1,32 @@
+{
+  "name": "Ley Sense III",
+  "rank": "C",
+  "effect": "+1 Wit; senses the arcane — detects magic and magic-touched creatures within 30 ft; cannot be surprised",
+  "featRank": 0.3,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [
+    {
+      "slug": "ley-sense-iv",
+      "referenceId": "019f5e5f-0039-746e-9410-4395932359ae",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "description": "It feels the world's thin places the way other things feel wind. At higher attunement, it feels intentions arriving before they do.",
+  "resistances": [],
+  "witIncrease": 1,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "ley-sense-ii",
+      "referenceId": "019f5e5f-0039-746e-9410-39f93e2c07d2",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

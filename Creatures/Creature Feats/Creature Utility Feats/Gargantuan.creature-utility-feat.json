@@ -1,0 +1,29 @@
+{
+  "$craft": {
+    "referenceId": "019ee2d4-c633-7338-8f8a-1d72df114279"
+  },
+  "name": "Gargantuan",
+  "rank": "S+",
+  "effect": "This creature is Gargantuan; +3 Might; +20 HP",
+  "featRank": 0.75,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 3,
+  "prerequisites": [
+    {
+      "slug": "huge",
+      "referenceId": "019ee2d3-a3eb-7714-b3cf-105ed26713b3",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "healthIncrease": 20,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

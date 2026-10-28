@@ -1,0 +1,47 @@
+{
+  "$craft": {
+    "referenceId": "019edd1b-9d58-7f0c-98cf-b1512dcb8972"
+  },
+  "name": "Alert",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/2d3a3d11-625e-4fbd-bf2b-0eec3e2f197e",
+    "generation": {
+      "prompt": "A stylized, abstract graphic symbol representing hyper-awareness and alertness, centered within a weathered gray square frame against a solid black background. The symbol is composed of sharp, radiating shards and a central circular eye-like aperture, evoking a sense of sudden perception and rapid reaction. Below the symbol, a bold Roman numeral \"X\" is centered. The composition is aggressive and symmetrical, with shards splintering outward in a dynamic explosion of geometric shapes. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T19:14:09.018Z"
+    }
+  },
+  "effect": "Passive. Permanent +1 Initiative. You cannot be surprised while you are conscious.",
+  "xpCost": 8,
+  "upgradesTo": [],
+  "description": "You notice trouble before it reaches you.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "resourceCategory": "None",
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 1,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

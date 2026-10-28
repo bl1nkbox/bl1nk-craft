@@ -1,0 +1,72 @@
+{
+  "$craft": {
+    "referenceId": "fcf987c7-8638-431b-989b-b3de37beb883"
+  },
+  "cost": 250,
+  "kind": "Weapon",
+  "name": "Tech Shotgun",
+  "slot": "Held",
+  "stat": "Finesse",
+  "tags": [
+    "held",
+    "ranged",
+    "weapon"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/29a76679-22d0-4f69-b732-0b05da70b2b3",
+    "generation": {
+      "prompt": "Anime digital art, product-shot of a cyberpunk Tech Shotgun centered on a plain black background. The weapon is constructed from matte black industrial polymer and brushed steel, featuring a heavy tactical stock and a ribbed pump-action grip. Intricate, glowing circuitry lines are embedded directly into the receiver, emitting a soft neon hue. Clean dark ink linework, bold cel shading, and high-contrast flat color blocks. Dimensional form with sharp edges and metallic material detail, presented as a standalone object render. No text, logos, or watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T17:19:07.128Z"
+    }
+  },
+  "range": "60 ft",
+  "damage": 1,
+  "effect": "1 Action, once per day: restore 2 Energy to yourself.",
+  "rarity": "Uncommon",
+  "setting": "Cyberpunk",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "Physical",
+  "weaponType": "Ranged",
+  "defenseStat": "Finesse",
+  "description": "Polymer and steel shotgun with a heavy tactical stock and circuitry laid into the receiver. The pump is ribbed and grips even through wet gloves.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

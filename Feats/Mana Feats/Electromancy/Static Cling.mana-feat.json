@@ -1,0 +1,29 @@
+{
+  "$craft": {
+    "referenceId": "02e3836b-c5b4-4c1b-b0b2-e1a21ff94794"
+  },
+  "name": "Static Cling",
+  "tags": [
+    "electromancy",
+    "lightning",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/d4a32311-2612-4dd1-a7b9-a67197de4691",
+    "generation": {
+      "prompt": "A flat vector icon of a stylized lightning bolt curving into a restrictive coil, symbolizing electrical attraction and restraint. The composition features bold, simple shapes and a lineless design. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, high contrast, no gradients, no glow. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "One target, 30 ft range, Might Save or Restrained for 1 minute.",
+  "xpCost": 24,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You put a charge on something that drags at it.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

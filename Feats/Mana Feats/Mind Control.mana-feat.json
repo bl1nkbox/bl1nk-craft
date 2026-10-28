@@ -1,0 +1,34 @@
+{
+  "$craft": {
+    "referenceId": "599730ac-e388-41f4-bcc8-d040006c4c88"
+  },
+  "name": "Mind Control",
+  "tags": [
+    "psychic",
+    "social"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/42482970-0d22-45ef-ae08-158db69bea8d",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized human profile silhouette with a bold, geometric eye symbol centered within the brain area, connected by a sharp, singular line to a hovering hand gesture of command. Lineless design, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "60 ft",
+  "effect": "One target, 60 ft range, Wit Save or Charmed and Stunned for 1 minute.",
+  "xpCost": 28,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You can put your will into someone else's head and have them act on it.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "mind-reading",
+      "referenceId": "ab2b9544-9528-4262-9578-769ed13b5951",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

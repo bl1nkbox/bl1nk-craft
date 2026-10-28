@@ -1,0 +1,38 @@
+{
+  "name": "Apex Predator Form",
+  "tags": [
+    "shapeshift",
+    "shapeshift",
+    "transformation"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/a34c3710-44a2-4983-a91e-f5ed1ea01f37",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized, powerful predatory beast in a dynamic pouncing silhouette, representing a shapeshifted apex predator. Lineless design with bold, simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients. no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain +2 Defense, +1 on attack rolls, +2 damage on attacks and damaging feats, +15 ft Speed and resistance to Physical damage.",
+  "xpCost": 45,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "colossal-titan",
+      "referenceId": "6f4e5062-6857-482b-acb4-07a3fe64c246",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "You become a large predator, bigger, faster and far more dangerous.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "multi-strike-form",
+      "referenceId": "c9462763-e809-4311-a4f4-36cc0e1b151d",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

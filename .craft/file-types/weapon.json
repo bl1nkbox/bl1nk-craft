@@ -1,0 +1,1571 @@
+{
+  "fileTypeId": "01a18181-602a-7234-951d-098e259d391d",
+  "slug": "weapon",
+  "name": "Weapon",
+  "contentType": "json",
+  "designation": null,
+  "schemaHash": "74028900-937e-bd00-32b0-ad483d74ca69",
+  "schema": {
+    "type": "object",
+    "required": [
+      "name",
+      "cost",
+      "stat",
+      "damage"
+    ],
+    "properties": {
+      "lie": {
+        "type": "number",
+        "default": 0
+      },
+      "wit": {
+        "type": "number"
+      },
+      "cost": {
+        "type": "number"
+      },
+      "mana": {
+        "type": "number"
+      },
+      "name": {
+        "type": "string",
+        "title": "Name",
+        "minLength": 1
+      },
+      "stat": {
+        "type": "string"
+      },
+      "image": {
+        "type": "object",
+        "title": "Image",
+        "format": "image",
+        "properties": {
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "focalPoint": {
+            "type": "object",
+            "properties": {
+              "x": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              },
+              "y": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              }
+            }
+          },
+          "generation": {
+            "type": "object",
+            "properties": {
+              "error": {
+                "type": "string"
+              },
+              "prompt": {
+                "type": "string"
+              },
+              "status": {
+                "enum": [
+                  "generating",
+                  "success",
+                  "error"
+                ],
+                "type": "string"
+              },
+              "startedAt": {
+                "type": "string"
+              },
+              "finishedAt": {
+                "type": "string"
+              }
+            }
+          },
+          "overlayUrl": {
+            "type": "string",
+            "format": "uri"
+          }
+        }
+      },
+      "might": {
+        "type": "number"
+      },
+      "range": {
+        "type": "string"
+      },
+      "speed": {
+        "type": "number",
+        "default": 0
+      },
+      "damage": {
+        "type": "number"
+      },
+      "effect": {
+        "type": "string"
+      },
+      "energy": {
+        "type": "number"
+      },
+      "health": {
+        "type": "number"
+      },
+      "rarity": {
+        "enum": [
+          "Common",
+          "Uncommon",
+          "Rare",
+          "Very Rare",
+          "Legendary"
+        ],
+        "type": "string"
+      },
+      "defense": {
+        "type": "number"
+      },
+      "finesse": {
+        "type": "number"
+      },
+      "resolve": {
+        "type": "number",
+        "default": 0
+      },
+      "stamina": {
+        "type": "number"
+      },
+      "stealth": {
+        "type": "number",
+        "default": 0
+      },
+      "witSave": {
+        "type": "number",
+        "default": 0
+      },
+      "costUnit": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "referencedFileTypeSlug": "currency"
+      },
+      "exertion": {
+        "type": "number",
+        "default": 0
+      },
+      "isWeapon": {
+        "type": "number",
+        "expression": "1"
+      },
+      "mobility": {
+        "type": "number",
+        "default": 0
+      },
+      "persuade": {
+        "type": "number",
+        "default": 0
+      },
+      "awareness": {
+        "type": "number",
+        "default": 0
+      },
+      "endurance": {
+        "type": "number",
+        "default": 0
+      },
+      "influence": {
+        "type": "number",
+        "default": 0
+      },
+      "knowledge": {
+        "type": "number",
+        "default": 0
+      },
+      "mightSave": {
+        "type": "number",
+        "default": 0
+      },
+      "precision": {
+        "type": "number",
+        "default": 0
+      },
+      "damageType": {
+        "type": "string"
+      },
+      "initiative": {
+        "type": "number",
+        "default": 0
+      },
+      "intimidate": {
+        "type": "number",
+        "default": 0
+      },
+      "weaponType": {
+        "enum": [
+          "Melee",
+          "Ranged",
+          "Melee & Ranged"
+        ],
+        "type": "string"
+      },
+      "description": {
+        "type": "string",
+        "title": "Description",
+        "format": "textarea"
+      },
+      "finesseSave": {
+        "type": "number",
+        "default": 0
+      },
+      "costUnitName": {
+        "type": "string",
+        "expression": "($self.costUnit?.slug ?? $self.costUnit)?.length > 0 ? load($self.costUnit)?.name : \"\""
+      },
+      "actionEconomy": {
+        "type": "string"
+      },
+      "bonusToFeatType": {
+        "enum": [
+          "Stamina",
+          "Mana",
+          "Energy",
+          "Stamina & Mana",
+          "Mana & Energy",
+          "Energy & Stamina",
+          "All"
+        ],
+        "type": "string"
+      },
+      "bonusToFeatRange": {
+        "enum": [
+          "Melee",
+          "Ranged",
+          "Melee & Ranged"
+        ],
+        "type": "string"
+      },
+      "bonusToFeatDamage": {
+        "enum": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "type": "string"
+      },
+      "manaFeatDamageBonus": {
+        "type": "number",
+        "expression": "$self.bonusToFeatType == \"Mana\" || $self.bonusToFeatType == \"Stamina & Mana\" || $self.bonusToFeatType == \"Mana & Energy\" || $self.bonusToFeatType == \"All\" ? $self.bonusToFeatDamage == \"1\" ? 1 : $self.bonusToFeatDamage == \"2\" ? 2 : $self.bonusToFeatDamage == \"3\" ? 3 : $self.bonusToFeatDamage == \"4\" ? 4 : $self.bonusToFeatDamage == \"5\" ? 5 : 0 : 0"
+      },
+      "energyFeatDamageBonus": {
+        "type": "number",
+        "expression": "$self.bonusToFeatType == \"Energy\" || $self.bonusToFeatType == \"Mana & Energy\" || $self.bonusToFeatType == \"Energy & Stamina\" || $self.bonusToFeatType == \"All\" ? $self.bonusToFeatDamage == \"1\" ? 1 : $self.bonusToFeatDamage == \"2\" ? 2 : $self.bonusToFeatDamage == \"3\" ? 3 : $self.bonusToFeatDamage == \"4\" ? 4 : $self.bonusToFeatDamage == \"5\" ? 5 : 0 : 0"
+      },
+      "staminaFeatDamageBonus": {
+        "type": "number",
+        "expression": "$self.bonusToFeatType == \"Stamina\" || $self.bonusToFeatType == \"Stamina & Mana\" || $self.bonusToFeatType == \"Energy & Stamina\" || $self.bonusToFeatType == \"All\" ? $self.bonusToFeatDamage == \"1\" ? 1 : $self.bonusToFeatDamage == \"2\" ? 2 : $self.bonusToFeatDamage == \"3\" ? 3 : $self.bonusToFeatDamage == \"4\" ? 4 : $self.bonusToFeatDamage == \"5\" ? 5 : 0 : 0"
+      },
+      "manaFeatDamageBonusMelee": {
+        "type": "number",
+        "expression": "($self.bonusToFeatRange == \"Melee\" || $self.bonusToFeatRange == \"Melee & Ranged\") && ($self.bonusToFeatType == \"Mana\" || $self.bonusToFeatType == \"Stamina & Mana\" || $self.bonusToFeatType == \"Mana & Energy\" || $self.bonusToFeatType == \"All\") ? ($self.bonusToFeatDamage == \"1\" ? 1 : $self.bonusToFeatDamage == \"2\" ? 2 : $self.bonusToFeatDamage == \"3\" ? 3 : $self.bonusToFeatDamage == \"4\" ? 4 : $self.bonusToFeatDamage == \"5\" ? 5 : 0) : 0"
+      },
+      "manaFeatDamageBonusRanged": {
+        "type": "number",
+        "expression": "($self.bonusToFeatRange == \"Ranged\" || $self.bonusToFeatRange == \"Melee & Ranged\") && ($self.bonusToFeatType == \"Mana\" || $self.bonusToFeatType == \"Stamina & Mana\" || $self.bonusToFeatType == \"Mana & Energy\" || $self.bonusToFeatType == \"All\") ? ($self.bonusToFeatDamage == \"1\" ? 1 : $self.bonusToFeatDamage == \"2\" ? 2 : $self.bonusToFeatDamage == \"3\" ? 3 : $self.bonusToFeatDamage == \"4\" ? 4 : $self.bonusToFeatDamage == \"5\" ? 5 : 0) : 0"
+      },
+      "energyFeatDamageBonusMelee": {
+        "type": "number",
+        "expression": "($self.bonusToFeatRange == \"Melee\" || $self.bonusToFeatRange == \"Melee & Ranged\") && ($self.bonusToFeatType == \"Energy\" || $self.bonusToFeatType == \"Mana & Energy\" || $self.bonusToFeatType == \"Energy & Stamina\" || $self.bonusToFeatType == \"All\") ? ($self.bonusToFeatDamage == \"1\" ? 1 : $self.bonusToFeatDamage == \"2\" ? 2 : $self.bonusToFeatDamage == \"3\" ? 3 : $self.bonusToFeatDamage == \"4\" ? 4 : $self.bonusToFeatDamage == \"5\" ? 5 : 0) : 0"
+      },
+      "energyFeatDamageBonusRanged": {
+        "type": "number",
+        "expression": "($self.bonusToFeatRange == \"Ranged\" || $self.bonusToFeatRange == \"Melee & Ranged\") && ($self.bonusToFeatType == \"Energy\" || $self.bonusToFeatType == \"Mana & Energy\" || $self.bonusToFeatType == \"Energy & Stamina\" || $self.bonusToFeatType == \"All\") ? ($self.bonusToFeatDamage == \"1\" ? 1 : $self.bonusToFeatDamage == \"2\" ? 2 : $self.bonusToFeatDamage == \"3\" ? 3 : $self.bonusToFeatDamage == \"4\" ? 4 : $self.bonusToFeatDamage == \"5\" ? 5 : 0) : 0"
+      },
+      "staminaFeatDamageBonusMelee": {
+        "type": "number",
+        "expression": "($self.bonusToFeatRange == \"Melee\" || $self.bonusToFeatRange == \"Melee & Ranged\") && ($self.bonusToFeatType == \"Stamina\" || $self.bonusToFeatType == \"Stamina & Mana\" || $self.bonusToFeatType == \"Energy & Stamina\" || $self.bonusToFeatType == \"All\") ? ($self.bonusToFeatDamage == \"1\" ? 1 : $self.bonusToFeatDamage == \"2\" ? 2 : $self.bonusToFeatDamage == \"3\" ? 3 : $self.bonusToFeatDamage == \"4\" ? 4 : $self.bonusToFeatDamage == \"5\" ? 5 : 0) : 0"
+      },
+      "staminaFeatDamageBonusRanged": {
+        "type": "number",
+        "expression": "($self.bonusToFeatRange == \"Ranged\" || $self.bonusToFeatRange == \"Melee & Ranged\") && ($self.bonusToFeatType == \"Stamina\" || $self.bonusToFeatType == \"Stamina & Mana\" || $self.bonusToFeatType == \"Energy & Stamina\" || $self.bonusToFeatType == \"All\") ? ($self.bonusToFeatDamage == \"1\" ? 1 : $self.bonusToFeatDamage == \"2\" ? 2 : $self.bonusToFeatDamage == \"3\" ? 3 : $self.bonusToFeatDamage == \"4\" ? 4 : $self.bonusToFeatDamage == \"5\" ? 5 : 0) : 0"
+      }
+    }
+  },
+  "layout": {
+    "root": "page",
+    "elements": {
+      "body": {
+        "type": "Card",
+        "props": {
+          "title": null,
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "2xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-6 md:p-8 border shadow-xl",
+          "borderColor": "#2b3a5c",
+          "description": null
+        },
+        "children": [
+          "body-stack"
+        ]
+      },
+      "hero": {
+        "type": "ImageHeader",
+        "props": {
+          "src": {
+            "$state": "/image"
+          },
+          "title": {
+            "$state": "/name"
+          },
+          "subtitle": {
+            "$state": "/effect"
+          },
+          "className": null,
+          "aspectRatio": "video"
+        },
+        "visible": {
+          "$state": "/image"
+        },
+        "children": []
+      },
+      "page": {
+        "type": "Stack",
+        "props": {
+          "gap": "lg",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": "rgba(8,11,20,.5)",
+          "justify": "start",
+          "rounded": null,
+          "className": "min-h-screen p-4 md:p-8",
+          "direction": "vertical"
+        },
+        "children": [
+          "hero",
+          "body"
+        ]
+      },
+      "wit-stat": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 1,
+          "color": null,
+          "items": [
+            [
+              "Wit",
+              {
+                "$state": "/wit"
+              }
+            ]
+          ],
+          "bgColor": null,
+          "className": null
+        },
+        "visible": {
+          "$state": "/wit"
+        },
+        "children": []
+      },
+      "cost-card": {
+        "type": "Card",
+        "props": {
+          "title": "Market Value",
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#2b3a5c",
+          "description": "Inventory cost"
+        },
+        "children": [
+          "cost-stack"
+        ]
+      },
+      "mana-stat": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 1,
+          "color": null,
+          "items": [
+            [
+              "Mana",
+              {
+                "$state": "/mana"
+              }
+            ]
+          ],
+          "bgColor": null,
+          "className": null
+        },
+        "visible": {
+          "$state": "/mana"
+        },
+        "children": []
+      },
+      "stat-card": {
+        "type": "Card",
+        "props": {
+          "title": "Attack Stat",
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#2b3a5c",
+          "description": null
+        },
+        "children": [
+          "stat-field"
+        ]
+      },
+      "body-stack": {
+        "type": "Stack",
+        "props": {
+          "gap": "lg",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": null,
+          "justify": "start",
+          "rounded": null,
+          "className": null,
+          "direction": "vertical"
+        },
+        "children": [
+          "title-section",
+          "description-card",
+          "weapon-details-grid",
+          "bonuses-collapsible"
+        ]
+      },
+      "cost-stack": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "wrap": false,
+          "align": "center",
+          "bgColor": null,
+          "justify": "center",
+          "rounded": null,
+          "className": "text-center py-2",
+          "direction": "vertical"
+        },
+        "children": [
+          "cost-number",
+          "cost-unit-text"
+        ]
+      },
+      "might-stat": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 1,
+          "color": null,
+          "items": [
+            [
+              "Might",
+              {
+                "$state": "/might"
+              }
+            ]
+          ],
+          "bgColor": null,
+          "className": null
+        },
+        "visible": {
+          "$state": "/might"
+        },
+        "children": []
+      },
+      "notes-text": {
+        "type": "Markdown",
+        "props": {
+          "color": "#F8F8FC",
+          "content": {
+            "$state": "/effect"
+          },
+          "className": null
+        },
+        "children": []
+      },
+      "range-text": {
+        "type": "Markdown",
+        "props": {
+          "color": null,
+          "content": {
+            "$state": "/range"
+          },
+          "className": null
+        },
+        "children": []
+      },
+      "stat-badge": {
+        "type": "Badge",
+        "props": {
+          "text": {
+            "$state": "/stat"
+          },
+          "color": "#9CA3AF",
+          "variant": "secondary",
+          "className": null
+        },
+        "children": []
+      },
+      "stat-field": {
+        "type": "FieldList",
+        "props": {
+          "items": [
+            [
+              "Attack Stat",
+              {
+                "$state": "/stat"
+              }
+            ]
+          ],
+          "className": null,
+          "labelColor": "#9CA3AF",
+          "valueColor": "#F8F8FC"
+        },
+        "children": []
+      },
+      "combat-card": {
+        "type": "Card",
+        "props": {
+          "title": "Combat Profile",
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#2b3a5c",
+          "description": "Attack stat and damage output"
+        },
+        "children": [
+          "combat-grid"
+        ]
+      },
+      "combat-grid": {
+        "type": "Grid",
+        "props": {
+          "gap": "md",
+          "bgColor": null,
+          "columns": 2,
+          "rounded": null,
+          "className": "grid-cols-1 md:grid-cols-2"
+        },
+        "children": [
+          "stat-card",
+          "damage-card"
+        ]
+      },
+      "cost-number": {
+        "type": "FormattedNumber",
+        "props": {
+          "color": "#F8F8FC",
+          "style": "decimal",
+          "value": {
+            "$state": "/cost"
+          },
+          "currency": null,
+          "className": null
+        },
+        "children": []
+      },
+      "damage-card": {
+        "type": "Card",
+        "props": {
+          "title": "Damage",
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#2b3a5c",
+          "description": null
+        },
+        "visible": {
+          "$state": "/damage"
+        },
+        "children": [
+          "damage-field"
+        ]
+      },
+      "energy-stat": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 1,
+          "color": null,
+          "items": [
+            [
+              "Energy",
+              {
+                "$state": "/energy"
+              }
+            ]
+          ],
+          "bgColor": null,
+          "className": null
+        },
+        "visible": {
+          "$state": "/energy"
+        },
+        "children": []
+      },
+      "health-stat": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 1,
+          "color": null,
+          "items": [
+            [
+              "Health",
+              {
+                "$state": "/health"
+              }
+            ]
+          ],
+          "bgColor": null,
+          "className": null
+        },
+        "visible": {
+          "$state": "/health"
+        },
+        "children": []
+      },
+      "bonuses-grid": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 4,
+          "color": "#F8F8FC",
+          "items": [
+            [
+              "Wit",
+              {
+                "$state": "/wit"
+              }
+            ],
+            [
+              "Might",
+              {
+                "$state": "/might"
+              }
+            ],
+            [
+              "Finesse",
+              {
+                "$state": "/finesse"
+              }
+            ],
+            [
+              "Defense",
+              {
+                "$state": "/defense"
+              }
+            ],
+            [
+              "Health",
+              {
+                "$state": "/health"
+              }
+            ],
+            [
+              "Stamina",
+              {
+                "$state": "/stamina"
+              }
+            ],
+            [
+              "Mana",
+              {
+                "$state": "/mana"
+              }
+            ],
+            [
+              "Energy",
+              {
+                "$state": "/energy"
+              }
+            ],
+            [
+              "Might Save",
+              {
+                "$state": "/mightSave"
+              }
+            ],
+            [
+              "Finesse Save",
+              {
+                "$state": "/finesseSave"
+              }
+            ],
+            [
+              "Wit Save",
+              {
+                "$state": "/witSave"
+              }
+            ],
+            [
+              "Exertion",
+              {
+                "$state": "/exertion"
+              }
+            ],
+            [
+              "Endurance",
+              {
+                "$state": "/endurance"
+              }
+            ],
+            [
+              "Mobility",
+              {
+                "$state": "/mobility"
+              }
+            ],
+            [
+              "Stealth",
+              {
+                "$state": "/stealth"
+              }
+            ],
+            [
+              "Precision",
+              {
+                "$state": "/precision"
+              }
+            ],
+            [
+              "Awareness",
+              {
+                "$state": "/awareness"
+              }
+            ],
+            [
+              "Knowledge",
+              {
+                "$state": "/knowledge"
+              }
+            ],
+            [
+              "Influence",
+              {
+                "$state": "/influence"
+              }
+            ],
+            [
+              "Lie",
+              {
+                "$state": "/lie"
+              }
+            ],
+            [
+              "Persuade",
+              {
+                "$state": "/persuade"
+              }
+            ],
+            [
+              "Intimidate",
+              {
+                "$state": "/intimidate"
+              }
+            ],
+            [
+              "Resolve",
+              {
+                "$state": "/resolve"
+              }
+            ],
+            [
+              "Speed",
+              {
+                "$state": "/speed"
+              }
+            ],
+            [
+              "Initiative",
+              {
+                "$state": "/initiative"
+              }
+            ]
+          ],
+          "bgColor": "rgba(8,11,20,.5)",
+          "className": null
+        },
+        "children": []
+      },
+      "cost-section": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "wrap": false,
+          "align": "center",
+          "bgColor": null,
+          "justify": "center",
+          "rounded": null,
+          "className": "text-center py-1",
+          "direction": "vertical"
+        },
+        "children": [
+          "cost-number",
+          "cost-unit-text"
+        ]
+      },
+      "damage-field": {
+        "type": "FieldList",
+        "props": {
+          "items": [
+            [
+              "Damage",
+              {
+                "$state": "/damage"
+              }
+            ]
+          ],
+          "className": null,
+          "labelColor": "#9CA3AF",
+          "valueColor": "#F8F8FC"
+        },
+        "visible": {
+          "$state": "/damage"
+        },
+        "children": []
+      },
+      "defense-stat": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 1,
+          "color": null,
+          "items": [
+            [
+              "Defense",
+              {
+                "$state": "/defense"
+              }
+            ]
+          ],
+          "bgColor": null,
+          "className": null
+        },
+        "visible": {
+          "$state": "/defense"
+        },
+        "children": []
+      },
+      "finesse-stat": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 1,
+          "color": null,
+          "items": [
+            [
+              "Finesse",
+              {
+                "$state": "/finesse"
+              }
+            ]
+          ],
+          "bgColor": null,
+          "className": null
+        },
+        "visible": {
+          "$state": "/finesse"
+        },
+        "children": []
+      },
+      "name-heading": {
+        "type": "Heading",
+        "props": {
+          "text": {
+            "$state": "/name"
+          },
+          "color": "#F8F8FC",
+          "level": "h1",
+          "className": null
+        },
+        "children": []
+      },
+      "rarity-badge": {
+        "type": "Badge",
+        "props": {
+          "text": {
+            "$state": "/rarity"
+          },
+          "color": "#A78BFA",
+          "variant": "secondary",
+          "className": null
+        },
+        "visible": {
+          "$state": "/rarity"
+        },
+        "children": []
+      },
+      "stamina-stat": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 1,
+          "color": null,
+          "items": [
+            [
+              "Stamina",
+              {
+                "$state": "/stamina"
+              }
+            ]
+          ],
+          "bgColor": null,
+          "className": null
+        },
+        "visible": {
+          "$state": "/stamina"
+        },
+        "children": []
+      },
+      "weapon-badge": {
+        "type": "Badge",
+        "props": {
+          "text": "Weapon",
+          "color": "#9CA3AF",
+          "variant": "outline",
+          "className": null
+        },
+        "children": []
+      },
+      "notes-heading": {
+        "type": "Heading",
+        "props": {
+          "text": "Effect",
+          "color": "#F8F8FC",
+          "level": "h3",
+          "className": null
+        },
+        "children": []
+      },
+      "notes-section": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": null,
+          "justify": "start",
+          "rounded": null,
+          "className": "pt-5 mt-4 border-t",
+          "direction": "vertical"
+        },
+        "visible": {
+          "$state": "/effect"
+        },
+        "children": [
+          "notes-heading",
+          "notes-text"
+        ]
+      },
+      "range-heading": {
+        "type": "Heading",
+        "props": {
+          "text": "Range",
+          "color": null,
+          "level": "h3",
+          "className": null
+        },
+        "children": []
+      },
+      "range-section": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": null,
+          "justify": "start",
+          "rounded": null,
+          "className": null,
+          "direction": "vertical"
+        },
+        "visible": {
+          "$state": "/range"
+        },
+        "children": [
+          "range-heading",
+          "range-text"
+        ]
+      },
+      "title-section": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": null,
+          "justify": "start",
+          "rounded": null,
+          "className": null,
+          "direction": "vertical"
+        },
+        "children": [
+          "name-heading",
+          "inventory-badge-row"
+        ]
+      },
+      "cost-unit-text": {
+        "type": "Markdown",
+        "props": {
+          "color": "#F8F8FC",
+          "content": {
+            "$state": "/costUnitName"
+          },
+          "className": null
+        },
+        "visible": {
+          "$state": "/costUnitName"
+        },
+        "children": []
+      },
+      "inventory-grid": {
+        "type": "Grid",
+        "props": {
+          "gap": "lg",
+          "bgColor": null,
+          "columns": 2,
+          "rounded": null,
+          "className": "grid-cols-1 md:grid-cols-2"
+        },
+        "children": [
+          "cost-card",
+          "combat-card"
+        ]
+      },
+      "cost-notes-card": {
+        "type": "Card",
+        "props": {
+          "title": "Market Value",
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "xl",
+          "centered": true,
+          "maxWidth": "sm",
+          "className": "p-5 border lg:col-span-2 mx-auto w-full",
+          "borderColor": "#2b3a5c",
+          "description": null
+        },
+        "children": [
+          "cost-notes-stack"
+        ]
+      },
+      "damagetype-text": {
+        "type": "Markdown",
+        "props": {
+          "color": null,
+          "content": {
+            "$state": "/damageType"
+          },
+          "className": null
+        },
+        "children": []
+      },
+      "combat-separator": {
+        "type": "Separator",
+        "props": {
+          "className": null,
+          "orientation": "horizontal"
+        },
+        "children": []
+      },
+      "cost-notes-stack": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "wrap": false,
+          "align": "center",
+          "bgColor": null,
+          "justify": "center",
+          "rounded": null,
+          "className": "text-center",
+          "direction": "vertical"
+        },
+        "children": [
+          "cost-section"
+        ]
+      },
+      "description-card": {
+        "type": "Card",
+        "props": {
+          "title": "Description",
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#2b3a5c",
+          "description": null
+        },
+        "visible": {
+          "$state": "/description"
+        },
+        "children": [
+          "description-text",
+          "notes-section",
+          "bonus-feat-section"
+        ]
+      },
+      "description-text": {
+        "type": "Markdown",
+        "props": {
+          "color": "#F8F8FC",
+          "content": {
+            "$state": "/description"
+          },
+          "className": null
+        },
+        "visible": {
+          "$state": "/description"
+        },
+        "children": []
+      },
+      "weapontype-badge": {
+        "type": "Badge",
+        "props": {
+          "text": {
+            "$state": "/weaponType"
+          },
+          "color": "#9CA3AF",
+          "variant": "secondary",
+          "className": null
+        },
+        "visible": {
+          "$state": "/weaponType"
+        },
+        "children": []
+      },
+      "bonus-feat-middle": {
+        "type": "Text",
+        "props": {
+          "text": "damage to",
+          "color": "#F8F8FC",
+          "variant": "body",
+          "className": null
+        },
+        "children": []
+      },
+      "bonus-feat-prefix": {
+        "type": "Text",
+        "props": {
+          "text": "While equipped, this weapon adds an additional",
+          "color": "#F8F8FC",
+          "variant": "body",
+          "className": null
+        },
+        "children": []
+      },
+      "bonus-feat-suffix": {
+        "type": "Text",
+        "props": {
+          "text": "Feats that deal damage.",
+          "color": "#F8F8FC",
+          "variant": "body",
+          "className": null
+        },
+        "children": []
+      },
+      "damage-type-field": {
+        "type": "FieldList",
+        "props": {
+          "items": [
+            [
+              "Damage Type",
+              {
+                "$state": "/damageType"
+              }
+            ]
+          ],
+          "className": null,
+          "labelColor": "#9CA3AF",
+          "valueColor": "#F8F8FC"
+        },
+        "visible": {
+          "$state": "/damageType"
+        },
+        "children": []
+      },
+      "actioneconomy-text": {
+        "type": "Markdown",
+        "props": {
+          "color": null,
+          "content": {
+            "$state": "/actionEconomy"
+          },
+          "className": null
+        },
+        "children": []
+      },
+      "bonus-feat-heading": {
+        "type": "Heading",
+        "props": {
+          "text": "Bonus Damage to Feats",
+          "color": "#F8F8FC",
+          "level": "h3",
+          "className": null
+        },
+        "children": []
+      },
+      "bonus-feat-section": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": null,
+          "justify": "start",
+          "rounded": null,
+          "className": "pt-5 mt-4 border-t",
+          "direction": "vertical"
+        },
+        "children": [
+          "bonus-feat-heading",
+          "bonus-feat-sentence"
+        ]
+      },
+      "damagetype-heading": {
+        "type": "Heading",
+        "props": {
+          "text": "Damage Type",
+          "color": null,
+          "level": "h3",
+          "className": null
+        },
+        "children": []
+      },
+      "damagetype-section": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": null,
+          "justify": "start",
+          "rounded": null,
+          "className": null,
+          "direction": "vertical"
+        },
+        "visible": {
+          "$state": "/damageType"
+        },
+        "children": [
+          "damagetype-heading",
+          "damagetype-text"
+        ]
+      },
+      "bonus-feat-sentence": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "wrap": true,
+          "align": "center",
+          "bgColor": null,
+          "justify": "start",
+          "rounded": null,
+          "className": null,
+          "direction": "horizontal"
+        },
+        "children": [
+          "bonus-feat-prefix",
+          "bonus-feat-damage-select",
+          "bonus-feat-middle",
+          "bonus-feat-range-select",
+          "bonus-feat-type-select",
+          "bonus-feat-suffix"
+        ]
+      },
+      "bonuses-collapsible": {
+        "type": "Collapsible",
+        "props": {
+          "title": "Bonuses",
+          "className": null,
+          "defaultOpen": false
+        },
+        "children": [
+          "bonuses-grid"
+        ]
+      },
+      "damage-primary-stat": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 1,
+          "color": "#F8F8FC",
+          "items": [
+            [
+              "Damage",
+              {
+                "$state": "/damage"
+              }
+            ]
+          ],
+          "bgColor": "rgba(8,11,20,.5)",
+          "className": null
+        },
+        "children": []
+      },
+      "damage-profile-card": {
+        "type": "Card",
+        "props": {
+          "title": "Damage Profile",
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#2b3a5c",
+          "description": "Damage output and damage type"
+        },
+        "children": [
+          "damage-profile-stack"
+        ]
+      },
+      "handling-field-list": {
+        "type": "FieldList",
+        "props": {
+          "items": [
+            [
+              "Attack Stat",
+              {
+                "$state": "/stat"
+              }
+            ],
+            [
+              "Weapon Type",
+              {
+                "$state": "/weaponType"
+              }
+            ],
+            [
+              "Action Economy",
+              {
+                "$state": "/actionEconomy"
+              }
+            ],
+            [
+              "Range",
+              {
+                "$state": "/range"
+              }
+            ]
+          ],
+          "className": null,
+          "labelColor": "#9CA3AF",
+          "valueColor": "#F8F8FC"
+        },
+        "children": []
+      },
+      "inventory-badge-row": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "wrap": true,
+          "align": "center",
+          "bgColor": null,
+          "justify": "start",
+          "rounded": null,
+          "className": null,
+          "direction": "horizontal"
+        },
+        "children": [
+          "weapon-badge",
+          "weapontype-badge",
+          "rarity-badge",
+          "stat-badge"
+        ]
+      },
+      "weapon-details-grid": {
+        "type": "Grid",
+        "props": {
+          "gap": "lg",
+          "bgColor": null,
+          "columns": 2,
+          "rounded": null,
+          "className": "grid-cols-1 lg:grid-cols-2"
+        },
+        "children": [
+          "damage-profile-card",
+          "handling-profile-card",
+          "cost-notes-card"
+        ]
+      },
+      "damage-profile-stack": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": null,
+          "justify": "start",
+          "rounded": null,
+          "className": null,
+          "direction": "vertical"
+        },
+        "children": [
+          "damage-primary-stat",
+          "damage-type-field"
+        ]
+      },
+      "actioneconomy-heading": {
+        "type": "Heading",
+        "props": {
+          "text": "Action Economy",
+          "color": null,
+          "level": "h3",
+          "className": null
+        },
+        "children": []
+      },
+      "actioneconomy-section": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": null,
+          "justify": "start",
+          "rounded": null,
+          "className": null,
+          "direction": "vertical"
+        },
+        "visible": {
+          "$state": "/actionEconomy"
+        },
+        "children": [
+          "actioneconomy-heading",
+          "actioneconomy-text"
+        ]
+      },
+      "handling-profile-card": {
+        "type": "Card",
+        "props": {
+          "title": "Handling",
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#2b3a5c",
+          "description": "How the weapon is used"
+        },
+        "children": [
+          "handling-field-list"
+        ]
+      },
+      "bonus-feat-type-select": {
+        "type": "Select",
+        "props": {
+          "label": null,
+          "value": {
+            "$state": "/bonusToFeatType"
+          },
+          "options": [
+            {
+              "label": "Stamina",
+              "value": "Stamina"
+            },
+            {
+              "label": "Mana",
+              "value": "Mana"
+            },
+            {
+              "label": "Energy",
+              "value": "Energy"
+            },
+            {
+              "label": "Stamina & Mana",
+              "value": "Stamina & Mana"
+            },
+            {
+              "label": "Mana & Energy",
+              "value": "Mana & Energy"
+            },
+            {
+              "label": "Energy & Stamina",
+              "value": "Energy & Stamina"
+            },
+            {
+              "label": "All",
+              "value": "All"
+            }
+          ],
+          "className": null,
+          "placeholder": "Choose feat type"
+        },
+        "children": []
+      },
+      "bonus-feat-range-select": {
+        "type": "Select",
+        "props": {
+          "label": null,
+          "value": {
+            "$state": "/bonusToFeatRange"
+          },
+          "options": [
+            {
+              "label": "Melee",
+              "value": "Melee"
+            },
+            {
+              "label": "Ranged",
+              "value": "Ranged"
+            },
+            {
+              "label": "Melee & Ranged",
+              "value": "Melee & Ranged"
+            }
+          ],
+          "className": null,
+          "placeholder": "Choose range"
+        },
+        "children": []
+      },
+      "bonus-feat-damage-select": {
+        "type": "Select",
+        "props": {
+          "label": null,
+          "value": {
+            "$state": "/bonusToFeatDamage"
+          },
+          "options": [
+            {
+              "label": "0",
+              "value": "0"
+            },
+            {
+              "label": "1",
+              "value": "1"
+            },
+            {
+              "label": "2",
+              "value": "2"
+            },
+            {
+              "label": "3",
+              "value": "3"
+            },
+            {
+              "label": "4",
+              "value": "4"
+            },
+            {
+              "label": "5",
+              "value": "5"
+            }
+          ],
+          "className": null,
+          "placeholder": "Choose damage"
+        },
+        "children": []
+      }
+    }
+  },
+  "imageStyleInstructions": "Fantasy digital art, lineless, bold flat shapes, high contrast. Object render: the weapon itself dead-center on a solid near-black background, product-shot framing, dimensional form and real material detail, not a symbol or emblem, nothing else in frame. Palette, these exact colors only: flat #0F1115 near-black ground, lit by #6366F1 indigo with #4C4A9E deep-indigo shadows and cool desaturated mid-tones, plus one warm #E8A33D amber rim light along a single edge covering no more than 10% of the frame. No fourth hue, no glow, no gradient washes.",
+  "showCoverImage": true,
+  "creationFlow": null
+}

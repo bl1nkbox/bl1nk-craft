@@ -1,0 +1,42 @@
+{
+  "name": "Focused Pulse",
+  "tags": [
+    "vitakinesis",
+    "life",
+    "healing"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/54c70762-6850-4c97-9f6c-13f62517e207",
+    "generation": {
+      "prompt": "Flat vector icon of a \"Focused Pulse\" magic ability. The composition features a stylized, minimalist human silhouette on the right, being struck by a bold, concentrated beam of healing energy originating from the left. The energy is represented by a sharp, straight geometric line ending in a precise circular pulse point upon the target's chest. Lineless design with bold simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:02:25.311Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Restore 2 Health to one creature within 30 ft.",
+  "xpCost": 7,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "healing-burst",
+      "referenceId": "e29c6d03-e75e-49e0-bd01-c192ade071d2",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "vital-transfer",
+      "referenceId": "f95d8220-373e-4b75-9c8b-c555e4614d27",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "focused-mend",
+      "referenceId": "6823cdf7-46ec-44aa-82d9-383de9649e57",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You send healing energy into someone from across the room.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

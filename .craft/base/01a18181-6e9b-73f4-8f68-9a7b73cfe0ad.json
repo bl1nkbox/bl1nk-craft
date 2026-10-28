@@ -1,0 +1,27 @@
+{
+  "name": "Storm Burst (40 ft cube)",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/52d6b3df-2bea-4c7b-8a21-ba5b78e31bea",
+    "generation": {
+      "prompt": "A bold graphic icon representing \"Storm Burst,\" featuring a central sphere of energy erupting into sharp, jagged lightning bolts that streak outward in a dynamic, explosive burst. The composition is centered and symmetrical, framed within a thick, stylized denim blue square outline. The entire scene is set against a solid black background. Below the symbol, a stark off-white Roman numeral \"X\" is positioned. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:54:49.838Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Lightning damage, 40 ft cube, 30 ft range, Might Save, half damage on a successful save. Targets that fail are jolted, suffering Disadvantage on their next attack before the end of their next turn.",
+  "xpCost": 35,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Storm Burst (40 ft cube): a Mana-powered feat. 2 Lightning damage, 40 ft cube, 30 ft range, Might Save, half damage on a successful save. Targets that fail are jolted, suffering Disadvantage on their next attack before the end of their next turn. Costs 2 Mana per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "storm-burst-25-ft-cube",
+      "referenceId": "019edd4e-a601-72ac-883d-50d8f48e8fe5",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Brutal Strike I",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/99b8e526-f3b2-4dfa-bd86-dfc28e52d164",
+    "generation": {
+      "prompt": "A minimalist vector icon depicting a heavy warhammer slamming downward into a cracked surface, capturing the moment of high-impact collision. The composition is a centered, symmetrical silhouette of the weapon's head and the resulting shockwave lines. Solid indigo-violet symbol on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "2 Physical damage, melee, attack roll. On hit, Might Save or the target has Disadvantage on its next attack before the end of its next turn.",
+  "xpCost": 2,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "brutal-strike-ii",
+      "referenceId": "019edd28-4c8e-79ac-92fc-cb707f378045",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "brutal-prone-strike-i",
+      "referenceId": "019edd2a-d071-77e0-a741-92e78ab6a1db",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Brutal Strike I: a Stamina-powered feat. 2 Physical damage, melee, attack roll. On hit, Might Save or the target has Disadvantage on its next attack before the end of its next turn. Costs 2 Stamina per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

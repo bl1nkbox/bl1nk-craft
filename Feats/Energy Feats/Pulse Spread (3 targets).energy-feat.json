@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "019edd51-6d0b-7cfc-93a6-8efda34fb419"
+  },
+  "name": "Pulse Spread (3 targets)",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/a3ad7a33-3a7e-4ef8-ad54-4e96e7bf6348",
+    "generation": {
+      "prompt": "A minimalist vector icon representing a kinetic energy blast. The composition features a central core point emitting three sharp, symmetrical arcs of energy that fan out outward, symbolizing a multi-target pulse attack. The design is strictly limited to a two-tone palette of solid indigo-violet on a near-black background. Clean geometric precision, no gradients, no glows, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Energy damage, up to 3 targets, 30 ft range, attack roll.",
+  "xpCost": 11,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Pulse Spread (3 targets): an Energy-powered feat. 2 Energy damage, up to 3 targets, 30 ft range, attack roll. Costs 2 Energy per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "pulse-spread-2-targets",
+      "referenceId": "019edd51-627b-7cfc-891d-2275ac306939",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

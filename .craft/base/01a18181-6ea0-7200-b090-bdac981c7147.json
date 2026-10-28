@@ -1,0 +1,33 @@
+{
+  "name": "Guard Animal",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/0c7ee233-fb2c-4eb2-96c3-62ea39518ba0",
+    "generation": {
+      "prompt": "A fierce, vigilant Guard Animal, depicted as a muscular armored wolf-hound with heavy leather and iron plating on its shoulders. The creature stands in a low, defensive crouch, teeth bared in a protective snarl, radiating an aura of steadfast guardianship. The symbol is encased within a bold, weathered red square frame set against a solid black background. Below the central icon, a large, stark Roman numeral \"X\" is positioned. The composition is symmetrical and aggressive, emphasizing a symbiotic connection. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no accidental text, no logo, watermark, label, or typography.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:48:19.284Z"
+    }
+  },
+  "range": "5 ft",
+  "effect": "Spend 1 Stamina to command your Bonded Beast to Dodge and move up to 15ft. Until the start of your next turn, one ally adjacent to the beast gains +1 Defense.",
+  "xpCost": 8,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "intercept-training",
+      "referenceId": "019effdc-c96b-7d7c-9dbb-b9b94d74b595",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Defensive command option without off-turn reactions.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "bonded-beast",
+      "referenceId": "019effdc-b204-78bc-b86f-f70c93cd7c75",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "019edd54-7c6c-7404-97c1-550331579632"
+  },
+  "name": "Shock Beam (50 ft line)",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/bd03cbab-2a5b-44d2-a0a3-10df8c394750",
+    "generation": {
+      "prompt": "A minimalist vector icon representing a powerful \"Shock Beam.\" The composition features a sharp, jagged bolt of lightning extending in a straight, aggressive line across the frame, symbolizing a 50ft linear blast. The design uses only two colors: a vivid indigo-violet for the lightning bolt against a solid, near-black background. No glow, no gradients, no shading; only flat, bold shapes. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Lightning damage, 50 ft line, 30 ft range, Finesse Save, half damage on a successful save. Targets that fail are Shocked until the start of your next turn.",
+  "xpCost": 45,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Shock Beam (50 ft line): an Energy-powered feat. 2 Lightning damage, 50 ft line, 30 ft range, Finesse Save, half damage on a successful save. Targets that fail are Shocked until the start of your next turn. Costs 4 Energy per use.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "shock-beam-30-ft-line",
+      "referenceId": "019edd54-4896-7944-be79-1eab2eee08be",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

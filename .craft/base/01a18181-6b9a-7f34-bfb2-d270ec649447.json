@@ -1,0 +1,31 @@
+{
+  "name": "Rapid Strike VI",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/b1a589a3-1903-43bf-85bf-71bcfc3a9e10",
+    "generation": {
+      "prompt": "A stylized, minimalist action silhouette of a warrior mid-strike, leaning forward with a blade captured in a dynamic blur of motion. The composition emphasizes speed and momentum, with a trailing motion streak indicating a rapid 5-foot repositioning shift. Only two colors: a deep indigo-violet symbol set against a stark, near-black background. No gradients, no glow, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "7 Physical damage, melee, attack roll. After the attack you may immediately move 5 ft for free.",
+  "xpCost": 44,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Rapid Strike VI: a Stamina-powered feat. 7 Physical damage, melee, attack roll. After the attack you may immediately move 5 ft for free. Costs 7 Stamina per use.",
+  "resourceCost": 7,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "rapid-strike-v",
+      "referenceId": "019edd28-8810-776c-8fd7-57306cdeeb4c",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

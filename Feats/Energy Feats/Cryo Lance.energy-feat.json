@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "019edd52-2306-7484-87d3-996c08ce4a82"
+  },
+  "name": "Cryo Lance",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/7ed9fdf3-e7d1-4b38-9d7a-7cef65ca36c7",
+    "generation": {
+      "prompt": "A minimalist vector icon of a stylized, crystalline spear made of frozen energy, poised horizontally and piercing forward. The design features sharp, geometric shards and a sleek, aerodynamic silhouette to represent a long-range projectile. High contrast, solid indigo-violet symbol centered on a near-black background. No text, no labels, no watermarks, no glow, no gradients, flat color only. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "90 ft",
+  "effect": "2 Cold damage, 90 ft range, attack roll. On hit, Might Save or the target is Restrained until the start of your next turn.",
+  "xpCost": 11,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Cryo Lance: an Energy-powered feat. 2 Cold damage, 90 ft range, attack roll. On hit, Might Save or the target is Restrained until the start of your next turn. Costs 2 Energy per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "cryo-shot-ii",
+      "referenceId": "019edd51-fb2b-781c-8d48-a3a8276e87df",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

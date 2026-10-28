@@ -1,0 +1,55 @@
+{
+  "$craft": {
+    "referenceId": "c307389b-e3a3-4059-83c3-da6fa21cebd2"
+  },
+  "name": "Field Medic",
+  "tags": [
+    "medicine"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/8ff39212-8e01-486b-9072-6c1fd6001d97",
+    "generation": {
+      "prompt": "A flat vector icon of a medical cross integrated with a stylized heart, symbolizing a field medic. The design uses bold, simple, lineless shapes and high contrast. The composition is a centered, minimalist symbol in a solid indigo-violet color set against a near-black background. Flat colors only, no gradients, no glow, and no shading. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:00:49.550Z"
+    }
+  },
+  "effect": "Passive. Permanent +1 Knowledge and +1 Awareness.",
+  "xpCost": 8,
+  "upgradesTo": [
+    {
+      "slug": "doctor",
+      "referenceId": "a534914b-17cd-443e-aeed-5b9c856fb7d6",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "description": "You keep injured people alive until real help arrives.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 1,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 1,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

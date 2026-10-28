@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "019f006b-ebfa-7e40-9d06-1f56333d53d4"
+  },
+  "name": "Master Chemist",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/884aea74-4682-4bf3-b935-e669fa6c0acb",
+    "generation": {
+      "prompt": "A bold graphic symbol representing a \"Master Chemist,\" centered on a solid black background. The symbol is a stylized fusion of a chemical beaker and a hazard sign, split down the middle to represent two modes: one side emitting a swirling, caustic neon-green acid vapor, the other side erupting with a sharp, crystalline purple poison gas. The imagery is fragmented into sharp, geometric shards that radiate outward from the center, conveying an explosive area-of-effect blast. The entire composition is enclosed within a weathered, olive-green square border. Centered below the symbol, inside the bottom edge of the border, is a bold Roman numeral \"X\". No text, no labels, no watermarks. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements.",
+      "status": "success",
+      "finishedAt": "2026-07-10T19:11:33.769Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 3 Energy to choose a 15ft cube within 30ft. Choose Poison or Acid. Make a Wit attack against each creature in the area. On hit, deal 2 damage of that type. If Poison, the target is Poisoned until the end of its next turn. If Acid, the target is Sundered until the start of your next turn.",
+  "xpCost": 22,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Capstone chemical area effect with two clear modes.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "antidote-kit",
+      "referenceId": "019f006b-e12d-7180-9306-338f9acde495",
+      "fileTypeSlug": "energy-feat"
+    },
+    {
+      "slug": "venom-burst",
+      "referenceId": "019f006b-e253-76f8-b499-ab4a0eee040c",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

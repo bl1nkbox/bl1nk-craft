@@ -1,0 +1,34 @@
+{
+  "$craft": {
+    "referenceId": "019edd4c-fa8b-7d7c-81e1-ebfadf553787"
+  },
+  "name": "Charmed Hex",
+  "tags": [
+    "combat",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/2027730f-1ae6-486a-a330-62e891e1ccd3",
+    "generation": {
+      "prompt": "A minimalist symbolic representation of a \"Charmed Hex\" magic ability. The composition features a stylized, hypnotic eye entwined with elegant, swirling arcane vines and a floating heart silhouette, representing a blend of mental control and enchantment. Centered composition, clean geometric silhouettes, symmetrical balance. Indigo-violet symbol on a near-black background. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:32:11.057Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Wit Save or Charmed until the end of its next turn, 30 ft range.",
+  "xpCost": 4,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "greater-charmed-hex",
+      "referenceId": "019edd4d-195f-77cc-8a3a-0f70e15c3edc",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Charmed Hex: a Mana-powered feat. Wit Save or Charmed until the end of its next turn, 30 ft range. Costs 1 Mana per use.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

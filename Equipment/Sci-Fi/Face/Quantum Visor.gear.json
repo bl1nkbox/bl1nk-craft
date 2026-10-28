@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "871942f7-48b9-44a7-818f-8bc752320e81"
+  },
+  "cost": 15,
+  "kind": "Worn",
+  "name": "Quantum Visor",
+  "slot": "Face",
+  "stat": "Might",
+  "tags": [
+    "eyewear",
+    "face"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/b828978e-c11a-405e-bfbf-adea85455092",
+    "generation": {
+      "prompt": "Anime digital art, a professional product shot of a Quantum Visor centered on a plain black background. The visor is a sleek, charcoal-colored wrap-around frame made of matte industrial polymer. The lens is a translucent holographic surface, shimmering with a faint cyan and violet iridescent glow. Clean dark ink linework, bold cel shading, and high-contrast flat color blocks. Dimensional form with sharp edges and a futuristic sci-fi aesthetic. No text, no logos, no background elements.",
+      "status": "success",
+      "finishedAt": "2026-09-17T17:32:24.987Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "",
+  "rarity": "Common",
+  "setting": "Sci-Fi",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A charcoal wrap-around visor with a translucent holographic lens.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

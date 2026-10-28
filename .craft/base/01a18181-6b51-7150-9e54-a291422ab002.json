@@ -1,0 +1,32 @@
+{
+  "name": "Corrosion Sunder Bolt II",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/6bf26f9d-f1db-40ff-a36e-3b93c1f5c5c9",
+    "generation": {
+      "prompt": "A stylized, high-impact symbol of a jagged bolt of corrosive energy striking downward, shattering a heavy iron shield into fragmented shards. The composition is a centered, symmetrical icon depicting the moment of impact, with caustic droplets splashing outwards. No text, no labels, no watermarks. Flat vector icon, lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:32:11.057Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Acid damage, 30 ft range, attack roll. On hit applies Sunder until the end of its next turn.",
+  "xpCost": 7,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Corrosion Sunder Bolt II: a Mana-powered feat. 2 Acid damage, 30 ft range, attack roll. On hit applies Sunder until the end of its next turn. Costs 3 Mana per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "corrosion-sunder-bolt-i",
+      "referenceId": "019edd4c-8ed8-79ac-8e2d-f6b82e72dc34",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

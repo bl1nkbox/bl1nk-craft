@@ -1,0 +1,41 @@
+{
+  "$craft": {
+    "referenceId": "9231ed49-4b2d-45ac-b87b-ca0116f9382c"
+  },
+  "name": "Temporal Stasis",
+  "tags": [
+    "chronokinesis",
+    "time",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/5242c144-ecd9-4b62-94c8-331af6721af7",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized hourglass encased within a perfect circle, representing a stasis bubble. The design uses bold, simple shapes and a lineless aesthetic. High contrast composition featuring a solid indigo-violet symbol centered on a near-black background. Flat color only, no gradients, no glow, no shading. Minimalist geometric representation of frozen time. no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "3 Magic damage, 20 ft cube, 30 ft range, Wit Save, half damage on a successful save. Targets that fail are also Stunned until the end of their next turn.",
+  "xpCost": 28,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "time-stop",
+      "referenceId": "03d1080d-8059-4ae5-ada1-301f04c6cd1c",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You stop time inside a small bubble.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "temporal-distortion-field",
+      "referenceId": "3edeb0ba-d84f-444d-b2cb-c273088df6d2",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

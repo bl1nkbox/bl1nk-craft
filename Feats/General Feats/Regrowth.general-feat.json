@@ -1,0 +1,50 @@
+{
+  "$craft": {
+    "referenceId": "67b93fe3-3576-41ba-99e5-b82b99760645"
+  },
+  "name": "Regrowth",
+  "tags": [
+    "endurance",
+    "medicine"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/5b0513cf-190c-4076-86c8-1743c11bbaa0",
+    "generation": {
+      "prompt": "A flat vector icon of a stylized human hand with a severed fingertip that is sprouting a small, budding leaf from the wound, symbolizing organic regeneration. Lineless design using bold, simple shapes and high contrast. Two-tone palette: the entire symbol is a solid indigo-violet on a near-black background. Flat color only, no glow, no gradients, no shadows. Minimalist composition centered on the page. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-21T00:31:42.503Z"
+    }
+  },
+  "effect": "Passive. A short rest restores Health equal to your Might, to a minimum of 1. Lost skin, blood and small injuries close on their own within a day.",
+  "xpCost": 8,
+  "upgradesTo": [],
+  "description": "What comes off you grows back.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

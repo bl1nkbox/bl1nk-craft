@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "e242ab17-0bee-4bd4-b8aa-fd565661fde5"
+  },
+  "name": "Stoneblood Renewal",
+  "tags": [
+    "enhanced-durability",
+    "durability",
+    "healing"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/a3182b6e-a6c4-4013-858b-33b049942009",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized humanoid fist clutching a jagged stone shard, with crystalline cracks sealing shut across the skin to symbolize healing and regeneration. Lineless design, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Restore 5 Health to yourself. The target is no longer Bleeding.",
+  "xpCost": 49,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You repair yourself substantially.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "powerful-constitution",
+      "referenceId": "6e2535fc-b6f8-48d3-9d25-e15b0c7ea687",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

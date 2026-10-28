@@ -1,0 +1,33 @@
+{
+  "name": "Pain Rune",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/729a44be-af48-4939-adf5-f84937321d42",
+    "generation": {
+      "prompt": "A graphic illustration of a \"Pain Rune,\" depicted as a jagged, crystalline occult symbol pulsing with malevolent energy. The rune is composed of sharp, intersecting shards and aggressive geometric lines, evoking a sense of sudden trauma and bleeding. The symbol is centered within a thick, stylized denim-blue square outline, set against a solid, void-black background. Below the rune, a bold Roman numeral \"X\" is centered. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:59:07.237Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 1 Mana and make a Wit attack against a cursed creature within 30ft. On hit, deal 1 Magic damage and the target is Bleeding for up to 3 turns, or until it receives healing.",
+  "xpCost": 8,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "ruin-chain",
+      "referenceId": "019f006b-2d75-7e78-ab92-3faa5295a668",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Damage branch that requires prior curse.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "weakening-sigil",
+      "referenceId": "019f006b-1e39-7f94-b959-b0fcf8c72f28",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

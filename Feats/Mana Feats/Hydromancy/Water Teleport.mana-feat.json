@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "25aa2b62-3a22-4834-81e5-815631906ef3"
+  },
+  "name": "Water Teleport",
+  "tags": [
+    "hydromancy",
+    "water",
+    "movement"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/77c24c05-4a57-417c-a651-ea14be3af05b",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized human silhouette dissolving into a splashing wave of water on one side and reforming into a solid figure on the other, representing instantaneous movement. Lineless design using bold simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Teleport up to 90 ft to a space you can see. Alternatively step into a body of water and come out of the same water up to 300 ft away.",
+  "xpCost": 20,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You become water and reform somewhere else.",
+  "resourceCost": 3,
+  "actionEconomy": "Free Action, Once per turn",
+  "prerequisites": [
+    {
+      "slug": "water-glide",
+      "referenceId": "3fe39da1-4b8a-423a-9071-c8c30151e025",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

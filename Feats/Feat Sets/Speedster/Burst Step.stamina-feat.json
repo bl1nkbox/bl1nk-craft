@@ -1,0 +1,42 @@
+{
+  "$craft": {
+    "referenceId": "019f000e-a598-72c4-8ccc-5e84d4530abc"
+  },
+  "name": "Burst Step",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/d4743dc4-717d-4974-b8aa-d9f96db2ddbc",
+    "generation": {
+      "prompt": "A dynamic, graphic illustration of a \"Burst Step\" movement feat. A stylized human silhouette is captured in a mid-dash pose, leaning forward with extreme velocity, their form blurring into sharp, jagged shards of kinetic energy. Concentric shockwaves and radial speed lines explode outward from the point of departure. The composition is centered and aggressive, emphasizing a sudden, violent burst of speed. The background is a void of solid black, framed by a weathered, stylized red square border. At the bottom center, a bold Roman numeral \"X\" is etched in off-white. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:46:00.091Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Spend 1 Stamina to move up to 30ft in a straight or curved path. This movement does not count against your normal move for the turn.",
+  "xpCost": 2,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "afterimage-dodge",
+      "referenceId": "019f000e-aca4-786c-9492-144497aa3a8b",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "running-strike",
+      "referenceId": "019f000e-b4bb-73e0-a9e4-8fe78bccae3b",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Entry speed movement.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 1,
+  "actionEconomy": "Free Action, Once per turn",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Stamina"
+}

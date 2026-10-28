@@ -1,0 +1,32 @@
+{
+  "name": "Plasma Blade Sweep (3 targets)",
+  "tags": [
+    "combat",
+    "melee",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/094cf3c7-a31b-4ea7-8b80-e4fbdcd7cca3",
+    "generation": {
+      "prompt": "A minimalist vector icon depicting a stylized plasma blade performing a wide, sweeping arc. The composition features a sharp, curved blade silhouette cutting through three distinct target markers, representing a multi-target attack. The imagery is purely symbolic and abstract, focusing on the motion of the sweep. Solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "3 Fire damage, up to 3 targets, melee, attack roll. Targets hit must pass a Finesse Save or be Burning until the end of their next turn.",
+  "xpCost": 11,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Plasma Blade Sweep (3 targets): an Energy-powered feat. 3 Fire damage, up to 3 targets, melee, attack roll. Targets hit must pass a Finesse Save or be Burning until the end of their next turn. Costs 3 Energy per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "plasma-blade-sweep-2-targets",
+      "referenceId": "019fd804-9420-7236-afbb-26b24767068f",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

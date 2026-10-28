@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "3215c814-42b2-43ce-a853-84740545e33a"
+  },
+  "name": "Adaptive Resistance",
+  "tags": [
+    "enhanced-durability",
+    "durability",
+    "defence"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/98988cba-e50d-4a92-af34-efe0ea5cc33a",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized human torso and shoulders, depicting a shield-like aura or a geometric crystalline shell integrated into the skin to represent adaptive resistance. Lineless design using bold, simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shadows. Minimalist composition focusing on durability and defense. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Passive. You have resistance to Fire damage, resistance to Cold damage, resistance to Lightning damage, resistance to Acid damage and resistance to Poison damage.",
+  "xpCost": 40,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Your body has learned every kind of harm and shrugs it off.",
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "prerequisites": [
+    {
+      "slug": "elemental-bulwark",
+      "referenceId": "e2712e21-9461-4c11-8645-7ad7592ebbcd",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

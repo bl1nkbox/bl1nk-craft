@@ -1,0 +1,37 @@
+{
+  "name": "Kinetic Shot I",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/1b43cf37-c4b6-43ba-bab5-36fff5254900",
+    "generation": {
+      "prompt": "A minimalist vector icon representing a \"Kinetic Shot,\" depicting a stylized, high-velocity projectile or energy bolt impacting a surface, creating a sharp, directional shockwave that suggests powerful knockback. The composition is centered and symmetrical, utilizing only a solid indigo-violet symbol against a near-black background. Flat design, no gradients, no glow, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "1 Physical damage, 30 ft range, attack roll. On hit, Might Save or the target is knocked Prone until the end of its next turn.",
+  "xpCost": 2,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "kinetic-shot-ii",
+      "referenceId": "019edd53-2b84-7490-ab24-333fbc4d84bb",
+      "fileTypeSlug": "energy-feat"
+    },
+    {
+      "slug": "kinetic-prone-shot-i",
+      "referenceId": "019edd55-13f7-7d88-be10-d6fb92363174",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Kinetic Shot I: an Energy-powered feat. 1 Physical damage, 30 ft range, attack roll. On hit, Might Save or the target is knocked Prone until the end of its next turn. Costs 1 Energy per use.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Energy"
+}

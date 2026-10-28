@@ -1,0 +1,21 @@
+{
+  "name": "Slam VII",
+  "rank": "S+",
+  "effect": "+3 Might",
+  "featRank": 0.5,
+  "upgradesTo": [],
+  "description": "",
+  "witIncrease": 0,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, 1 target within 5 ft, 2d6+Might to hit, 6 Physical damage; on hit, target is Prone (save vs 13 negates).",
+  "mightIncrease": 3,
+  "prerequisites": [
+    {
+      "slug": "slam-vi",
+      "referenceId": "019ee2b6-0c69-7ef8-9818-a301c25d3cc2",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ],
+  "healthIncrease": 0,
+  "finesseIncrease": 0
+}

@@ -1,0 +1,9 @@
+{
+  "name": "[EXAMPLE] Earth",
+  "type": "Planet",
+  "notes": "The only known world to suffer Outbreaks. Mutation events strike every continent and ocean, growing more frequent each year. The public believes the planet is stable and ordinary. Project SABLE hides every Outbreak and the existence of monsters and the Enhanced.",
+  "threat": [],
+  "atmosphere": "From orbit it looks calm and blue, a normal living world with no sign of what happens on the ground.",
+  "dangerLevel": 3,
+  "description": "The home planet. It holds every continent and ocean. The year is 2090, much like the modern Earth with more advanced technology. Anything alive on it can become the target of an Outbreak."
+}

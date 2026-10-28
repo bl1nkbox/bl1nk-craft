@@ -1,0 +1,38 @@
+{
+  "name": "Plasma Beam (30 ft line)",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/3a223a9b-37ba-49ea-9f4a-3203750926f5",
+    "generation": {
+      "prompt": "A minimalist vector icon of a concentrated, powerful plasma beam blasting forward in a straight, narrow line. The composition is a side-profile view, emphasizing a sharp, linear trajectory of energy cutting through a void. The design consists of a single, bold indigo-violet symbol representing the beam and its point of origin, set against a solid near-black background. No glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Fire damage, 30 ft line, 30 ft range, Might Save, half damage on a successful save. Targets that fail are also Burning until the end of their next turn.",
+  "xpCost": 25,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "plasma-beam-50-ft-line",
+      "referenceId": "019edd54-6eaa-7024-80ef-ec668f9827a7",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Plasma Beam (30 ft line): an Energy-powered feat. 2 Fire damage, 30 ft line, 30 ft range, Might Save, half damage on a successful save. Targets that fail are also Burning until the end of their next turn. Costs 2 Energy per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "plasma-shot-ii",
+      "referenceId": "019edd51-924a-7818-ae97-abb32aaab0ed",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

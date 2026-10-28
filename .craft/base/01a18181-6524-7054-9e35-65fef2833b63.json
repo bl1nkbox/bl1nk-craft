@@ -1,0 +1,26 @@
+{
+  "name": "Stun",
+  "tags": [
+    "enhanced-durability",
+    "durability",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/9909403f-4928-4206-be0e-62d29d7d905b",
+    "generation": {
+      "prompt": "A flat vector icon representing a \"Stun\" ability. The image features a bold, simple symbol of a stylized fist colliding with a head or a simplified brain, depicted through high-contrast geometric shapes to convey a sudden, jarring impact. Lineless design with no gradients, no glow, and no shading. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Minimalist composition, bold simple shapes, flat colors only. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "One target, melee, Might Save or Stunned for 1 minute.",
+  "xpCost": 47,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You hit something hard enough to stop it thinking.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

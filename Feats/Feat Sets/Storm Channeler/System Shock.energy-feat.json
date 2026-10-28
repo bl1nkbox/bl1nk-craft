@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "019f0053-5e80-74b0-ab52-82d4606e20c4"
+  },
+  "name": "System Shock",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/b0fd0a42-0f2d-411d-8fa1-1334b9a480a1",
+    "generation": {
+      "prompt": "A stylized, minimalist icon representing a \"System Shock\" tech ability. The composition features a sharp, jagged lightning bolt intersecting a fragmented digital eye or a scanning reticle, symbolizing the revelation of hidden enemies. The design is a flat vector symbol in a solid indigo-violet hue centered on a near-black background. No glow, no gradients, no text, no labels, no watermarks. Only purple and black. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 2 Energy and make a Wit attack against one creature within 30ft. On hit, deal 2 Lightning damage and the target cannot benefit from invisibility or Hidden until the start of your next turn.",
+  "xpCost": 14,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "storm-crown",
+      "referenceId": "019f0053-64e5-7a94-99b6-bf85289f2d07",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Anti-stealth shock.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "arc-jump",
+      "referenceId": "019f0053-4f6f-7cd0-8840-7f8970034a39",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Energy"
+}

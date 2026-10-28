@@ -1,0 +1,53 @@
+{
+  "$craft": {
+    "referenceId": "7c13a259-be0c-484d-b42c-94e8b4323924"
+  },
+  "name": "Clone Soldier",
+  "genre": "Sci-Fi",
+  "rarity": "Uncommon",
+  "playsLike": "You were grown in a lab from a body designed to fight. You heal fast, hit hard and poison does nothing to you.\n\nStarting feats, pick two: Adrenal Surge, Gene Mending or Tailored Genes.\n\nThis archetype uses the Enhanced Strength, Enhanced Speed and Second Wind branches.",
+  "description": "Clone soldiers were grown in vats for war by fleets and corporations. Many have left the service since, and some still carry a serial number on their skin.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "adrenal-surge",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-5dcd670c404e",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "gene-mending",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-6142e183391e",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "tailored-genes",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-67dffd3bf502",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 1,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Might, +5 Health, +15 Stamina, +1 Endurance",
+  "energyIncrease": 0,
+  "healthIncrease": 5,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 15,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 1,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

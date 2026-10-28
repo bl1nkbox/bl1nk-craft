@@ -1,0 +1,32 @@
+{
+  "name": "Quick Warp",
+  "tags": [
+    "spatial-manipulation",
+    "space",
+    "movement"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/4a2b7f79-9419-4867-b936-caf8b323a4bc",
+    "generation": {
+      "prompt": "A flat vector icon representing a \"Quick Warp\" teleportation ability. The composition features a bold, stylized silhouette of a human figure appearing to shatter or split into three distinct, shifted echoes of itself, conveying rapid spatial movement. The design uses simple, lineless geometric shapes to imply a jump through space. High contrast, two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat colors only, no gradients, no glows, no shading. Clean, minimal aesthetic, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Teleport up to 30 ft to a space you can see. Alternatively swap places with a willing ally within 30 ft.",
+  "xpCost": 10,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "warp",
+      "referenceId": "b6ff80af-3eb0-477d-9f2e-27167451f02a",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You step out of space and back into it a short way off.",
+  "resourceCost": 3,
+  "actionEconomy": "Free Action, Once per turn",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

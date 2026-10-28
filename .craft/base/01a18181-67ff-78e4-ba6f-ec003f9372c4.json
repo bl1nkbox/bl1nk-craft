@@ -1,0 +1,5 @@
+{
+  "content": "Immediately update `companions` on the player's character file.\n\n1. Joining: add the character or creature reference to `companions`.\n2. Leaving or dying: remove their reference from `companions`.\n3. Keep the field fully synced with the narrative so the player always sees their active followers and summons.\n",
+  "name": "When an NPC, Creature, or Summon joins or leaves the player's party",
+  "description": ""
+}

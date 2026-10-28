@@ -1,0 +1,26 @@
+{
+  "$craft": {
+    "referenceId": "019ee2d3-c192-76dc-a70d-579d342a0386"
+  },
+  "name": "Toxic Immunity",
+  "rank": "A",
+  "effect": "Immune to Poison damage and the Poisoned condition",
+  "featRank": 0.5,
+  "moveBonus": 0,
+  "immunities": [
+    "Poison damage",
+    "Poisoned condition"
+  ],
+  "upgradesTo": [],
+  "description": "",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

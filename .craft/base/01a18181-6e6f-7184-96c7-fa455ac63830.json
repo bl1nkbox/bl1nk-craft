@@ -1,0 +1,32 @@
+{
+  "name": "Shadow Mage",
+  "rank": {
+    "slug": "summon-rank-ii",
+    "referenceId": "019f294a-6e81-700c-ae4e-c0ecdbd45706",
+    "fileTypeSlug": "creature-rank"
+  },
+  "tags": [
+    "summoned"
+  ],
+  "rawWit": 0,
+  "rawMight": -1,
+  "rawFinesse": 0,
+  "description": "A shadow raised from a corpse that still remembers how to cast. It puts a hex on one enemy or strikes with a staff. It is summoned by the Arise (Shadow Mage) feat.",
+  "utilityFeat": [
+    {
+      "slug": "hexing-eye",
+      "referenceId": "019f5e5f-0039-746e-9410-2e0407228541",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "rawHealthMax": 0,
+  "currentHealth": 10,
+  "defensiveFeat": [],
+  "offensiveFeat": [
+    {
+      "slug": "weapon-strike-ii",
+      "referenceId": "019f5e5f-0039-746e-9411-da14d9e44d15",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ]
+}

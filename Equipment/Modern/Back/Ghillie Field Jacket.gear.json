@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "a55bf05f-4ae4-4ff1-9e5e-9ae0ae2fcffc"
+  },
+  "cost": 150,
+  "kind": "Worn",
+  "name": "Ghillie Field Jacket",
+  "slot": "Back",
+  "stat": "Might",
+  "tags": [
+    "back",
+    "cloak"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/3c334cdc-3d3d-4fcb-9168-0de046162ea0",
+    "generation": {
+      "prompt": "Anime digital art of a Ghillie Field Jacket, centered on a plain black background. The item is an oversized, heavy canvas tactical jacket in olive drab, heavily modified for camouflage. Frayed burlap strips, ragged pieces of brown torn fabric, and clusters of synthetic forest foliage hang from the shoulders and back in organic, shaggy layers. High-contrast cel shading, clean dark ink linework, and bold flat color blocks. Product-shot framing, showcasing the dimensional texture of the rough canvas and the chaotic fringe of the ghillie suit. No background elements, no wearer, high-contrast lighting.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:47:23.976Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +1 Stealth.",
+  "rarity": "Uncommon",
+  "setting": "Modern",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "An oversized canvas field jacket hung with frayed burlap strips, synthetic foliage, and torn fabric camouflage.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 1,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

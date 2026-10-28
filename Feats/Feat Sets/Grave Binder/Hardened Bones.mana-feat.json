@@ -1,0 +1,36 @@
+{
+  "$craft": {
+    "referenceId": "019effdc-8414-7a44-aa3e-548b2226cba8"
+  },
+  "name": "Hardened Bones",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/9d1b59b8-c530-4ab9-bcdd-4a4a5f238ef3",
+    "generation": {
+      "prompt": "A powerful necromancer's hand outstretched in a commanding gesture, summoning a spectral wave of skeletal warriors. The composition features a central, glowing focal point of necrotic energy that radiates outward, with bone servitors and skeletal champions emerging from a void of shadows in a dynamic, explosive arrangement. The scene is framed within a stylized blue square outline against a solid black background. Below the central imagery, a bold Roman numeral \"X\" is centered. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T19:05:12.446Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Passive. Your bone servitors, bone guards and bone champions get +5 Health.",
+  "xpCost": 14,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "bone-champion",
+      "referenceId": "019effdc-8a93-7298-92d9-8a558cc8b308",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "The dead you raise are packed tighter and break slower.",
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "prerequisites": [
+    {
+      "slug": "bone-guard",
+      "referenceId": "019effdc-78a3-7788-98b2-ebd75d946077",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

@@ -1,0 +1,226 @@
+{
+  "fileTypeId": "01a18184-967f-7ae4-abe7-da390bf5d269",
+  "slug": "deck",
+  "name": "Deck",
+  "contentType": "json",
+  "designation": null,
+  "schemaHash": "d5951d78-5dfe-07fa-710e-5b6d24d3832a",
+  "schema": {
+    "type": "object",
+    "required": [
+      "name"
+    ],
+    "properties": {
+      "name": {
+        "type": "string",
+        "title": "Name",
+        "minLength": 1
+      },
+      "cards": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "card"
+        },
+        "title": "Cards"
+      },
+      "image": {
+        "type": "object",
+        "title": "Image",
+        "format": "image",
+        "properties": {
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "focalPoint": {
+            "type": "object",
+            "properties": {
+              "x": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              },
+              "y": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              }
+            }
+          },
+          "generation": {
+            "type": "object",
+            "properties": {
+              "error": {
+                "type": "string"
+              },
+              "prompt": {
+                "type": "string"
+              },
+              "status": {
+                "enum": [
+                  "generating",
+                  "success",
+                  "error"
+                ],
+                "type": "string"
+              },
+              "startedAt": {
+                "type": "string"
+              },
+              "finishedAt": {
+                "type": "string"
+              }
+            }
+          },
+          "overlayUrl": {
+            "type": "string",
+            "format": "uri"
+          }
+        }
+      },
+      "deckType": {
+        "enum": [
+          "Standard Playing",
+          "Tarot",
+          "Magical",
+          "Game-Specific",
+          "Custom"
+        ],
+        "type": "string",
+        "title": "Deck Type"
+      },
+      "description": {
+        "type": "string",
+        "title": "Description",
+        "format": "textarea"
+      }
+    }
+  },
+  "layout": {
+    "root": "page",
+    "elements": {
+      "body": {
+        "type": "Card",
+        "props": {
+          "centered": false,
+          "maxWidth": "full"
+        },
+        "children": [
+          "body-stack"
+        ]
+      },
+      "hero": {
+        "type": "ImageHeader",
+        "props": {
+          "src": {
+            "$state": "/image"
+          },
+          "title": {
+            "$state": "/name"
+          },
+          "subtitle": {
+            "$state": "/description"
+          },
+          "aspectRatio": "video"
+        },
+        "visible": {
+          "$state": "/image"
+        },
+        "children": []
+      },
+      "page": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "direction": "vertical"
+        },
+        "children": [
+          "hero",
+          "body"
+        ]
+      },
+      "body-stack": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "description-text",
+          "decktype-field",
+          "cards-section"
+        ]
+      },
+      "cards-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "sm",
+          "items": {
+            "$state": "/cards"
+          },
+          "columns": 13,
+          "fileTypeSlug": "card"
+        },
+        "children": []
+      },
+      "cards-heading": {
+        "type": "Heading",
+        "props": {
+          "text": "Cards",
+          "level": "h3"
+        },
+        "children": []
+      },
+      "cards-section": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "direction": "vertical"
+        },
+        "visible": {
+          "$state": "/cards"
+        },
+        "children": [
+          "cards-heading",
+          "cards-grid"
+        ]
+      },
+      "decktype-field": {
+        "type": "FieldList",
+        "props": {
+          "items": [
+            [
+              "Deck Type",
+              {
+                "$state": "/deckType"
+              }
+            ]
+          ],
+          "labelColor": null,
+          "valueColor": null
+        },
+        "visible": {
+          "$state": "/deckType"
+        },
+        "children": []
+      },
+      "description-text": {
+        "type": "Markdown",
+        "props": {
+          "color": null,
+          "content": {
+            "$state": "/description"
+          }
+        },
+        "visible": {
+          "$state": "/description"
+        },
+        "children": []
+      }
+    }
+  },
+  "imageStyleInstructions": null,
+  "showCoverImage": true,
+  "creationFlow": null
+}

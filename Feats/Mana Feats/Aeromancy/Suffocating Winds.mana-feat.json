@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "41d75e65-b17e-4eb6-a446-9c8e810319a9"
+  },
+  "name": "Suffocating Winds",
+  "tags": [
+    "aeromancy",
+    "air",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/173fb244-da56-4b01-a7f1-bafa803ba00e",
+    "generation": {
+      "prompt": "Flat vector icon of a vacuum vortex, represented by bold simple shapes of spiraling inward currents and a hollow void center, symbolizing the removal of air. Lineless design, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "3 Magic damage, 20 ft cube, 30 ft range, Wit Save, half damage on a successful save. Targets that fail are also Stunned until the end of their next turn.",
+  "xpCost": 28,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You strip the air out of a space.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "dust-veil",
+      "referenceId": "b4d0b3ed-8418-45f7-b605-b018fc12ba6e",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

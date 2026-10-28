@@ -1,0 +1,31 @@
+{
+  "name": "Sunder Blow",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/13f48120-8fed-4af0-a601-86930ca05aa7",
+    "generation": {
+      "prompt": "A minimalist vector icon depicting a powerful hammering blow shattering a piece of heavy plate armor. The composition focuses on a heavy warhammer head impacting a reinforced metal joint, with sharp shards of plating flying outward to convey impact and destruction. Centered composition, stark silhouettes, no text, no labels, no watermarks. Two-tone palette: solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "A hammering hit aimed at straps, joints, and plating, Might Save or Sunder until the end of its next turn, melee.",
+  "xpCost": 8,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "wrecking-swing",
+      "referenceId": "019f000e-3b03-7e64-a753-96854e3a43d4",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Sunder Blow: a Stamina-powered feat. A hammering hit aimed at straps, joints, and plating, Might Save or Sunder until the end of its next turn, melee. Costs 1 Stamina per use.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

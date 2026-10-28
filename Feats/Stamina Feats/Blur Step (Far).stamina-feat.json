@@ -1,0 +1,36 @@
+{
+  "$craft": {
+    "referenceId": "019edd2c-8314-79a4-bc0c-aab565675ccd"
+  },
+  "name": "Blur Step (Far)",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/744a02c7-57a6-4bae-b7ed-4b35b08046cf",
+    "generation": {
+      "prompt": "A high-contrast graphic symbol representing the \"Blur Step\" teleportation ability, centered on a solid black background. The symbol consists of a central red crystalline core erupting with sharp, explosive shards and jagged kinetic energy lines that stretch outward, suggesting sudden, violent motion and spatial displacement. Below the symbol is a bold Roman numeral \"X\". The entire composition is enclosed within a stylized, weathered red square border. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:48:19.284Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Explode into a burst of footwork too fast to follow, crossing up to 90 ft in a blink. This movement is in addition to your normal Move.",
+  "xpCost": 30,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "blur-step-greater",
+      "referenceId": "019edd2c-901c-7e84-9f53-80de6f9d425c",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Blur Step (Far): a Stamina-powered feat. Explode into a burst of footwork too fast to follow, crossing up to 90 ft in a blink. This movement is in addition to your normal Move. Costs 3 Stamina per use.",
+  "resourceCost": 3,
+  "actionEconomy": "Free Action, Once per turn",
+  "prerequisites": [
+    {
+      "slug": "blur-step",
+      "referenceId": "019edd2c-5c2a-7728-9d8e-e3d263242020",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

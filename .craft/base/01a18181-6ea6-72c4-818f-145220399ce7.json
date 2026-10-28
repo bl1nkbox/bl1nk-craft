@@ -1,0 +1,40 @@
+{
+  "name": "Shatter Shell",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/41fd4f78-12d9-452e-82a5-0229dbd6b3b7",
+    "generation": {
+      "prompt": "A bold graphic symbol representing \"Shatter Shell,\" featuring a central crystalline sphere of ice violently fracturing into sharp, jagged shards that radiate outward in a dynamic explosion. The composition is a centered, symmetrical emblem enclosed within a stylized denim blue square border, set against a solid deep black background. Below the symbol, a clean Roman numeral \"X\" is centered. The aesthetic is a striking, flat-vector hybrid. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, and dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T19:06:09.336Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "Your melee attacks and Wit attacks deal 1 extra Cold damage.",
+  "xpCost": 14,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "whiteout-bind",
+      "referenceId": "019f0053-349d-7598-b9ed-6230a8969747",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "A passive Cold damage bonus on your attacks.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "ice-armor",
+      "referenceId": "019f0053-0f0e-75d4-ac60-8785324ba420",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Mana"
+}

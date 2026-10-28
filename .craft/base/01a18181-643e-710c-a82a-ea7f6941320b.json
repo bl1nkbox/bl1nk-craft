@@ -1,0 +1,5 @@
+{
+  "content": "When prompting rolls for checks, attacks, or initiative, read ONLY the pre-calculated `wit`, `might`, and `finesse` fields from the character sheet.\n\n1. Never use `rawWit`, `rawMight`, or `rawFinesse`.\n2. Never recalculate or verify totals by hand — the sheet formulas already fold `species`, `archetype`, feats, and equipped gear into the final numbers.\n",
+  "name": "Use Calculated Stats",
+  "description": ""
+}

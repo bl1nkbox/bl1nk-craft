@@ -1,0 +1,45 @@
+{
+  "$craft": {
+    "referenceId": "019edd2c-09d4-75f8-a63f-cbc6f2bdb218"
+  },
+  "name": "Second Wind II",
+  "tags": [
+    "toughness",
+    "endurance"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/0e91fb87-2806-4ec7-ae34-8fc0de8f77f1",
+    "generation": {
+      "prompt": "A minimalist vector icon representing endurance and recovery. A stylized, clenched fist gripping a shattered chain, or a bold heart silhouette intertwined with a flexing arm, symbolizing a surge of renewed strength and grit. The composition is centered and symmetrical. Flat vector icon, lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "Grit your teeth and steady yourself, restore 4 Health, self.",
+  "xpCost": 4,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "second-wind-iii",
+      "referenceId": "019edd2c-11ef-7aa8-a709-967e9449c81c",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "rallying-cry-2-allies",
+      "referenceId": "019edd2c-27b1-7e68-bf6b-eb7a40e8ce96",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Second Wind II: a Stamina-powered feat. Grit your teeth and steady yourself, restore 4 Health, self. Costs 2 Stamina per use.",
+  "resourceCost": 2,
+  "actionEconomy": "2 Actions",
+  "prerequisites": [
+    {
+      "slug": "second-wind-i",
+      "referenceId": "019edd2c-04cc-70b0-b078-3befc6f461ae",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

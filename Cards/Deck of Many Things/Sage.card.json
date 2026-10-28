@@ -1,0 +1,19 @@
+{
+  "$craft": {
+    "referenceId": "019f5dbe-4ec1-79f0-9f38-97ac85917f73"
+  },
+  "name": "Sage",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/1b5cdb2f-15bd-40c5-bd5a-634933d73569/images/dff76125-372f-4a31-94e0-7ba8065f863f",
+    "focalPoint": {
+      "x": 0.5337136528408691,
+      "y": 0.13238656356764725
+    },
+    "generation": {
+      "prompt": "A serene portrait of an ancient, wise Sage in deep meditation, depicted in the style of high-detail hand-drawn cartography. The character is seated cross-legged in a lotus position, eyes closed in a state of transcendence, surrounded by floating celestial glyphs and shimmering ethereal wisps of light that represent the unfolding of a truthful answer. The art features crisp black ink linework with soft, layered watercolor textures in a palette of deep indigos, warm golds, and parchment cream. Detailed textures on the sage's flowing linen robes and weathered skin. Soft drop shadows provide depth against a minimalist, atmospheric background of floating incense smoke. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-13T23:15:56.174Z"
+    }
+  },
+  "description": "At any time you choose within one year of drawing this card, you can ask a question in meditation and mentally receive a truthful answer to that question."
+}

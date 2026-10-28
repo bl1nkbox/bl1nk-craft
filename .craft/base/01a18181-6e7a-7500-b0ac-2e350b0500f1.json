@@ -1,0 +1,45 @@
+{
+  "name": "Intellectual",
+  "genre": "Universal",
+  "rarity": "Common",
+  "playsLike": "You think faster than the people around you. You spot the weak point and tell your allies where to hit.\n\nStarting feats: Cold Analysis and Verbatim Memory.\n\nThis archetype uses the Wit Training and Monster Scholar branches.",
+  "description": "Intellectuals rely on a sharp mind more than a strong arm. They remember what they learn and they notice what others miss.",
+  "lieIncrease": 0,
+  "witIncrease": 2,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "cold-analysis",
+      "referenceId": "01a0dcf4-8db3-70e6-abd6-2483be2370c9",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "verbatim-memory",
+      "referenceId": "01a0dcf4-8db3-70e6-abd6-29a299bdb985",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "archetypeBonus": "+2 Wit, +1 Wit Save, +1 Awareness, +2 Knowledge",
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 1,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 1,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 2,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

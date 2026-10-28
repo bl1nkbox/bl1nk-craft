@@ -1,0 +1,33 @@
+{
+  "name": "Dread Mark",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/35c05e64-2918-4641-88c9-15a92992b598",
+    "generation": {
+      "prompt": "A stark, graphic symbol representing the \"Dread Mark\" centered within a stylized denim blue square outline against a solid black background. The symbol is a sharp, aggressive composition of jagged, shard-like spikes and concentric circular rings, evoking a sense of psychological terror and occult command. Below the symbol, a bold, off-white Roman numeral \"X\" is centered. The composition is flat and heraldic, using high-contrast shadow blocks and sharp geometric angles. No text, no labels, no watermarks. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no accidental text, no logo, watermark, label, or typography.",
+      "status": "success",
+      "finishedAt": "2026-07-10T19:07:37.516Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 1 Mana and contest your Wit vs one creature's Wit within 30ft. On a win, the target is Frightened of you until the end of its next turn. Your undead minions deal +1 damage against that target during this duration.",
+  "xpCost": 8,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "hollow-command",
+      "referenceId": "019effdc-8143-7d6c-b444-beb92a2586e3",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Combines fear and minion focus without copying protected IP terms.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "bone-servitor",
+      "referenceId": "019effdc-6eec-7bcc-a884-f4840f9e2abd",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

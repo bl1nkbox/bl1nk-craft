@@ -1,0 +1,26 @@
+{
+  "name": "Data Recall Implant",
+  "tags": [
+    "implant",
+    "knowledge"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/1ea53ad7-07ec-4b24-b490-b1a9ff12354c",
+    "generation": {
+      "prompt": "A flat vector icon of a Data Recall Implant, depicted as a stylized humanoid profile silhouette with a precise, geometric microchip integrated into the temple. The design uses bold, simple shapes and a lineless aesthetic. High contrast composition featuring a solid indigo-violet symbol centered on a near-black background. Flat colors only, no glow, no gradients, no shading. Minimalist cybernetic circuitry patterns emanating from the implant. no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:19:57.344Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Passive. Permanent +1 Knowledge. You remember anything you have read, seen or heard exactly.",
+  "xpCost": 10,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Your memory has been given a machine to lean on.",
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "prerequisites": [],
+  "resourceCategory": "Energy",
+  "knowledgeIncrease": 1
+}

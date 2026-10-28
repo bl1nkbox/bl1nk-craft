@@ -1,0 +1,41 @@
+{
+  "$craft": {
+    "referenceId": "b79be37a-5915-4b8c-a171-b2ec63a677a1"
+  },
+  "name": "Ice Storm",
+  "tags": [
+    "cryomancy",
+    "ice",
+    "area"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/25a914a6-1150-4d77-bc8f-5aed280cf340",
+    "generation": {
+      "prompt": "A flat vector icon of an Ice Storm, featuring a stylized vertical column of sharp, geometric ice crystals and jagged shards descending from the top of the frame. The composition uses bold, simple shapes to depict a frozen whirlwind of falling ice. Lineless design, high contrast, two-tone palette consisting only of a solid indigo-violet symbol set against a near-black background. Flat colors only, no gradients, no glow, no shadows. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "60 ft",
+  "effect": "3 Cold damage, 20 ft cube, 60 ft range, Finesse Save, half damage on a successful save. Targets that fail are also Prone until the end of their next turn.",
+  "xpCost": 30,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "glacial-spike",
+      "referenceId": "b2629981-ea57-4b97-aeca-2dd0e5c49b92",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You call a column of falling ice down onto an area.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "ice-shards",
+      "referenceId": "f990cbb0-fd31-423f-af9a-72bc415f08f0",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

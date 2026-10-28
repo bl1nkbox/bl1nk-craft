@@ -1,0 +1,39 @@
+{
+  "$craft": {
+    "referenceId": "019f006b-7b83-728c-889a-7c05df92088c"
+  },
+  "name": "Minor Swarm",
+  "tags": [
+    "nature",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/b8f5fd1e-0e67-4579-92d6-1da20e012d29",
+    "generation": {
+      "prompt": "A stylized, conceptual representation of a magical swarm, depicting a dense, swirling cloud of tiny, abstract insect shapes and jagged sparks. The composition is a tight, circular vortex of chaos, creating a sense of obscuring fog and kinetic energy. The image is a minimalist flat vector icon, featuring a solid indigo-violet symbol set against a near-black background. No glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:32:11.057Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 1 Mana to call or manifest a swarm of insects, sparks, ash, or tiny constructs in a 10ft cube within 30ft until the end of your next turn. The area is lightly obscured, and creatures inside have -1 on Wit checks to see through it.",
+  "xpCost": 4,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "biting-cloud",
+      "referenceId": "019f006b-7dfb-7110-9c3c-e26077d32281",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "swarm-scout",
+      "referenceId": "019f006b-842f-75b8-bdb7-60e716319bcb",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Base swarm as concealment/control.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

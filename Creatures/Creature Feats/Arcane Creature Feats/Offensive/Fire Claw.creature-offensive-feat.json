@@ -1,0 +1,18 @@
+{
+  "$craft": {
+    "referenceId": "01a0dcfe-ee31-73c9-8911-2878fc75ad27"
+  },
+  "name": "Fire Claw",
+  "rank": "D",
+  "effect": "+1 Might",
+  "featRank": 0.15,
+  "upgradesTo": [],
+  "description": "Claws that burn what they cut.",
+  "witIncrease": 0,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, 1 target within 5 ft, 2d6+Might to hit, 2 Fire damage.",
+  "mightIncrease": 1,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "finesseIncrease": 0
+}

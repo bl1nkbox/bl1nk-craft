@@ -1,0 +1,33 @@
+{
+  "name": "Overclock Rune",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/111d27c3-e0ae-42bb-aead-50809eff7fa1",
+    "generation": {
+      "prompt": "A bold graphic symbol representing an \"Overclock Rune,\" depicting a stylized, high-energy crystalline rune pulsing with electrical discharge and kinetic force. The rune is centered within a weathered, olive-green square frame against a solid black background. Below the rune, a Roman numeral \"X\" is centered. The composition is a flat, graphic poster style with a heavy emphasis on sharp angles and explosive energy shards radiating from the center. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T19:11:33.769Z"
+    }
+  },
+  "range": "5 ft",
+  "effect": "Spend 2 Energy to place a rune on yourself or one ally within 5ft for 1 minute. Once before it ends, the target may use a Free Action on their turn to gain +2 damage on one attack.",
+  "xpCost": 12,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "rune-matrix",
+      "referenceId": "019f006c-02fc-78b8-8de0-65566adde9b3",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Delayed attack buff.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "armor-rune",
+      "referenceId": "019f006b-f5fd-72b0-bb9c-049fc3b39b46",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

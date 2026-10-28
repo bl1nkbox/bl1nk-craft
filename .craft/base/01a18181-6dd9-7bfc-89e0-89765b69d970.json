@@ -1,0 +1,15 @@
+{
+  "name": "Warlord of Ruin",
+  "rank": "S+",
+  "effect": "+3 Might",
+  "featRank": 0.5,
+  "upgradesTo": [],
+  "description": "A one-being battle line. Armies describe the aftermath the way survivors describe weather.",
+  "witIncrease": 0,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, strike every enemy within 10 ft, 2d6+Might to hit each, 5 Physical damage each.",
+  "mightIncrease": 3,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "finesseIncrease": 0
+}

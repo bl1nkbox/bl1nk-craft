@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "4178a11d-7d97-45a0-a39d-d5264d6b242b"
+  },
+  "cost": 150,
+  "kind": "Worn",
+  "name": "Biomon Visor",
+  "slot": "Face",
+  "stat": "Might",
+  "tags": [
+    "eyewear",
+    "face"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/972e4471-178b-44b9-a7f5-dcac78cf290f",
+    "generation": {
+      "prompt": "Anime digital art of a cyberpunk Biomon Visor, centered as a product shot on a plain black background. The item is a sleek, wrap-around technological eyewear piece made of matte black reinforced polymer and polished chrome accents. The dark-tinted lenses glow with vibrant, high-contrast neon green biometric readouts, scrolling data streams, and digital heart-rate waveforms flickering across the glass. Clean dark ink linework, bold cel shading, and flat color blocks. Dimensional form with sharp edges and industrial detailing. High contrast, professional gear render.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:49:03.982Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +1 Endurance.",
+  "rarity": "Uncommon",
+  "setting": "Cyberpunk",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A dark-tinted visor that displays green biometric readouts across the lens.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 1,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

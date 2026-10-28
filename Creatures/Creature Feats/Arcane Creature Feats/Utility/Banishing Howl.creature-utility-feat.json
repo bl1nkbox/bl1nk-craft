@@ -1,0 +1,23 @@
+{
+  "$craft": {
+    "referenceId": "019f5e5f-0039-746e-9410-24e6ae31eb87"
+  },
+  "name": "Banishing Howl",
+  "rank": "S",
+  "effect": "Rejection scream",
+  "featRank": 0.65,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "A sound like the world clearing its throat. Those who fail simply are not, for one long second.",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "1 Action (1/encounter)",
+  "activeAbility": "1 Action, each enemy within 20 ft saves vs 12 or is shunted out of reality until the start of its next turn — it cannot act, be seen, or be affected (1/encounter).",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

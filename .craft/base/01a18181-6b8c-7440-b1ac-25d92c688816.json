@@ -1,0 +1,31 @@
+{
+  "name": "Efficient Brutal Strike",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/4e7012dd-59d3-4f1a-bb7d-293851f234d2",
+    "generation": {
+      "prompt": "A stylized, minimalist icon depicting a powerful melee strike. The composition features a sharp, heavy gauntlet or a brutal weapon impacting a shield or armor, frozen at the moment of high-impact collision. The imagery uses bold, simplified geometric shapes to convey crushing force and efficiency. No text, no labels, no watermarks. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "4 Physical damage, melee, attack roll. On hit, Might Save or the target has Disadvantage on its next attack before the end of its next turn.",
+  "xpCost": 14,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Efficient Brutal Strike: a Stamina-powered feat. 4 Physical damage, melee, attack roll. On hit, Might Save or the target has Disadvantage on its next attack before the end of its next turn. Costs 1 Stamina per use.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "brutal-strike-iii",
+      "referenceId": "019edd28-5377-7264-a801-db4fc736ffb4",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

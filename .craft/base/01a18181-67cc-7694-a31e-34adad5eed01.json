@@ -1,0 +1,38 @@
+{
+  "name": "Frozen Weapon II",
+  "tags": [
+    "combat",
+    "melee",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/26a77e8f-7cda-4df6-bd9b-2dc2228330bb",
+    "generation": {
+      "prompt": "A minimalist vector icon of a stylized sword blade encased in sharp, geometric ice crystals and frost shards. The composition is a bold, flat symbol of a frozen weapon, utilizing only a deep indigo-violet for the illustration against a solid, near-black background. No gradients, no glow, and no shading. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "Charge your weapon with a cryo canister, 3 Cold damage, melee, attack roll.",
+  "xpCost": 6,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "frozen-restrained-weapon",
+      "referenceId": "019edd2c-ea91-7400-9570-337115077b8a",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Frozen Weapon II: a Stamina-powered feat. Charge your weapon with a cryo canister, 3 Cold damage, melee, attack roll. Costs 3 Stamina per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "frozen-weapon-i",
+      "referenceId": "019edd2c-da6c-79ec-bab1-f4d9c5cfeb2f",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

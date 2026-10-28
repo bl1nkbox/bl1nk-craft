@@ -1,0 +1,19 @@
+{
+  "$craft": {
+    "referenceId": "019f5dbe-1c13-7b38-9b38-43ede3284f0c"
+  },
+  "name": "Fool",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/1b5cdb2f-15bd-40c5-bd5a-634933d73569/images/e00a7b8c-4651-41e4-8499-1fc6aaa8bb89",
+    "focalPoint": {
+      "x": 0.5103734042476574,
+      "y": 0.09928687745422572
+    },
+    "generation": {
+      "prompt": "A high-detail character portrait of The Fool, a whimsical yet tragic figure. The character is a wandering jester wearing a patched, multicolored motley outfit of faded silks and worn velvet, with a crooked three-pointed cap adorned with rusted bells. He is captured in a dynamic, stumbling pose, balancing precariously on the edge of a precipice, a look of blissful ignorance on his face. He carries a small bindle on a stick over his shoulder. \n\nThe art style is high-detail hand-drawn cartography in the style of Mike Schley, featuring crisp black ink linework with soft, layered watercolor textures. The color palette is vibrant yet grounded, utilizing deep crimson, mustard yellow, and royal purple against a parchment-textured background. Soft drop shadows provide a sense of three-dimensional depth. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-13T23:15:56.174Z"
+    }
+  },
+  "description": "You have Disadvantage on d20 Tests for the next 72 hours. Draw another card; this draw doesn't count as one of your declared draws."
+}

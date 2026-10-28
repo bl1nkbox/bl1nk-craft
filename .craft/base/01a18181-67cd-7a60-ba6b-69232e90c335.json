@@ -1,0 +1,31 @@
+{
+  "name": "Stunned Blow",
+  "tags": [
+    "combat",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/fcd49e51-c55a-4e49-a332-0c6c27f8ccb2",
+    "generation": {
+      "prompt": "A minimalist vector icon representing a \"Stunned Blow.\" The composition features a stylized human silhouette from the neck up, with a single, sharp impact point striking a precise nerve cluster at the base of the skull or neck. A radiating burst of geometric shards emanates from the point of impact to symbolize a neural shock. The image is composed entirely of a solid indigo-violet symbol set against a deep, near-black background. No glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "A precise strike to a nerve cluster, Finesse Save or Stunned until the end of its next turn, melee.",
+  "xpCost": 8,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "mass-stunned-blow",
+      "referenceId": "019edd2b-f871-7c00-b43e-758e7ddc201e",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Stunned Blow: a Stamina-powered feat. A precise strike to a nerve cluster, Finesse Save or Stunned until the end of its next turn, melee. Costs 1 Stamina per use.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

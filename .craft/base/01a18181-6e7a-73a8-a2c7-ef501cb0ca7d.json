@@ -1,0 +1,45 @@
+{
+  "name": "Hacker",
+  "genre": "Modern",
+  "rarity": "Common",
+  "playsLike": "You break into computers, phones and security systems. Doors, cameras and cars do what you tell them.\n\nStarting feats: Remote Access and Data Scrub.\n\nThis archetype uses the Tactical Equipment, Drone Handler and Overclock branches.",
+  "description": "Hackers work from bedrooms, vans and corporate offices. Some sell their skills to criminals and some to governments. Every lock and camera in the city runs on code they can read.",
+  "lieIncrease": 0,
+  "witIncrease": 2,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "remote-access",
+      "referenceId": "01a0dcf4-8db3-70e6-abd4-a91db34d777c",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "data-scrub",
+      "referenceId": "01a0dcf4-8db3-70e6-abd4-a59bf75cd90d",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "archetypeBonus": "+2 Wit, +10 Energy, +1 Knowledge",
+  "energyIncrease": 10,
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 1,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

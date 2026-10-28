@@ -1,0 +1,23 @@
+{
+  "name": "Living Legend",
+  "rank": "S+",
+  "effect": "Allies within 60 ft gain +1 to all rolls; immune to Frightened and Charmed",
+  "featRank": 0.75,
+  "moveBonus": 0,
+  "immunities": [
+    "Frightened",
+    "Charmed"
+  ],
+  "upgradesTo": [],
+  "description": "Its name arrives before it does and does half the work. Warriors fight differently when the story is watching.",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

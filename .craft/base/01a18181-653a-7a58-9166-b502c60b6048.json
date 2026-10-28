@@ -1,0 +1,25 @@
+{
+  "name": "Silent Movement",
+  "tags": [
+    "stealth"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/f76db1b8-e4af-4d5c-8c43-8e10ed49a07e",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized, hooded figure in mid-stride, blending into a silhouette. The composition focuses on the lower half of the figure and a single trailing footprint that vanishes into a void. Lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Passive. Permanent +2 Stealth.",
+  "xpCost": 8,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You have learned to move without making noise.",
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "prerequisites": [],
+  "stealthIncrease": 2,
+  "resourceCategory": "Stamina"
+}

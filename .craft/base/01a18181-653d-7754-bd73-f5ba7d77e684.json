@@ -1,0 +1,38 @@
+{
+  "name": "Enhanced Physique",
+  "tags": [
+    "ultimate-specimen",
+    "specimen",
+    "transformation"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/fa0bef34-772f-48ca-a986-fb398446f436",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized human torso and flexing arm, representing peak physical power and an enhanced physique. Lineless design using bold, simple geometric shapes to convey muscularity and strength. High contrast composition with a solid indigo-violet symbol centered on a near-black background. Flat colors only, no gradients, no glow, no shading. Minimalist athletic silhouette. no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain +1 on attack rolls, +1 damage on attacks and damaging feats and +15 ft Speed.",
+  "xpCost": 27,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "ultimate-specimen",
+      "referenceId": "cd0ffb52-32f8-488d-9806-af8f4899b0b3",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Your whole body pushes past its limits.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "accelerated-movement",
+      "referenceId": "a7cdb736-6959-4c65-a6e3-f635c0bc79d6",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

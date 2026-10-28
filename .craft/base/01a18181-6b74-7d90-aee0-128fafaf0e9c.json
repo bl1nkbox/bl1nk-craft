@@ -1,0 +1,43 @@
+{
+  "name": "Pulse Burst (20 ft cube)",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/41638b4a-8efa-4bea-af10-202ce41cebac",
+    "generation": {
+      "prompt": "A minimalist vector icon representing a \"Pulse Burst\" energy attack. The composition features a stylized, expanding isometric cube of concussive force, depicted as sharp, interlocking geometric shards and radial energy lines exploding outward from a central point. The design is a clean, symmetrical symbol of power and precision. No text, no labels, no watermarks. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Energy damage, 20 ft cube, 30 ft range, Finesse Save, half damage on a successful save.",
+  "xpCost": 35,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "pulse-detonation-30-ft-cube",
+      "referenceId": "019edd55-34ad-7ac0-877d-676cb9b46222",
+      "fileTypeSlug": "energy-feat"
+    },
+    {
+      "slug": "pulse-burst-25-ft-cube",
+      "referenceId": "019edd56-92f0-7640-8fcb-4952becf5752",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Pulse Burst (20 ft cube): an Energy-powered feat. 2 Energy damage, 20 ft cube, 30 ft range, Finesse Save, half damage on a successful save. Costs 2 Energy per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "pulse-burst-10-ft-cube",
+      "referenceId": "019edd51-7940-7980-b552-8aeb7eaefaf7",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

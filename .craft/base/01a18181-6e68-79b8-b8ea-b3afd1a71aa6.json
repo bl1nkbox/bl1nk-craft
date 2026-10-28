@@ -1,0 +1,32 @@
+{
+  "name": "Shock Shot VI",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/1b8e0ceb-4465-4b6a-befb-6339b78d421a",
+    "generation": {
+      "prompt": "A minimalist vector icon depicting a concentrated bolt of electricity striking forward in a sharp, geometric zig-zag. The composition is centered and symmetrical, focusing on the raw energy of a \"Shock Shot\" discharge. The design uses a stark, two-tone palette featuring a solid indigo-violet symbol set against a deep near-black background. No glow, no gradients, and no shading; only flat, bold shapes and high contrast. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "6 Lightning damage, 30 ft range, attack roll. On hit, Might Save or the target is Shocked until the start of your next turn.",
+  "xpCost": 83,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Shock Shot VI: an Energy-powered feat. 6 Lightning damage, 30 ft range, attack roll. On hit, Might Save or the target is Shocked until the start of your next turn. Costs 8 Energy per use.",
+  "resourceCost": 8,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "shock-shot-v",
+      "referenceId": "019edd52-85e2-7168-843c-ff97604b67ac",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

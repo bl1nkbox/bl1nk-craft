@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "c4374b83-b3b0-492b-94b9-7b98d60991c1"
+  },
+  "cost": 150,
+  "kind": "Worn",
+  "name": "Guardian Vest",
+  "slot": "Back",
+  "stat": "Might",
+  "tags": [
+    "back",
+    "cloak"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/bbc6ce16-360c-4197-9b9a-981ab8ce3bd7",
+    "generation": {
+      "prompt": "Anime digital art of a Guardian Vest, centered as a product render on a solid black background. The tactical vest is constructed from olive drab ballistic nylon and tan heavy-duty canvas. It features thick, reinforced shoulder straps, multiple utilitarian cargo pouches, and integrated hard plating for ballistic protection. Clean dark ink linework, bold cel shading, and high-contrast flat color blocks. The garment is displayed in a dimensional, three-quarter form showing the texture of the weave and the rigidity of the armor plates. No background elements, no text, no watermark.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:47:23.976Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +5 Health.",
+  "rarity": "Uncommon",
+  "setting": "Modern",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "An olive and tan vest of ballistic nylon and canvas with thick shoulder straps, utility pouches, and reinforced plating.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 5,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

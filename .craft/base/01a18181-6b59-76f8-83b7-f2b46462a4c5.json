@@ -1,0 +1,53 @@
+{
+  "name": "Frost Bolt II",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/a4dc8a01-0b47-4cfc-9249-3e7b3fbd063b",
+    "generation": {
+      "prompt": "A stylized graphic symbol representing a \"Frost Bolt,\" centered within a thick, weathered denim-blue square frame against a solid black background. The symbol features a central frozen crystalline core with sharp, jagged shards of ice and frozen energy radiating outward in a dynamic, explosive burst. Below the symbol, a clean Roman Numeral \"II\" is rendered in a warm off-white tone. The composition is centered and symmetrical, evoking a mystical ability icon. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:54:49.838Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Cold damage, 30 ft range, attack roll. On hit, Might Save or the target is chilled, losing half its movement until the start of your next turn.",
+  "xpCost": 5,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "frost-bolt-iii",
+      "referenceId": "019edd48-5b8d-7904-afae-b5fb11449784",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "frost-lance",
+      "referenceId": "019edd4a-c173-7b48-a12c-bddca0b811b5",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "frost-spread-2-targets",
+      "referenceId": "019edd4b-46e3-7aac-ba37-7796a7ef57ac",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "frost-burst-10-ft-cube",
+      "referenceId": "019edd4b-b5df-7498-a039-697aca9bc31f",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "frost-beam-30-ft-line",
+      "referenceId": "019edd4c-1816-7268-91a4-43850b5657c0",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Frost Bolt II: a Mana-powered feat. 2 Cold damage, 30 ft range, attack roll. On hit, Might Save or the target is chilled, losing half its movement until the start of your next turn. Costs 2 Mana per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "frost-bolt-i",
+      "referenceId": "019edd48-4f02-7904-8358-894e9656a088",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

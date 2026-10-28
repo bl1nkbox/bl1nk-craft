@@ -1,0 +1,38 @@
+{
+  "name": "Phase Wolf",
+  "tags": [
+    "summoning",
+    "summoning",
+    "summon"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/d22ed50c-455f-42ee-86c7-72a35ffc987f",
+    "generation": {
+      "prompt": "Flat vector icon of two stylized wolves in mid-stride, their forms overlapping and partially fragmented to suggest phasing through matter. Lineless design with bold, simple shapes and high contrast. The composition features a solid indigo-violet symbol of the spectral wolves centered on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Summon 2 Summon Rank I phase wolves within 30 ft for 1 minute. Each one uses the Phase Wolf creature file. They act on your turn and do what you tell them.",
+  "xpCost": 14,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "spectral-warrior",
+      "referenceId": "23fd26db-a08a-442c-bff3-5f166a3fb86a",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You summon two half real wolves that run straight through walls.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "echoing-hound",
+      "referenceId": "276d3a8a-b6da-4594-8849-0295fff83347",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

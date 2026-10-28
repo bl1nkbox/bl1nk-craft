@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "45194c6f-4550-4084-939c-53fef769ac84"
+  },
+  "name": "Battle Mage",
+  "genre": "Fantasy",
+  "rarity": "Common",
+  "playsLike": "You wear armor, carry a blade and cast spells through it. You fight on the front line with fire on your steel.\n\nStarting feats: Runed Strike and Armored Casting.\n\nThis archetype uses the Arcane Blade, Flame Lash and Barrier Warden branches.",
+  "description": "Battle mages are war wizards trained to fight beside soldiers instead of behind them. Kings keep them in their armies and the mage colleges look down on them for it. They trade scholarship for speed and nerve.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 10,
+  "starterFeats": [
+    {
+      "slug": "runed-strike",
+      "referenceId": "01a0dcf4-8db3-70e6-abd3-d1c1b15a1848",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "armored-casting",
+      "referenceId": "01a0dcf4-8db3-70e6-abd3-cd4c5ea53ee6",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 1,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Might, +10 Mana, +1 Initiative, +1 Might Save, +1 Precision",
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 1,
+  "precisionIncrease": 1,
+  "initiativeIncrease": 1,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

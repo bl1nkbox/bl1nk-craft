@@ -1,0 +1,31 @@
+{
+  "$craft": {
+    "referenceId": "8986765a-8459-408d-ada5-d6b38adbc2bb"
+  },
+  "name": "Accelerated Metabolism",
+  "tags": [
+    "vitakinesis",
+    "life",
+    "defence"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/f99fbdec-176e-4bf0-be87-a769d4986e32",
+    "generation": {
+      "prompt": "A flat vector icon representing \"Accelerated Metabolism.\" The symbol features a stylized, bold human heart intertwined with a lightning bolt or a rapid kinetic spiral, signifying biological overdrive and vitality. Lineless design with bold, simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist graphic composition. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Passive. Permanent +2 Might Save and +2 Endurance. You are immune to Poison damage.",
+  "xpCost": 22,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You run your body far faster than normal.",
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "prerequisites": [],
+  "resourceCategory": "Mana",
+  "enduranceIncrease": 2,
+  "mightSaveIncrease": 2
+}

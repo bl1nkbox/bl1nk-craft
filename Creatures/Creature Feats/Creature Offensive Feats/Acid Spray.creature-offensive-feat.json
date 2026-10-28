@@ -1,0 +1,18 @@
+{
+  "$craft": {
+    "referenceId": "019ee2c4-bb7b-7e78-a8dd-aec040fda259"
+  },
+  "name": "Acid Spray",
+  "rank": "B",
+  "effect": "+1 Wit",
+  "featRank": 0.25,
+  "upgradesTo": [],
+  "description": "",
+  "witIncrease": 1,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, 15 ft line, each creature saves vs 10 for half, 4 Acid damage.",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "finesseIncrease": 0
+}

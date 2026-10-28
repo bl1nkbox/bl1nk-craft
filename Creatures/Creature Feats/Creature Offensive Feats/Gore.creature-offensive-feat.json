@@ -1,0 +1,18 @@
+{
+  "$craft": {
+    "referenceId": "019ee2c4-acd8-70ac-9a69-70389e993fab"
+  },
+  "name": "Gore",
+  "rank": "D",
+  "effect": "+1 Might",
+  "featRank": 0.15,
+  "upgradesTo": [],
+  "description": "",
+  "witIncrease": 0,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, 1 target within 5 ft, 2d6+Might, 2 Physical damage; on hit Bleeding (save vs 8 ends).",
+  "mightIncrease": 1,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "finesseIncrease": 0
+}

@@ -1,0 +1,50 @@
+{
+  "name": "Super Soldier",
+  "genre": "Modern",
+  "rarity": "Rare",
+  "playsLike": "You are the product of a secret military program. You are stronger and tougher than any human should be, and you heal fast.\n\nStarting feats, pick two: Peak Frame, Charging Tackle or Rapid Recovery.\n\nThis archetype uses the Super Soldier, Enhanced Strength, Enhanced Durability and Ultimate Specimen branches.",
+  "description": "Super soldiers come out of classified labs that were told to build a better fighter. Most of the test subjects died. The ones who lived can shrug off bullets and throw cars, and the programs that made them still want them back.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "peak-frame",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-17f437c52d1e",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "charging-tackle",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-11853059a08c",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "rapid-recovery",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-1b7c2bb365e7",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 1,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Might, +5 Health, +10 Stamina, +1 Might Save, +2 Endurance",
+  "energyIncrease": 0,
+  "healthIncrease": 5,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 10,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 2,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 1,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

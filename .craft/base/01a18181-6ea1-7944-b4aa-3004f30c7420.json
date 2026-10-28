@@ -1,0 +1,32 @@
+{
+  "name": "Doom Inscription",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/6dc2377e-0d66-4c99-85c1-6b5c9218818e",
+    "generation": {
+      "prompt": "A bold graphic symbol of a \"Doom Inscription,\" depicted as a jagged, aggressive arcane sigil resembling a fractured star or a shattering eye, radiating outward with sharp, explosive shards. The symbol is centered within a stylized, thick denim-blue square outline, set against a solid, void-black background. Directly beneath the symbol, a stark, warm off-white Roman numeral \"X\" is positioned. The composition is flat and impactful, emphasizing sharp angles and high-contrast forms. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:57:05.605Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 3 Mana and choose one creature within 30ft. Until the start of your next turn, the next time it takes damage from you or an ally, it takes +2 Magic damage and the curse ends.",
+  "xpCost": 22,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Capstone team burst mark with one-use limit.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "ruin-chain",
+      "referenceId": "019f006b-2d75-7e78-ab92-3faa5295a668",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "binding-rune",
+      "referenceId": "019f006b-3453-7ca8-8cb8-26d0c86834ca",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

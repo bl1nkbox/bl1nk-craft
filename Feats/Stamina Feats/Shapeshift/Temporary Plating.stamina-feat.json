@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "ecce98ab-5726-41e1-abb6-cfe3b009201f"
+  },
+  "name": "Temporary Plating",
+  "tags": [
+    "shapeshift",
+    "shapeshift",
+    "defence"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/a14ec525-a0f0-40bc-9cf4-d5d22e3628b1",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized human torso silhouette being encased in segmented, jagged bone plating. Lineless design using bold, simple shapes to represent organic armor growth. High contrast, two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist symbolic representation of defense and shapeshifting. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain +2 Defense and resistance to Physical damage.",
+  "xpCost": 21,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Bone plating grows over your body.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "shifting-defense",
+      "referenceId": "e18b0f0c-a09b-491a-bdb4-39bd76872303",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

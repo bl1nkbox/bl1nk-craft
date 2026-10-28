@@ -1,0 +1,32 @@
+{
+  "name": "Calculated Strike",
+  "tags": [
+    "tactical-equipment",
+    "equipment",
+    "tactics"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/a54ac911-554a-48a9-898e-6f79f1af69a8",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized tactical blade or rapier piercing through a precise, geometric focal point or a fragmented hexagonal shield. The composition is a centered, symmetrical symbol representing precision and vulnerability. Lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background. Flat colors only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:19:57.344Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "2 Energy damage, melee, attack roll. On a hit, Finesse Save or Sunder until the end of its next turn.",
+  "xpCost": 6,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "predictive-analysis",
+      "referenceId": "c3317242-b0f8-45ca-8ff4-ece74eae3ba9",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "You find the weak point before you commit.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Energy"
+}

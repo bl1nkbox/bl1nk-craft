@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "4f7b7ac5-2642-4bb7-b4d7-2d3ca13c0dcb"
+  },
+  "cost": 4000,
+  "kind": "Carried",
+  "name": "Phase Stabilizer",
+  "slot": "Carried",
+  "stat": "Might",
+  "tags": [
+    "carried",
+    "gear"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/b94a76c8-2565-4a51-a0e6-f87fa2c81912",
+    "generation": {
+      "prompt": "Anime digital art, product-shot render of a sci-fi Phase Stabilizer wrist-mounted device, dead-center on a plain black background. The unit features heavy matte-grey plating with intricate, exposed golden circuitry weaving around a glowing, sealed crystalline core. The device is held by a thick, stiff synthetic webbing strap with a heavy brushed-metal buckle. Clean dark ink linework, bold flat color blocks, and sharp cel shading. High contrast lighting emphasizes the dimensional form of the hardware and the luminous energy of the core. No text, no logos, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T17:32:24.987Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +1 Finesse. 1 Action: teleport up to 30 ft to a space you can see.",
+  "rarity": "Very Rare",
+  "setting": "Sci-Fi",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "Wrist-mounted unit of matte plating with its circuitry left exposed around a sealed core. The strap is stiff synthetic webbing with a metal buckle.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 1,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

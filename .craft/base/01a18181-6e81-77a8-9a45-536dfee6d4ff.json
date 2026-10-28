@@ -1,0 +1,55 @@
+{
+  "name": "Psi Commando",
+  "genre": "Sci-Fi",
+  "rarity": "Rare",
+  "playsLike": "You are a psion trained for war. You slip past minds unseen, jump short distances in a blink and throw people with a push of force.\n\nStarting feats, pick two: Kinetic Palm, Psi Shroud, Warp Leap or Precog Flicker.\n\nThis archetype uses the Telekinetic, Mindbreaker Psychic, Blink and Veil Stalker branches.",
+  "description": "Psi commandos are psions trained by special forces units for raids and assassinations. Their missions are never recorded and their names rarely are either.",
+  "lieIncrease": 0,
+  "witIncrease": 1,
+  "manaIncrease": 10,
+  "starterFeats": [
+    {
+      "slug": "kinetic-palm",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-c69185e4eeaa",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "psi-shroud",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-cea904b58639",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "warp-leap",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-d2bd2313518a",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "precog-flicker",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-c8f83ae54669",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Finesse, +1 Wit, +10 Mana, +1 Stealth",
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 1,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 1,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

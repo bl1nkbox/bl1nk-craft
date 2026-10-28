@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "dab4195f-b15c-4530-9745-00512ffb6b77"
+  },
+  "name": "Brilliant Strike",
+  "tags": [
+    "photomancy",
+    "light",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/97e7aa5f-6125-4493-9b9c-ff9509b19b94",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized sword blade colliding with a radiant burst of light, representing a \"Brilliant Strike.\" Lineless, bold simple shapes, high contrast. The composition features a sharp, diagonal silhouette of a blade intersecting a jagged, explosive starburst. Two-tone palette: a solid indigo-violet symbol on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "4 Fire damage, melee, attack roll. On a hit, Finesse Save or Stunned until the end of its next turn.",
+  "xpCost": 13,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Your strike burns and blinds together.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "radiant-touch",
+      "referenceId": "b40f833d-6c31-4557-a078-790da5406a9f",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

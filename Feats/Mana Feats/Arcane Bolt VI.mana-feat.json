@@ -1,0 +1,34 @@
+{
+  "$craft": {
+    "referenceId": "019edd48-1991-7db8-b029-88c94693c95c"
+  },
+  "name": "Arcane Bolt VI",
+  "tags": [
+    "combat",
+    "ranged"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/829f5741-3bb1-4f1c-9bfb-69f70871e277",
+    "generation": {
+      "prompt": "A stylized, minimalist representation of a powerful magic projectile. A single, sharp arcane bolt of energy streaks diagonally across the frame, leaving a clean, geometric trail of mana. The composition is centered and balanced, focusing on the raw motion and lethal precision of a high-level spell. No text, no labels, no watermarks. Flat vector icon, lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:32:11.057Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "6 Magic damage, 30 ft range, attack roll.",
+  "xpCost": 83,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Arcane Bolt VI: a Mana-powered feat. 6 Magic damage, 30 ft range, attack roll. Costs 8 Mana per use.",
+  "resourceCost": 8,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "arcane-bolt-v",
+      "referenceId": "019edd48-171e-710c-986f-95cfb664ae9f",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

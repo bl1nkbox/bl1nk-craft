@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "019edd4a-d034-7a58-8b98-fc7104b00817"
+  },
+  "name": "Corrosion Lance",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/12425bad-6aa4-4f14-8383-a57f84ccb80e",
+    "generation": {
+      "prompt": "A stylized, minimalist icon of a sharp, crystalline lance made of caustic acid, frozen in a mid-strike thrust. The lance is dissolving into sharp, corrosive droplets at the tip, symbolizing the degradation of armor. Centered composition, symmetrical balance, focused on the weapon's sleek and lethal silhouette. No text, no labels, no watermarks. Flat vector icon, lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:32:11.057Z"
+    }
+  },
+  "range": "90 ft",
+  "effect": "2 Acid damage, 90 ft range, attack roll. On hit, Finesse Save or the target suffers Sunder until the start of your next turn.",
+  "xpCost": 11,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Corrosion Lance: a Mana-powered feat. 2 Acid damage, 90 ft range, attack roll. On hit, Finesse Save or the target suffers Sunder until the start of your next turn. Costs 2 Mana per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "corrosion-bolt-ii",
+      "referenceId": "019edd4a-740d-7cc0-b7da-850f23a0e7fd",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

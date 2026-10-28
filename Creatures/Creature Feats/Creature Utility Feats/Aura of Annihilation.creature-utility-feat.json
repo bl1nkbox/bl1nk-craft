@@ -1,0 +1,23 @@
+{
+  "$craft": {
+    "referenceId": "019ee2d4-fe53-7c00-ad29-ee4041f9fae5"
+  },
+  "name": "Aura of Annihilation",
+  "rank": "S+",
+  "effect": "Enemies that start their turn within 15 ft take 3 Energy damage",
+  "featRank": 0.75,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

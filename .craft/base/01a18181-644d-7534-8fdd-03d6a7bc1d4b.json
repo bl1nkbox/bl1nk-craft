@@ -1,0 +1,26 @@
+{
+  "name": "Minor Healing Surge",
+  "tags": [
+    "chronokinesis",
+    "time",
+    "healing"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/b10a6ee2-647f-4271-bb6d-eb08c955f60e",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized hourglass merged with a hand, where the sand is flowing upward against gravity to represent time reversal and healing. Lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "Touch",
+  "effect": "Restore 2 Health to one creature you touch. The target is no longer Bleeding.",
+  "xpCost": 7,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You wind an injury backwards.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

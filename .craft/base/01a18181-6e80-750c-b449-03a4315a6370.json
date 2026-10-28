@@ -1,0 +1,50 @@
+{
+  "name": "Phantom",
+  "genre": "Modern",
+  "rarity": "Rare",
+  "playsLike": "You turn invisible and walk through walls. Locked rooms and armed guards do not stop you.\n\nStarting feats, pick two: Fade Out, Wall Phase or Ghost Touch.\n\nThis archetype uses the Vanish, Veil Stalker, Reality Warping and Umbramancy branches.",
+  "description": "Phantoms can slip partly out of the world. Light passes around them and solid walls let them through. Spies, thieves and assassins would kill to have their gift.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 10,
+  "starterFeats": [
+    {
+      "slug": "fade-out",
+      "referenceId": "01a0dcf4-8db3-70e6-abd4-bd55cf6350bb",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "wall-phase",
+      "referenceId": "01a0dcf4-8db3-70e6-abd4-c698b27213e7",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "ghost-touch",
+      "referenceId": "01a0dcf4-8db3-70e6-abd4-c225bc8e3fac",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Finesse, +5 Health, +10 Mana, +1 Mobility, +2 Stealth",
+  "energyIncrease": 0,
+  "healthIncrease": 5,
+  "defenseIncrease": 0,
+  "finesseIncrease": 1,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 2,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 1,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

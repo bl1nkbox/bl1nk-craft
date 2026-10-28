@@ -1,0 +1,40 @@
+{
+  "$craft": {
+    "referenceId": "bccaada0-d377-4d25-9b21-5bb9c909d99d"
+  },
+  "name": "Out of Phase",
+  "tags": [
+    "reality-warping",
+    "reality",
+    "defence"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/29a45e61-b267-4d8c-93eb-cf812596923c",
+    "generation": {
+      "prompt": "A flat vector icon representing the \"Out of Phase\" magic ability. The composition features a stylized humanoid silhouette split and offset into three parallel, overlapping slices, creating a visual sense of vibration and displacement from reality. Lineless, bold simple shapes with high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist geometric design. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain +2 Defense.",
+  "xpCost": 10,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "phase-shift",
+      "referenceId": "344bd8e4-1986-4f07-a6fa-655321999177",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "unstable-shift",
+      "referenceId": "4500e136-ed74-4c68-8b27-5e39b8bb55fd",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You shift yourself slightly out of the real so attacks find less of you to hit.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

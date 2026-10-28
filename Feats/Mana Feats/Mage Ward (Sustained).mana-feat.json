@@ -1,0 +1,30 @@
+{
+  "$craft": {
+    "referenceId": "019edd4e-41fd-7480-900e-a2ab2e9c18aa"
+  },
+  "name": "Mage Ward (Sustained)",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/6278c6d7-0b2f-462f-b11e-cf0f5b10bbb3",
+    "generation": {
+      "prompt": "A stylized graphic symbol representing \"Mage Ward,\" depicting a shimmering, geometric arcane shield of interlocking crystalline plates and radiating energy pulses. The symbol is centered within a sharp, minimalist blue square outline, set against a solid, void-black background. Below the symbol, a clean Roman numeral \"X\" is centered. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, and dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:54:49.838Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Gain +2 Defense for 1 hour.",
+  "xpCost": 40,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Mage Ward (Sustained): a Mana-powered feat. Gain +2 Defense for 1 hour. Costs 5 Mana per use.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "mage-ward",
+      "referenceId": "019edd4e-0ba9-7f14-86c6-9edf7504aa3d",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

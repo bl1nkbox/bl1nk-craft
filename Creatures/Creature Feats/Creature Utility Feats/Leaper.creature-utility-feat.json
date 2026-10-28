@@ -1,0 +1,23 @@
+{
+  "$craft": {
+    "referenceId": "019ee2d2-0c12-79f4-9ab3-8b7e22b7e342"
+  },
+  "name": "Leaper",
+  "rank": "D",
+  "effect": "+1 Finesse; may jump up to 20 ft as part of its Move",
+  "featRank": 0.2,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 1,
+  "vulnerabilities": []
+}

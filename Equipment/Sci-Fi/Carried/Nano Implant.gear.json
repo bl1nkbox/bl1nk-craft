@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "fc8ffbc4-b6e3-4f74-8dbc-b6e05e744ce7"
+  },
+  "cost": 10,
+  "kind": "Carried",
+  "name": "Nano Implant",
+  "slot": "Carried",
+  "stat": "Might",
+  "tags": [
+    "carried",
+    "gear"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/001d28bd-aa6b-48a6-8a08-4ee659fb6d8d",
+    "generation": {
+      "prompt": "Anime digital art of a small, surgical titanium nano-implant chip, centered on a plain black background. The chip is a sleek, matte-grey metallic rectangle with smooth, rounded edges. Intricate, glowing micro-circuitry is etched across the face in precise, geometric gold and neon-blue lines. The object is rendered as a three-dimensional product shot with high contrast, featuring clean dark ink linework and bold cel shading. Strong highlights on the metallic edges emphasize its dimensional form. Flat color blocks, high-contrast lighting, professional gear render, sci-fi aesthetic.",
+      "status": "success",
+      "finishedAt": "2026-09-17T17:32:24.987Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "",
+  "rarity": "Common",
+  "setting": "Sci-Fi",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "Small titanium chip cut for surgical seating, with micro-circuitry laid across the face. The edges are rounded smooth and the underside carries a batch stamp.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

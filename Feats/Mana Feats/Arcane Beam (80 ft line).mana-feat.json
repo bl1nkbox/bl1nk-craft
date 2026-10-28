@@ -1,0 +1,30 @@
+{
+  "$craft": {
+    "referenceId": "019edd4f-1d39-7bd8-ac2d-997f46948bd3"
+  },
+  "name": "Arcane Beam (80 ft line)",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/5dcf5f9e-fa6f-419f-8ec0-25f2ec513eb6",
+    "generation": {
+      "prompt": "A bold, graphic illustration of a concentrated beam of arcane energy erupting forward in a straight, devastating line. The composition is a dynamic, centered explosion of power, with sharp, jagged shards of magical force radiating outward from a central core. The energy is rendered as a stark, piercing beam that slices through the frame. The entire scene is enclosed within a stylized, thick denim-blue square border, set against a solid black background. Below the central burst of energy, a bold, serif Roman numeral \"X\" is centered. No text, no labels, no watermarks. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no accidental text, no logo, watermark, label, or typography.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:57:05.605Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Magic damage, 80 ft line, 30 ft range, Wit Save, half damage on a successful save.",
+  "xpCost": 35,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Arcane Beam (80 ft line): a Mana-powered feat. 2 Magic damage, 80 ft line, 30 ft range, Wit Save, half damage on a successful save. Costs 2 Mana per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "arcane-beam-50-ft-line",
+      "referenceId": "019edd4e-f09b-76b8-b71c-70f78f0b7367",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

@@ -1,0 +1,33 @@
+{
+  "name": "Rescue Fold",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/d0aa3c1c-a853-457b-84a6-a44dcb72422a",
+    "generation": {
+      "prompt": "A bold graphic symbol representing a \"Rescue Fold\" teleportation ability. The central icon consists of two stylized, intersecting lightning-bolt shapes and concentric circular ripples, suggesting a sudden folding of space and a snap-teleportation effect. The symbol is centered within a clean, stylized blue square outline, all set against a solid, deep black background. Below the central symbol, a bold Roman numeral \"X\" is centered. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:57:05.605Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 2 Mana to teleport one willing ally within 30ft to an unoccupied space within 5ft of you. The ally cannot be carrying an unwilling creature.",
+  "xpCost": 14,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "combat-portal",
+      "referenceId": "019f006b-0bc5-7008-95e1-e42513c9d109",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Rescue reposition.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "ally-swap",
+      "referenceId": "019f006b-00ef-73e8-8382-bae1d98bbb8c",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

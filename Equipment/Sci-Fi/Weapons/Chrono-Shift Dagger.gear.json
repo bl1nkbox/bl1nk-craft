@@ -1,0 +1,72 @@
+{
+  "$craft": {
+    "referenceId": "070031e3-8c7f-4402-a6ba-c10d4e86f511"
+  },
+  "cost": 25000,
+  "kind": "Weapon",
+  "name": "Chrono-Shift Dagger",
+  "slot": "Held",
+  "stat": "Finesse",
+  "tags": [
+    "held",
+    "melee",
+    "weapon"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/f6bbb392-99c0-4f74-aa2d-c77f890b1f8d",
+    "generation": {
+      "prompt": "Anime digital art, product-shot render of a legendary Chrono-Shift Dagger centered on a plain black background. The hilt is crafted from translucent, jagged crystals of glowing chronomantic energy in iridescent violets and deep cyans. The blade is a sleek, futuristic energy edge that flickers violently, leaving a trail of translucent, ghostly after-images and temporal echoes shifting slightly behind the main edge. Clean dark ink linework, bold cel shading, high contrast, and flat color blocks. High-tech sci-fi aesthetic, dimensional form with sharp edges, no text or watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T17:32:31.603Z"
+    }
+  },
+  "range": "5 ft",
+  "damage": 4,
+  "effect": "While equipped: +3 damage to melee Energy Feats. 1 Action: teleport up to 30 ft to a space you can see.",
+  "rarity": "Legendary",
+  "setting": "Sci-Fi",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "Energy",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A dagger whose flickering blade trails ghostly after-images, its hilt formed of crystallized chronomantic energy.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 3,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

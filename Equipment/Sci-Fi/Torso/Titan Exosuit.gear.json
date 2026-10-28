@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "9ad75d05-a6e8-45dd-bdfc-53004649b03d"
+  },
+  "cost": 25000,
+  "kind": "Armor",
+  "name": "Titan Exosuit",
+  "slot": "Torso",
+  "stat": "Might",
+  "tags": [
+    "armor",
+    "torso"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/87ee27b2-0983-4dca-8152-d621557239af",
+    "generation": {
+      "prompt": "Anime digital art of a Titan Exosuit, a legendary heavy sci-fi power-armor frame. The suit features massive, scuffed industrial plating in matte charcoal and weathered steel, reinforced by thick hydraulic pistons and exposed heavy-duty cabling. The design is bulky and imposing, emphasizing raw strength and physical defense. High contrast cel shading with bold flat color blocks and clean dark ink linework. The armor is presented as a dimensional object render, dead-center on a plain black background, framed as a professional product shot. No text, no background elements.",
+      "status": "success",
+      "finishedAt": "2026-09-17T17:32:31.603Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +1 Might, +3 Defense, Defense uses Might. Resistance to Physical damage.",
+  "rarity": "Legendary",
+  "setting": "Sci-Fi",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Might",
+  "description": "A legendary heavy power-armor frame of scuffed industrial plating and hydraulic pistons.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 1,
+  "speedIncrease": 0,
+  "armorStatMight": true,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 3,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

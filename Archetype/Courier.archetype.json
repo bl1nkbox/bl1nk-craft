@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "da79a565-fcf0-4b75-95b5-ebb06388b523"
+  },
+  "name": "Courier",
+  "genre": "Cyberpunk",
+  "rarity": "Common",
+  "playsLike": "You carry packages across the city on foot, over rooftops and through traffic. Nobody catches you.\n\nStarting feats: Rail Vault and City Routes.\n\nThis archetype uses the Speedster, Wall Run and Sprint branches.",
+  "description": "Couriers move data chips, cash and contraband where the networks cannot be trusted. They run the rooftops and rails, and they are paid for speed and silence.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "rail-vault",
+      "referenceId": "01a0dcf4-8db3-70e6-abd3-4d11777efaeb",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "city-routes",
+      "referenceId": "01a0dcf4-8db3-70e6-abd3-4bd22375ae65",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 0,
+  "speedIncrease": 10,
+  "archetypeBonus": "+1 Finesse, +10 Stamina, +10 ft Speed, +2 Mobility",
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 1,
+  "resolveIncrease": 0,
+  "staminaIncrease": 10,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 2,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

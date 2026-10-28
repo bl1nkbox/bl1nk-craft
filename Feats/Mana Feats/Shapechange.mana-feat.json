@@ -1,0 +1,27 @@
+{
+  "$craft": {
+    "referenceId": "b0f51b28-b227-4952-b86a-a46b054db47a"
+  },
+  "name": "Shapechange",
+  "tags": [
+    "transformation"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/0ccdf183-3162-45f6-bd65-b40b53522198",
+    "generation": {
+      "prompt": "A flat vector icon representing the concept of shapechange. The composition features a bold, simplified silhouette of a human profile merging and transitioning into the silhouette of a wolf's head through a clean, geometric split. Lineless design using bold simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat colors only, no glow, no gradients, no shading. Minimalist symbolic representation of transformation. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Take the form of an animal or another person for 1 hour. You keep your own mind, Health and injuries.",
+  "xpCost": 40,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You can take another form.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

@@ -1,0 +1,41 @@
+{
+  "$craft": {
+    "referenceId": "019edd53-4298-749c-9fa1-5cec92346f45"
+  },
+  "name": "Kinetic Shot V",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/e114014b-fba9-44a8-808c-e447d2800ad9",
+    "generation": {
+      "prompt": "A minimalist vector icon representing a high-velocity kinetic energy blast. The composition features a sharp, stylized projectile or energy bolt surging forward with trailing shockwaves, symbolizing impact and knockback. The design uses a strict two-tone palette consisting only of a solid indigo-violet symbol set against a near-black background. No gradients, no glow, and no shading. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "5 Physical damage, 30 ft range, attack roll. On hit, Might Save or the target is knocked Prone until the end of its next turn.",
+  "xpCost": 47,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "kinetic-shot-vi",
+      "referenceId": "019edd53-4792-77b8-a6ae-a3fc4fc814a3",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Kinetic Shot V: an Energy-powered feat. 5 Physical damage, 30 ft range, attack roll. On hit, Might Save or the target is knocked Prone until the end of its next turn. Costs 7 Energy per use.",
+  "resourceCost": 7,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "kinetic-shot-iv",
+      "referenceId": "019edd53-3a06-77b0-bbdc-93bd4224dd25",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

@@ -1,0 +1,18 @@
+{
+  "$craft": {
+    "referenceId": "019f5e5f-0039-746e-9410-196bec9da1e6"
+  },
+  "name": "Worldrend Nova",
+  "rank": "S+",
+  "effect": "+3 Wit",
+  "featRank": 0.5,
+  "upgradesTo": [],
+  "description": "Raw magic surfaces all at once, and the world around the welling simply loses its shape.",
+  "witIncrease": 3,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, 30-ft radius, each creature saves vs 13 for half, 7 Magic damage; the ground in the radius becomes difficult terrain, churned and wrong.",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "finesseIncrease": 0
+}

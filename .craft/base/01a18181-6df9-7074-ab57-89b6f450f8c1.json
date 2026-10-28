@@ -1,0 +1,32 @@
+{
+  "name": "Efficient Shock Gauntlet",
+  "tags": [
+    "combat",
+    "melee",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/50f988b2-2baa-45bb-a017-b4674836da53",
+    "generation": {
+      "prompt": "A stylized, minimalist icon of a heavy mechanical gauntlet, clenched in a powerful fist. Arcane electrical currents and jagged lightning bolts surge around the knuckles and fingertips, symbolizing shock and energy. The composition is centered and symmetrical, focusing on the silhouette of the armored hand. No text, no labels, no watermarks. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "4 Lightning damage, melee, attack roll. On hit, Might Save or the target is Shocked until the start of your next turn.",
+  "xpCost": 17,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Efficient Shock Gauntlet: an Energy-powered feat. 4 Lightning damage, melee, attack roll. On hit, Might Save or the target is Shocked until the start of your next turn. Costs 0 Energy per use.",
+  "resourceCost": 0,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "shock-gauntlet-iii",
+      "referenceId": "019fd804-9420-7236-afbb-44ae6ee5467f",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

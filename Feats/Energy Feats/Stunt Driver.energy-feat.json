@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "8cba33e5-d2be-4394-9758-ccc204bb426f"
+  },
+  "name": "Stunt Driver",
+  "tags": [
+    "vehicles"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/82e3ad82-1695-44bc-9f21-942ae31d565d",
+    "generation": {
+      "prompt": "A flat vector icon of a stylized sports car captured in a dynamic, mid-drift slide, angled sharply to convey high speed and precision. The composition uses bold, simple shapes and a minimalist silhouette to represent a stunt vehicle kicking up a sharp arc of dust. Lineless design, high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat colors only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:19:57.344Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Passive. Permanent +2 Mobility and +1 Precision.",
+  "xpCost": 12,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You do things with a vehicle that are usually filmed rather than survived.",
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "prerequisites": [
+    {
+      "slug": "driver",
+      "referenceId": "3456897c-b6b0-4660-a52b-c75a1778c7fe",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "mobilityIncrease": 2,
+  "resourceCategory": "Energy",
+  "precisionIncrease": 1
+}

@@ -1,0 +1,27 @@
+{
+  "$craft": {
+    "referenceId": "ab90126c-ade7-4197-b127-491fc8cc3ec0"
+  },
+  "name": "Night Sight",
+  "tags": [
+    "senses"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/d9e12145-4427-44b1-bfc2-5dde7ace97e9",
+    "generation": {
+      "prompt": "A flat vector icon of a stylized, wide-open eye with a vertical cat-like pupil, representing Night Sight. The composition is centered and symmetrical, using bold, simple lineless shapes to create a piercing gaze. High contrast, two-tone palette: the eye symbol is a solid indigo-violet against a near-black background. Flat color only, no glow, no gradients, no shading. no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Passive. You can see in total darkness out to 60 ft.",
+  "xpCost": 4,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Darkness is not dark to you.",
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

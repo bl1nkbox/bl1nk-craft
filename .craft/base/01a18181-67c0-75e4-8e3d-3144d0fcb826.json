@@ -1,0 +1,31 @@
+{
+  "name": "Piercing Prone Strike II",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/bcd3d525-ea51-4193-bd50-0ca7d5f2ded5",
+    "generation": {
+      "prompt": "A minimalist vector icon depicting a stylized, sharp spearhead or piercing blade lunging downward at a steep angle, slicing through a simplified silhouette of a falling figure to represent a prone strike. The composition is centered and symmetrical, utilizing only two colors: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "10 ft Reach",
+  "effect": "3 Physical damage, melee (lunging 10 ft reach), attack roll. On hit applies Prone until the end of its next turn.",
+  "xpCost": 12,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Piercing Prone Strike II: a Stamina-powered feat. 3 Physical damage, melee (lunging 10 ft reach), attack roll. On hit applies Prone until the end of its next turn. Costs 4 Stamina per use.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "piercing-prone-strike-i",
+      "referenceId": "019edd2a-ad73-761c-a859-543946dc32a4",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

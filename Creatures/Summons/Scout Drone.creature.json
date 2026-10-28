@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "01a0dcfe-ee31-73c9-8911-521d9f4fb934"
+  },
+  "name": "Scout Drone",
+  "rank": {
+    "slug": "summon-rank-i",
+    "referenceId": "019f2949-064e-7b34-8612-d9f762110406",
+    "fileTypeSlug": "creature-rank"
+  },
+  "tags": [
+    "summoned"
+  ],
+  "rawWit": 0,
+  "rawMight": -1,
+  "rawFinesse": 0,
+  "description": "A small flying drone with a camera and a short blade arm. It scouts and can make a weak attack. It is summoned by the Drone Operator feat.",
+  "utilityFeat": [
+    {
+      "slug": "flight",
+      "referenceId": "019ee2d2-753e-71cc-82cb-2a31922c4f2b",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "rawHealthMax": 0,
+  "currentHealth": 3,
+  "defensiveFeat": [],
+  "offensiveFeat": [
+    {
+      "slug": "servo-blade-i",
+      "referenceId": "019f5e5f-0039-746e-9410-f7e68b24fffb",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ]
+}

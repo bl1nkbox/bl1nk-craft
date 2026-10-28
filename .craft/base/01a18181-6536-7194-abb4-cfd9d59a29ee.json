@@ -1,0 +1,32 @@
+{
+  "name": "Colossal Titan",
+  "tags": [
+    "shapeshift",
+    "shapeshift",
+    "transformation"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/305058a5-4617-4a84-9123-94cb88a121c3",
+    "generation": {
+      "prompt": "Flat vector icon of a Colossal Titan, depicted as a massive, simplified humanoid silhouette towering over a tiny city skyline to convey immense scale. Lineless design using bold, simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat colors only, no glow, no gradients, no shading. Minimalist composition, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain +4 Defense, +3 damage on attacks and damaging feats, resistance to Physical damage and a melee reach of 15 ft.",
+  "xpCost": 51,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You become an enormous humanoid the size of a building.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "apex-predator-form",
+      "referenceId": "7b846a88-5a07-4243-a843-e5cb835fbe6b",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

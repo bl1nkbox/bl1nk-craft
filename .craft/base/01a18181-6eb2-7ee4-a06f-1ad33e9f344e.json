@@ -1,0 +1,54 @@
+{
+  "name": "Mana Reserve I",
+  "tags": [
+    "endurance"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/b5de8f64-5c51-42a5-8b1c-a6f04459a9a2",
+    "generation": {
+      "prompt": "A minimalist vector icon representing a Mana Reserve. The central subject is a stylized, crystalline reservoir or an ornate arcane vessel overflowing with magical energy, depicted as a single bold silhouette. The composition is centered and symmetrical. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:38:24.815Z"
+    }
+  },
+  "effect": "Passive. Permanent +2 Mana.",
+  "xpCost": 12,
+  "upgradesTo": [
+    {
+      "slug": "mana-reserve-ii",
+      "referenceId": "019edd1c-4567-7120-9abb-4ae7d43cf4d0",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "description": "Practice that deepens the well of Mana you can hold.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 2,
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "resourceCategory": "None",
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

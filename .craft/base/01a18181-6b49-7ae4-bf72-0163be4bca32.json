@@ -1,0 +1,44 @@
+{
+  "name": "Iron Posture",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/47eebf10-6b5c-4f9a-9b46-38bd4265de9d",
+    "generation": {
+      "prompt": "A minimalist flat vector icon representing \"Iron Posture.\" The image features a stylized, heavy armored silhouette of a warrior in a wide, immovable stance, legs locked and torso braced, embodying absolute stability and defense. The composition is a centered, bold symbol of a grounded shield or a heavy boot planting firmly into the earth. No text, no labels, no watermarks. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Spend 1 Stamina to gain +2 Defense and immunity to being pushed or knocked Prone until the start of your next turn. Your speed is 0 while this is active.",
+  "xpCost": 6,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "endure-punishment",
+      "referenceId": "019f000e-44e1-7de0-a8a2-01354335f697",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Tank posture with a real tradeoff.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "heavy-drive",
+      "referenceId": "019f000e-237d-78e4-8087-81ed9cfb3007",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Stamina"
+}

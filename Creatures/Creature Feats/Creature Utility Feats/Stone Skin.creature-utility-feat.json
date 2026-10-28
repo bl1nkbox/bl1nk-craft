@@ -1,0 +1,27 @@
+{
+  "$craft": {
+    "referenceId": "019ee2d2-4366-7884-92f9-c9533aa1b749"
+  },
+  "name": "Stone Skin",
+  "rank": "D",
+  "effect": "Resist Physical; Vulnerable to Magic; +3 HP",
+  "featRank": 0.2,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "",
+  "resistances": [
+    "Physical"
+  ],
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 3,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": [
+    "Magic"
+  ]
+}

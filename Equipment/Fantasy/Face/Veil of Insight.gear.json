@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "311b1c0a-e712-41c9-bedc-a67aa10280ce"
+  },
+  "cost": 750,
+  "kind": "Worn",
+  "name": "Veil of Insight",
+  "slot": "Face",
+  "stat": "Might",
+  "tags": [
+    "face",
+    "worn"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/9ce45d70-1ad1-477c-8679-cbbf44a7f5d2",
+    "generation": {
+      "prompt": "Anime digital art, product-shot of the Veil of Insight. A delicate, semi-transparent veil made of fine, shimmering midnight-black silk, floating dead-center against a solid black background. The fabric is gossamer and light, cascading in elegant, fluid folds. High-contrast cel shading emphasizes the interplay between the deep obsidian fabric and subtle, ethereal violet highlights that suggest magical properties. Clean, bold dark ink linework defines the edges of the cloth and its intricate weave. The material is sheer, allowing a glimpse through the fabric while maintaining a mysterious, opaque depth from the outside. Dimensional form, bold flat color blocks, sharp contrast, high-quality digital render.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:56:21.313Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "+2 on Awareness rolls to tell whether someone is lying to you.",
+  "rarity": "Rare",
+  "setting": "Fantasy",
+  "costUnit": {
+    "slug": "gold",
+    "referenceId": "01a022d5-5bc7-72cd-bfe9-23b21c54cf5e",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A veil of fine dark cloth that is easier to see through than to see into.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

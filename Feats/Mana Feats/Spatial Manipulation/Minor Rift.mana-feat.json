@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "a14e31f6-da30-40a2-8541-9bd9b8e47c96"
+  },
+  "name": "Minor Rift",
+  "tags": [
+    "spatial-manipulation",
+    "space",
+    "utility"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/f85e072f-f644-42e8-892e-baac69c3f02e",
+    "generation": {
+      "prompt": "Flat vector icon of a vertical jagged tear in reality, representing a Minor Rift. A singular, bold indigo-violet silhouette of a fractured portal opening, characterized by sharp geometric edges and a clean void center. Set against a solid near-black background. Lineless design, high contrast, simple bold shapes, flat two-tone color palette. No glow, no gradients, no shading. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Open a portal 5 ft wide to a place you have been within 1 mile. It stays open for 1 minute and anyone can walk through it in either direction.",
+  "xpCost": 10,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "greater-warp",
+      "referenceId": "f927edf9-1afd-413e-9499-61f4b9afd877",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You open a small standing portal to somewhere you know.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

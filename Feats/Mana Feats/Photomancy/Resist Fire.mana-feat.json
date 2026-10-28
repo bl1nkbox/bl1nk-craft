@@ -1,0 +1,29 @@
+{
+  "$craft": {
+    "referenceId": "64e1a9ef-10ed-4397-b11f-ca54da2ed0f1"
+  },
+  "name": "Resist Fire",
+  "tags": [
+    "photomancy",
+    "light",
+    "defence"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/264b9763-594c-415b-ac4d-a25e355146b3",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized human silhouette centered in a protective circular shield. A bold, simplified sunburst motif is positioned behind the figure, with thick geometric lines representing radiant beams being deflected by the shield's edge. Lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Passive. You have resistance to Fire damage.",
+  "xpCost": 8,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Heat and flame do you less harm.",
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

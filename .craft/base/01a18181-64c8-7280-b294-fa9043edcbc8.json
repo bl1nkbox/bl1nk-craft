@@ -1,0 +1,33 @@
+{
+  "name": "Borrowed Voice",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/51b6eb4d-89d0-4982-b72e-e77a43ae570a",
+    "generation": {
+      "prompt": "A stylized graphic symbol representing \"Borrowed Voice,\" depicting a minimalist human profile silhouette overlapping another, merging into a singular waveform of sound that transforms into a jagged, electric bolt. The composition is centered and symmetrical, evoking the concept of auditory mimicry and stolen identity. The imagery is contained within a thick, stylized denim blue square border against a solid black background. Below the central icon, a bold, serif Roman numeral \"X\" is positioned. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:57:05.605Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Spend 1 Mana to copy a voice you have heard for 1 minute. Creatures familiar with the voice cannot tell the difference. ",
+  "xpCost": 6,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "crowd-of-whispers",
+      "referenceId": "019f006b-51e8-7ed4-bcd6-ad31cc9a0242",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Defined voice mimic.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "false-face",
+      "referenceId": "019f006b-3d61-713c-869a-8c53815f9e5d",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

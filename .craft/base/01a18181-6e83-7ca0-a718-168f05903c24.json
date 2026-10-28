@@ -1,0 +1,50 @@
+{
+  "name": "Riot Cop",
+  "genre": "Cyberpunk",
+  "rarity": "Uncommon",
+  "playsLike": "You hold the line with a shield, a shock prod and foam grenades. You end fights without bodies.\n\nStarting feats, pick two: Riot Prod, Shield Line or Foam Grenade.\n\nThis archetype uses the Stunned Field, Restrained Field and Shock Gauntlet branches.",
+  "description": "Riot cops work for the private police firms that corporations hire to keep the streets quiet. They break up protests and gang fights and bring people in alive.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "riot-prod",
+      "referenceId": "01a0dcf4-8db3-70e6-abd3-8469f005eecf",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "shield-line",
+      "referenceId": "01a0dcf4-8db3-70e6-abd3-8be6304a4d38",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "foam-grenade",
+      "referenceId": "01a0dcf4-8db3-70e6-abd3-8371bfa22fd1",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 1,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Might, +10 Energy, +1 Defense, +2 Influence (Intimidate)",
+  "energyIncrease": 10,
+  "healthIncrease": 0,
+  "defenseIncrease": 1,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 2,
+  "finesseSaveIncrease": 0
+}

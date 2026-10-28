@@ -1,0 +1,24 @@
+{
+  "$craft": {
+    "referenceId": "019f629a-73a4-770d-b56a-919cf7d5db86"
+  },
+  "name": "Adrenal Overdrive",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/cdf9f3b8-2b98-44ff-a132-3c44088a0849",
+    "generation": {
+      "prompt": "A graphic symbolic representation of \"Adrenal Overdrive,\" featuring a central explosive emblem of jagged, intersecting shards and sharp electric waveforms that evoke a sudden surge of biological power and kinetic energy. The symbol is centered within a stylized, weathered red square border against a solid black background. Directly below the central emblem, a clean Roman numeral \"L\" is rendered in warm off-white. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-14T21:57:34.094Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Flood your system past every safety limit. Gain 1 additional Action on each of your turns for the next 3 turns. When the overdrive ends you are staggered, losing half your movement for 1 turn.",
+  "xpCost": 100,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "To purchase this feat you must have a Character Power of 14. Adrenal Overdrive: a Stamina-powered feat. Flood your system past every safety limit. Gain 1 additional Action on each of your turns for the next 3 turns. When the overdrive ends you are staggered, losing half your movement for 1 turn. Costs 16 Stamina per use, usable once per rest.",
+  "resourceCost": 16,
+  "actionEconomy": "1 Action, 1/Rest",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

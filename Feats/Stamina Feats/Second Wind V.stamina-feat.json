@@ -1,0 +1,34 @@
+{
+  "$craft": {
+    "referenceId": "019edd2c-2382-7f4c-81a7-be7b5cae379a"
+  },
+  "name": "Second Wind V",
+  "tags": [
+    "toughness",
+    "endurance"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/43626b43-9438-4452-9e4a-535c9b3272a9",
+    "generation": {
+      "prompt": "A minimalist vector icon representing resilience and recovery. The image features a bold, stylized symbol of a clenched fist merged with a rising phoenix wing or a surging heartbeat line, symbolizing a surge of vitality and endurance. The composition is centered and symmetrical. Solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "Grit your teeth and steady yourself, restore 10 Health, self.",
+  "xpCost": 32,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Second Wind V: a Stamina-powered feat. Grit your teeth and steady yourself, restore 10 Health, self. Costs 5 Stamina per use.",
+  "resourceCost": 5,
+  "actionEconomy": "2 Actions",
+  "prerequisites": [
+    {
+      "slug": "second-wind-iv",
+      "referenceId": "019edd2c-1bbd-7c9c-9252-f808151d51e4",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

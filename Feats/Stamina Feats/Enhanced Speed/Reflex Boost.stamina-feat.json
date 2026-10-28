@@ -1,0 +1,37 @@
+{
+  "$craft": {
+    "referenceId": "aecef10a-e1ea-4c5b-bd70-d6f6b1b089f2"
+  },
+  "name": "Reflex Boost",
+  "tags": [
+    "enhanced-speed",
+    "speed",
+    "defence"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/59e2509c-94fe-4ee7-92f6-a7ce664c6277",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized lightning bolt intersecting with a sweeping circular motion blur, symbolizing extreme speed and instantaneous reaction. Lineless design using bold, simple geometric shapes. High contrast composition with a solid indigo-violet symbol centered on a near-black background. Flat colors only, no glow, no gradients, no shading. Minimalist representation of agility and reflex. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Passive. Permanent +1 Initiative and +1 Mobility.",
+  "xpCost": 8,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "afterimage",
+      "referenceId": "aae4f8fe-66d4-41ae-b0e3-097b3f357ff0",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Your reactions run ahead of events.",
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "prerequisites": [],
+  "mobilityIncrease": 1,
+  "resourceCategory": "Stamina",
+  "initiativeIncrease": 1
+}

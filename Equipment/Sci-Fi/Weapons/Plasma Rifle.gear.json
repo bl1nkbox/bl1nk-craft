@@ -1,0 +1,72 @@
+{
+  "$craft": {
+    "referenceId": "45df5a71-9aed-4847-be7d-e2b341940afd"
+  },
+  "cost": 50,
+  "kind": "Weapon",
+  "name": "Plasma Rifle",
+  "slot": "Held",
+  "stat": "Finesse",
+  "tags": [
+    "held",
+    "ranged",
+    "weapon"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/f8bd3b46-c2dd-4652-8e79-688ff65c4156",
+    "generation": {
+      "prompt": "Anime digital art of a futuristic Plasma Rifle, centered as a product shot on a plain black background. The weapon features a sleek, matte-black composite stock, a free-floated barrel with glowing heat vents, and a tactical optic rail. A glowing blue energy cell is slotted into the receiver, emitting a soft neon hum. Small, weathered white unit markings and a small blue square identification tag are visible on the chassis. Clean dark ink linework, bold cel shading, and high-contrast flat color blocks. Dimensional form with industrial material detail, sharp edges, and cinematic lighting. No text, logos, or watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:56:21.313Z"
+    }
+  },
+  "range": "60 ft",
+  "damage": 1,
+  "effect": "",
+  "rarity": "Common",
+  "setting": "Sci-Fi",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "Energy",
+  "weaponType": "Ranged",
+  "defenseStat": "Finesse",
+  "description": "A rifle that fires bolts of superheated plasma from a rechargeable cell. It has a free-floated barrel, composite stock, heat vents, and an optic rail, with unit markings and a world authority strike team QR tag on the receiver. Strike teams issue it to troopers who need reliable energy fire at mid range.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

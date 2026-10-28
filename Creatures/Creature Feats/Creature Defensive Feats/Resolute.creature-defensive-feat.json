@@ -1,0 +1,19 @@
+{
+  "$craft": {
+    "referenceId": "019ee2cc-c674-7654-81e0-13e9858130b3"
+  },
+  "name": "Resolute",
+  "rank": "B",
+  "effect": "+3 HP, +2 Wit",
+  "featRank": 0.5,
+  "upgradesTo": [],
+  "description": "",
+  "witIncrease": 2,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 3,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0
+}

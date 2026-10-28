@@ -1,0 +1,43 @@
+{
+  "name": "Call Opening",
+  "tags": [
+    "combat",
+    "social"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/8d2f6686-4ec0-49ec-a95e-e3deaedcfe6f",
+    "generation": {
+      "prompt": "A minimalist vector icon of a tactical mark representing \"Call Opening.\" The design features a stylized, sharp target reticle combined with a megaphone or a shouting silhouette, symbolizing a tactical command. The composition is centered and symmetrical, utilizing bold, simple geometric shapes. Two-tone palette: a solid indigo-violet symbol set against a near-black background. No glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 1 Stamina to choose one ally within 30ft. That ally gains +2 on attack rolls until the start of your next turn.",
+  "xpCost": 4,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "move-order",
+      "referenceId": "019f006e-69d2-7318-95e6-6e17f15315f3",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "focus-fire",
+      "referenceId": "019f006e-706e-7f78-be05-4550787a9f48",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "A shouted cue that sends an ally in to strike.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Stamina"
+}

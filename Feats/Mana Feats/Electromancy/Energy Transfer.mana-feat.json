@@ -1,0 +1,29 @@
+{
+  "$craft": {
+    "referenceId": "9e1bebf8-2dcf-4304-9009-e54fa98d379c"
+  },
+  "name": "Energy Transfer",
+  "tags": [
+    "electromancy",
+    "lightning",
+    "healing"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/1135987d-dcc6-43f6-8dae-a58608ca2447",
+    "generation": {
+      "prompt": "Flat vector icon of two stylized hands meeting in a firm grip or touch, a bold jagged lightning bolt bridging the gap between the palms to symbolize a restart of life. Lineless design using bold simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "Touch",
+  "effect": "Restore 2 Health to one creature you touch. The target is no longer Stunned.",
+  "xpCost": 7,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You pass current into someone and it restarts them.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

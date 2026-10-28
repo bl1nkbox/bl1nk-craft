@@ -1,0 +1,38 @@
+{
+  "name": "Plasma Spread (2 targets)",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/090df902-3dd1-4669-9e8e-41bf54f4ae7e",
+    "generation": {
+      "prompt": "A minimalist vector icon representing a dual-pronged plasma blast. A central point of origin splits into two sharp, symmetrical arcs of energy extending outward, symbolizing a split attack targeting two enemies. The composition is centered and balanced, using a solid indigo-violet silhouette against a deep, near-black void. No gradients, no glow, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Fire damage, up to 2 targets, 30 ft range, attack roll. Targets hit must pass a Finesse Save or be Burning until the end of their next turn.",
+  "xpCost": 7,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "plasma-spread-3-targets",
+      "referenceId": "019edd51-cdc7-7710-aa8b-3f1e312c4a4a",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Plasma Spread (2 targets): an Energy-powered feat. 2 Fire damage, up to 2 targets, 30 ft range, attack roll. Targets hit must pass a Finesse Save or be Burning until the end of their next turn. Costs 2 Energy per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "plasma-shot-ii",
+      "referenceId": "019edd51-924a-7818-ae97-abb32aaab0ed",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

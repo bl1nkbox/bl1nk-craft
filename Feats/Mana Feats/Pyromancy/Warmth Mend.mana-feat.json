@@ -1,0 +1,29 @@
+{
+  "$craft": {
+    "referenceId": "6f806a5f-fdea-4c85-94e5-4f02cabf136b"
+  },
+  "name": "Warmth Mend",
+  "tags": [
+    "pyromancy",
+    "fire",
+    "healing"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/7d343710-a7bd-4320-b420-bce2e53643a7",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized hand gently cupping a small, concentrated flame, representing healing warmth. The design uses bold, simple shapes and clean silhouettes to symbolize the fusion of pyromancy and restoration. Lineless composition, high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "Touch",
+  "effect": "Restore 2 Health to one creature you touch.",
+  "xpCost": 5,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You pull heat in and it closes small injuries.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "019edd51-4e28-7968-8701-a2a338d81b81"
+  },
+  "name": "Pulse Shot VI",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/d935734d-323d-4e68-9d68-4e62f54f2f51",
+    "generation": {
+      "prompt": "A minimalist vector icon representing a powerful energy blast. The composition features a stylized, symmetrical pulse of energy radiating outward from a central point, with sharp, geometric shockwaves and a focused core. The design is centered and balanced, utilizing a strict two-tone palette of deep indigo-violet on a solid near-black background. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "6 Energy damage, 30 ft range, attack roll.",
+  "xpCost": 83,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Pulse Shot VI: an Energy-powered feat. 6 Energy damage, 30 ft range, attack roll. Costs 8 Energy per use.",
+  "resourceCost": 8,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "pulse-shot-v",
+      "referenceId": "019edd51-4080-7074-abe7-28f734f06328",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

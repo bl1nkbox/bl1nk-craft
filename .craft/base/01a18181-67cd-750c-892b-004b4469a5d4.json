@@ -1,0 +1,27 @@
+{
+  "name": "Vanish (Sustained)",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/1f4651ff-8e54-4e4c-b8f4-8d06dabd1710",
+    "generation": {
+      "prompt": "A bold graphic illustration of a cloaking effect, depicting a hooded urban figure partially dissolving into shimmering, translucent shards and refractive geometric fragments. The character is captured in a dynamic mid-stride pose, fading into the environment. The composition is a striking poster-like arrangement against a solid black background, with the figure framed within a stylized, thick denim-blue square border. Below the figure, a clean, bold Roman numeral \"X\" is centered. Lighting is high-contrast with deep, sharp shadow blocks and minimal gradients. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:54:49.838Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Become invisible for 1 hour.",
+  "xpCost": 40,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Vanish (Sustained): a Mana-powered feat. Become invisible for 1 hour. Costs 5 Mana per use.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "vanish",
+      "referenceId": "019edd4d-efb8-7b34-9e14-7ea43bdf3993",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

@@ -1,0 +1,123 @@
+{
+  "$craft": {
+    "referenceId": "019f5dbe-7f58-7188-95d4-4b8044504f59"
+  },
+  "name": "Deck of Many Things (22 Cards)",
+  "cards": [
+    {
+      "slug": "balance",
+      "referenceId": "019f5dbe-047d-753c-bd98-f492176ee350",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "comet",
+      "referenceId": "019f5dbe-054c-7c98-8fd9-1a3bee86948e",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "donjon",
+      "referenceId": "019f5dbe-0a8f-74bc-b228-2fa253811e95",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "euryale",
+      "referenceId": "019f5dbe-12a2-7904-a82e-d03fc6cf280e",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "fates",
+      "referenceId": "019f5dbe-1181-7040-98d4-524103685048",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "flames",
+      "referenceId": "019f5dbe-1527-7034-8663-e6576178a793",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "fool",
+      "referenceId": "019f5dbe-1c13-7b38-9b38-43ede3284f0c",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "gem",
+      "referenceId": "019f5dbe-1ee7-7f94-8e23-64f237cb5cc1",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "jester",
+      "referenceId": "019f5dbe-1de3-73cc-8861-3e73ccae28a8",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "key",
+      "referenceId": "019f5dbe-2ab2-7a8c-908f-f01f2da144c7",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "knight-deck-of-many-things",
+      "referenceId": "019f5dbe-2b97-7d74-849d-a5f9d7aa9fdd",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "moon",
+      "referenceId": "019f5dbe-4283-789c-af3c-f88220ea7434",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "puzzle",
+      "referenceId": "019f5dbe-457f-76f8-8c96-3e34ff761841",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "rogue",
+      "referenceId": "019f5dbe-44e8-73cc-8f46-51e8463bf34c",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "ruin",
+      "referenceId": "019f5dbe-482a-7830-9410-bbb98c68556d",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "sage",
+      "referenceId": "019f5dbe-4ec1-79f0-9f38-97ac85917f73",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "skull",
+      "referenceId": "019f5dbe-4fd5-7eec-9df1-4aad7eb63cb8",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "star",
+      "referenceId": "019f5dbe-55c5-7b14-b244-9e15beb92250",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "sun",
+      "referenceId": "019f5dbe-5941-70b4-bcbe-cef3f77265ab",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "talons",
+      "referenceId": "019f5dbe-5703-7e38-847c-3b951874cc47",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "throne",
+      "referenceId": "019f5dbe-5b08-7dd8-94bf-0ef5d80084db",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "void",
+      "referenceId": "019f5dbe-608b-741c-8f30-957bb3d8e012",
+      "fileTypeSlug": "card"
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/019e517e-193f-718c-adb4-79778aa237ce/images/e8c15296-570a-4952-ba1a-a6309028b52c"
+  },
+  "deckType": "Magical",
+  "description": "A legendary wondrous item containing cards of ivory or vellum, each imbued with powerful magic. This 22-card version contains every card — from the wondrous Star and Sun to the devastating Void and Skull. Before drawing, a creature must declare how many cards they intend to draw. Each card's magic takes effect immediately upon being drawn.\n\n**Deck of Many Things (22-Card Deck)**\n\n| 1d100 | Card |\n|-------|------|\n| 01–05 | Balance |\n| 06–10 | Comet |\n| 11–14 | Donjon |\n| 15–18 | Euryale |\n| 19–23 | Fates |\n| 24–27 | Flames |\n| 28–31 | Fool |\n| 32–36 | Gem |\n| 37–41 | Jester |\n| 42–46 | Key |\n| 47–51 | Knight |\n| 52–56 | Moon |\n| 57–60 | Puzzle |\n| 61–64 | Rogue |\n| 65–68 | Ruin |\n| 69–73 | Sage |\n| 74–77 | Skull |\n| 78–82 | Star |\n| 83–87 | Sun |\n| 88–91 | Talons |\n| 92–96 | Throne |\n| 97–00 | Void |"
+}

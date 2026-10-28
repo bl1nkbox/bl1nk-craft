@@ -1,0 +1,38 @@
+{
+  "name": "Temporal Resilience",
+  "tags": [
+    "chronokinesis",
+    "time",
+    "defence"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/4fec71ce-f615-441e-a213-3268a7aad049",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized humanoid figure in a defensive posture, rendered as three overlapping, offset silhouettes to represent temporal desynchronization. Bold simple shapes, lineless design, high contrast. A solid indigo-violet symbol set against a near-black background. Flat color only, no gradients, no glow, no shadows. Minimalist composition representing time-shifted protection. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain resistance to Physical damage and resistance to Magic damage.",
+  "xpCost": 16,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "phase-out",
+      "referenceId": "b1a1c45b-8922-43bc-8b96-db2a1fe9a80c",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You desynchronise yourself from harm so blows land on a version of you slightly behind.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "temporal-slip",
+      "referenceId": "f03bb86d-ad12-4225-9599-97d8640d2095",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

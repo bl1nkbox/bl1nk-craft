@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "d2e96640-d528-4d54-a8c3-a73bf61bb58d"
+  },
+  "name": "Gusting Blast",
+  "tags": [
+    "aeromancy",
+    "air",
+    "ranged"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/ab3f94fa-27d9-49dc-afa5-124808112315",
+    "generation": {
+      "prompt": "Flat vector icon of a concentrated blast of air, depicted as a sharp, streamlined projectile of wind piercing through a stylized silhouette of a target. Lineless design using bold, simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "60 ft",
+  "effect": "4 Physical damage, 60 ft range, attack roll. On a hit, Might Save or Prone until the end of its next turn.",
+  "xpCost": 27,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You put a concentrated blast of air through one target.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "air-dart",
+      "referenceId": "a3e4350a-7e64-4ca1-8e43-6751f9250c94",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

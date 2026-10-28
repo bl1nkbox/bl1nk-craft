@@ -1,0 +1,21 @@
+{
+  "name": "Poisoned Blow",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/5089b37d-5880-452a-aceb-f41f88573c3f",
+    "generation": {
+      "prompt": "A bold graphic symbol representing \"Poisoned Blow\" centered within a stylized red square frame against a solid black background. The symbol features a jagged, aggressive fist silhouette merging into sharp, dripping droplets of toxic venom, with a central pulsing eye or core. Below the symbol, a bold Roman numeral \"X\" is centered. The composition is symmetrical and impactful, utilizing sharp angles and high-contrast shapes to convey a lethal melee strike. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:48:19.284Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "A strike with a toxin-coated edge. Might Save or Poisoned until the end of its next turn, melee.",
+  "xpCost": 8,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Poisoned Blow: a Stamina-powered feat. A strike with a toxin-coated edge. Might Save or Poisoned until the end of its next turn, melee. Costs 1 Stamina per use.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

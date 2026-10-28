@@ -1,0 +1,56 @@
+{
+  "$craft": {
+    "referenceId": "42babc9d-a24e-4cb0-9d80-6b909b0771da"
+  },
+  "name": "Chef",
+  "tags": [
+    "cooking",
+    "profession"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/0c80664d-678a-403f-b774-4b6c539b00c3",
+    "generation": {
+      "prompt": "Flat vector icon of a professional chef's toque hat and a crossed chef's knife and whisk. Lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat colors only, no glow, no gradients, no shading. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:00:49.550Z"
+    }
+  },
+  "effect": "Passive. Permanent +1 Knowledge. Supplies you cook with feed twice as many people as they normally would.",
+  "xpCost": 10,
+  "upgradesTo": [
+    {
+      "slug": "expert-chef",
+      "referenceId": "bc6c6e76-6261-4be1-8d20-77a3c53fafbd",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "description": "You cook properly. You trained for it or you worked your way up in a kitchen.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 1,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

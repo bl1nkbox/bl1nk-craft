@@ -1,0 +1,32 @@
+{
+  "name": "Kinetic Onslaught",
+  "tags": [
+    "close-combat-mastery",
+    "technique",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/54907732-87d6-421a-89a0-ee802e323d72",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized clenched fist striking forward, accompanied by three sharp, parallel motion streaks to represent a rapid series of attacks. Lineless design using bold, simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no shading. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "4 Physical damage, melee, attack roll.",
+  "xpCost": 12,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "focused-flurry",
+      "referenceId": "cd0f242f-48e3-400b-a3cf-4ccc8a42ebd5",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "You deliver a rapid series of focused strikes.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

@@ -1,0 +1,23 @@
+{
+  "$craft": {
+    "referenceId": "019ee2d4-bb4a-7610-83d6-4b2027d1cc84"
+  },
+  "name": "Overwhelming Presence",
+  "rank": "S",
+  "effect": "Mass fear/stun",
+  "featRank": 0.65,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, all enemies within 30 ft save vs 12 or Frightened (1 min); already-Frightened creatures are Stunned (1 turn) instead.",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

@@ -1,0 +1,39 @@
+{
+  "$craft": {
+    "referenceId": "019effd6-2e6d-789c-9140-df85866c35f5"
+  },
+  "name": "Shadow Entry",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/b67c06b5-844d-4242-abc4-82ad313d5992",
+    "generation": {
+      "prompt": "A minimalist vector icon depicting a stylized silhouette of an assassin mid-stride, dissolving into a swirling cloud of smoke and shadow. The figure is captured in a dynamic, low-profile lunging pose, blending seamlessly into a void. Only two colors: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Spend 1 Stamina to move up to 15ft and make a Stealth vs Awareness contest against one creature that can see you. On a win, you become Hidden from that creature until the end of your next turn. Attacking ends it.",
+  "xpCost": 4,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "killing-cut",
+      "referenceId": "019effd6-3896-7cb0-84a6-a5db8d1068c5",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "smoke-body",
+      "referenceId": "019effd6-3971-7080-b64e-ebe627c648ef",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "A quick sidestep that takes you out of sight.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

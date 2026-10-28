@@ -1,0 +1,40 @@
+{
+  "$craft": {
+    "referenceId": "c83c2bd0-b829-43d1-8e93-fb014611e5de"
+  },
+  "name": "Fire Burst",
+  "tags": [
+    "pyromancy",
+    "fire",
+    "area"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/67748067-0ed7-4566-8a8b-6f0f2027e0a7",
+    "generation": {
+      "prompt": "Flat vector icon of a Fire Burst magic ability. The composition features a stylized, symmetrical cone of flames erupting forward from two open palms. Lineless, bold simple shapes creating a sharp silhouette of a fire blast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, high contrast, minimalist design. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "2 Fire damage, 15 ft cone, placed with its edge within 5 ft of you, Finesse Save, half damage on a successful save.",
+  "xpCost": 12,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "fire-stream",
+      "referenceId": "a25d61e0-e5d1-4cdf-ab1b-906e5c2b0025",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "fireball-burst",
+      "referenceId": "fe31a07e-74c0-4539-92ca-40527db961d5",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You throw a short cone of fire straight off your hands.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

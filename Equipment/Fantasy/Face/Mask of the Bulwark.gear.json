@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "19536033-9408-4d34-83c2-1df206cd32f3"
+  },
+  "cost": 4000,
+  "kind": "Worn",
+  "name": "Mask of the Bulwark",
+  "slot": "Face",
+  "stat": "Might",
+  "tags": [
+    "face",
+    "worn"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/1b44b4df-2cc8-45a2-96ec-7cb3deb10ea4",
+    "generation": {
+      "prompt": "Anime digital art, product-shot of the Mask of the Bulwark. A heavy, full-face armored mask forged from thick, matte-grey reinforced steel. The mask is completely featureless and expressionless, with a smooth, blank surface where facial features would be, evoking an impenetrable wall. Clean dark ink linework, bold cel shading, and high contrast. The mask is positioned dead-center on a plain, void-black background, showcasing its dimensional form and heavy metallic weight. No text, no logos, no background elements.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:56:21.313Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "Resistance to Poison damage. You cannot be Frightened.",
+  "rarity": "Very Rare",
+  "setting": "Fantasy",
+  "costUnit": {
+    "slug": "gold",
+    "referenceId": "01a022d5-5bc7-72cd-bfe9-23b21c54cf5e",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A heavy full-face mask with no expression carved into it at all.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

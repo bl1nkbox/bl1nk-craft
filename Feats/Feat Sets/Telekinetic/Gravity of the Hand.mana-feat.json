@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "019effd6-a255-79ec-9997-5737732dcf54"
+  },
+  "name": "Gravity of the Hand",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/d19ad29e-10c0-46ae-bc29-54d4243690df",
+    "generation": {
+      "prompt": "A bold graphic illustration of a stylized hand open in a commanding gesture, emanating powerful, jagged kinetic shockwaves that warp the space around it. The hand is positioned centrally, symbolizing the \"Gravity of the Hand\" ability to push and pull targets. The composition is dynamic and explosive, with sharp geometric shards and concentric force rings radiating outward against a solid black background. The entire scene is framed within a thick, stylized denim-blue square outline. Below the central symbol, a clean Roman numeral \"X\" is centered. No text, no labels, no watermarks. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no logo, watermark, label, or typography.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:57:05.605Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 3 Mana and choose up to two creatures within 30ft. Make one Wit attack against each. On hit, push the target 15ft, pull it 15ft, or knock it Prone until the end of its next turn. You may choose a different effect for each hit target.",
+  "xpCost": 20,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Capstone multi-target battlefield repositioning without stun-locking.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "crushing-grip",
+      "referenceId": "019effd6-959a-7304-9815-e584d8f27415",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "kinetic-wall",
+      "referenceId": "019effd6-979c-7884-bf93-0fa8294113e6",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

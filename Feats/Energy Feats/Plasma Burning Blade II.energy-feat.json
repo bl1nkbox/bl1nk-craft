@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "019fd804-9420-7236-afbb-386bfa8bf993"
+  },
+  "name": "Plasma Burning Blade II",
+  "tags": [
+    "combat",
+    "melee",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/bd5e58d7-e91a-4eeb-82c2-42e5568f75db",
+    "generation": {
+      "prompt": "A minimalist vector icon of a futuristic plasma sword, centered in a powerful diagonal strike pose. The blade is a stylized streak of concentrated energy with sharp, geometric edges and a sleek hilt. The entire composition consists only of a solid indigo-violet symbol set against a stark, near-black background. Flat design, symmetrical balance, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "2 Fire damage, melee, attack roll. On hit applies Burning until the end of its next turn.",
+  "xpCost": 9,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Plasma Burning Blade II: an Energy-powered feat. 2 Fire damage, melee, attack roll. On hit applies Burning until the end of its next turn. Costs 3 Energy per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "plasma-burning-blade-i",
+      "referenceId": "019fd804-9420-7236-afbb-35462b9a841e",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

@@ -1,0 +1,43 @@
+{
+  "name": "Hook Line",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/5d370aee-39b5-4787-8d02-979d6c7a190a",
+    "generation": {
+      "prompt": "A minimalist vector icon of a heavy iron chain and a sharp, barbed grappling hook, captured in a dynamic diagonal arc as if being launched or retracted. The composition is centered, focusing on the tension of the links and the aggressive silhouette of the hook. Flat vector icon, lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "15 ft",
+  "effect": "Spend 1 Stamina and make a Finesse attack against one creature within 15ft. On hit, deal 1 Physical damage and pull the target 10ft toward you.",
+  "xpCost": 4,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "trip-chain",
+      "referenceId": "019f006e-362c-7124-aafd-4d2a0a54bdfb",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "grapple-reel",
+      "referenceId": "019f006e-38f6-7914-b95e-bc017549078b",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Base chain pull.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Stamina"
+}

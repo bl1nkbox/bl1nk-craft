@@ -1,0 +1,20 @@
+{
+  "name": "Terrifying Presence",
+  "rank": "A",
+  "effect": "Strong fear aura",
+  "featRank": 0.5,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, enemies within 20 ft save vs 11 or Frightened (1 min); on a failure by 5+, also Stunned (1 turn).",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

@@ -1,0 +1,18 @@
+{
+  "$craft": {
+    "referenceId": "019f5e5f-0039-746e-9410-f3eb27ad5011"
+  },
+  "name": "Railspike",
+  "rank": "C",
+  "effect": "+1 Wit",
+  "featRank": 0.2,
+  "upgradesTo": [],
+  "description": "A magnetic accelerator fires a tungsten spike that punches through barricades, armor plate, and whatever is behind them.",
+  "witIncrease": 1,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, 1 target within 60 ft, 2d6+Wit to hit, 3 Physical damage; ignores cover and Damage Reduction.",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "finesseIncrease": 0
+}

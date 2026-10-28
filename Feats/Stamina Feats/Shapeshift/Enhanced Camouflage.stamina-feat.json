@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "da403514-f71b-4b2b-ae33-8e85036ea31f"
+  },
+  "name": "Enhanced Camouflage",
+  "tags": [
+    "shapeshift",
+    "shapeshift",
+    "stealth"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/8a9ceaac-f4da-41a4-afd3-d278f127c1d6",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized human silhouette partially dissolving into a geometric background pattern, representing invisibility and camouflage. Lineless, bold simple shapes, high contrast. A solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Your skin matches whatever is behind it. Become Hidden for 1 minute. Attacking ends it.",
+  "xpCost": 15,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Your skin matches whatever is behind it.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "alter-appearance",
+      "referenceId": "9722ddcf-3555-4ca4-81df-c7205b47f474",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

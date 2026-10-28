@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "604ab506-71a1-4752-bdb3-41f3a58666ef"
+  },
+  "cost": 4000,
+  "kind": "Carried",
+  "name": "Biotech Neuralware",
+  "slot": "Carried",
+  "stat": "Might",
+  "tags": [
+    "carried",
+    "gear"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/465a5865-bdf3-43f9-94e8-8db90bc6832e",
+    "generation": {
+      "prompt": "Anime digital art of a Biotech Neuralware spinal interface, centered as a product shot on a solid black background. The device consists of a sleek, segmented spinal column made from charcoal-grey polymer and matte bio-ceramic plating. Sprouting from the hardware is a complex, trailing network of iridescent fiber-optic nerves that glow with a shimmering, oil-slick spectrum of colors. Clean dark ink linework, bold cel shading, and high-contrast flat color blocks. Dimensional form with detailed mechanical textures, isolated in the frame.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:49:03.982Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +10 Stamina. 1 Action, twice per day: restore 3 Health to yourself.",
+  "rarity": "Very Rare",
+  "setting": "Cyberpunk",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A spinal interface of charcoal polymer and bio-ceramic trailing a network of iridescent fiber-optic nerves.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 10,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

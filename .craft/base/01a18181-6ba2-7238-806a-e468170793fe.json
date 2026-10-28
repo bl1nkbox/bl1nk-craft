@@ -1,0 +1,5 @@
+{
+  "content": "Resolve equipped-weapon attacks from the character sheet's Combat fields — never invent weapon stats. \n\n1. Main hand: roll `mainHandToHit`; on a hit deal `mainHandDamage` damage of `mainHandDamageType`, naming `mainHandWeaponName`.\n2. Off hand: same with `offHandToHit`, `offHandDamage`, `offHandDamageType`, `offHandWeaponName`.\n3. A \"-\" means that hand holds no weapon (empty or shield) — no attack.\n\nexception: no character file. To-Hit 2d6 + the weapon's `stat`, damage from its Gear file.\n",
+  "name": "The player attacks with an equipped weapon.",
+  "description": ""
+}

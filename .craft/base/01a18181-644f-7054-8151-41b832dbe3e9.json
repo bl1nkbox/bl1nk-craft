@@ -1,0 +1,26 @@
+{
+  "name": "Stuttering Strike",
+  "tags": [
+    "chronokinesis",
+    "time",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/b24b015e-da0a-4b17-980d-96ba39033c87",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized sword blade slicing through a clock face, where the clock is fractured into offset, shifting segments to represent a stuttering timeline. Lineless design with bold simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background. Flat colors only, no glow, no gradients. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "4 Magic damage, melee, attack roll. On a hit, Wit Save or Stunned until the end of its next turn.",
+  "xpCost": 13,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Your strike makes the target's timeline stutter.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

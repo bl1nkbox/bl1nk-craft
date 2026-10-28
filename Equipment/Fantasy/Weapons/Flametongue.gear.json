@@ -1,0 +1,72 @@
+{
+  "$craft": {
+    "referenceId": "08aa8250-4c55-45ac-b4c8-4da17f4664ed"
+  },
+  "cost": 25000,
+  "kind": "Weapon",
+  "name": "Flametongue",
+  "slot": "Held",
+  "stat": "Wit",
+  "tags": [
+    "held",
+    "melee",
+    "weapon"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/7568ee25-9c23-4fab-b966-f3b326d36f65",
+    "generation": {
+      "prompt": "Anime digital art of the Flametongue longsword, centered as a product shot on a plain black background. The weapon is crafted from dark tempered steel with a deep charcoal finish and clean, dark ink linework. A glowing, molten core runs the length of the blade, emitting intense orange and yellow light. The blade is wreathed in vivid, stylized anime flames that flicker with high-contrast cel shading and bold flat color blocks. The hilt and crossguard are made of matching dark steel with sharp, dimensional edges. High contrast lighting, vivid fire effects, clean professional render.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:47:23.976Z"
+    }
+  },
+  "range": "5 ft",
+  "damage": 4,
+  "effect": "While equipped: +3 damage to melee Mana Feats. 1 Action, twice per day: each enemy within 10 ft of you, Finesse Save or take 3 Fire damage. 1 Action: one target within 5 ft, Might Save or Prone until the end of its next turn.",
+  "rarity": "Legendary",
+  "setting": "Fantasy",
+  "costUnit": {
+    "slug": "gold",
+    "referenceId": "01a022d5-5bc7-72cd-bfe9-23b21c54cf5e",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "Fire",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A longsword of dark tempered steel with a molten core, wreathed in flame.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 3,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

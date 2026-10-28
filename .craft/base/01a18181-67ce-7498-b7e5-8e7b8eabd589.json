@@ -1,0 +1,27 @@
+{
+  "name": "Venom Beam (50 ft line)",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/f4e8fc8c-171d-4a40-bf9a-d3857d9395cf",
+    "generation": {
+      "prompt": "A bold graphic symbol representing a \"Venom Beam,\" centered within a stylized blue square outline against a solid black background. The symbol features a sharp, aggressive beam of toxic energy erupting from a central core, depicted as a series of jagged, electric streaks and sharp geometric shards extending outward in a powerful linear direction. A Roman numeral \"X\" is positioned symmetrically below the symbol. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:54:49.838Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Poison damage, 50 ft line, 30 ft range, Might Save, half damage on a successful save. Targets that fail are also Poisoned until the end of their next turn.",
+  "xpCost": 25,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Venom Beam (50 ft line): a Mana-powered feat. 2 Poison damage, 50 ft line, 30 ft range, Might Save, half damage on a successful save. Targets that fail are also Poisoned until the end of their next turn. Costs 2 Mana per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "venom-beam-30-ft-line",
+      "referenceId": "019edd4c-34e7-7e30-8ae7-5f66f84ef418",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

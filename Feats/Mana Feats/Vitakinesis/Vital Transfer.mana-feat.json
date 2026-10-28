@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "f95d8220-373e-4b75-9c8b-c555e4614d27"
+  },
+  "name": "Vital Transfer",
+  "tags": [
+    "vitakinesis",
+    "life",
+    "healing"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/92cca7f4-ffb9-41ab-a1dc-2eca5f652c0f",
+    "generation": {
+      "prompt": "Flat vector icon, lineless, bold simple shapes, high contrast. A symbolic representation of \"Vital Transfer\": two stylized hands meeting in a firm touch, with a bold, singular spark or droplet of energy flowing from one palm to the other. Solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist composition, high contrast, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "Touch",
+  "effect": "Restore 3 Health to one creature you touch.",
+  "xpCost": 11,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You give your own vitality to somebody by touch.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "focused-pulse",
+      "referenceId": "1bb58deb-d0b4-4c03-9e36-66c84441998f",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

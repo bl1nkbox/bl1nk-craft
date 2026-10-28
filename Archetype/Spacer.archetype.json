@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "542ccb37-7281-48bc-bfe8-e8f4d695440e"
+  },
+  "name": "Spacer",
+  "genre": "Sci-Fi",
+  "rarity": "Everyday Common",
+  "playsLike": "You have spent more of your life on ships and stations than on any planet. Zero gravity feels like home to you.\n\nStarting feats: Zero-G Legs and Port Rumor.\n\nThis archetype uses the Finesse Training and Hardy branches.",
+  "description": "Spacers crew freighters, work the docks and drift from port to port looking for the next berth. They know every station bar and every shortcut through a cargo bay.",
+  "lieIncrease": 0,
+  "witIncrease": 1,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "zero-g-legs",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-f88acc64865f",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "port-rumor",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-f414662dc825",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Wit, +5 Health, +1 Mobility, +1 Awareness",
+  "energyIncrease": 0,
+  "healthIncrease": 5,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 1,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 1,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

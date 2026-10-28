@@ -1,0 +1,36 @@
+{
+  "$craft": {
+    "referenceId": "019effd6-8b87-7afc-b49a-fa592da1ceb6"
+  },
+  "name": "Force Platform",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/5496f2d4-4f53-41a0-8936-befea0828673",
+    "generation": {
+      "prompt": "A bold graphic symbol representing a \"Force Platform,\" centered within a stylized denim blue square frame against a solid black background. The symbol is a geometric, abstract representation of a floating disc or platform, utilizing sharp, angular shards and concentric circular motifs to suggest kinetic energy and levitation. Below the symbol, a clean Roman numeral \"X\" is positioned. The composition is a flat, poster-like graphic with high contrast. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:59:07.237Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 1 Mana to create a 5ft-wide floating platform within 30ft for 1 minute. It can hold up to 250 lb, moves up to 30ft when you spend 1 Action to command it, and falls if the effect ends.",
+  "xpCost": 6,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "kinetic-wall",
+      "referenceId": "019effd6-979c-7884-bf93-0fa8294113e6",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Exploration and rescue utility with defined weight and movement.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "force-hand",
+      "referenceId": "019effd6-81cf-7664-8df5-28334a39db72",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

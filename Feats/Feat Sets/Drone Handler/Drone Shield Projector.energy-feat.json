@@ -1,0 +1,43 @@
+{
+  "$craft": {
+    "referenceId": "019f0052-d1bf-7564-a790-b0addf5334fe"
+  },
+  "name": "Drone Shield Projector",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/3f52b76a-a347-46ae-980a-bb7e6dfe1db0",
+    "generation": {
+      "prompt": "A bold graphic symbol of a Drone Shield Projector, depicted as a stylized, geometric energy cube emerging from a sleek robotic drone core. The composition is centered and symmetrical, featuring sharp angular shards and intersecting energy planes that evoke a protective barrier. The symbol is enclosed within a weathered olive green square frame with a Roman numeral \"X\" centered at the bottom. Set against a solid, deep black background. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T19:11:33.769Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 2 Energy and command your drone to project a 10ft cube shield area within 30ft until the start of your next turn. Allies inside gain +1 Defense against ranged attacks.",
+  "xpCost": 14,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "command-network",
+      "referenceId": "019f0052-beb4-79a8-933f-dc397d54d54d",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Area defense module.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "medic-module",
+      "referenceId": "019f0052-a3a6-7f94-a3cf-6bac4fdd72d4",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Energy"
+}

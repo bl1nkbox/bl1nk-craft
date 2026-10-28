@@ -1,0 +1,23 @@
+{
+  "$craft": {
+    "referenceId": "019f5e5f-0039-746e-9410-583b2a9b9ee6"
+  },
+  "name": "Omen Reading",
+  "rank": "D",
+  "effect": "+1 Wit; always acts first in the first round of combat; cannot be surprised",
+  "featRank": 0.2,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "It read this fight in cracked glass and bird-scatter an hour ago. It has already chosen where to stand.",
+  "resistances": [],
+  "witIncrease": 1,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

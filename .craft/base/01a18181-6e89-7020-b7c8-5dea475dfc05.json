@@ -1,0 +1,45 @@
+{
+  "name": "Street Doc",
+  "genre": "Cyberpunk",
+  "rarity": "Common",
+  "playsLike": "You patch up flesh and chrome alike. People bleed less when you are around.\n\nStarting feats: Stim Patch and Implant Surgery.\n\nThis archetype uses the Tactical Equipment, Repair and Alchemist Toxicologist branches.",
+  "description": "Street docs run clinics in basements and back rooms, far from corporate hospitals. They stitch wounds, treat poison and install implants with no questions asked.",
+  "lieIncrease": 0,
+  "witIncrease": 1,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "stim-patch",
+      "referenceId": "01a0dcf4-8db3-70e6-abd3-9c55ebdde218",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "implant-surgery",
+      "referenceId": "01a0dcf4-8db3-70e6-abd3-98566d91d74c",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Wit, +10 Energy, +2 Knowledge, +1 Resolve",
+  "energyIncrease": 10,
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 1,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 2,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

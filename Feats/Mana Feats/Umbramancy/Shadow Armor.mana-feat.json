@@ -1,0 +1,41 @@
+{
+  "$craft": {
+    "referenceId": "0abb40a6-143b-4493-8fe5-b92fad2c10d1"
+  },
+  "name": "Shadow Armor",
+  "tags": [
+    "umbramancy",
+    "shadow",
+    "defence"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/be7258c6-106d-48fd-9012-aabe0a7b63b3",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized silhouette of a knight's cuirass and pauldrons, merging into swirling smoke and sharp geometric shadows. Lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain +2 Defense and you can see in total darkness out to 60 ft.",
+  "xpCost": 16,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "shadow-form",
+      "referenceId": "4854b4c9-8011-4598-a300-d42044bec89f",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You blend into darkness and are hard to place.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "into-the-shadows",
+      "referenceId": "8b0bcb4c-c073-41b3-b6de-0883c1848290",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

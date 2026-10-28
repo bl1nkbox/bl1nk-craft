@@ -1,0 +1,47 @@
+{
+  "$craft": {
+    "referenceId": "019f006e-05ca-773c-aa1e-b72da3fe623f"
+  },
+  "name": "Wounding Line",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/aa119788-d38d-44f0-a935-5eb78bf391dc",
+    "generation": {
+      "prompt": "A minimalist vector icon representing a \"Wounding Line\" attack. The composition features a sharp, diagonal slashing arc slicing through a stylized silhouette of a shield or armor, leaving a jagged, bleeding fissure behind. The design uses bold, simple shapes and a stark two-tone palette: a solid indigo-violet symbol set against a deep near-black background. No glow, no gradients, and no shading. Flat vector icon, lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "Spend 1 Stamina and make a Might melee attack. On hit, deal weapon damage and the target becomes Bleeding until the end of its next turn.",
+  "xpCost": 8,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "deep-cut",
+      "referenceId": "019f006e-124b-7468-83ea-47349d26dc35",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Bleed application.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "blood-price",
+      "referenceId": "019f006d-fbe5-7918-8871-6074240d0b1b",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Stamina"
+}

@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "3b97f282-5315-46b6-b703-81af833484b1"
+  },
+  "name": "Elemental Form (Air)",
+  "tags": [
+    "aeromancy",
+    "air",
+    "transformation"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/39c2fe39-7431-4b7c-bcd0-9808e8d03fed",
+    "generation": {
+      "prompt": "A flat vector icon of a stylized human silhouette dissolving into swirling wind currents and aerodynamic spirals. The composition uses bold, simple shapes to represent the transformation from solid form to moving air, featuring sharp curves and sweeping arcs. Lineless design, high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat colors only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "Self",
+  "effect": "You become moving air for 1 minute. You fly at your Speed, pass through any gap that air can pass through, and take half damage from Physical attacks.",
+  "xpCost": 22,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You stop being solid and become moving air.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "resist-air-pressure",
+      "referenceId": "3a53814b-005b-44aa-918d-0bf57778875c",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

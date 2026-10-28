@@ -1,0 +1,31 @@
+{
+  "$craft": {
+    "referenceId": "019f5e5f-0039-746e-9410-7541b1b2247d"
+  },
+  "name": "Ablative Plating II",
+  "rank": "D",
+  "effect": "+1 Defense, +2 HP",
+  "featRank": 0.45,
+  "upgradesTo": [
+    {
+      "slug": "ablative-plating-iii",
+      "referenceId": "019f5e5f-0039-746e-9410-791fce54a212",
+      "fileTypeSlug": "creature-defensive-feat"
+    }
+  ],
+  "description": "Layered sacrificial armor plates that shear away under fire. Higher marks add self-sealing composite beneath the plate.",
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "ablative-plating-i",
+      "referenceId": "019f5e5f-0039-746e-9410-705b0acea985",
+      "fileTypeSlug": "creature-defensive-feat"
+    }
+  ],
+  "healthIncrease": 2,
+  "defenseIncrease": 1,
+  "finesseIncrease": 0
+}

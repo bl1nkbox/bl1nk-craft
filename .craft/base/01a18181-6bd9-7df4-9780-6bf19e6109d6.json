@@ -1,0 +1,39 @@
+{
+  "name": "Command Network",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/8c877e5e-66fb-4c72-86d3-8f217cce7e81",
+    "generation": {
+      "prompt": "A bold graphic symbol representing a \"Command Network,\" featuring a central stylized nexus of interlocking circuitry and radiating signal waves that evoke a tactical radar or a network hub. The symbol is centered within a weathered, olive green square border. Directly beneath the symbol, a bold Roman numeral \"X\" is centered. The entire composition is set against a solid, void-black background. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T19:11:33.769Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 3 Energy to command up to two drones and one ally within 30ft. Each drone may move and use one module or attack with +2 on their attack rolls, and the ally gains +2 on their next roll before the start of your next turn.",
+  "xpCost": 22,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Capstone controller turn for tech support.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "drone-shield-projector",
+      "referenceId": "019f0052-d1bf-7564-a790-b0addf5334fe",
+      "fileTypeSlug": "energy-feat"
+    },
+    {
+      "slug": "second-drone",
+      "referenceId": "019f0052-b775-7110-b9cb-beec48f13282",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Energy"
+}

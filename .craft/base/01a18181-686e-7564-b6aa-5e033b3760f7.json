@@ -1,0 +1,15 @@
+{
+  "name": "Devastating Slam",
+  "rank": "S",
+  "effect": "+3 Might",
+  "featRank": 0.4,
+  "upgradesTo": [],
+  "description": "",
+  "witIncrease": 0,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, 10 ft cube, save vs 12 for half, 6 Physical damage; creatures that fail are Prone.",
+  "mightIncrease": 3,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "finesseIncrease": 0
+}

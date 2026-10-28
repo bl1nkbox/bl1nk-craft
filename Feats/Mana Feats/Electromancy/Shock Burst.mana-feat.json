@@ -1,0 +1,29 @@
+{
+  "$craft": {
+    "referenceId": "35e7e3db-b04f-4f4d-b1f2-59a9bf751e6c"
+  },
+  "name": "Shock Burst",
+  "tags": [
+    "electromancy",
+    "lightning",
+    "area"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/129c28dc-3509-4e7c-9a3f-42e6052d92f4",
+    "generation": {
+      "prompt": "Flat vector icon of a \"Shock Burst\" magic ability. A centralized silhouette of a human figure is surrounded by sharp, jagged lightning bolts exploding outward in every direction to form a symmetrical, radial burst pattern. Lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "2 Lightning damage, 10 ft cube, placed with its edge within 5 ft of you, Finesse Save, half damage on a successful save.",
+  "xpCost": 7,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Electric current jumps off you in every direction.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

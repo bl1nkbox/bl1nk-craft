@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "019fd804-9421-772e-87d5-4a638ac624f2"
+  },
+  "name": "Flame Lash I",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/54d1ee3a-4c55-44ad-9a9d-debaeb10adaa",
+    "generation": {
+      "prompt": "A graphic symbol of a whip made of searing orange and red flames, coiling in a sharp, aggressive spiral. The flame lash is rendered as a bold, stylized icon with jagged edges and high-contrast color blocks. The symbol is centered within a thick, stylized denim-blue square outline, set against a solid, deep black background. Below the symbol, a bold off-white Roman numeral \"I\" is centered. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-08-06T17:33:40.539Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "2 Fire damage, melee, attack roll. On hit, Finesse Save or Burning for up to 3 turns.",
+  "xpCost": 2,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "flame-lash-ii",
+      "referenceId": "019fd804-9421-772e-87d5-4ccb2f3d2a08",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "flame-burning-lash-i",
+      "referenceId": "019fd804-9421-772e-87d5-4002bfb13c94",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Flame Lash I: a Mana-powered feat. 2 Fire damage, melee, attack roll. On hit, Finesse Save or Burning for up to 3 turns. Costs 2 Mana per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

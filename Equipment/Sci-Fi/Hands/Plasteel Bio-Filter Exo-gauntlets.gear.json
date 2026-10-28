@@ -1,0 +1,70 @@
+{
+  "$craft": {
+    "referenceId": "27db702c-e9f4-48d5-a1dd-a8ba533595c6"
+  },
+  "cost": 150,
+  "kind": "Worn",
+  "name": "Plasteel Bio-Filter Exo-gauntlets",
+  "slot": "Hands",
+  "stat": "Might",
+  "tags": [
+    "hands"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/83cf5743-5d7e-43c9-b614-16f92bdbaf5f",
+    "generation": {
+      "prompt": "Anime digital art, product-shot of a pair of Plasteel Bio-Filter Exo-gauntlets centered on a plain black background. The gauntlets are constructed from matte gray industrial plasteel with clean dark ink linework and bold cel shading. Each wrist features a detailed cylindrical filtration canister connected by flexible, ribbed reinforced tubing that snakes along the forearm. High contrast lighting emphasizes the metallic edges and mechanical joints. Flat color blocks of charcoal and slate gray, dimensional sci-fi hardware design, clean composition, no background elements.",
+      "status": "success",
+      "finishedAt": "2026-09-17T17:32:31.603Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +1 Endurance. Reduce incoming Poison damage by 1.",
+  "rarity": "Uncommon",
+  "setting": "Sci-Fi",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A pair of gray plasteel gauntlets with wrist-mounted filtration canisters and visible tubing.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 1,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

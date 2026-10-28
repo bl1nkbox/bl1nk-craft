@@ -1,0 +1,30 @@
+{
+  "$craft": {
+    "referenceId": "019edd4c-4fe9-7560-870d-ac85234fb799"
+  },
+  "name": "Flame Burning Bolt II",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/0d4b61cb-8cd7-44db-adac-ec47933c3e3b",
+    "generation": {
+      "prompt": "A stylized graphic symbol representing a \"Flame Burning Bolt,\" featuring a sharp, jagged bolt of fire merging with a piercing projectile. The symbol is centered within a bold, stylized blue square outline, set against a solid black background. Below the symbol, a clean Roman numeral \"II\" is centered. The composition is flat and iconic, utilizing sharp angles and aggressive geometry to convey speed and heat. No text, no labels, no watermarks. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette- denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:54:49.838Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Fire damage, 30 ft range, attack roll. On hit applies Burning for up to 3 turns.",
+  "xpCost": 7,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Flame Burning Bolt II: a Mana-powered feat. 2 Fire damage, 30 ft range, attack roll. On hit applies Burning for up to 3 turns. Costs 3 Mana per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "flame-burning-bolt-i",
+      "referenceId": "019edd4c-4aa2-7460-98cf-a94c371f3256",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

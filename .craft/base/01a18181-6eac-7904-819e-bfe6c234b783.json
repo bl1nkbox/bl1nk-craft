@@ -1,0 +1,44 @@
+{
+  "name": "Storm Crown",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/c4bfdd5e-4a32-44ef-a305-c11a0c8fc771",
+    "generation": {
+      "prompt": "A minimalist vector icon representing the \"Storm Crown\" ability. The composition features a stylized, jagged crown made of interlocking lightning bolts and electric arcs, centered on a deep black void. The design uses sharp, aggressive angles to evoke power and elemental energy. Two-tone palette: solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "10 ft",
+  "effect": "Spend 3 Energy to surround yourself with lightning for 1 minute. For the duration you deal +1 Lightning damage on attacks and damaging feats. At the start of each of your turns, one enemy of your choice within 10 ft of you takes 1 Lightning damage.",
+  "xpCost": 22,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Lightning surrounds you for a minute. It adds to your hits and strikes enemies close to you.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "charged-reflexes",
+      "referenceId": "019f0053-55bb-7d54-b3ed-cbe00aa2791a",
+      "fileTypeSlug": "energy-feat"
+    },
+    {
+      "slug": "system-shock",
+      "referenceId": "019f0053-5e80-74b0-ab52-82d4606e20c4",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Energy"
+}

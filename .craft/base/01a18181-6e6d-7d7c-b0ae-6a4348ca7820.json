@@ -1,0 +1,32 @@
+{
+  "name": "Combat Drone",
+  "rank": {
+    "slug": "summon-rank-ii",
+    "referenceId": "019f294a-6e81-700c-ae4e-c0ecdbd45706",
+    "fileTypeSlug": "creature-rank"
+  },
+  "tags": [
+    "summoned"
+  ],
+  "rawWit": 0,
+  "rawMight": -1,
+  "rawFinesse": 0,
+  "description": "A flying drone fitted with a blade arm for combat. It is summoned by the Combat Drone Deployment feat.",
+  "utilityFeat": [
+    {
+      "slug": "flight",
+      "referenceId": "019ee2d2-753e-71cc-82cb-2a31922c4f2b",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "rawHealthMax": 0,
+  "currentHealth": 10,
+  "defensiveFeat": [],
+  "offensiveFeat": [
+    {
+      "slug": "servo-blade-ii",
+      "referenceId": "019f5e5f-0039-746e-9410-fbb772e4735c",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ]
+}

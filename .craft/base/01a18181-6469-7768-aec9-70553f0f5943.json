@@ -1,0 +1,30 @@
+{
+  "name": "Greater Ward",
+  "tags": [
+    "protection"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/b6015d58-6d74-468f-9b7b-510318242db4",
+    "generation": {
+      "prompt": "Flat vector icon of a Greater Ward magic ability. A bold, simplified geometric symbol of a wide, stylized dome or concentric protective rings enveloping a central point, representing a communal shield. Lineless design with bold simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist composition, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "You and every ally within 30 ft gain +2 Defense, +1 on saves and resistance to Magic damage for 1 minute.",
+  "xpCost": 32,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Your protections cover everyone with you and hold for hours.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "shield",
+      "referenceId": "0e289496-b2b9-4601-b247-0b104a620fac",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

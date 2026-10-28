@@ -1,0 +1,23 @@
+{
+  "$craft": {
+    "referenceId": "019ee2d4-659a-72b0-aac0-8663224b4f72"
+  },
+  "name": "Earthshaker",
+  "rank": "S",
+  "effect": "Knockdown aura",
+  "featRank": 0.65,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, creatures within 10 ft save vs 12 or Prone.",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

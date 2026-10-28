@@ -1,0 +1,29 @@
+{
+  "$craft": {
+    "referenceId": "15af5384-7196-482d-a0c3-39428a05e922"
+  },
+  "name": "Weather Sense",
+  "tags": [
+    "nature",
+    "divination"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/872570d2-70c3-49c0-9af9-a098cab2b4c6",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized eye merged with a swirling cloud and a single lightning bolt, representing divination and weather. Lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Passive. Permanent +1 Awareness. You always know what the weather will do for the next 24 hours.",
+  "xpCost": 10,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You know what the sky is going to do.",
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "prerequisites": [],
+  "resourceCategory": "Mana",
+  "awarenessIncrease": 1
+}

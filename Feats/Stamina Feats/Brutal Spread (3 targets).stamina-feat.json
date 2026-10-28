@@ -1,0 +1,34 @@
+{
+  "$craft": {
+    "referenceId": "019edd29-c5ed-73d8-a93e-f76f63995984"
+  },
+  "name": "Brutal Spread (3 targets)",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/74f55eb3-3b19-4193-99bb-b436dfb1291f",
+    "generation": {
+      "prompt": "A dynamic, stylized silhouette of a warrior delivering a wide, sweeping melee strike that arcs across the frame, symbolizing a powerful attack hitting three targets simultaneously. The composition focuses on the energy and force of the movement, using sharp, aggressive angles to convey brutality and strength. A solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "3 Physical damage, up to 3 targets, melee, attack roll. Targets hit must pass a Might Save or have Disadvantage on their next attack before the end of their next turn.",
+  "xpCost": 10,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Brutal Spread (3 targets): a Stamina-powered feat. 3 Physical damage, up to 3 targets, melee, attack roll. Targets hit must pass a Might Save or have Disadvantage on their next attack before the end of their next turn. Costs 3 Stamina per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "brutal-spread-2-targets",
+      "referenceId": "019edd29-bd4e-76c0-a398-ae36b634ffa7",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

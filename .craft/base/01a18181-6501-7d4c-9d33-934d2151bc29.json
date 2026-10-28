@@ -1,0 +1,59 @@
+{
+  "name": "Diplomat",
+  "tags": [
+    "social",
+    "profession"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/8f1e1e86-ba65-465a-a22f-867e0fdea627",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized shaking hands gesture, representing a formal diplomatic agreement. Lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist geometric composition, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:00:49.550Z"
+    }
+  },
+  "effect": "Passive. Permanent +2 Influence (Persuade) and +1 Knowledge. You hold formal diplomatic standing and any bloc authority receives you within 24 hours.",
+  "xpCost": 18,
+  "upgradesTo": [
+    {
+      "slug": "master-diplomat",
+      "referenceId": "febaba22-9a3c-45e6-b81a-9647f69aa202",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "description": "You represent people formally and you are trusted to do it.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "negotiator",
+      "referenceId": "019edd1b-8102-7d04-b010-69bad320154a",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 2,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 1,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

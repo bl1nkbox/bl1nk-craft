@@ -1,0 +1,32 @@
+{
+  "name": "Shifting Defense",
+  "tags": [
+    "shapeshift",
+    "shapeshift",
+    "defence"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/dd049390-baba-4deb-a719-4c9268007d73",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized human silhouette in a defensive stance, where one side of the body is dissolving into smooth, flowing liquid droplets and undulating waves. Lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain +2 Defense.",
+  "xpCost": 15,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "temporary-plating",
+      "referenceId": "ecce98ab-5726-41e1-abb6-cfe3b009201f",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Your body goes briefly fluid.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

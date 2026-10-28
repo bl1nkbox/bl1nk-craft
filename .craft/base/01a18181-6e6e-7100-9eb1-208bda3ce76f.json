@@ -1,0 +1,32 @@
+{
+  "name": "Raised Skeleton",
+  "rank": {
+    "slug": "summon-rank-ii",
+    "referenceId": "019f294a-6e81-700c-ae4e-c0ecdbd45706",
+    "fileTypeSlug": "creature-rank"
+  },
+  "tags": [
+    "summoned"
+  ],
+  "rawWit": 0,
+  "rawMight": -1,
+  "rawFinesse": 1,
+  "description": "A skeleton raised from a corpse or a pile of bones. It fights with a weapon and poison does not harm it. It is summoned by the Raise Skeleton feat.",
+  "utilityFeat": [
+    {
+      "slug": "toxic-immunity",
+      "referenceId": "019ee2d3-c192-76dc-a70d-579d342a0386",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "rawHealthMax": -4,
+  "currentHealth": 6,
+  "defensiveFeat": [],
+  "offensiveFeat": [
+    {
+      "slug": "weapon-strike-ii",
+      "referenceId": "019f5e5f-0039-746e-9411-da14d9e44d15",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ]
+}

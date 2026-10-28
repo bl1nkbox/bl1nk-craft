@@ -1,0 +1,36 @@
+{
+  "$craft": {
+    "referenceId": "019edd4e-13c2-78d8-b7b1-1062ff615a53"
+  },
+  "name": "Blink (Far)",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/407401c7-288e-4e67-a88c-aac5c1d715bf",
+    "generation": {
+      "prompt": "A bold graphic symbol representing \"Blink (Far)\" teleportation, centered within a stylized denim blue square outline against a solid black background. The symbol consists of a central off-white circular core with sharp, explosive shards and jagged lightning-like streaks radiating outward in off-white, red, and olive green, suggesting a sudden rupture in space. Below the symbol, a clean Roman numeral \"X\" is centered. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:54:49.838Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Teleport up to 90 ft.",
+  "xpCost": 20,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "blink-greater",
+      "referenceId": "019edd4e-1d0d-7700-bbf5-fa42a1570d8e",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Blink (Far): a Mana-powered feat. Teleport up to 90 ft. Costs 3 Mana per use.",
+  "resourceCost": 3,
+  "actionEconomy": "Free Action, Once per turn",
+  "prerequisites": [
+    {
+      "slug": "blink",
+      "referenceId": "019edd4d-f1f1-7f84-aa27-da0a01619c64",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

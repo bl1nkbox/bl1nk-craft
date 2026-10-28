@@ -1,0 +1,32 @@
+{
+  "name": "Astral Concord",
+  "tags": [
+    "balance",
+    "balance",
+    "transformation"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/6e2cc776-2fdb-4721-8c42-ffb748e179d5",
+    "generation": {
+      "prompt": "A flat vector icon representing \"Astral Concord.\" The design features a bold, symmetrical symbol of balance: a stylized vertical conduit where a crescent moon and a radiant sun merge into a single interlocking geometric sigil. Lineless, bold simple shapes with high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist composition, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain +2 Defense, +1 on attack rolls, +1 damage on attacks and damaging feats, resistance to Fire damage and resistance to Cold damage.",
+  "xpCost": 34,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You open a conduit to both light and shadow at once.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "astral-step",
+      "referenceId": "3cb7500f-5021-45c8-b117-ee22e88493fd",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

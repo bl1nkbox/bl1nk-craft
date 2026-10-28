@@ -1,0 +1,32 @@
+{
+  "name": "Cold Water Tolerance",
+  "tags": [
+    "hydromancy",
+    "water",
+    "defence"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/e276895f-cf46-4bda-b303-30a3fc9600c4",
+    "generation": {
+      "prompt": "A flat vector icon representing Cold Water Tolerance. The image features a stylized human silhouette in a meditative pose, centered within a bold, circular ripple of water. A single, sharp snowflake crystal is integrated into the chest area of the silhouette, symbolizing internal thermal regulation and resistance. Lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Passive. resistance to Cold damage and you can breathe underwater.",
+  "xpCost": 12,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "elemental-form-water",
+      "referenceId": "0172589d-f5be-4993-9de9-50efbe1a0cf0",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Water in your body holds its own temperature.",
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

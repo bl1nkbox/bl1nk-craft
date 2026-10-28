@@ -1,0 +1,32 @@
+{
+  "name": "Echoing Hound",
+  "rank": {
+    "slug": "summon-rank-i",
+    "referenceId": "019f2949-064e-7b34-8612-d9f762110406",
+    "fileTypeSlug": "creature-rank"
+  },
+  "tags": [
+    "summoned"
+  ],
+  "rawWit": -1,
+  "rawMight": -1,
+  "rawFinesse": 0,
+  "description": "A small hound that is only half real. It runs ahead to scout and notices what others miss. It is summoned by the Echoing Hound feat.",
+  "utilityFeat": [
+    {
+      "slug": "keen-senses-i",
+      "referenceId": "019ee2ce-a5eb-7ea8-84b8-5541a5bd0f89",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "rawHealthMax": 0,
+  "currentHealth": 3,
+  "defensiveFeat": [],
+  "offensiveFeat": [
+    {
+      "slug": "bite-i",
+      "referenceId": "019ee2b1-9c93-7474-99a7-2b368653a118",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ]
+}

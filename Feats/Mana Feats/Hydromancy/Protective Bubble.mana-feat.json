@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "b3825b74-5eba-4762-b005-af6d38f60894"
+  },
+  "name": "Protective Bubble",
+  "tags": [
+    "hydromancy",
+    "water",
+    "defence"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/47554e4b-1a4d-40d4-93f2-686e1ba9ae1f",
+    "generation": {
+      "prompt": "A flat vector icon of a protective bubble, depicted as a perfect, bold circular sphere of water. Inside the sphere, a simple, stylized silhouette of a human figure is centered, encased and shielded by the liquid. Lineless design using bold, simple shapes and high contrast. Two-tone palette: the sphere and figure are a solid indigo-violet, set against a solid near-black background. Flat color only, no glow, no gradients, no shadows. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "One ally within 30 ft gains +2 Defense and resistance to Physical damage for 1 minute.",
+  "xpCost": 16,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "A dense sphere of water surrounds you or someone else.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "liquid-buffer",
+      "referenceId": "c13276a6-d0cd-4c92-84e8-98bb41366cfe",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

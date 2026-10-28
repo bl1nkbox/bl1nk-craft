@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "019f0053-55bb-7d54-b3ed-cbe00aa2791a"
+  },
+  "name": "Charged Reflexes",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/a16a8d2f-2e55-47f4-8f68-d61d1312191b",
+    "generation": {
+      "prompt": "A minimalist vector icon representing \"Charged Reflexes.\" The composition features a stylized, dynamic silhouette of a humanoid figure mid-dodge, captured in a sharp, angular pose of evasion. Jagged, electric lightning bolts arc around the figure to signify elemental energy and heightened reaction speed. The image uses a strict two-tone palette: a solid indigo-violet symbol set against a deep, near-black background. Flat color only, no gradients, no glow, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Spend 1 Energy to charge your reflexes for 1 minute. While active, gain +1 Defense and +2 on Finesse saves.",
+  "xpCost": 12,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "storm-crown",
+      "referenceId": "019f0053-64e5-7a94-99b6-bf85289f2d07",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "A charge in your nerves that makes you harder to hit.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "static-step",
+      "referenceId": "019f0053-4165-7acc-9aa9-2e87ae779670",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Energy"
+}

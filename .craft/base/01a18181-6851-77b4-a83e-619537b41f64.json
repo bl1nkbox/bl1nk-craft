@@ -1,0 +1,20 @@
+{
+  "name": "Uncanny Whisper",
+  "rank": "F",
+  "effect": "+1 Wit",
+  "featRank": 0.1,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "It speaks just below hearing, in the listener's own voice, saying something they almost remember agreeing to.",
+  "resistances": [],
+  "witIncrease": 1,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, 1 target within 20 ft, Wit save vs 8 or it is rattled: -1 to its rolls until the end of its next turn.",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

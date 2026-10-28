@@ -1,0 +1,39 @@
+{
+  "$craft": {
+    "referenceId": "019edd2b-2a6d-70ac-867b-1aab2ac1b977"
+  },
+  "name": "Restrained Blow",
+  "tags": [
+    "combat",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/72d33835-c1cf-46bb-936f-250ed9545331",
+    "generation": {
+      "prompt": "A minimalist, high-impact composition depicting two stylized figures in a grapple. One figure has firmly seized the arm of the other, wrenching it into a powerful joint lock. The focus is on the tension of the grip and the forced angle of the limb, conveying control and physical dominance. The composition is a stark, centered silhouette against a void. Two-tone palette: solid indigo-violet figures on a near-black background. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "Seize a limb and wrench it into a lock, Might Save or Restrained until the end of its next turn, melee.",
+  "xpCost": 8,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "greater-restrained-blow",
+      "referenceId": "019edd2b-e7ed-7f7c-a6bf-9dd409838c9a",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "mass-restrained-blow",
+      "referenceId": "019edd2b-fccd-77c8-b4e8-2d3179373a62",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Restrained Blow: a Stamina-powered feat. Seize a limb and wrench it into a lock, Might Save or Restrained until the end of its next turn, melee. Costs 1 Stamina per use.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

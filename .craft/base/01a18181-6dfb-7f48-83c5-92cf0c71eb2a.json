@@ -1,0 +1,38 @@
+{
+  "name": "Kinetic Ram Sweep (2 targets)",
+  "tags": [
+    "combat",
+    "melee",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/284cf95f-344c-478b-96c0-f36845dfcba9",
+    "generation": {
+      "prompt": "A stylized graphic icon representing a powerful kinetic strike. The composition features a bold, sweeping crescent arc of energy crashing horizontally across the frame, depicting a violent ramming motion that knocks back two abstract silhouettes. The imagery focuses on the force and impact of a wide melee sweep. No text, no labels, no watermarks. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "3 Physical damage, up to 2 targets, melee, attack roll. Targets hit must pass a Might Save or be knocked Prone until the end of their next turn.",
+  "xpCost": 7,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "kinetic-ram-sweep-3-targets",
+      "referenceId": "019fd804-9420-7236-afbb-0b3aab2ec9c4",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Kinetic Ram Sweep (2 targets): an Energy-powered feat. 3 Physical damage, up to 2 targets, melee, attack roll. Targets hit must pass a Might Save or be knocked Prone until the end of their next turn. Costs 3 Energy per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "kinetic-ram-ii",
+      "referenceId": "019fd804-9420-7236-afba-f8d86f6ebbb9",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

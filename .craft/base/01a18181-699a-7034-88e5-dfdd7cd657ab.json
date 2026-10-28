@@ -1,0 +1,27 @@
+{
+  "name": "Slam III",
+  "rank": "C",
+  "effect": "+1 Might",
+  "featRank": 0.2,
+  "upgradesTo": [
+    {
+      "slug": "slam-iv",
+      "referenceId": "019ee2b5-7d69-7514-9665-23aa844baf88",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ],
+  "description": "",
+  "witIncrease": 0,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, 1 target within 5 ft, 2d6+Might to hit, 2 Physical damage; on hit, target is Prone (save vs 9 negates).",
+  "mightIncrease": 1,
+  "prerequisites": [
+    {
+      "slug": "slam-ii",
+      "referenceId": "019ee2b5-0123-7520-8595-32bda3596fd5",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ],
+  "healthIncrease": 0,
+  "finesseIncrease": 0
+}

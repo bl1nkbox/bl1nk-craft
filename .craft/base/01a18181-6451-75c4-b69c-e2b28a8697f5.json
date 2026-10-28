@@ -1,0 +1,26 @@
+{
+  "name": "Temporal Jolt",
+  "tags": [
+    "chronokinesis",
+    "time",
+    "ranged"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/37274e31-a9f0-455c-80a5-afb7c3e8eba9",
+    "generation": {
+      "prompt": "Flat vector icon of a \"Temporal Jolt,\" featuring a stylized, jagged lightning bolt intersecting with a circular clock face or hourglass silhouette to represent chronokinesis. Lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist graphic design. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Magic damage, up to 2 targets, 30 ft range, attack roll. On a hit, Finesse Save or Prone until the end of its next turn.",
+  "xpCost": 9,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You throw jolts of charged time at one or two targets.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

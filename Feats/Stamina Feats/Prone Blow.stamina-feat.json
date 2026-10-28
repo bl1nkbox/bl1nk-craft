@@ -1,0 +1,24 @@
+{
+  "$craft": {
+    "referenceId": "019edd2b-2488-70b0-8ae7-24ee095a6878"
+  },
+  "name": "Prone Blow",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/2a8421da-1120-433f-9892-b4895efb694f",
+    "generation": {
+      "prompt": "A bold graphic symbol representing a \"Prone Blow\" strike, depicted as a sharp, explosive impact icon with jagged radiating lines and a central focal point of force, suggesting a sudden downward strike. The symbol is centered within a stylized, weathered red square outline against a solid black background. Below the symbol, a large, stark Roman numeral \"X\" is positioned. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:46:00.091Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "Hook the legs out from under them. Finesse Save or Prone until the end of its next turn, melee.",
+  "xpCost": 8,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Prone Blow: a Stamina-powered feat. Hook the legs out from under them. Finesse Save or Prone until the end of its next turn, melee. Costs 1 Stamina per use.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

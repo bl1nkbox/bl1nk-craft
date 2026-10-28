@@ -1,0 +1,18 @@
+{
+  "deck": {
+    "slug": "standard-52-card-deck",
+    "referenceId": "019f5d98-87f0-74ac-be5c-d4c1c5ac3e9e",
+    "fileTypeSlug": "deck"
+  },
+  "name": "Queen of Diamonds",
+  "rank": "Queen",
+  "suit": "Diamonds",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/1b5cdb2f-15bd-40c5-bd5a-634933d73569/images/5951b893-3e0f-47e0-9b0e-93b855e3a85e",
+    "generation": {
+      "prompt": "A high-detail fantasy illustration for a playing card depicting the Queen of Diamonds. The Queen is a regal, formidable sorceress with sharp, aristocratic features and a commanding gaze. She wears an opulent gown of shimmering white silk and structured gold armor plating, heavily embellished with inlaid diamonds and geometric crystal patterns. She holds a scepter topped with a massive, floating diamond shard that pulses with light. \n\nThe composition is a symmetrical, royal portrait set against a rich crimson and gold damask background. The art style is a blend of traditional fantasy card art and hand-drawn cartography, featuring crisp black ink linework, soft layered watercolor textures, and a vibrant, grounded color palette. Elegant gold filigree frames the edges of the scene. High contrast lighting emphasizes the brilliance of the gems and the texture of the fabric. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-13T22:58:13.359Z"
+    }
+  }
+}

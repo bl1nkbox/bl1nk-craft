@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "b3a00d4f-f000-43d4-ad73-70d9f1b8c384"
+  },
+  "cost": 25000,
+  "kind": "Worn",
+  "name": "Circlet of Frost Resistance",
+  "slot": "Head",
+  "stat": "Might",
+  "tags": [
+    "head",
+    "headwear"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/f78cbf06-7e69-49f1-a29a-0b225c57eb80",
+    "generation": {
+      "prompt": "Anime digital art of a legendary Circlet of Frost Resistance. A delicate, polished silver band centered in the frame, inlaid with jagged, frosted translucent crystal shards. A faint, swirling cold white mist emanates from the crystals, curling around the silver metal. Clean dark ink linework, bold cel shading, and high contrast. Flat color blocks of shimmering silver, icy cyan, and crisp white. Product-shot framing, dead-center on a plain black background, showing the dimensional form of the headwear. No text, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:36:22.116Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +2 Wit. Resistance to Cold damage.",
+  "rarity": "Legendary",
+  "setting": "Fantasy",
+  "costUnit": {
+    "slug": "gold",
+    "referenceId": "01a022d5-5bc7-72cd-bfe9-23b21c54cf5e",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A silver circlet set with frosted crystal shards that give off a cold mist.",
+  "lieIncrease": 0,
+  "witIncrease": 2,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

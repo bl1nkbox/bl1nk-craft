@@ -1,0 +1,60 @@
+{
+  "$craft": {
+    "referenceId": "019edd28-0295-73a8-8897-11f2540480dd"
+  },
+  "name": "Piercing Strike II",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/8df473b2-1dd8-4a05-96d3-531a599d5713",
+    "generation": {
+      "prompt": "A minimalist vector icon depicting a stylized spearhead or rapier tip lunging forward with intense momentum, leaving a sharp, linear motion trail to represent a 10ft reach piercing strike. The composition is centered and aggressive. Solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "10 ft Reach",
+  "effect": "3 Physical damage, melee (lunging 10 ft reach), attack roll.",
+  "xpCost": 4,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "piercing-strike-iii",
+      "referenceId": "019edd28-0a35-7564-8aed-f736420c9daf",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "piercing-throw",
+      "referenceId": "019edd28-c43f-7020-84e6-023daecef88b",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "piercing-spread-2-targets",
+      "referenceId": "019edd29-9a2c-77ec-913c-c075df97b6f9",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "piercing-burst-10-ft-cube",
+      "referenceId": "019edd2a-0be6-76d8-933e-49254c0d819c",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "piercing-charge-30-ft-line",
+      "referenceId": "019edd2a-6314-71c8-8c15-d255218c002b",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Piercing Strike II: a Stamina-powered feat. 3 Physical damage, melee (lunging 10 ft reach), attack roll. Costs 3 Stamina per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "piercing-strike-i",
+      "referenceId": "019edd27-f9c8-7d1c-8e87-903321432f97",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

@@ -1,0 +1,27 @@
+{
+  "$craft": {
+    "referenceId": "019ee2d1-d30e-73c0-917f-2a9d5eedcfe0"
+  },
+  "name": "Insulated Hide",
+  "rank": "F",
+  "effect": "Resist Fire; Vulnerable to Cold; +2 HP",
+  "featRank": 0.1,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "",
+  "resistances": [
+    "Fire"
+  ],
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 2,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": [
+    "Cold"
+  ]
+}

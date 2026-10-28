@@ -1,0 +1,28 @@
+{
+  "$craft": {
+    "referenceId": "973400a3-e988-4754-a749-298e32466e75"
+  },
+  "name": "Security Systems",
+  "tags": [
+    "intrusion",
+    "surveillance"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/8056ae0f-f119-45b3-bdd5-d47fd7ea1686",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized security camera with a diagonal strike-through line across it, symbolizing a system failure. Lineless design using bold, simple geometric shapes and high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:19:57.344Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Shut down or blind every camera, alarm and sensor within 30 ft for 1 minute.",
+  "xpCost": 10,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You know how buildings are watched and how that watching fails.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Energy"
+}

@@ -1,0 +1,30 @@
+{
+  "$craft": {
+    "referenceId": "019f5e5f-0039-746e-9411-e38ca7a317c3"
+  },
+  "name": "Weapon Strike IV",
+  "rank": "B",
+  "effect": "+2 Might",
+  "featRank": 0.25,
+  "upgradesTo": [
+    {
+      "slug": "weapon-strike-v",
+      "referenceId": "019f5e5f-0039-746e-9411-e6f0a68489f6",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ],
+  "description": "Trained, armed melee — club, blade, or axe. Higher tiers represent killers who have made weapons their whole life.",
+  "witIncrease": 0,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, 1 target within 5 ft, 2d6+Might to hit, 4 Physical damage with its wielded weapon; on hit, target is Bleeding (Might save vs 10 ends).",
+  "mightIncrease": 2,
+  "prerequisites": [
+    {
+      "slug": "weapon-strike-iii",
+      "referenceId": "019f5e5f-0039-746e-9411-dfa2d829ba09",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ],
+  "healthIncrease": 0,
+  "finesseIncrease": 0
+}

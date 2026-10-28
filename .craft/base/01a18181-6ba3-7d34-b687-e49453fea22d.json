@@ -1,0 +1,33 @@
+{
+  "name": "Frost Spread (2 targets)",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/38e95a83-be0f-4808-b81c-bfd178796183",
+    "generation": {
+      "prompt": "A bold graphic symbol representing \"Frost Spread,\" featuring a central crystalline core that erupts into two symmetrical, jagged shards of ice extending outward like frozen lightning bolts. The composition is centered and balanced, emphasizing a sharp, explosive release of cold energy. The entire symbol is encased within a thick, stylized denim-blue square outline, set against a solid, void-black background. Below the symbol, a clean, serif Roman numeral \"X\" is placed. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:54:49.838Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Cold damage, up to 2 targets, 30 ft range, attack roll. Targets hit must pass a Might Save or be chilled, losing half their movement until the start of your next turn.",
+  "xpCost": 7,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "frost-spread-3-targets",
+      "referenceId": "019edd4b-4eb9-78f0-84d5-57d69d865082",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Frost Spread (2 targets): a Mana-powered feat. 2 Cold damage, up to 2 targets, 30 ft range, attack roll. Targets hit must pass a Might Save or be chilled, losing half their movement until the start of your next turn. Costs 2 Mana per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "frost-bolt-ii",
+      "referenceId": "019edd48-5952-7908-80b7-61b456f283bf",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

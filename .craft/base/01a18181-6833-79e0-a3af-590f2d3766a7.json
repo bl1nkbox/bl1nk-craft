@@ -1,0 +1,16 @@
+{
+  "name": "Fortress Protocol",
+  "rank": "S+",
+  "effect": "Reduce each instance of damage taken by 1 (min 0); immune to Prone, Stunned, and Bleeding; +10 HP",
+  "featRank": 1,
+  "upgradesTo": [],
+  "description": "Center's siege-frame doctrine: redundant organs, sealed hydraulics, and a gyroscopic core. The unit does not fall, flinch, or bleed out.",
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 10,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0
+}

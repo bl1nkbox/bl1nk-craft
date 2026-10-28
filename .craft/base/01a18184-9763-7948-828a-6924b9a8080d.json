@@ -1,0 +1,18 @@
+{
+  "deck": {
+    "slug": "standard-52-card-deck",
+    "referenceId": "019f5d98-87f0-74ac-be5c-d4c1c5ac3e9e",
+    "fileTypeSlug": "deck"
+  },
+  "name": "4 of Hearts",
+  "rank": "4",
+  "suit": "Hearts",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/1b5cdb2f-15bd-40c5-bd5a-634933d73569/images/c3b682b5-2582-497b-8d3e-1c3b36612f79",
+    "generation": {
+      "prompt": "A high-detail fantasy illustration for a playing card, featuring the 4 of Hearts. The central artwork depicts a romantic or heartfelt fantasy scene, such as a pair of star-crossed lovers or a devoted paladin guarding a sleeping companion, surrounded by ornate, swirling floral motifs and four stylized crimson hearts integrated into the composition. The style is high-detail hand-drawn cartography and illustration in the style of Mike Schley, featuring crisp black ink linework and soft, layered watercolor textures. A vibrant yet grounded color palette with rich reds and warm gold accents. Soft drop shadows provide depth to the elements. The composition is centered and framed as a vertical playing card, focusing on intricate textures and elegant fantasy flourishes. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-13T22:40:43.006Z"
+    }
+  }
+}

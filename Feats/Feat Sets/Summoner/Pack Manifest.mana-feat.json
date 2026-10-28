@@ -1,0 +1,36 @@
+{
+  "$craft": {
+    "referenceId": "019effdc-4582-7648-9c48-1f3ebfd64ac4"
+  },
+  "name": "Pack Manifest",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/19a57514-49c3-474f-97f6-d5f22d4311a5",
+    "generation": {
+      "prompt": "A stylized, graphic symbol representing a \"Pack Manifest\" summoning, featuring two symmetrical, abstract animalistic silhouettes emerging from a central focal point. The composition is centered and balanced, enclosed within a bold, stylized blue square outline against a solid black background. Below the symbol, a prominent Roman numeral \"X\" is centered. The artwork uses sharp, angular shapes and dynamic shards radiating outward to suggest a magical manifestation. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T19:05:12.446Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 6 Mana to summon two lesser companions instead of one, for 1 minute. Each has the Lesser Summon stat block. They act on your turn and do what you tell them.",
+  "xpCost": 14,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "named-contract",
+      "referenceId": "019effdc-50ea-7284-bb31-446d98862bbb",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Two small bodies from one feat.",
+  "resourceCost": 6,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "pack-training",
+      "referenceId": "019effdc-391e-704c-a5cf-32fa8b972ac8",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

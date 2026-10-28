@@ -1,0 +1,22 @@
+{
+  "name": "Ablative Plating VII",
+  "rank": "S+",
+  "effect": "+2 Defense, +12 HP",
+  "featRank": 1,
+  "upgradesTo": [],
+  "description": "Layered sacrificial armor plates that shear away under fire. Higher marks add self-sealing composite beneath the plate.",
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "ablative-plating-vi",
+      "referenceId": "019f5e5f-0039-746e-9410-8797ca326ea5",
+      "fileTypeSlug": "creature-defensive-feat"
+    }
+  ],
+  "healthIncrease": 12,
+  "defenseIncrease": 2,
+  "finesseIncrease": 0
+}

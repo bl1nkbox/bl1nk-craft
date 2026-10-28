@@ -1,0 +1,32 @@
+{
+  "name": "Physical Bulwark",
+  "tags": [
+    "enhanced-durability",
+    "durability",
+    "defence"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/7b158e35-c681-4a92-9036-1d0fc51b7511",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized, impenetrable shield facing forward, composed of bold simple shapes and clean lineless geometry to represent a physical bulwark. High contrast composition featuring a solid indigo-violet symbol centered on a near-black background. Flat color only, no gradients, no glow, no shadows. Minimalist heraldic design symbolizing durability and defense. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain resistance to Physical damage.",
+  "xpCost": 15,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "stonehide",
+      "referenceId": "3f053ede-f9f1-4d28-aaba-589bd84b3a8c",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "You brace against physical harm.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

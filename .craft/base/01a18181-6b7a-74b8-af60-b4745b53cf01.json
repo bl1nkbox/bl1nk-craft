@@ -1,0 +1,55 @@
+{
+  "name": "Ice Armor",
+  "tags": [
+    "cryomancy",
+    "ice",
+    "defence"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/6a5c2331-c397-4630-9b25-69a93cebebe3",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized humanoid torso encased in jagged, geometric ice plating. Bold simple shapes, lineless design, high contrast. Two-tone palette: a solid indigo-violet silhouette of crystalline armor on a near-black background. Flat color only, no gradients, no glow.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain +2 Defense and resistance to Cold damage.",
+  "xpCost": 16,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "freezing-aura",
+      "referenceId": "fffa224b-0f45-4fc3-ba6c-2382e81debb0",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "ice-shard-barrier",
+      "referenceId": "6b10647a-32ac-402c-8de1-dd801ae80d9e",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "shatter-shell",
+      "referenceId": "019f0053-24fc-7f9c-b9b8-29c7bd00e10d",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You encase yourself in fitted ice.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "frost-pin",
+      "referenceId": "019f0053-0a2e-72e0-a2f5-f0e2a41fd2ca",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Mana"
+}

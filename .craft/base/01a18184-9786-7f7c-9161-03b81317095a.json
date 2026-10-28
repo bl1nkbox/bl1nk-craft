@@ -1,0 +1,33 @@
+{
+  "game": {
+    "slug": "liars-dice",
+    "referenceId": "019f5e4f-721c-7818-9749-1f4f20f4546d",
+    "fileTypeSlug": "game"
+  },
+  "name": "Liar's Dice Table",
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/019e517e-193f-718c-adb4-79778aa237ce/images/fd9ce003-7027-4ec4-b48b-4ed25ae71050"
+  },
+  "players": [
+    {
+      "status": "active",
+      "character": {
+        "slug": "pippa",
+        "referenceId": "019f2a74-47ca-72bc-b7da-b92c591b1431",
+        "fileTypeSlug": "character"
+      },
+      "diceCount": 5
+    },
+    {
+      "bid": 0,
+      "status": "active",
+      "character": {
+        "slug": "valerius",
+        "referenceId": "019f2a74-25d4-7b88-82ec-628088b3571b",
+        "fileTypeSlug": "character"
+      },
+      "diceCount": 5
+    }
+  ],
+  "numberOfDecks": 1
+}

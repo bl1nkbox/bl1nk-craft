@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "9b0b047e-295b-4165-b92d-6221baa80f1f"
+  },
+  "name": "Concussive Burst",
+  "tags": [
+    "enhanced-strength",
+    "strength",
+    "area"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/6be93b82-2388-479c-8c8f-d09d70cebc1a",
+    "generation": {
+      "prompt": "Flat vector icon of a concussive burst. A stylized, symmetrical cone of expanding shockwaves radiating outward from a central point. Bold, simple geometric shapes depicting force and impact. Lineless design, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "4 Physical damage, 20 ft cone, placed with its edge within 5 ft of you, Might Save, half damage on a successful save. Targets that fail are also Prone until the end of their next turn.",
+  "xpCost": 46,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You release a wide cone of concussive force.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "concussive-wave",
+      "referenceId": "b8e4331c-deba-4651-9f93-d563531fa596",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

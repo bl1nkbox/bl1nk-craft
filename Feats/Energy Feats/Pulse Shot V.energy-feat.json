@@ -1,0 +1,41 @@
+{
+  "$craft": {
+    "referenceId": "019edd51-4080-7074-abe7-28f734f06328"
+  },
+  "name": "Pulse Shot V",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/86c67f48-5d1e-443e-a0c7-897c85b218f2",
+    "generation": {
+      "prompt": "A minimalist graphic icon representing \"Pulse Shot V,\" depicting a concentrated blast of energy emitting from a high-tech focal point. The composition features a sharp, expanding shockwave of concentric geometric rings and a piercing central beam, symbolizing a long-range energy attack. Only two colors: a solid indigo-violet for the symbol and a near-black background. Flat vector icon, lineless, bold simple shapes, high contrast, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "5 Energy damage, 30 ft range, attack roll.",
+  "xpCost": 47,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "pulse-shot-vi",
+      "referenceId": "019edd51-4e28-7968-8701-a2a338d81b81",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Pulse Shot V: an Energy-powered feat. 5 Energy damage, 30 ft range, attack roll. Costs 7 Energy per use.",
+  "resourceCost": 7,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "pulse-shot-iv",
+      "referenceId": "019edd51-3e08-77bc-84ea-ca8dc980a48b",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

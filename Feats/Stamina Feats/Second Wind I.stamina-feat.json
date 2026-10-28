@@ -1,0 +1,34 @@
+{
+  "$craft": {
+    "referenceId": "019edd2c-04cc-70b0-b078-3befc6f461ae"
+  },
+  "name": "Second Wind I",
+  "tags": [
+    "toughness",
+    "endurance"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/340ac2a4-9fd9-424b-973d-29791c209d17",
+    "generation": {
+      "prompt": "A minimalist vector icon representing endurance and recovery. The composition features a stylized, clenched fist emerging from a swirling gust of wind, symbolizing a surge of renewed strength and grit. The design uses bold, simplified geometric shapes with a focus on symmetry and power. High contrast, two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat colors only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "Grit your teeth and steady yourself, restore 2 Health, self.",
+  "xpCost": 2,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "second-wind-ii",
+      "referenceId": "019edd2c-09d4-75f8-a63f-cbc6f2bdb218",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Second Wind I: a Stamina-powered feat. Grit your teeth and steady yourself, restore 2 Health, self. Costs 1 Stamina per use.",
+  "resourceCost": 1,
+  "actionEconomy": "2 Actions",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

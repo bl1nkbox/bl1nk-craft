@@ -1,0 +1,31 @@
+{
+  "name": "Greater Charmed Field",
+  "tags": [
+    "combat",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/df6a9729-0531-4d77-92b9-bc888998a1d9",
+    "generation": {
+      "prompt": "A minimalist symbolic representation of a \"Greater Charmed Field,\" featuring a centralized, expanding geometric ripple or a stylized hypnotic eye radiating concentric waves of influence. The design is a clean, symmetrical icon evoking psychic control and energy projection. The image is composed of a solid indigo-violet symbol centered on a deep, near-black background. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Wit Save or Charmed for 3 turns, 30 ft range.",
+  "xpCost": 16,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Greater Charmed Field: an Energy-powered feat. Wit Save or Charmed for 3 turns, 30 ft range. Costs 1 Energy per use.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "charmed-field",
+      "referenceId": "019edd55-6f5d-7e2c-adbb-9e0311255640",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

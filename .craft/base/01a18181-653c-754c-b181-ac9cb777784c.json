@@ -1,0 +1,31 @@
+{
+  "name": "Superhuman Strength",
+  "tags": [
+    "strength",
+    "superhuman"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/99849963-0b42-414e-a506-d1b0dbf9638f",
+    "generation": {
+      "prompt": "Flat vector icon of a powerful, clenched fist crushing a thick iron chain, symbolizing superhuman strength. Lineless design using bold simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain +2 damage on attacks and damaging feats and you can lift, tear apart or throw objects up to the weight of a car.",
+  "xpCost": 27,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Your strength has left the range that biology explains. Whether the cause is a gift, an accident or an inheritance, the effect is the same.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "powerfully-built",
+      "referenceId": "74852c7c-7063-4ace-acf4-269596d6c6f5",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

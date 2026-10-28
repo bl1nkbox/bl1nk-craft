@@ -1,0 +1,32 @@
+{
+  "name": "Forked Lightning",
+  "tags": [
+    "electromancy",
+    "lightning",
+    "ranged"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/897eec0f-301a-4889-8c7f-b6d256871741",
+    "generation": {
+      "prompt": "Flat vector icon of a single jagged lightning bolt that splits into three distinct, sharp branches, symbolizing forked lightning. Lineless design with bold, simple geometric shapes. High contrast two-tone palette: the lightning symbol is a solid indigo-violet, set against a solid near-black background. Flat colors only, no gradients, no glow, no shading. Centered composition, minimalist graphic style. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "60 ft",
+  "effect": "4 Lightning damage, up to 3 targets, 60 ft range, attack roll. On a hit, Finesse Save or Stunned until the end of its next turn.",
+  "xpCost": 33,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Your bolt splits and hits several targets hard enough to stun them.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "chain-lightning",
+      "referenceId": "19cf29c7-b72f-4fb2-b5cd-05d84a7e09e8",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

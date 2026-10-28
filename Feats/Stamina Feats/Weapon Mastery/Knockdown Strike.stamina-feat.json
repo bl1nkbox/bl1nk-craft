@@ -1,0 +1,51 @@
+{
+  "$craft": {
+    "referenceId": "e8bdb24c-6e49-434d-9681-a0f1510e1d5a"
+  },
+  "name": "Knockdown Strike",
+  "tags": [
+    "weapon-mastery",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/59831967-d548-490c-ac61-5da5c1b9dbfb",
+    "generation": {
+      "prompt": "A flat vector icon of a stylized, ethereal blade striking downward with immense power, depicted as a bold, simple silhouette. The composition shows the weapon at a dynamic diagonal angle, creating a sharp sense of impact and telekinetic force. Lineless design with high contrast and bold geometric shapes. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no gradients, no glow, no shading. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "5 Physical damage, melee, attack roll. On a hit, Might Save or Prone until the end of its next turn.",
+  "xpCost": 25,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You drive a heavy blow through the target's guard and put it on the ground.",
+  "lieIncrease": 0,
+  "resourceCost": 6,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "honed-edge",
+      "referenceId": "a2f0e820-30ee-476c-b368-d02531d55572",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "speedIncrease": 0,
+  "resolveIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "resourceCategory": "Stamina",
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

@@ -1,0 +1,60 @@
+{
+  "$craft": {
+    "referenceId": "019edd27-e147-7a0c-b3bd-61db27cb720b"
+  },
+  "name": "Crushing Strike II",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/5b615ce0-dbcf-4843-87bf-689fbf14f982",
+    "generation": {
+      "prompt": "A flat vector icon depicting a heavy warhammer slamming downward with immense force, creating a stylized shockwave of impact. The composition is a centered, symmetrical symbol of power and weight. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "3 Physical damage, melee, attack roll. On hit, Might Save or the target's movement is halved until the end of its next turn.",
+  "xpCost": 4,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "crushing-strike-iii",
+      "referenceId": "019edd27-e8a6-7864-ace9-5d1a37be30f6",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "crushing-throw",
+      "referenceId": "019edd28-b96a-77d8-852f-c147cd89dcd3",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "crushing-spread-2-targets",
+      "referenceId": "019edd29-8674-7788-ae73-af65e3f0853c",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "crushing-burst-10-ft-cube",
+      "referenceId": "019edd29-f404-74ac-afef-d2621fa960f5",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "crushing-charge-30-ft-line",
+      "referenceId": "019edd2a-5e0c-7af8-96fe-0a0c47870250",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Crushing Strike II: a Stamina-powered feat. 3 Physical damage, melee, attack roll. On hit, Might Save or the target's movement is halved until the end of its next turn. Costs 3 Stamina per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "crushing-strike-i",
+      "referenceId": "019edd27-d8f6-7b2c-8917-ad85dcff1038",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

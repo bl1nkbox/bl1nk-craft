@@ -1,0 +1,32 @@
+{
+  "name": "Echoing Hound",
+  "tags": [
+    "summoning",
+    "summoning",
+    "summon"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/01d24bf1-2697-49c9-a3f2-db30cde57888",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized, ethereal hound in mid-stride, leaping forward in a scouting pose. The hound is composed of bold, simple shapes, blending a physical canine form with fragmented, echoing geometric shards to suggest its semi-real nature. Lineless design, high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat colors only, no gradients, no glow, no shading. no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Summon 1 Summon Rank I echoing hound within 30 ft for 1 minute. It uses the Echoing Hound creature file. It acts on your turn and does what you tell it.",
+  "xpCost": 10,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "phase-wolf",
+      "referenceId": "4d62c837-047d-476d-9ed0-6bb16e532716",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You summon a small half real hound that runs ahead and scouts for you.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

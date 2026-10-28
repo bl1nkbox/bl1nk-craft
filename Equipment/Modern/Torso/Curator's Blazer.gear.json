@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "5f266c35-f13d-4f1d-b3ca-0a8ab08cd575"
+  },
+  "cost": 40,
+  "kind": "Armor",
+  "name": "Curator's Blazer",
+  "slot": "Torso",
+  "stat": "Might",
+  "tags": [
+    "armor",
+    "torso"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/708e52eb-6d42-41c5-8c11-838ab008b98d",
+    "generation": {
+      "prompt": "Anime digital art of a professional Curator's Blazer, centered on a plain black background. The blazer is crafted from heavy, dark charcoal wool with sharp, tailored lines. A small, intricate gold museum insignia is embroidered on the lapel. The blazer is partially open to reveal a silky inner lining printed with a detailed architectural gallery floor plan in white and gold ink. A leather card wallet is visible, peeking out from the inside breast pocket. Clean dark ink linework, bold cel shading, high contrast, and flat color blocks. Product-shot framing, dimensional form.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:43:14.826Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +1 Defense, Defense uses Finesse.",
+  "rarity": "Common",
+  "setting": "Modern",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "Tailored blazer in heavy wool with a museum insignia embroidered on the lapel. The lining is printed with a gallery floor plan and the inside pocket holds a card wallet.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 1,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": true,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

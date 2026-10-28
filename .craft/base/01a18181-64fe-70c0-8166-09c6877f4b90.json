@@ -1,0 +1,58 @@
+{
+  "name": "Con Artist",
+  "tags": [
+    "deception"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/b78e352f-da88-4b2a-b01c-25601aa573a2",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized hand stealthily slipping a gold coin or a sealed envelope from a pocket, representing a con artist. Lineless design with bold, simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat colors only, no glow, no gradients, no shading. Minimalist composition focusing on the gesture of deception. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:00:49.550Z"
+    }
+  },
+  "effect": "Passive. Permanent +2 Influence (Lie) and +1 Awareness. You can maintain a false identity with papers and records that pass any routine check.",
+  "xpCost": 18,
+  "upgradesTo": [
+    {
+      "slug": "master-manipulator",
+      "referenceId": "ed8e0c63-9a72-42e0-8a24-87ede9dd0778",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "description": "You take things from people who hand them over willingly.",
+  "lieIncrease": 2,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "liar",
+      "referenceId": "c0b2ecfa-7085-4836-a8e5-812aee82b8fa",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 1,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

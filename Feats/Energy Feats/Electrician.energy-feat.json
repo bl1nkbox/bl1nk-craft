@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "28a6bd48-adb1-47c5-96d3-fc34ad2414cd"
+  },
+  "name": "Electrician",
+  "tags": [
+    "engineering",
+    "profession"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/2d52584d-3b3e-457b-99bf-c85821fccfb5",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized lightning bolt integrated with a mechanical gear and a circuit board trace. Bold simple shapes, lineless design, high contrast. Two-tone palette: solid indigo-violet symbol centered on a near-black background. Flat colors only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:19:57.344Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Passive. Permanent +1 Knowledge.",
+  "xpCost": 4,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "engineer",
+      "referenceId": "f9a8a431-f371-47eb-bd46-f08c77ab7197",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "You work with power safely and you understand what is behind the wall.",
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "prerequisites": [],
+  "resourceCategory": "Energy",
+  "knowledgeIncrease": 1
+}

@@ -1,0 +1,23 @@
+{
+  "$craft": {
+    "referenceId": "019f5e5f-0039-746e-9410-2b15b7ebd70d"
+  },
+  "name": "Beguiling Glamour",
+  "rank": "B",
+  "effect": "Enthralling presence",
+  "featRank": 0.4,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "For a moment the creature is the most trusted thing the victim has ever seen. The moment is always long enough.",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, 1 target within 30 ft, Wit save vs 10 or Charmed until the end of its next turn.",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

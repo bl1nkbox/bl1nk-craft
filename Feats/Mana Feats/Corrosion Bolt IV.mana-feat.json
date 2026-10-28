@@ -1,0 +1,41 @@
+{
+  "$craft": {
+    "referenceId": "019edd4a-804e-7e88-b658-ac5357ad81c7"
+  },
+  "name": "Corrosion Bolt IV",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/b0e461a1-0fe0-46ff-8304-8cbff79c92ad",
+    "generation": {
+      "prompt": "A stylized, minimalist icon representing a bolt of corrosive acid energy. The composition features a sharp, jagged projectile streaking across the frame, leaving a trail of dissolving, dripping droplets and caustic splashes. The imagery focuses on the destructive nature of acid eating through a metallic surface. Two-tone palette: solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:33:55.824Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "4 Acid damage, 30 ft range, attack roll. On hit, Finesse Save or the target suffers Sunder until the start of your next turn.",
+  "xpCost": 23,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "corrosion-bolt-v",
+      "referenceId": "019edd4a-8854-7484-a15c-c17b9b59dc7d",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Corrosion Bolt IV: a Mana-powered feat. 4 Acid damage, 30 ft range, attack roll. On hit, Finesse Save or the target suffers Sunder until the start of your next turn. Costs 4 Mana per use.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "corrosion-bolt-iii",
+      "referenceId": "019edd4a-76a5-7690-9f4e-650ae3d894d7",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

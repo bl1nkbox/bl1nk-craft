@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "0f1fa39c-a398-43ad-a13a-b3211dad65bc"
+  },
+  "cost": 4000,
+  "kind": "Worn",
+  "name": "Steel Focus Boots",
+  "slot": "Feet",
+  "stat": "Might",
+  "tags": [
+    "feet",
+    "footwear"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/1a302b60-1150-42ad-9e10-d4cbb4aa3b2b",
+    "generation": {
+      "prompt": "Anime digital art, high-contrast product render of Steel Focus Boots centered on a plain black background. The footwear features heavy, matte charcoal steel plating layered over rugged olive-drab canvas. Thick, industrial black rubber soles provide a chunky silhouette, secured by heavy-duty metal buckles and straps. Clean dark ink linework with bold cel shading and flat color blocks. Dimensional form showing the weight and material texture of the metal and fabric. No background elements, no text, professional object-shot framing.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:45:54.016Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +1 Wit, +2 Awareness.",
+  "rarity": "Very Rare",
+  "setting": "Modern",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "Heavy boots of charcoal steel plating and olive canvas with thick rubber soles and metal buckles. The weight of them steadies the wearer and sharpens the eye.",
+  "lieIncrease": 0,
+  "witIncrease": 1,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 2,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

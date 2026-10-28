@@ -1,0 +1,33 @@
+{
+  "name": "Mirror Escape",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/f189b02a-2657-4278-b4bb-a2a632b453c0",
+    "generation": {
+      "prompt": "A minimalist graphic symbol representing \"Mirror Escape,\" featuring a stylized shards-of-glass motif radiating from a central focal point, suggesting a shattering mirror and a sudden teleportation switch. The symbol is centered within a bold, stylized denim blue square outline against a solid black background. Below the symbol, a clean Roman numeral \"X\" is positioned. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:54:49.838Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 2 Mana to teleport to an empty space you can see within 30 ft. A silent copy of you stays where you stood until the start of your next turn. You are Hidden until the start of your next turn or until you attack.",
+  "xpCost": 12,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "unseen-operator",
+      "referenceId": "019effd6-745c-77b4-811f-fb4c55ba97ac",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You slip away and leave a copy of yourself behind.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "decoy-silhouette",
+      "referenceId": "019effd6-63d9-7cb8-8d11-364f42f0d6a2",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

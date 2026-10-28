@@ -1,0 +1,34 @@
+{
+  "$craft": {
+    "referenceId": "019edd4d-ce91-7a54-920e-257c9a5487dc"
+  },
+  "name": "Hex of Embers",
+  "tags": [
+    "combat",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/9e307f7a-0422-4c58-b13b-f391af238134",
+    "generation": {
+      "prompt": "A stylized graphic representation of the \"Hex of Embers\" magic ability. The composition features a singular, aggressive arcane sigil shaped like a stylized flame intertwined with a jagged hex-bolt, centered in the frame. The symbol is rendered in a solid indigo-violet, evoking a fusion of dark mana and intense heat. The background is a stark, near-black void, creating a sharp, minimalist contrast. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:32:11.057Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Finesse Save or Burning until the end of its next turn, 30 ft range.",
+  "xpCost": 4,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "lasting-hex-of-embers",
+      "referenceId": "019edd4d-db83-7ca4-ab40-119942ad9520",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Hex of Embers: a Mana-powered feat. Finesse Save or Burning until the end of its next turn, 30 ft range. Costs 1 Mana per use.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

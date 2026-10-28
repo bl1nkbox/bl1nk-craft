@@ -1,0 +1,16 @@
+{
+  "name": "Hardened Chassis",
+  "rank": "F",
+  "effect": "+1 Defense",
+  "featRank": 0.15,
+  "upgradesTo": [],
+  "description": "The subject's skeleton is sleeved in alloy. Blows that should break bone ring off metal instead.",
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 1,
+  "finesseIncrease": 0
+}

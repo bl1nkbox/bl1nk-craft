@@ -1,0 +1,37 @@
+{
+  "name": "Power Spread (2 targets)",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/f5093dab-e1db-407b-9ddf-16b27849a5fc",
+    "generation": {
+      "prompt": "A minimalist vector icon representing a powerful melee strike. The composition features a stylized, centered silhouette of two symmetrical shockwaves or impact arcs radiating outward from a central point of collision, symbolizing a wide-reaching physical blow that knocks back two opponents. The design uses only two colors: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "3 Physical damage, up to 2 targets, melee, attack roll. Targets hit must pass a Might Save or be knocked back 5 ft.",
+  "xpCost": 6,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "power-spread-3-targets",
+      "referenceId": "019edd29-786b-7868-96b2-7511887cc7b0",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Power Spread (2 targets): a Stamina-powered feat. 3 Physical damage, up to 2 targets, melee, attack roll. Targets hit must pass a Might Save or be knocked back 5 ft. Costs 3 Stamina per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "power-strike-ii",
+      "referenceId": "019edd27-be63-704c-af78-63bb9a915d5a",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

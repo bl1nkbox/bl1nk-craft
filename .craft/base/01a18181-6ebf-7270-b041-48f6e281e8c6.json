@@ -1,0 +1,38 @@
+{
+  "name": "Piercing Shot II",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/49e9ab5c-ae7f-4073-abcf-a8e9f4c5d783",
+    "generation": {
+      "prompt": "A bold graphic symbol representing a \"Piercing Shot,\" featuring a sharp, stylized arrow head or projectile bursting through a central point with explosive, jagged shards radiating outward. Below the symbol, a large Roman numeral \"II\" is centered. The entire composition is enclosed within a stylized, weathered red square outline, set against a solid black background. High contrast, dynamic composition. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-08-06T17:38:08.367Z"
+    }
+  },
+  "range": "45 ft",
+  "effect": "3 Physical damage, 45 ft range, attack roll.",
+  "xpCost": 6,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "piercing-shot-iii",
+      "referenceId": "019fd804-9421-772e-87d5-a77f54148372",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "piercing-shot-spread-2-targets",
+      "referenceId": "019fd804-9421-772e-87d5-ad7f4cf80f2c",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Piercing Shot II: a Stamina-powered feat. 3 Physical damage, 45 ft range, attack roll. Costs 3 Stamina per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "piercing-shot-i",
+      "referenceId": "019fd804-9421-772e-87d5-9c62f6bd4c71",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

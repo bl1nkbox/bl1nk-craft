@@ -1,0 +1,5 @@
+{
+  "content": "When the environment threatens harm, set fair stakes and wait for rolls.\n\n1. Set a damage amount or call for a save (DC 8 is typical). Falling ≈ 1 damage per 10 ft.\n2. Apply conditions where they fit (Burning, Prone).\n3. Wait for any required roll before narrating the result.\n\nexception: clever preparation reduces or avoids the harm — reward it.\n",
+  "name": "Hazard, falling, drowning, fire, or environmental damage",
+  "description": "Trigger: Hazard, falling, drowning, fire, hunger, environmental damage"
+}

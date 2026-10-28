@@ -1,0 +1,416 @@
+{
+  "fileTypeId": "01a18184-9697-7020-856f-a6fa0d70574f",
+  "slug": "game",
+  "name": "Game",
+  "contentType": "json",
+  "designation": null,
+  "schemaHash": "78f62ad9-3689-eb40-f2bf-8f7715549241",
+  "schema": {
+    "type": "object",
+    "required": [
+      "name"
+    ],
+    "properties": {
+      "deck": {
+        "type": "string",
+        "title": "Deck",
+        "referencedFileTypeSlug": "deck"
+      },
+      "name": {
+        "type": "string",
+        "title": "Name",
+        "minLength": 1
+      },
+      "image": {
+        "type": "object",
+        "title": "Image",
+        "format": "image",
+        "properties": {
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "focalPoint": {
+            "type": "object",
+            "properties": {
+              "x": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              },
+              "y": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              }
+            }
+          },
+          "generation": {
+            "type": "object",
+            "properties": {
+              "error": {
+                "type": "string"
+              },
+              "prompt": {
+                "type": "string"
+              },
+              "status": {
+                "enum": [
+                  "generating",
+                  "success",
+                  "error"
+                ],
+                "type": "string"
+              },
+              "startedAt": {
+                "type": "string"
+              },
+              "finishedAt": {
+                "type": "string"
+              }
+            }
+          },
+          "overlayUrl": {
+            "type": "string",
+            "format": "uri"
+          }
+        }
+      },
+      "rules": {
+        "type": "string",
+        "title": "Rules",
+        "format": "textarea"
+      },
+      "gameType": {
+        "enum": [
+          "Card Game",
+          "Dice Game",
+          "Table Game",
+          "Mixed"
+        ],
+        "type": "string",
+        "title": "Game Type"
+      },
+      "deckCount": {
+        "type": "number",
+        "title": "Number of Decks",
+        "default": 1,
+        "minimum": 1
+      },
+      "objective": {
+        "type": "string",
+        "title": "Objective"
+      },
+      "turnOrder": {
+        "type": "string",
+        "title": "Turn Order"
+      },
+      "components": {
+        "type": "string",
+        "title": "Components"
+      },
+      "maxPlayers": {
+        "type": "number",
+        "title": "Max Players",
+        "minimum": 1
+      },
+      "minPlayers": {
+        "type": "number",
+        "title": "Min Players",
+        "minimum": 1
+      },
+      "description": {
+        "type": "string",
+        "title": "Description",
+        "format": "textarea"
+      },
+      "tableLayout": {
+        "enum": [
+          "Blackjack",
+          "Poker",
+          "Roulette",
+          "Craps",
+          "Liar's Dice",
+          "Custom"
+        ],
+        "type": "string",
+        "title": "Table Layout"
+      },
+      "bettingMechanics": {
+        "type": "string",
+        "title": "Betting Mechanics"
+      }
+    }
+  },
+  "layout": {
+    "root": "page",
+    "elements": {
+      "body": {
+        "type": "Card",
+        "props": {
+          "centered": false,
+          "maxWidth": "full"
+        },
+        "children": [
+          "body-stack"
+        ]
+      },
+      "hero": {
+        "type": "ImageHeader",
+        "props": {
+          "src": {
+            "$state": "/image"
+          },
+          "title": {
+            "$state": "/name"
+          },
+          "subtitle": {
+            "$state": "/objective"
+          },
+          "aspectRatio": "video"
+        },
+        "children": []
+      },
+      "page": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "direction": "vertical"
+        },
+        "children": [
+          "hero",
+          "description-text",
+          "body"
+        ]
+      },
+      "body-stack": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "info-fields",
+          "objective-section",
+          "rules-section",
+          "mechanics-section",
+          "resources-section"
+        ]
+      },
+      "rules-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/rules"
+          }
+        },
+        "children": []
+      },
+      "deck-select": {
+        "type": "Select",
+        "props": {
+          "label": "Deck",
+          "value": {
+            "$state": "/deck"
+          },
+          "fileTypeSlug": "deck"
+        },
+        "children": []
+      },
+      "info-fields": {
+        "type": "FieldList",
+        "props": {
+          "items": [
+            [
+              "Game Type",
+              {
+                "$state": "/gameType"
+              }
+            ],
+            [
+              "Table Layout",
+              {
+                "$state": "/tableLayout"
+              }
+            ]
+          ]
+        },
+        "visible": {
+          "$or": [
+            {
+              "$state": "/gameType"
+            },
+            {
+              "$state": "/tableLayout"
+            }
+          ]
+        },
+        "children": []
+      },
+      "rules-heading": {
+        "type": "Heading",
+        "props": {
+          "text": "Rules",
+          "level": "h3"
+        },
+        "children": []
+      },
+      "rules-section": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "direction": "vertical"
+        },
+        "visible": {
+          "$state": "/rules"
+        },
+        "children": [
+          "rules-heading",
+          "rules-text"
+        ]
+      },
+      "objective-text": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$state": "/objective"
+          },
+          "variant": "body"
+        },
+        "children": []
+      },
+      "description-text": {
+        "type": "Markdown",
+        "props": {
+          "color": null,
+          "content": {
+            "$state": "/description"
+          }
+        },
+        "visible": {
+          "$state": "/description"
+        },
+        "children": []
+      },
+      "mechanics-fields": {
+        "type": "FieldList",
+        "props": {
+          "items": [
+            [
+              "Turn Order",
+              {
+                "$state": "/turnOrder"
+              }
+            ],
+            [
+              "Betting",
+              {
+                "$state": "/bettingMechanics"
+              }
+            ],
+            [
+              "Min Players",
+              {
+                "$state": "/minPlayers"
+              }
+            ],
+            [
+              "Max Players",
+              {
+                "$state": "/maxPlayers"
+              }
+            ],
+            [
+              "Components",
+              {
+                "$state": "/components"
+              }
+            ]
+          ]
+        },
+        "children": []
+      },
+      "resources-fields": {
+        "type": "FieldList",
+        "props": {
+          "items": [
+            [
+              "Decks Used",
+              {
+                "$state": "/deckCount"
+              }
+            ]
+          ]
+        },
+        "children": []
+      },
+      "mechanics-heading": {
+        "type": "Heading",
+        "props": {
+          "text": "Game Mechanics",
+          "level": "h3"
+        },
+        "children": []
+      },
+      "mechanics-section": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "direction": "vertical"
+        },
+        "children": [
+          "mechanics-heading",
+          "mechanics-fields"
+        ]
+      },
+      "objective-heading": {
+        "type": "Heading",
+        "props": {
+          "text": "Objective",
+          "level": "h3"
+        },
+        "children": []
+      },
+      "objective-section": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "direction": "vertical"
+        },
+        "visible": {
+          "$state": "/objective"
+        },
+        "children": [
+          "objective-heading",
+          "objective-text"
+        ]
+      },
+      "resources-heading": {
+        "type": "Heading",
+        "props": {
+          "text": "Resources",
+          "level": "h3"
+        },
+        "children": []
+      },
+      "resources-section": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "direction": "vertical"
+        },
+        "visible": {
+          "$state": "/deck"
+        },
+        "children": [
+          "resources-heading",
+          "deck-select",
+          "resources-fields"
+        ]
+      }
+    }
+  },
+  "imageStyleInstructions": null,
+  "showCoverImage": true,
+  "creationFlow": null
+}

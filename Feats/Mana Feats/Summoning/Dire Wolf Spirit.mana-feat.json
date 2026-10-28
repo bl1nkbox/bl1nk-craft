@@ -1,0 +1,41 @@
+{
+  "$craft": {
+    "referenceId": "c0dca556-1058-45f4-b0e2-7db5cf4e2a23"
+  },
+  "name": "Dire Wolf Spirit",
+  "tags": [
+    "summoning",
+    "summoning",
+    "summon"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/d31faec9-df8b-45b9-871c-9999e69cefaa",
+    "generation": {
+      "prompt": "Flat vector icon of three stylized dire wolf spirits in a dynamic pack formation, captured in bold simple shapes and a lineless design. The composition features the wolves in mid-pounce and snarling profiles to evoke speed and aggression. High contrast two-tone palette: solid indigo-violet symbols set against a stark, near-black background. Flat color only, no gradients, no glow, no shading. Minimalist geometric representation of spectral canines. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Summon 3 Summon Rank II dire wolf spirits within 30 ft for 1 minute. Each one uses the Dire Wolf Spirit creature file. They act on your turn and do what you tell them.",
+  "xpCost": 32,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "spectral-guardian",
+      "referenceId": "21ccbf46-38ed-4072-8a40-ee7216c4ff63",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You summon a pack of three dire wolf spirits, fast fighters that knock things down.",
+  "resourceCost": 9,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "shadow-mastiff",
+      "referenceId": "a75cda0d-3cc2-48b3-b41d-b6f2bd13e0a9",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

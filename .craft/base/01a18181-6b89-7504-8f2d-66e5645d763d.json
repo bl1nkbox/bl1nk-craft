@@ -1,0 +1,57 @@
+{
+  "name": "Brutal Strike II",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/2020faf7-48af-492c-850c-dfe59dc08551",
+    "generation": {
+      "prompt": "A powerful, stylized vector icon depicting a heavy melee weapon, such as a warhammer or massive axe, colliding with a shattering shield. The composition captures the moment of impact with sharp, explosive shards radiating outward to symbolize a crushing blow. The design uses a two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "3 Physical damage, melee, attack roll. On hit, Might Save or the target has Disadvantage on its next attack before the end of its next turn.",
+  "xpCost": 4,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "brutal-strike-iii",
+      "referenceId": "019edd28-5377-7264-a801-db4fc736ffb4",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "brutal-throw",
+      "referenceId": "019edd28-cd1d-75f4-8516-1dc3278273a7",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "brutal-spread-2-targets",
+      "referenceId": "019edd29-bd4e-76c0-a398-ae36b634ffa7",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "brutal-burst-10-ft-cube",
+      "referenceId": "019edd2a-2c5f-7ea0-b800-7a02e1689583",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "brutal-charge-30-ft-line",
+      "referenceId": "019edd2a-7642-727c-9748-b04ddd402543",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Brutal Strike II: a Stamina-powered feat. 3 Physical damage, melee, attack roll. On hit, Might Save or the target has Disadvantage on its next attack before the end of its next turn. Costs 3 Stamina per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "brutal-strike-i",
+      "referenceId": "019edd28-44a2-7354-b7d5-aae062cabd3d",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

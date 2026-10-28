@@ -1,0 +1,38 @@
+{
+  "name": "Shadow Mastiff",
+  "tags": [
+    "summoning",
+    "summoning",
+    "summon"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/449cac38-e36f-47b0-bea0-f7356ecb4493",
+    "generation": {
+      "prompt": "Flat vector icon of two stylized shadow mastiffs prowling in tandem, depicted as bold, lineless silhouettes with sharp angles and predatory postures. The composition features the two hounds mirrored or overlapping to emphasize a pack hunting dynamic. High contrast, two-tone palette consisting of a solid indigo-violet symbol set against a near-black background. Flat colors only, no gradients, no glow, no shading. Simple geometric shapes, minimalist aesthetic, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Summon 2 Summon Rank II shadow mastiffs within 30 ft for 1 minute. Each one uses the Shadow Mastiff creature file. They act on your turn and do what you tell them.",
+  "xpCost": 24,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "dire-wolf-spirit",
+      "referenceId": "c0dca556-1058-45f4-b0e2-7db5cf4e2a23",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You summon a pair of shadow mastiffs that hunt together and bring things down.",
+  "resourceCost": 7,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "spectral-warrior",
+      "referenceId": "23fd26db-a08a-442c-bff3-5f166a3fb86a",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

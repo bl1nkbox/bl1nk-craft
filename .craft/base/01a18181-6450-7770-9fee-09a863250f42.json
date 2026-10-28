@@ -1,0 +1,32 @@
+{
+  "name": "Temporal Cataclysm",
+  "tags": [
+    "chronokinesis",
+    "time",
+    "area"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/aa79567b-7615-43a0-978e-e34df51f1fcb",
+    "generation": {
+      "prompt": "Flat vector icon of a Temporal Cataclysm, depicting a stylized shockwave of shattered clock faces and fractured geometric shards erupting forward in a wide cone. Bold simple shapes, lineless composition, high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist representation of broken time. no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "5 Magic damage, 30 ft cone, placed with its edge within 5 ft of you, Wit Save, half damage on a successful save. Targets that fail are also Restrained and Stunned until the end of their next turn.",
+  "xpCost": 52,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You send a wave of broken time across everything in front of you.",
+  "resourceCost": 7,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "temporal-vortex",
+      "referenceId": "8c258b00-d09f-4875-b73b-e918e0e5e53a",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

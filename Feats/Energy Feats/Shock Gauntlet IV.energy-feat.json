@@ -1,0 +1,41 @@
+{
+  "$craft": {
+    "referenceId": "019fd804-9420-7236-afbb-4b997962ed5a"
+  },
+  "name": "Shock Gauntlet IV",
+  "tags": [
+    "combat",
+    "melee",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/f76e0f60-20bf-4928-a4d2-f0126290abae",
+    "generation": {
+      "prompt": "A flat vector icon of a high-tech armored gauntlet clenched in a powerful fist, radiating sharp, jagged lightning bolts from the knuckles. The design is minimalist and symmetrical, focusing on the silhouette of the futuristic plating and the energy discharge. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "5 Lightning damage, melee, attack roll. On hit, Might Save or the target is Shocked until the start of your next turn.",
+  "xpCost": 23,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "shock-gauntlet-v",
+      "referenceId": "019fd804-9420-7236-afbb-5725dbd8d9ec",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Shock Gauntlet IV: an Energy-powered feat. 5 Lightning damage, melee, attack roll. On hit, Might Save or the target is Shocked until the start of your next turn. Costs 5 Energy per use.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "shock-gauntlet-iii",
+      "referenceId": "019fd804-9420-7236-afbb-44ae6ee5467f",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

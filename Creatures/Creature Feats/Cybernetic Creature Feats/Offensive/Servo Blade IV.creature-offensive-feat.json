@@ -1,0 +1,30 @@
+{
+  "$craft": {
+    "referenceId": "019f5e5f-0039-746e-9411-0121883b3c15"
+  },
+  "name": "Servo Blade IV",
+  "rank": "B",
+  "effect": "+2 Might",
+  "featRank": 0.25,
+  "upgradesTo": [
+    {
+      "slug": "servo-blade-v",
+      "referenceId": "019f5e5f-0039-746e-9411-044248ed254e",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ],
+  "description": "A monofilament blade mounted on a powered servo arm — Center's standard melee conversion. Higher marks cut deep enough to leave wounds that will not close.",
+  "witIncrease": 0,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, 1 target within 5 ft, 2d6+Might to hit, 4 Physical damage; on hit, target is Bleeding (Might save vs 10 ends).",
+  "mightIncrease": 2,
+  "prerequisites": [
+    {
+      "slug": "servo-blade-iii",
+      "referenceId": "019f5e5f-0039-746e-9410-fe225f3c5a91",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ],
+  "healthIncrease": 0,
+  "finesseIncrease": 0
+}

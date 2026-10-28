@@ -1,0 +1,19 @@
+{
+  "$craft": {
+    "referenceId": "019f5dbe-1181-7040-98d4-524103685048"
+  },
+  "name": "Fates",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/1b5cdb2f-15bd-40c5-bd5a-634933d73569/images/b1440079-e856-4b21-a8f9-219fa258ce43",
+    "focalPoint": {
+      "x": 0.5077800432928561,
+      "y": 0.24726194478481603
+    },
+    "generation": {
+      "prompt": "A high-detail character illustration of a mystical Weaver of Fate, depicted in a style of crisp black ink linework with soft, layered watercolor textures. The figure is an ethereal being draped in shimmering, translucent silks that blend into the background. They are captured in a graceful, focused pose, their fingers delicately plucking and reweaving glowing, golden threads of reality that spiral around them like a cosmic loom. Around the character, fragments of broken mirrors and floating clockwork gears drift in a void, symbolizing erased events and rewritten timelines. The color palette features deep indigo and violet shadows contrasted by vibrant gold and iridescent silver highlights. Soft drop shadows provide depth, with the character emerging from a haze of celestial stardust. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-13T23:15:56.174Z"
+    }
+  },
+  "description": "Reality's fabric unravels and spins anew, allowing you to avoid or erase one event as if it never happened. You can use the card's magic as soon as you draw the card or at any other time before you die."
+}

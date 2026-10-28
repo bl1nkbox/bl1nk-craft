@@ -1,0 +1,32 @@
+{
+  "name": "Wraith Soldier",
+  "rank": {
+    "slug": "summon-rank-ii",
+    "referenceId": "019f294a-6e81-700c-ae4e-c0ecdbd45706",
+    "fileTypeSlug": "creature-rank"
+  },
+  "tags": [
+    "summoned"
+  ],
+  "rawWit": 0,
+  "rawMight": -1,
+  "rawFinesse": 0,
+  "description": "A wraith raised from a large corpse. It fights with a weapon and holds up well against conditions. It is summoned by the Arise (Wraith Soldier) feat.",
+  "utilityFeat": [],
+  "rawHealthMax": 0,
+  "currentHealth": 10,
+  "defensiveFeat": [
+    {
+      "slug": "hardy-ii",
+      "referenceId": "019ee2cb-ae4d-7664-b01c-917095ccc73d",
+      "fileTypeSlug": "creature-defensive-feat"
+    }
+  ],
+  "offensiveFeat": [
+    {
+      "slug": "weapon-strike-ii",
+      "referenceId": "019f5e5f-0039-746e-9411-da14d9e44d15",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ]
+}

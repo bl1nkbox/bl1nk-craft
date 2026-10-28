@@ -1,0 +1,23 @@
+{
+  "$craft": {
+    "referenceId": "019ee2d2-0404-7730-8be9-2a4e2c99529e"
+  },
+  "name": "Skittish",
+  "rank": "F",
+  "effect": "+1 Finesse; +5 ft to its Move",
+  "featRank": 0.1,
+  "moveBonus": 5,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 1,
+  "vulnerabilities": []
+}

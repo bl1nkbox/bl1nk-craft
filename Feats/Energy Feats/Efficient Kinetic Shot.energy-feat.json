@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "019edd56-8504-702c-be8a-a9fde039b782"
+  },
+  "name": "Efficient Kinetic Shot",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/08a54d41-c9bd-4a5c-9aeb-97e3055ccb7a",
+    "generation": {
+      "prompt": "A minimalist vector icon representing a kinetic energy blast. The composition features a stylized, sharp projectile or energy bolt streaking horizontally, leaving a trail of geometric shockwaves that suggest powerful impact and knockback. The design is centered and symmetrical, utilizing a two-tone palette of solid indigo-violet on a near-black background. No glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "3 Physical damage, 30 ft range, attack roll. On hit, Might Save or the target is knocked Prone until the end of its next turn.",
+  "xpCost": 17,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Efficient Kinetic Shot: an Energy-powered feat. 3 Physical damage, 30 ft range, attack roll. On hit, Might Save or the target is knocked Prone until the end of its next turn. Costs 0 Energy per use.",
+  "resourceCost": 0,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "kinetic-shot-iii",
+      "referenceId": "019edd53-2d6b-7144-8bfb-e56f680ffc39",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

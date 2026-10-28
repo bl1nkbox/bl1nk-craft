@@ -1,0 +1,31 @@
+{
+  "name": "Field of Wounds",
+  "tags": [
+    "combat",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/2862ce02-bbec-42ad-a5e1-8547ed2114bb",
+    "generation": {
+      "prompt": "A minimalist, abstract representation of the \"Field of Wounds\" ability. A central, jagged energy burst radiating outward into sharp, blade-like shards and crystalline splinters, evoking a sense of sudden laceration and area-of-effect combat. The composition is a symmetrical, explosive burst centered on a void. Pure indigo-violet symbol on a near-black background, flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Might Save or Bleeding until the end of its next turn, 30 ft range.",
+  "xpCost": 4,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "lasting-field-of-wounds",
+      "referenceId": "019edd55-c1b0-7844-b0b6-e0f15a140840",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Field of Wounds: an Energy-powered feat. Might Save or Bleeding until the end of its next turn, 30 ft range. Costs 1 Energy per use.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Energy"
+}

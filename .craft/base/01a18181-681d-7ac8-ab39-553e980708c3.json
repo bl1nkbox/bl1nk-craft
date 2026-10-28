@@ -1,0 +1,15 @@
+{
+  "name": "Soulfire Burst",
+  "rank": "A",
+  "effect": "+2 Wit",
+  "featRank": 0.3,
+  "upgradesTo": [],
+  "description": "Pale flame that burns the self rather than the skin. It casts no heat and leaves armor untouched over the wound.",
+  "witIncrease": 2,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, 15-ft radius within 40 ft, each creature saves vs 11 for half, 5 Fire damage; this damage cannot be reduced.",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "finesseIncrease": 0
+}

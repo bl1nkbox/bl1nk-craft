@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "019edd54-fba5-706c-a0b9-ea1680099776"
+  },
+  "name": "Shock Stunned Shot II",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/8927fb2b-7a79-4eb9-86f0-1e3a60f24ac7",
+    "generation": {
+      "prompt": "A minimalist vector icon representing a high-voltage electrical discharge. The composition features a stylized, jagged lightning bolt striking downward, emanating from a geometric circular core, symbolizing a precise ranged energy shot. The design is centered and symmetrical, using only a solid indigo-violet for the symbol against a deep, near-black background. No glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Lightning damage, 30 ft range, attack roll. On hit applies Stunned until the end of its next turn.",
+  "xpCost": 9,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Shock Stunned Shot II: an Energy-powered feat. 2 Lightning damage, 30 ft range, attack roll. On hit applies Stunned until the end of its next turn. Costs 3 Energy per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "shock-stunned-shot-i",
+      "referenceId": "019edd54-ede4-7538-bf98-9b89c2bc5a2f",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

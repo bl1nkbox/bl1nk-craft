@@ -1,0 +1,32 @@
+{
+  "name": "Solar Flare",
+  "tags": [
+    "photomancy",
+    "light",
+    "area"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/124d1832-b146-441a-8f0c-afe05664316c",
+    "generation": {
+      "prompt": "Flat vector icon of a Solar Flare, depicting a stylized, explosive burst of solar energy. The composition features a central radiating sun symbol with bold, jagged rays extending outward in a symmetrical, geometric explosion. Lineless design using bold simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist graphic representation of a magical light burst. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "4 Fire damage, 25 ft cube, 30 ft range, Finesse Save, half damage on a successful save. Targets that fail are also Stunned until the end of their next turn.",
+  "xpCost": 45,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You set off a burst of solar energy at a point you choose.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "blinding-nova",
+      "referenceId": "8695c6e6-9bc6-4e4d-b907-08efd96a7260",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

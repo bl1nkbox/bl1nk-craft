@@ -1,0 +1,27 @@
+{
+  "name": "Repair V",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/f606d5f1-0287-4756-abe3-ae6a2ffa12dc",
+    "generation": {
+      "prompt": "A bold graphic symbol representing mechanical repair and restoration, featuring a stylized wrench and a glowing energy spark intersecting in a dynamic, explosive composition. The symbol is centered within a weathered, olive green square frame. Below the symbol, the Roman numeral \"V\" is integrated into the bottom edge of the frame. The entire composition is set against a solid, deep black background, creating a high-contrast, iconic emblem. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T19:10:34.291Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Restore 10 Health, 30 ft range.",
+  "xpCost": 47,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Repair V: an Energy-powered feat. Restore 10 Health, 30 ft range. Costs 5 Energy per use.",
+  "resourceCost": 5,
+  "actionEconomy": "2 Actions",
+  "prerequisites": [
+    {
+      "slug": "repair-iv",
+      "referenceId": "019edd55-dc68-76e8-ab2c-9dd74d3b1eb1",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

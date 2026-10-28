@@ -1,0 +1,38 @@
+{
+  "name": "Ramming Shockwave",
+  "tags": [
+    "enhanced-durability",
+    "durability",
+    "area"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/a3c199c5-531d-46a3-8b57-1d8cb81cf55b",
+    "generation": {
+      "prompt": "A flat vector icon of a powerful shockwave erupting from a central point. The design features bold, simple shapes depicting concentric, jagged rings of kinetic energy expanding outward in a symmetrical blast pattern. High contrast, lineless composition. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist geometric style. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "4 Physical damage, 20 ft cube, 30 ft range, Might Save, half damage on a successful save. Targets that fail are also Prone until the end of their next turn.",
+  "xpCost": 46,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "concussive-eruption",
+      "referenceId": "05118e25-ab9f-49dd-976c-b6ecad2a54dc",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "You send a shockwave out to a point at distance.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "forceful-repulsion",
+      "referenceId": "835cfacc-5e51-4255-8430-21845560e59f",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

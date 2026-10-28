@@ -1,0 +1,29 @@
+{
+  "$craft": {
+    "referenceId": "1ca241ad-6fbf-4eda-b210-4cb4022a2fe7"
+  },
+  "name": "Powerful Charge",
+  "tags": [
+    "enhanced-strength",
+    "strength",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/b8843086-84bf-4f31-ab93-e43e7e8384bd",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized, powerful humanoid silhouette in a dynamic charging pose, leaning forward with a trailing motion line to indicate high-velocity movement. The figure is depicted as a bold, simple shape crashing into a series of smaller, tilted geometric shapes representing knocked-over opponents. Lineless design, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "2 Physical damage, 20 ft line, placed with its edge within 5 ft of you, Might Save, half damage on a successful save. Targets that fail are also Prone until the end of their next turn.",
+  "xpCost": 20,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You run straight down a line and everything in it is knocked flat.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

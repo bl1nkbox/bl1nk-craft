@@ -1,0 +1,37 @@
+{
+  "name": "Guided Strike",
+  "tags": [
+    "combat",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/0129b149-49a9-4bdb-9283-9eff2182b090",
+    "generation": {
+      "prompt": "A minimalist symbolic representation of \"Guided Strike.\" The composition features a stylized, sharp arrowhead or a precise magical needle piercing through a circular target ring, symbolizing accuracy and tactical support. The imagery is abstract and centered, utilizing a strong geometric layout to convey direction and force. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat vector icon, lineless, bold simple shapes, high contrast, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:32:11.057Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 1 Mana to give one ally within 30ft +2 on attack rolls until the start of your next turn.",
+  "xpCost": 6,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "exploit-opening",
+      "referenceId": "019effdc-ac49-7be4-bb95-c2c06b908dde",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Magic that guides an ally's aim.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "tactical-spark",
+      "referenceId": "019effdc-9484-7ad8-9470-1481e997fb29",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

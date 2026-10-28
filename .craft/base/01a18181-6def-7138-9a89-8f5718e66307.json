@@ -1,0 +1,5 @@
+{
+  "content": "When a check is called for, read the value from the character file and prompt the roll.\n\n1. Find the matching field: `might`, `finesse`, or `wit` for attributes, the named skill field (e.g. `stealth`, `awareness`), or `initiative`. Influence checks use `influenceLie`, `influencePersuade`, or `influenceIntimidate`, whichever fits.\n2. Prompt a roll of 2d6 + that value and wait for the result.\n\nexception: never use `rawMight`, `rawFinesse`, or `rawWit` — only the final calculated fields.\n",
+  "name": "A character rolls a skill, attribute, initiative, or other check.",
+  "description": ""
+}

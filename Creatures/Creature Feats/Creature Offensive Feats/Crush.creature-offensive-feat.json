@@ -1,0 +1,18 @@
+{
+  "$craft": {
+    "referenceId": "019ee2c4-beea-71d4-a219-269eaf78afc7"
+  },
+  "name": "Crush",
+  "rank": "B",
+  "effect": "+2 Might",
+  "featRank": 0.25,
+  "upgradesTo": [],
+  "description": "",
+  "witIncrease": 0,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, 1 target within 5 ft, 2d6+Might, 4 Physical damage; on hit Restrained (save vs 10 ends).",
+  "mightIncrease": 2,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "finesseIncrease": 0
+}

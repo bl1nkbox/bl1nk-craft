@@ -1,0 +1,41 @@
+{
+  "$craft": {
+    "referenceId": "c3317242-b0f8-45ca-8ff4-ece74eae3ba9"
+  },
+  "name": "Predictive Analysis",
+  "tags": [
+    "tactical-equipment",
+    "equipment",
+    "tactics"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/5edc7a1f-5c68-4cff-ae5b-36630924ec6f",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized digital eye overlaid with a geometric target reticle and interconnected data nodes, representing predictive combat analysis. Lineless design using bold simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:19:57.344Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain +2 Defense and +1 on attack rolls.",
+  "xpCost": 16,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "contingency-protocol",
+      "referenceId": "e35286df-7f49-4224-aa9d-b00d50428b45",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Your gear reads enemy movement and tells you what is next.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "calculated-strike",
+      "referenceId": "639ca75e-9031-4a6d-9f83-640e452ac51b",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

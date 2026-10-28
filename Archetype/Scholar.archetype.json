@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "019ee1ad-bfaa-7150-88b5-0f3e5c2d83b7"
+  },
+  "name": "Scholar",
+  "genre": "Universal",
+  "rarity": "Common",
+  "playsLike": "You have read more than anyone you know. You know how things work and you teach your allies on the spot.\n\nStarting feats: Coached Attempt and Library Mind.\n\nThis archetype uses the Monster Scholar and Wit Training branches.",
+  "description": "Scholars spend their lives with books, records and teachers. They know history, languages and the dangers others have faced before.",
+  "lieIncrease": 0,
+  "witIncrease": 1,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "coached-attempt",
+      "referenceId": "01a0dcf4-8db3-70e6-abd6-4ed6beec6292",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "library-mind",
+      "referenceId": "01a0dcf4-8db3-70e6-abd6-53ed91c82e63",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Wit, +5 Health, +1 Wit Save, +1 Awareness, +3 Knowledge, +1 Resolve",
+  "energyIncrease": 0,
+  "healthIncrease": 5,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 1,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 1,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 1,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 3,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

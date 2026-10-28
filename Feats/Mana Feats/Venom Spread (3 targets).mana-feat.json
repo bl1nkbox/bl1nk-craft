@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "019edd4b-7e29-7554-a0f2-fc6612d528cd"
+  },
+  "name": "Venom Spread (3 targets)",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/d1e19cdc-3128-458f-852e-8316c1200a40",
+    "generation": {
+      "prompt": "A stylized vector icon representing a magical venom attack. The composition features three sharp, jagged droplets of liquid poison erupting outward from a central point in a radial spread. The shapes are aggressive and symmetrical, suggesting a rapid burst of toxicity. The image is a two-tone palette consisting solely of a solid indigo-violet symbol set against a stark, near-black background. No glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:33:55.824Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Poison damage, up to 3 targets, 30 ft range, attack roll. Targets hit must pass a Might Save or be Poisoned until the end of their next turn.",
+  "xpCost": 11,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Venom Spread (3 targets): a Mana-powered feat. 2 Poison damage, up to 3 targets, 30 ft range, attack roll. Targets hit must pass a Might Save or be Poisoned until the end of their next turn. Costs 2 Mana per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "venom-spread-2-targets",
+      "referenceId": "019edd4b-7434-70b0-937b-d9e7b4044b97",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

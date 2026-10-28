@@ -1,0 +1,41 @@
+{
+  "$craft": {
+    "referenceId": "f927edf9-1afd-413e-9499-61f4b9afd877"
+  },
+  "name": "Greater Warp",
+  "tags": [
+    "spatial-manipulation",
+    "space",
+    "utility"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/045792af-3751-4612-adcc-3b699baa60af",
+    "generation": {
+      "prompt": "A flat vector icon of a spatial rift, depicting a sharp, stylized tear in reality. The composition features a bold, vertical jagged aperture with fragmented geometric shards spiraling outward to suggest a dimensional breach. Lineless design with bold, simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shadows. no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Open a portal 10 ft wide to a place you have been within 100 miles. It stays open for 1 minute and anyone can walk through it in either direction.",
+  "xpCost": 16,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "planar-gateway",
+      "referenceId": "b0434a4c-b6db-46a1-88fb-5b417df8e4ed",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You open a portal to somewhere very far away.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "minor-rift",
+      "referenceId": "a14e31f6-da30-40a2-8541-9bd9b8e47c96",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

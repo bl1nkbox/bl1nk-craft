@@ -1,0 +1,32 @@
+{
+  "name": "Ensnare VI",
+  "rank": "S",
+  "effect": "Restrain a target",
+  "featRank": 0.65,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [
+    {
+      "slug": "ensnare-vii",
+      "referenceId": "019ee2d0-628b-731c-8ede-4a58e96359bd",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "description": "",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, 1 target within 20 ft saves vs 12 or Restrained until it frees itself (1 Action).",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "ensnare-v",
+      "referenceId": "019ee2cf-8a56-71d4-ae8f-4147f1b53fd6",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

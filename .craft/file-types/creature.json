@@ -1,0 +1,1236 @@
+{
+  "fileTypeId": "01a18181-603a-78a4-91dd-ceee460c3af6",
+  "slug": "creature",
+  "name": "Creature",
+  "contentType": "json",
+  "designation": null,
+  "schemaHash": "44c90a84-a0de-2151-b3f0-ac198df36a4e",
+  "schema": {
+    "type": "object",
+    "required": [
+      "name"
+    ],
+    "properties": {
+      "wit": {
+        "type": "number",
+        "expression": "$self.rawWit + (($self.rank?.slug ?? $self.rank)?.length > 0 ? load($self.rank)?.baseWit : 0) + sum((($self.offensiveFeat ?? []).map(e => load(e)?.witIncrease)).map(e => number(e))) + sum((($self.defensiveFeat ?? []).map(e => load(e)?.witIncrease)).map(e => number(e))) + sum((($self.utilityFeat ?? []).map(e => load(e)?.witIncrease)).map(e => number(e)))"
+      },
+      "name": {
+        "type": "string",
+        "title": "Name",
+        "minLength": 1
+      },
+      "rank": {
+        "type": "string",
+        "referencedFileTypeSlug": "creature-rank"
+      },
+      "image": {
+        "type": "object",
+        "title": "Image",
+        "format": "image",
+        "properties": {
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "focalPoint": {
+            "type": "object",
+            "properties": {
+              "x": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              },
+              "y": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              }
+            }
+          },
+          "generation": {
+            "type": "object",
+            "properties": {
+              "error": {
+                "type": "string"
+              },
+              "prompt": {
+                "type": "string"
+              },
+              "status": {
+                "enum": [
+                  "generating",
+                  "success",
+                  "error"
+                ],
+                "type": "string"
+              },
+              "startedAt": {
+                "type": "string"
+              },
+              "finishedAt": {
+                "type": "string"
+              }
+            }
+          },
+          "overlayUrl": {
+            "type": "string",
+            "format": "uri"
+          }
+        }
+      },
+      "might": {
+        "type": "number",
+        "expression": "$self.rawMight + (($self.rank?.slug ?? $self.rank)?.length > 0 ? load($self.rank)?.baseMight : 0) + sum((($self.offensiveFeat ?? []).map(e => load(e)?.mightIncrease)).map(e => number(e))) + sum((($self.defensiveFeat ?? []).map(e => load(e)?.mightIncrease)).map(e => number(e))) + sum((($self.utilityFeat ?? []).map(e => load(e)?.mightIncrease)).map(e => number(e)))"
+      },
+      "notes": {
+        "type": "string",
+        "format": "textarea"
+      },
+      "rawWit": {
+        "type": "number",
+        "default": 0
+      },
+      "actions": {
+        "type": "number",
+        "expression": "($self.rank?.slug ?? $self.rank)?.length > 0 ? load($self.rank)?.baseActions : 1"
+      },
+      "defense": {
+        "type": "number",
+        "expression": "8 + $self.finesse + sum((($self.defensiveFeat ?? []).map(e => load(e)?.defenseIncrease)).map(e => number(e))) + sum((($self.utilityFeat ?? []).map(e => load(e)?.defenseIncrease)).map(e => number(e)))"
+      },
+      "finesse": {
+        "type": "number",
+        "expression": "$self.rawFinesse + (($self.rank?.slug ?? $self.rank)?.length > 0 ? load($self.rank)?.baseFinesse : 0) + sum((($self.offensiveFeat ?? []).map(e => load(e)?.finesseIncrease)).map(e => number(e))) + sum((($self.defensiveFeat ?? []).map(e => load(e)?.finesseIncrease)).map(e => number(e))) + sum((($self.utilityFeat ?? []).map(e => load(e)?.finesseIncrease)).map(e => number(e)))"
+      },
+      "rawMight": {
+        "type": "number",
+        "default": 0
+      },
+      "maxHealth": {
+        "type": "number",
+        "expression": "$self.rawHealthMax + (($self.rank?.slug ?? $self.rank)?.length > 0 ? load($self.rank)?.baseHealth : 0) + sum((($self.offensiveFeat ?? []).map(e => load(e)?.healthIncrease)).map(e => number(e))) + sum((($self.defensiveFeat ?? []).map(e => load(e)?.healthIncrease)).map(e => number(e))) + sum((($self.utilityFeat ?? []).map(e => load(e)?.healthIncrease)).map(e => number(e)))"
+      },
+      "moveSpeed": {
+        "type": "number",
+        "expression": "(($self.rank?.slug ?? $self.rank)?.length > 0 ? load($self.rank)?.baseMove : 30) + sum((($self.utilityFeat ?? []).map(e => load(e)?.moveBonus)).map(e => number(e)))"
+      },
+      "rawFinesse": {
+        "type": "number",
+        "default": 0
+      },
+      "description": {
+        "type": "string",
+        "title": "Description",
+        "format": "textarea"
+      },
+      "utilityFeat": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "creature-utility-feat"
+        }
+      },
+      "rawHealthMax": {
+        "type": "number",
+        "default": 1
+      },
+      "currentHealth": {
+        "type": "number",
+        "default": 0
+      },
+      "defensiveFeat": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "creature-defensive-feat"
+        }
+      },
+      "offensiveFeat": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "creature-offensive-feat"
+        }
+      },
+      "Character Power": {
+        "type": "number",
+        "expression": "round((($self.maxHealth ?? 0) / 5 + ($self.wit ?? 0) / 10 + ($self.might ?? 0) / 10 + ($self.finesse ?? 0) / 10 + sum((($self.offensiveFeat ?? []).map(e => load(e)?.featRank)).map(e => number(e))) + sum((($self.defensiveFeat ?? []).map(e => load(e)?.featRank)).map(e => number(e))) + sum((($self.utilityFeat ?? []).map(e => load(e)?.featRank)).map(e => number(e))) + (($self.actions ?? 1) - 1) * (($self.actions ?? 1) - 1)) * 100) / 100"
+      },
+      "utilityFeatCount": {
+        "type": "number",
+        "expression": "($self.utilityFeat ?? []).length"
+      },
+      "defensiveFeatCount": {
+        "type": "number",
+        "expression": "($self.defensiveFeat ?? []).length"
+      },
+      "offensiveFeatCount": {
+        "type": "number",
+        "expression": "($self.offensiveFeat ?? []).length"
+      }
+    }
+  },
+  "layout": {
+    "root": "page",
+    "elements": {
+      "hero": {
+        "type": "ImageHeader",
+        "props": {
+          "src": {
+            "$state": "/image/url"
+          },
+          "title": " ",
+          "subtitle": null,
+          "className": null,
+          "aspectRatio": "video"
+        },
+        "children": []
+      },
+      "page": {
+        "type": "Stack",
+        "props": {
+          "gap": "lg",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": "rgba(8,11,20,.5)",
+          "justify": "start",
+          "rounded": "2xl",
+          "className": "min-h-screen p-4 md:p-8",
+          "direction": "vertical"
+        },
+        "children": [
+          "hero-wrap",
+          "power-strip",
+          "overview-grid",
+          "feats-grid",
+          "notes-card",
+          "raw-stats-collapsible"
+        ]
+      },
+      "ps-hp": {
+        "type": "Card",
+        "props": {
+          "title": null,
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "lg",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-3",
+          "borderColor": "#2b3a5c"
+        },
+        "children": [
+          "ps-hp-label",
+          "ps-hp-value"
+        ]
+      },
+      "cr-fin": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": "rgba(8,11,20,.5)",
+          "justify": "start",
+          "rounded": "xl",
+          "className": "p-4 border border-[#2b3a5c]",
+          "direction": "vertical"
+        },
+        "children": [
+          "cr-fin-label",
+          "cr-fin-value"
+        ]
+      },
+      "cr-wit": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": "rgba(8,11,20,.5)",
+          "justify": "start",
+          "rounded": "xl",
+          "className": "p-4 border border-[#2b3a5c]",
+          "direction": "vertical"
+        },
+        "children": [
+          "cr-wit-label",
+          "cr-wit-value"
+        ]
+      },
+      "ps-def": {
+        "type": "Card",
+        "props": {
+          "title": null,
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "lg",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-3",
+          "borderColor": "#2b3a5c"
+        },
+        "children": [
+          "ps-def-label",
+          "ps-def-value"
+        ]
+      },
+      "hero-hp": {
+        "type": "Card",
+        "props": {
+          "title": null,
+          "bgColor": "transparent",
+          "rounded": "none",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "w-full p-0",
+          "borderColor": "transparent"
+        },
+        "children": [
+          "hero-hp-bar"
+        ]
+      },
+      "ps-move": {
+        "type": "Card",
+        "props": {
+          "title": null,
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "lg",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-3",
+          "borderColor": "#2b3a5c"
+        },
+        "children": [
+          "ps-move-label",
+          "ps-move-value"
+        ]
+      },
+      "cr-might": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": "rgba(8,11,20,.5)",
+          "justify": "start",
+          "rounded": "xl",
+          "className": "p-4 border border-[#2b3a5c]",
+          "direction": "vertical"
+        },
+        "children": [
+          "cr-might-label",
+          "cr-might-value"
+        ]
+      },
+      "ps-power": {
+        "type": "Card",
+        "props": {
+          "title": null,
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "lg",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-3",
+          "borderColor": "#E8A33D"
+        },
+        "children": [
+          "ps-power-label",
+          "ps-power-value"
+        ]
+      },
+      "hero-bars": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "wrap": false,
+          "align": "end",
+          "bgColor": null,
+          "justify": "start",
+          "rounded": "none",
+          "className": "w-full",
+          "direction": "horizontal"
+        },
+        "children": [
+          "hero-hp"
+        ]
+      },
+      "hero-name": {
+        "type": "Heading",
+        "props": {
+          "text": {
+            "$state": "/name"
+          },
+          "color": "#F8F8FC",
+          "level": "h1",
+          "className": "drop-shadow-lg"
+        },
+        "children": []
+      },
+      "hero-wrap": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": null,
+          "justify": "start",
+          "rounded": "xl",
+          "className": "w-full relative group overflow-hidden rounded-xl",
+          "direction": "vertical"
+        },
+        "children": [
+          "hero",
+          "hero-overlay"
+        ]
+      },
+      "feats-grid": {
+        "type": "Grid",
+        "props": {
+          "gap": "md",
+          "bgColor": null,
+          "columns": 3,
+          "rounded": "xl",
+          "className": null
+        },
+        "children": [
+          "offensivefeat-card",
+          "defensivefeat-card",
+          "utilityfeat-card"
+        ]
+      },
+      "health-bar": {
+        "type": "Progress",
+        "props": {
+          "max": {
+            "$state": "/maxHealth"
+          },
+          "color": "#b93a4e",
+          "label": "Health",
+          "value": {
+            "$state": "/currentHealth"
+          },
+          "className": null,
+          "showValue": true,
+          "trackColor": "rgba(5,8,16,.6)"
+        },
+        "children": []
+      },
+      "notes-card": {
+        "type": "Card",
+        "props": {
+          "title": "Lore & Notes",
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "2xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#2b3a5c",
+          "description": null
+        },
+        "children": [
+          "notes-stack"
+        ]
+      },
+      "notes-text": {
+        "type": "Markdown",
+        "props": {
+          "color": "#F8F8FC",
+          "content": {
+            "$state": "/notes"
+          },
+          "className": null
+        },
+        "visible": {
+          "$state": "/notes"
+        },
+        "children": []
+      },
+      "ps-actions": {
+        "type": "Card",
+        "props": {
+          "title": null,
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "lg",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-3",
+          "borderColor": "#2b3a5c"
+        },
+        "children": [
+          "ps-actions-label",
+          "ps-actions-value"
+        ]
+      },
+      "health-card": {
+        "type": "Card",
+        "props": {
+          "title": "Creature",
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "2xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#2b3a5c",
+          "description": null
+        },
+        "children": [
+          "health-stack"
+        ]
+      },
+      "hero-bottom": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": null,
+          "justify": "start",
+          "rounded": "none",
+          "className": "absolute bottom-0 w-full z-20",
+          "direction": "vertical"
+        },
+        "children": [
+          "hero-title-block",
+          "hero-bars"
+        ]
+      },
+      "hero-hp-bar": {
+        "type": "Progress",
+        "props": {
+          "max": {
+            "$state": "/maxHealth"
+          },
+          "color": "#b93a4e",
+          "label": null,
+          "value": {
+            "$state": "/currentHealth"
+          },
+          "className": null,
+          "showValue": false,
+          "trackColor": "rgba(5,8,16,.55)"
+        },
+        "children": []
+      },
+      "notes-stack": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": null,
+          "justify": "start",
+          "rounded": "xl",
+          "className": null,
+          "direction": "vertical"
+        },
+        "children": [
+          "description-section",
+          "notes-section"
+        ]
+      },
+      "power-strip": {
+        "type": "Grid",
+        "props": {
+          "gap": "md",
+          "bgColor": null,
+          "columns": 5,
+          "rounded": "none",
+          "className": null
+        },
+        "children": [
+          "ps-power",
+          "ps-def",
+          "ps-actions",
+          "ps-move",
+          "ps-hp"
+        ]
+      },
+      "ps-hp-label": {
+        "type": "Text",
+        "props": {
+          "text": "MAX HEALTH",
+          "color": "#9CA3AF",
+          "variant": "caption",
+          "className": "tracking-widest text-center"
+        },
+        "children": []
+      },
+      "ps-hp-value": {
+        "type": "Heading",
+        "props": {
+          "text": {
+            "$state": "/maxHealth"
+          },
+          "color": "#F8F8FC",
+          "level": "h2",
+          "className": "text-center leading-none"
+        },
+        "children": []
+      },
+      "ability-card": {
+        "type": "Card",
+        "props": {
+          "title": "Core Stats",
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "2xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#2b3a5c",
+          "description": null
+        },
+        "children": [
+          "ability-stack"
+        ]
+      },
+      "cr-fin-label": {
+        "type": "Text",
+        "props": {
+          "text": "FINESSE",
+          "color": "#E8A33D",
+          "variant": "caption",
+          "className": "tracking-widest text-center"
+        },
+        "children": []
+      },
+      "cr-fin-value": {
+        "type": "Heading",
+        "props": {
+          "text": {
+            "$state": "/finesse"
+          },
+          "color": "#F8F8FC",
+          "level": "h1",
+          "className": "text-center leading-none"
+        },
+        "children": []
+      },
+      "cr-wit-label": {
+        "type": "Text",
+        "props": {
+          "text": "WIT",
+          "color": "#E8A33D",
+          "variant": "caption",
+          "className": "tracking-widest text-center"
+        },
+        "children": []
+      },
+      "cr-wit-value": {
+        "type": "Heading",
+        "props": {
+          "text": {
+            "$state": "/wit"
+          },
+          "color": "#F8F8FC",
+          "level": "h1",
+          "className": "text-center leading-none"
+        },
+        "children": []
+      },
+      "health-stack": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": null,
+          "justify": "start",
+          "rounded": "xl",
+          "className": null,
+          "direction": "vertical"
+        },
+        "children": [
+          "health-bar"
+        ]
+      },
+      "hero-overlay": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": null,
+          "justify": "start",
+          "rounded": "none",
+          "className": "absolute inset-0 z-10 transition delay-150 duration-700 ease-in-out group-hover:opacity-0",
+          "direction": "vertical"
+        },
+        "visible": {
+          "$state": "/image"
+        },
+        "children": [
+          "hero-power-badge",
+          "hero-def-badge",
+          "hero-bottom"
+        ]
+      },
+      "ps-def-label": {
+        "type": "Text",
+        "props": {
+          "text": "DEFENSE",
+          "color": "#9CA3AF",
+          "variant": "caption",
+          "className": "tracking-widest text-center"
+        },
+        "children": []
+      },
+      "ps-def-value": {
+        "type": "Heading",
+        "props": {
+          "text": {
+            "$state": "/defense"
+          },
+          "color": "#F8F8FC",
+          "level": "h2",
+          "className": "text-center leading-none"
+        },
+        "children": []
+      },
+      "ability-stack": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": null,
+          "justify": "start",
+          "rounded": "xl",
+          "className": null,
+          "direction": "vertical"
+        },
+        "children": [
+          "ability-stat-grid",
+          "rank-reference"
+        ]
+      },
+      "notes-heading": {
+        "type": "Heading",
+        "props": {
+          "text": "Notes",
+          "color": "#F8F8FC",
+          "level": "h3",
+          "className": null
+        },
+        "children": []
+      },
+      "notes-section": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": "rgba(8,11,20,.5)",
+          "justify": "start",
+          "rounded": "xl",
+          "className": "p-5 border",
+          "direction": "vertical"
+        },
+        "visible": {
+          "$state": "/notes"
+        },
+        "children": [
+          "notes-heading",
+          "notes-text"
+        ]
+      },
+      "overview-grid": {
+        "type": "Grid",
+        "props": {
+          "gap": "md",
+          "bgColor": null,
+          "columns": 2,
+          "rounded": "xl",
+          "className": null
+        },
+        "children": [
+          "health-card",
+          "ability-card"
+        ]
+      },
+      "ps-move-label": {
+        "type": "Text",
+        "props": {
+          "text": "MOVE",
+          "color": "#9CA3AF",
+          "variant": "caption",
+          "className": "tracking-widest text-center"
+        },
+        "children": []
+      },
+      "ps-move-value": {
+        "type": "Heading",
+        "props": {
+          "text": {
+            "$state": "/moveSpeed"
+          },
+          "color": "#F8F8FC",
+          "level": "h2",
+          "className": "text-center leading-none"
+        },
+        "children": []
+      },
+      "raw-stat-grid": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 2,
+          "color": "#F8F8FC",
+          "items": [
+            [
+              "Raw Might",
+              {
+                "$state": "/rawMight"
+              }
+            ],
+            [
+              "Raw Finesse",
+              {
+                "$state": "/rawFinesse"
+              }
+            ],
+            [
+              "Raw Wit",
+              {
+                "$state": "/rawWit"
+              }
+            ],
+            [
+              "Raw Health Max",
+              {
+                "$state": "/rawHealthMax"
+              }
+            ]
+          ],
+          "bgColor": "rgba(8,11,20,.5)",
+          "className": null
+        },
+        "children": []
+      },
+      "cr-might-label": {
+        "type": "Text",
+        "props": {
+          "text": "MIGHT",
+          "color": "#E8A33D",
+          "variant": "caption",
+          "className": "tracking-widest text-center"
+        },
+        "children": []
+      },
+      "cr-might-value": {
+        "type": "Heading",
+        "props": {
+          "text": {
+            "$state": "/might"
+          },
+          "color": "#F8F8FC",
+          "level": "h1",
+          "className": "text-center leading-none"
+        },
+        "children": []
+      },
+      "hero-def-badge": {
+        "type": "Card",
+        "props": {
+          "title": null,
+          "bgColor": "rgba(5,8,16,.72)",
+          "rounded": "lg",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "absolute top-3 right-4 px-3 py-1 z-20 w-auto",
+          "borderColor": "#E8A33D"
+        },
+        "visible": {
+          "$state": "/defense"
+        },
+        "children": [
+          "hero-def-badge-label",
+          "hero-def-badge-value"
+        ]
+      },
+      "ps-power-label": {
+        "type": "Text",
+        "props": {
+          "text": "POWER",
+          "color": "#E8A33D",
+          "variant": "caption",
+          "className": "tracking-widest text-center"
+        },
+        "children": []
+      },
+      "ps-power-value": {
+        "type": "Heading",
+        "props": {
+          "text": {
+            "$state": "/Character Power"
+          },
+          "color": "#F8F8FC",
+          "level": "h2",
+          "className": "text-center leading-none"
+        },
+        "children": []
+      },
+      "rank-reference": {
+        "type": "Select",
+        "props": {
+          "label": "Rank",
+          "value": {
+            "$state": "/rank"
+          },
+          "options": null,
+          "className": null,
+          "placeholder": "Choose creature rank...",
+          "fileTypeSlug": "creature-rank",
+          "pageTypeSlug": null
+        },
+        "visible": {
+          "$state": "/rank"
+        },
+        "children": []
+      },
+      "description-text": {
+        "type": "Markdown",
+        "props": {
+          "color": "#F8F8FC",
+          "content": {
+            "$state": "/description"
+          },
+          "className": null
+        },
+        "children": []
+      },
+      "hero-power-badge": {
+        "type": "Card",
+        "props": {
+          "title": null,
+          "bgColor": "rgba(5,8,16,.72)",
+          "rounded": "lg",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "absolute top-3 left-4 px-3 py-1 z-20 w-auto",
+          "borderColor": "#E8A33D"
+        },
+        "visible": {
+          "$state": "/Character Power"
+        },
+        "children": [
+          "hero-power-badge-label",
+          "hero-power-badge-value"
+        ]
+      },
+      "hero-title-block": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "wrap": false,
+          "align": "start",
+          "bgColor": null,
+          "justify": "start",
+          "rounded": "none",
+          "className": "w-full px-5",
+          "direction": "vertical"
+        },
+        "children": [
+          "hero-name"
+        ]
+      },
+      "ps-actions-label": {
+        "type": "Text",
+        "props": {
+          "text": "ACTIONS",
+          "color": "#9CA3AF",
+          "variant": "caption",
+          "className": "tracking-widest text-center"
+        },
+        "children": []
+      },
+      "ps-actions-value": {
+        "type": "Heading",
+        "props": {
+          "text": {
+            "$state": "/actions"
+          },
+          "color": "#F8F8FC",
+          "level": "h2",
+          "className": "text-center leading-none"
+        },
+        "children": []
+      },
+      "utilityfeat-card": {
+        "type": "Card",
+        "props": {
+          "title": "Utility Feats",
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "2xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#2b3a5c",
+          "description": null
+        },
+        "visible": {
+          "$state": "/utilityFeat"
+        },
+        "children": [
+          "utilityfeat-references"
+        ]
+      },
+      "ability-stat-grid": {
+        "type": "Grid",
+        "props": {
+          "gap": "md",
+          "bgColor": null,
+          "columns": 3,
+          "rounded": "none",
+          "className": null
+        },
+        "children": [
+          "cr-might",
+          "cr-fin",
+          "cr-wit"
+        ]
+      },
+      "defensivefeat-card": {
+        "type": "Card",
+        "props": {
+          "title": "Defensive Feats",
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "2xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#2b3a5c",
+          "description": null
+        },
+        "visible": {
+          "$state": "/defensiveFeat"
+        },
+        "children": [
+          "defensivefeat-references"
+        ]
+      },
+      "offensivefeat-card": {
+        "type": "Card",
+        "props": {
+          "title": "Offensive Feats",
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "2xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#2b3a5c",
+          "description": null
+        },
+        "visible": {
+          "$state": "/offensiveFeat"
+        },
+        "children": [
+          "offensivefeat-references"
+        ]
+      },
+      "description-heading": {
+        "type": "Heading",
+        "props": {
+          "text": "Description",
+          "color": "#F8F8FC",
+          "level": "h3",
+          "className": null
+        },
+        "children": []
+      },
+      "description-section": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": "rgba(8,11,20,.5)",
+          "justify": "start",
+          "rounded": "xl",
+          "className": "p-5 border",
+          "direction": "vertical"
+        },
+        "visible": {
+          "$state": "/description"
+        },
+        "children": [
+          "description-heading",
+          "description-text"
+        ]
+      },
+      "hero-def-badge-label": {
+        "type": "Text",
+        "props": {
+          "text": "DEFENSE",
+          "color": "#E8A33D",
+          "variant": "caption",
+          "className": "tracking-widest text-center"
+        },
+        "children": []
+      },
+      "hero-def-badge-value": {
+        "type": "Heading",
+        "props": {
+          "text": {
+            "$state": "/defense"
+          },
+          "color": "#F8F8FC",
+          "level": "h2",
+          "className": "text-center leading-none"
+        },
+        "children": []
+      },
+      "raw-stats-collapsible": {
+        "type": "Collapsible",
+        "props": {
+          "title": "Base Values",
+          "className": null,
+          "defaultOpen": false
+        },
+        "children": [
+          "raw-stat-grid",
+          "offensivefeatcount-stat",
+          "defensivefeatcount-stat",
+          "utilityfeatcount-stat"
+        ]
+      },
+      "utilityfeatcount-stat": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 1,
+          "color": null,
+          "items": [
+            [
+              "Utility Feat Count",
+              {
+                "$state": "/utilityFeatCount"
+              }
+            ]
+          ],
+          "bgColor": null,
+          "className": null
+        },
+        "visible": {
+          "$state": "/utilityFeatCount"
+        },
+        "children": []
+      },
+      "hero-power-badge-label": {
+        "type": "Text",
+        "props": {
+          "text": "POWER",
+          "color": "#E8A33D",
+          "variant": "caption",
+          "className": "tracking-widest text-center"
+        },
+        "children": []
+      },
+      "hero-power-badge-value": {
+        "type": "Heading",
+        "props": {
+          "text": {
+            "$state": "/Character Power"
+          },
+          "color": "#F8F8FC",
+          "level": "h2",
+          "className": "text-center leading-none"
+        },
+        "children": []
+      },
+      "utilityfeat-references": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "md",
+          "items": {
+            "$state": "/utilityFeat"
+          },
+          "label": null,
+          "columns": 2,
+          "className": null,
+          "fileTypeSlug": "creature-utility-feat",
+          "pageTypeSlug": null,
+          "metadataFields": null,
+          "referenceField": null
+        },
+        "children": []
+      },
+      "defensivefeatcount-stat": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 1,
+          "color": null,
+          "items": [
+            [
+              "Defensive Feat Count",
+              {
+                "$state": "/defensiveFeatCount"
+              }
+            ]
+          ],
+          "bgColor": null,
+          "className": null
+        },
+        "visible": {
+          "$state": "/defensiveFeatCount"
+        },
+        "children": []
+      },
+      "offensivefeatcount-stat": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 1,
+          "color": null,
+          "items": [
+            [
+              "Offensive Feat Count",
+              {
+                "$state": "/offensiveFeatCount"
+              }
+            ]
+          ],
+          "bgColor": null,
+          "className": null
+        },
+        "visible": {
+          "$state": "/offensiveFeatCount"
+        },
+        "children": []
+      },
+      "defensivefeat-references": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "md",
+          "items": {
+            "$state": "/defensiveFeat"
+          },
+          "label": null,
+          "columns": 2,
+          "className": null,
+          "fileTypeSlug": "creature-defensive-feat",
+          "pageTypeSlug": null,
+          "metadataFields": null,
+          "referenceField": null
+        },
+        "children": []
+      },
+      "offensivefeat-references": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "md",
+          "items": {
+            "$state": "/offensiveFeat"
+          },
+          "label": null,
+          "columns": 2,
+          "className": null,
+          "fileTypeSlug": "creature-offensive-feat",
+          "pageTypeSlug": null,
+          "metadataFields": null,
+          "referenceField": null
+        },
+        "children": []
+      }
+    }
+  },
+  "imageStyleInstructions": "Fantasy digital art, lineless, bold flat shapes, high contrast. Creature cover art: full-body monster portrait in a dynamic pose, simple uncluttered background. Palette, these exact colors only: flat #0F1115 near-black ground, lit by #6366F1 indigo with #4C4A9E deep-indigo shadows and cool desaturated mid-tones, plus one warm #E8A33D amber rim light along a single edge covering no more than 10% of the frame. No fourth hue, no glow, no gradient washes.",
+  "showCoverImage": true,
+  "creationFlow": null
+}

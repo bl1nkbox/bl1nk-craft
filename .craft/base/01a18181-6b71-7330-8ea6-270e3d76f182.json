@@ -1,0 +1,43 @@
+{
+  "name": "Plasma Burst (20 ft cube)",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/076b7a4f-3472-438e-a82a-cd0a7ee7ae55",
+    "generation": {
+      "prompt": "A minimalist vector icon of a stylized, expanding plasma cube explosion. The composition features a central cubic shockwave with sharp, geometric energy shards radiating outward to represent a 20ft burst. High contrast, flat design, centered composition. Two-tone palette: solid indigo-violet symbol on a near-black background. No glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Fire damage, 20 ft cube, 30 ft range, Might Save, half damage on a successful save. Targets that fail are also Burning until the end of their next turn.",
+  "xpCost": 35,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "plasma-detonation-30-ft-cube",
+      "referenceId": "019edd55-3cd3-708c-8c20-64c5ff207184",
+      "fileTypeSlug": "energy-feat"
+    },
+    {
+      "slug": "plasma-burst-25-ft-cube",
+      "referenceId": "019edd56-9405-7868-8d5c-423a0b8a6df7",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Plasma Burst (20 ft cube): an Energy-powered feat. 2 Fire damage, 20 ft cube, 30 ft range, Might Save, half damage on a successful save. Targets that fail are also Burning until the end of their next turn. Costs 2 Energy per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "plasma-burst-10-ft-cube",
+      "referenceId": "019edd51-de9c-7cb0-94cd-c76c4e7b862e",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

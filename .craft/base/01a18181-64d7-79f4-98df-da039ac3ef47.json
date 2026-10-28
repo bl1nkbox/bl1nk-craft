@@ -1,0 +1,36 @@
+{
+  "name": "Devouring Host",
+  "tags": [
+    "nature",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/18f02e20-efde-4384-a1ae-bbc36aaeec86",
+    "generation": {
+      "prompt": "A stylized, minimalist icon of a \"Devouring Host,\" depicting a dense, swirling mass of carnivorous insects and toxic fumes forming a predatory vortex. The composition is centered and symmetrical, using sharp, jagged silhouettes of beetles and stinging wasps to create a sense of claustrophobic movement. The image uses only two colors: a deep indigo-violet for the swarm and a near-black background. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:33:55.824Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 3 Mana to create a 15ft cube swarm within 30ft until the start of your next turn. Make a Wit attack against each creature inside. On hit, deal 2 Poison damage and Poison the target until the end of its next turn.",
+  "xpCost": 24,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Capstone area poison swarm.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "clinging-swarm",
+      "referenceId": "019f006b-8e0f-7988-ad4b-ffc5f63a0ff7",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "living-veil",
+      "referenceId": "019f006b-9045-7c6c-a8aa-37a3548b280c",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

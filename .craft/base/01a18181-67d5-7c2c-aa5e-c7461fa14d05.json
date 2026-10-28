@@ -1,0 +1,31 @@
+{
+  "name": "Sweeping Spread (3 targets)",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/3f035def-de94-4534-b2cf-a92b5eb2f48e",
+    "generation": {
+      "prompt": "A minimalist vector icon depicting a powerful melee arc. A stylized silhouette of a weapon, such as a blade or staff, creates a wide, sweeping crescent motion that spans across three distinct target symbols. The composition is centered and symmetrical, emphasizing the broad reach of the attack. Only two colors: a solid indigo-violet for the action and symbols, set against a stark near-black background. No glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "3 Physical damage, up to 3 targets, melee, attack roll. Targets hit must pass a Finesse Save or suffer Sunder until the start of your next turn.",
+  "xpCost": 10,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Sweeping Spread (3 targets): a Stamina-powered feat. 3 Physical damage, up to 3 targets, melee, attack roll. Targets hit must pass a Finesse Save or suffer Sunder until the start of your next turn. Costs 3 Stamina per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "sweeping-spread-2-targets",
+      "referenceId": "019edd29-a795-7630-84c4-afd7cc52d4e3",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

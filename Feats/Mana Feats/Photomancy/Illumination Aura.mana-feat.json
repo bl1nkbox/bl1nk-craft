@@ -1,0 +1,29 @@
+{
+  "$craft": {
+    "referenceId": "3f19d723-d762-46fd-b092-2588c2f705f1"
+  },
+  "name": "Illumination Aura",
+  "tags": [
+    "photomancy",
+    "light",
+    "support"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/460011b1-3555-413f-9de6-03cda714c54c",
+    "generation": {
+      "prompt": "A flat vector icon of a stylized human silhouette centered within a series of concentric, radiating circular rings, representing a protective aura of light. Bold simple shapes, lineless design, high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat colors only, no glow, no gradients, no shading. Minimalist geometric composition. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "You and every ally within 30 ft gain +2 Defense and you shed bright light out to 30 ft for 1 minute.",
+  "xpCost": 26,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Bright light stands around you and moves with you.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

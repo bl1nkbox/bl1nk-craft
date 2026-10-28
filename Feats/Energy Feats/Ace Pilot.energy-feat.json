@@ -1,0 +1,36 @@
+{
+  "$craft": {
+    "referenceId": "c6e71bc4-655f-4c8f-9bc3-60ff9e314cb1"
+  },
+  "name": "Ace Pilot",
+  "tags": [
+    "vehicles",
+    "renown"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/9e1857ae-00dd-41ce-bb09-ccb2e6d7aa94",
+    "generation": {
+      "prompt": "A flat vector icon of a stylized, aerodynamic futuristic spacecraft silhouette in a steep, agile dive, evoking high speed and precision. The composition is a bold, minimalist symbol centered on a near-black background. Lineless design using only two colors: a solid indigo-violet for the aircraft and a deep near-black for the void. High contrast, simple geometric shapes, flat color only, no gradients, no glow, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:19:57.344Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Passive. Permanent +3 Precision and +1 Knowledge. You can fly any aircraft you have seen the controls of.",
+  "xpCost": 22,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You fly better than the machine was designed to be flown.",
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "prerequisites": [
+    {
+      "slug": "test-pilot",
+      "referenceId": "ed748a53-f966-4861-9d84-c4f815290955",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy",
+  "knowledgeIncrease": 1,
+  "precisionIncrease": 3
+}

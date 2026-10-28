@@ -1,0 +1,38 @@
+{
+  "name": "Pressure Point",
+  "tags": [
+    "close-combat-mastery",
+    "technique",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/cbfc1e84-df54-47d3-b65b-769213a67632",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized human torso silhouette from the side, with a single, bold indigo-violet focal point representing a nerve cluster strike at the neck or shoulder. The design uses lineless, bold simple shapes to depict a hand's fingertips making a precision impact. High contrast, two-tone palette: solid indigo-violet symbol on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "3 Physical damage, melee, attack roll. On a hit, Might Save or Poisoned until the end of its next turn.",
+  "xpCost": 12,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "stunning-strike",
+      "referenceId": "66d7856d-e73f-452c-adc5-85781453c38c",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "You strike a nerve cluster and the target's body misfires.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "precision-strike",
+      "referenceId": "a7288d46-80e6-48f3-a3f1-2772d61a6e86",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

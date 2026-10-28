@@ -1,0 +1,22 @@
+{
+  "name": "Bulk I",
+  "rank": "F",
+  "effect": "+2 HP",
+  "featRank": 0.35,
+  "upgradesTo": [
+    {
+      "slug": "bulk-ii",
+      "referenceId": "019ee2cb-9c59-7000-a0be-060c20b68c79",
+      "fileTypeSlug": "creature-defensive-feat"
+    }
+  ],
+  "description": "",
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 2,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0
+}

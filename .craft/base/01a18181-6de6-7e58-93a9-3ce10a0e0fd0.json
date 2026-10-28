@@ -1,0 +1,33 @@
+{
+  "name": "Predictive Guard",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/e8cb64d0-1b3a-44ac-990c-8d199c5b4f80",
+    "generation": {
+      "prompt": "A bold graphic symbol representing \"Predictive Guard\" centered within a stylized blue square outline against a solid black background. The symbol features a central off-white sphere radiating sharp, jagged shards and geometric lightning-like bolts of red, olive green, and cream, suggesting a psychic shield and foresight. Below the symbol, a stark off-white Roman numeral \"X\". Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:54:49.838Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Free Action, Once per turn: after you succeed on Read Intent, spend 1 Mana to give yourself or one ally within 30ft +2 Defense against that creature's next attack before the start of your next turn.",
+  "xpCost": 10,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "psychic-overwrite",
+      "referenceId": "019effdc-2ce6-7dd0-8a6d-f6185bb07ee0",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Defensive support based on reading an enemy, not an off-turn reaction.",
+  "resourceCost": 1,
+  "actionEconomy": "Free Action, Once per turn",
+  "prerequisites": [
+    {
+      "slug": "read-intent",
+      "referenceId": "019effdc-1bef-7778-b9ab-027d5aeff2e3",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

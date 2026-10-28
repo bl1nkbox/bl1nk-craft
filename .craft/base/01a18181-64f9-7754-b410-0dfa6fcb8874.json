@@ -1,0 +1,32 @@
+{
+  "name": "Combat Drone Deployment",
+  "tags": [
+    "tactical-equipment",
+    "equipment",
+    "drone"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/406064c2-a169-478f-951e-93554b3e0643",
+    "generation": {
+      "prompt": "Flat vector icon of a tactical combat drone, depicted as a stylized silhouette with four rotors and a mounted weapon attachment. Lineless, bold simple shapes, high contrast composition. Two-tone palette featuring a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist geometric design, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:19:57.344Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Summon 1 Summon Rank II armed combat drone within 30 ft for 1 minute. It uses the Combat Drone creature file. It acts on your turn and does what you tell it.",
+  "xpCost": 20,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "orbital-strike-beacon",
+      "referenceId": "3fa16ec1-e047-4742-854a-295eb0916311",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "You deploy an armed drone.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Energy"
+}

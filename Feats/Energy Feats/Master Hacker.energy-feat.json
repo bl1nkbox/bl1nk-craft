@@ -1,0 +1,34 @@
+{
+  "$craft": {
+    "referenceId": "51221a32-bdae-4871-ab74-425c00233759"
+  },
+  "name": "Master Hacker",
+  "tags": [
+    "computers",
+    "intrusion"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/4a707d19-75e4-4f7f-a23c-412c78bb4d60",
+    "generation": {
+      "prompt": "A flat vector icon of a stylized circuit board shaped like a human skull, symbolizing a master hacker. The design uses bold, simple shapes and clean, lineless geometry. The composition is centered and minimalist. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat colors only, high contrast, no gradients, no glow, no shading. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:19:57.344Z"
+    }
+  },
+  "range": "60 ft",
+  "effect": "Take control of one computer, camera, lock, drone or automated machine within 60 ft for 1 minute. It does what you tell it and keeps no record of you.",
+  "xpCost": 22,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You get into systems that were built to keep people like you out.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "programmer",
+      "referenceId": "b68820ed-d886-4389-94df-152d9f5ca920",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

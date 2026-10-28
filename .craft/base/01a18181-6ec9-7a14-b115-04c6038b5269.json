@@ -1,0 +1,39 @@
+{
+  "name": "Ashvein (Named Contract)",
+  "rank": {
+    "slug": "summon-rank-iii",
+    "referenceId": "019f2952-1f06-7128-a4d6-4448ce65e66b",
+    "fileTypeSlug": "creature-rank"
+  },
+  "rawWit": 0,
+  "rawMight": -1,
+  "rawFinesse": 0,
+  "description": "A stag-hound of banked embers, coals glowing through the cracks in its hide like veins of ore. Ashvein runs battles the way fire runs a dry field — around the flank, faster than anything expects, knocking runners flat and washing packed enemies in flame. It cools to gray iron when the contract ends.",
+  "utilityFeat": [
+    {
+      "slug": "molten-core",
+      "referenceId": "019ee2d3-164f-7388-9d22-441d93d45743",
+      "fileTypeSlug": "creature-utility-feat"
+    },
+    {
+      "slug": "dash-iii",
+      "referenceId": "019ee2ce-dde7-7918-a365-87e799810ab9",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "rawHealthMax": -2,
+  "currentHealth": 16,
+  "defensiveFeat": [],
+  "offensiveFeat": [
+    {
+      "slug": "pounce",
+      "referenceId": "019ee2c4-af5f-7ce8-b0e2-c36ab5d62403",
+      "fileTypeSlug": "creature-offensive-feat"
+    },
+    {
+      "slug": "elemental-breath",
+      "referenceId": "019ee2c4-c6c2-7410-8a8d-b8819e309795",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ]
+}

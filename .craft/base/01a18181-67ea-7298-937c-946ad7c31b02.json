@@ -1,0 +1,20 @@
+{
+  "name": "Warchief's Bellow",
+  "rank": "A",
+  "effect": "Battlefield command",
+  "featRank": 0.5,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "One roar and the whole warband moves like a thrown spear. Enemies call it unfair. It is.",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "1 Action (1/encounter)",
+  "activeAbility": "1 Action, each ally within 30 ft may immediately move up to its speed or make one weapon strike (1/encounter).",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

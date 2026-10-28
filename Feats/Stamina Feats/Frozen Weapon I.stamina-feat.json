@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "019edd2c-da6c-79ec-bab1-f4d9c5cfeb2f"
+  },
+  "name": "Frozen Weapon I",
+  "tags": [
+    "combat",
+    "melee",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/9bdb4e59-6613-4ec3-a3b1-b0ebc8caac84",
+    "generation": {
+      "prompt": "A stylized icon of a melee weapon blade encased in jagged, geometric ice crystals. The design is a sharp, minimalist silhouette of a sword fused with frozen shards, representing a cryo-charged attack. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "Charge your weapon with a cryo canister, 2 Cold damage, melee, attack roll.",
+  "xpCost": 4,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "frozen-weapon-ii",
+      "referenceId": "019edd2c-e23e-7a20-9cfa-7fa05d8c1d15",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Frozen Weapon I: a Stamina-powered feat. Charge your weapon with a cryo canister, 2 Cold damage, melee, attack roll. Costs 2 Stamina per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

@@ -1,0 +1,48 @@
+{
+  "name": "Focused Barrage",
+  "tags": [
+    "weapon-mastery",
+    "ranged"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/ddaa9f6d-235d-452b-89c4-26a50fb19c20",
+    "generation": {
+      "prompt": "Flat vector icon of a focused magical barrage, featuring a stylized cluster of sharp, converging projectile streaks and arcane bolts pointing toward a central focal point. Lineless design with bold, simple geometric shapes. High contrast, two-tone palette: solid indigo-violet symbols set against a near-black background. Flat colors only, no gradients, no glow, no shading. Minimalist composition emphasizing speed and precision. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "60 ft",
+  "effect": "4 Physical damage, up to 2 targets, 60 ft range, attack roll.",
+  "xpCost": 27,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You fire a rapid series of shots at one or two targets.",
+  "lieIncrease": 0,
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "long-shot",
+      "referenceId": "cfab5929-01d8-4a4c-8664-d32a5ef48f8f",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "speedIncrease": 0,
+  "resolveIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "resourceCategory": "Stamina",
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

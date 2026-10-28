@@ -1,0 +1,16 @@
+{
+  "name": "Veteran's Grit",
+  "rank": "B",
+  "effect": "+2 to saves vs conditions; +3 HP",
+  "featRank": 0.5,
+  "upgradesTo": [],
+  "description": "It has been on fire, poisoned, buried, and pronounced dead twice. It finds new afflictions unpersuasive.",
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 3,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0
+}

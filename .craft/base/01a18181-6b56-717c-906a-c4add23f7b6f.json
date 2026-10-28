@@ -1,0 +1,31 @@
+{
+  "name": "Lasting Hex of Wounds",
+  "tags": [
+    "combat",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/e90a9286-45ed-4056-b924-f05d87acc399",
+    "generation": {
+      "prompt": "A striking minimalist symbol representing a \"Lasting Hex of Wounds,\" featuring a stylized, jagged obsidian blade or a sharp crystalline shard piercing through a circular void, symbolizing a permanent wound and magical hemorrhage. The composition is centered and symmetrical, utilizing a two-tone palette with a solid indigo-violet symbol set against a near-black background. No glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:32:11.057Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Might Save or Bleeding for 3 turns, 30 ft range.",
+  "xpCost": 12,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Lasting Hex of Wounds: a Mana-powered feat. Might Save or Bleeding for 3 turns, 30 ft range. Costs 1 Mana per use.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "hex-of-wounds",
+      "referenceId": "019edd4d-dd51-7bc0-9088-66619a48e9eb",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

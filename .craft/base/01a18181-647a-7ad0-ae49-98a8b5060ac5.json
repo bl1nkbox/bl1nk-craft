@@ -1,0 +1,32 @@
+{
+  "name": "Soul Scythe",
+  "tags": [
+    "necromancy",
+    "death",
+    "area"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/2de19ab4-ffff-4664-9e02-b428092f8f19",
+    "generation": {
+      "prompt": "A flat vector icon of a Soul Scythe, depicting a stylized scythe blade sweeping in a sharp, curved arc of withering energy. The composition uses bold, simple shapes and a lineless design. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. High contrast, flat colors only, no gradients, no glow, no shading. Minimalist graphic representation of necromancy and death. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "3 Poison damage, 20 ft cone, placed with its edge within 5 ft of you, Finesse Save, half damage on a successful save. Targets that fail are also Bleeding until the end of their next turn.",
+  "xpCost": 22,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You sweep an arc of withering energy.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "gloom-line",
+      "referenceId": "6c5f4063-1475-4746-af88-369402a35c84",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

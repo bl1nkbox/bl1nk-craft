@@ -1,0 +1,31 @@
+{
+  "name": "Lasting Blow of Wounds",
+  "tags": [
+    "combat",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/4333db01-aa96-49b9-8b9a-5ef2f3a213df",
+    "generation": {
+      "prompt": "A minimalist, symbolic representation of a brutal tearing strike. A single, sharp, jagged claw mark or a stylized blade slash ripping through a void, depicting a wound that refuses to close. The composition is centered and aggressive, focusing on the geometry of the rupture. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "A tearing strike that opens a wound that won't close, Might Save or Bleeding for 3 turns, melee.",
+  "xpCost": 22,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Lasting Blow of Wounds: a Stamina-powered feat. A tearing strike that opens a wound that won't close, Might Save or Bleeding for 3 turns, melee. Costs 1 Stamina per use.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "blow-of-wounds",
+      "referenceId": "019edd2c-4a40-7d24-9872-ba02a07cc9da",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

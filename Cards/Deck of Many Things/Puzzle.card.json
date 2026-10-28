@@ -1,0 +1,15 @@
+{
+  "$craft": {
+    "referenceId": "019f5dbe-457f-76f8-8c96-3e34ff761841"
+  },
+  "name": "Puzzle",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/1b5cdb2f-15bd-40c5-bd5a-634933d73569/images/105adc40-da52-4b7f-b64f-573eba030fed",
+    "generation": {
+      "prompt": "A high-detail character illustration of a scholar descending into madness, clutching a complex, glowing metaphysical puzzle cube that emits an eerie, iridescent light. The character's expression is one of obsessive intensity, eyes wide and glazed, as shimmering geometric fractals leak from the puzzle and swirl around their head, symbolizing the erosion of their intellect. Hand-drawn cartography style with crisp black ink linework and soft, layered watercolor textures. The palette features deep midnight blues and parchments contrasted by vibrant, neon arcane sparks. Soft drop shadows create depth against a minimalist, textured paper background. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-13T23:15:56.174Z"
+    }
+  },
+  "description": "Permanently reduce your Intelligence or Wisdom by 1d4 + 1 (to a minimum score of 1). You can draw one additional card beyond your declared draws."
+}

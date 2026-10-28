@@ -1,0 +1,57 @@
+{
+  "$craft": {
+    "referenceId": "019edd1c-4de4-76a4-b100-bb418efcbdb9"
+  },
+  "name": "Energy Reserve I",
+  "tags": [
+    "endurance"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/da797f29-835e-4bf5-8a96-cd3c3ddf3dc8",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized energy battery cell or a geometric power core, representing stored capacity. Lineless design using bold, simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat colors only, no glow, no gradients, no shading. Minimalist composition. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:00:49.550Z"
+    }
+  },
+  "effect": "Passive. Permanent +2 Energy.",
+  "xpCost": 12,
+  "upgradesTo": [
+    {
+      "slug": "energy-reserve-ii",
+      "referenceId": "019edd1c-5b06-771c-b2af-6ef80dae5875",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "description": "Cell discipline and rig tuning that raise how much Energy you can store.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "speedIncrease": 0,
+  "energyIncrease": 2,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "resourceCategory": "None",
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

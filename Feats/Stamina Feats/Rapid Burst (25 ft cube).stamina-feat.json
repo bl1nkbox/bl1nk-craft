@@ -1,0 +1,40 @@
+{
+  "$craft": {
+    "referenceId": "019edd2d-599f-7a90-b2ea-ac2bd41f4414"
+  },
+  "name": "Rapid Burst (25 ft cube)",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/7dd5b9cf-6768-4515-9101-d897d6b62c0e",
+    "generation": {
+      "prompt": "A powerful kinetic explosion represented as a stylized, abstract shockwave emanating from a central point of impact. The composition features sharp, radiating shards and expanding geometric rings to symbolize a 25-foot cubic burst of physical force. The design is a minimalist vector icon, utilizing only a solid indigo-violet for the symbol against a deep, near-black background. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "3 Physical damage, 25 ft cube, melee range, Might Save, half damage on a successful save. After the attack you may immediately move 5 ft for free.",
+  "xpCost": 44,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "rapid-burst-40-ft-cube",
+      "referenceId": "019edd2d-968e-7044-90bc-8820a7f716a9",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Rapid Burst (25 ft cube): a Stamina-powered feat. 3 Physical damage, 25 ft cube, melee range, Might Save, half damage on a successful save. After the attack you may immediately move 5 ft for free. Costs 3 Stamina per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "rapid-burst-20-ft-cube",
+      "referenceId": "019edd2a-48c8-7874-b57f-585b654d5442",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

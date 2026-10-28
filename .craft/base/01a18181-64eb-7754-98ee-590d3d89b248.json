@@ -1,0 +1,38 @@
+{
+  "name": "Engineer",
+  "tags": [
+    "engineering",
+    "profession"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/fe9b3019-c63c-4706-a175-166e23c83cc0",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized gear interlocking with a precise drafting compass, symbolizing engineering and design. Bold simple shapes, lineless design, high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:19:57.344Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Passive. Permanent +2 Knowledge.",
+  "xpCost": 8,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "chief-engineer",
+      "referenceId": "e965945d-b6a1-416d-994c-fdde234b3a58",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "You design and build things that have to work the first time.",
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "prerequisites": [
+    {
+      "slug": "electrician",
+      "referenceId": "28a6bd48-adb1-47c5-96d3-fc34ad2414cd",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy",
+  "knowledgeIncrease": 2
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Environmental Adaptation",
+  "tags": [
+    "shapeshift",
+    "shapeshift",
+    "defence"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/9fa6f90a-945e-4b9a-b889-a242283f9bf5",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized humanoid silhouette undergoing a biological transformation. The figure is composed of bold, simple shapes, with geometric patterns emanating from the skin to represent adaptive shielding. The design integrates subtle motifs of a flame, a snowflake, and a droplet of venom integrated into the body's contours. Lineless design, high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat colors only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain resistance to Fire damage, resistance to Cold damage and resistance to Poison damage.",
+  "xpCost": 27,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You adapt your body against cold, heat and poison.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

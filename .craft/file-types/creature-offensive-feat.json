@@ -1,0 +1,622 @@
+{
+  "fileTypeId": "01a18181-6030-7ca8-b811-704e07e00d01",
+  "slug": "creature-offensive-feat",
+  "name": "Creature Offensive Feat",
+  "contentType": "json",
+  "designation": null,
+  "schemaHash": "a6e63f7e-ee08-8a8c-7bb0-213b5ce6de38",
+  "schema": {
+    "type": "object",
+    "required": [
+      "name"
+    ],
+    "properties": {
+      "name": {
+        "type": "string",
+        "title": "Name",
+        "minLength": 1
+      },
+      "rank": {
+        "enum": [
+          "F",
+          "D",
+          "C",
+          "B",
+          "A",
+          "S",
+          "S+"
+        ],
+        "type": "string",
+        "default": "F"
+      },
+      "image": {
+        "type": "object",
+        "title": "Image",
+        "format": "image",
+        "properties": {
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "focalPoint": {
+            "type": "object",
+            "properties": {
+              "x": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              },
+              "y": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              }
+            }
+          },
+          "generation": {
+            "type": "object",
+            "properties": {
+              "error": {
+                "type": "string"
+              },
+              "prompt": {
+                "type": "string"
+              },
+              "status": {
+                "enum": [
+                  "generating",
+                  "success",
+                  "error"
+                ],
+                "type": "string"
+              },
+              "startedAt": {
+                "type": "string"
+              },
+              "finishedAt": {
+                "type": "string"
+              }
+            }
+          },
+          "overlayUrl": {
+            "type": "string",
+            "format": "uri"
+          }
+        }
+      },
+      "effect": {
+        "type": "string",
+        "format": "textarea"
+      },
+      "featRank": {
+        "type": "number",
+        "default": 0
+      },
+      "upgradesTo": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "creature-offensive-feat"
+        }
+      },
+      "description": {
+        "type": "string",
+        "title": "Description",
+        "format": "textarea"
+      },
+      "witIncrease": {
+        "type": "number",
+        "default": 0
+      },
+      "actionEconomy": {
+        "type": "string"
+      },
+      "activeAbility": {
+        "type": "string",
+        "format": "textarea"
+      },
+      "mightIncrease": {
+        "type": "number",
+        "default": 0
+      },
+      "prerequisites": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "creature-offensive-feat"
+        }
+      },
+      "healthIncrease": {
+        "type": "number",
+        "default": 0
+      },
+      "finesseIncrease": {
+        "type": "number",
+        "default": 0
+      }
+    }
+  },
+  "layout": {
+    "root": "page",
+    "elements": {
+      "body": {
+        "type": "Card",
+        "props": {
+          "title": null,
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "2xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-6 md:p-8 border shadow-xl",
+          "borderColor": "#E8A33D",
+          "description": null
+        },
+        "children": [
+          "body-stack"
+        ]
+      },
+      "hero": {
+        "type": "ImageHeader",
+        "props": {
+          "src": {
+            "$state": "/image"
+          },
+          "title": {
+            "$state": "/name"
+          },
+          "subtitle": {
+            "$state": "/description"
+          },
+          "className": null,
+          "aspectRatio": "video"
+        },
+        "visible": {
+          "$state": "/image"
+        },
+        "children": []
+      },
+      "page": {
+        "type": "Stack",
+        "props": {
+          "gap": "lg",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": "rgba(8,11,20,.5)",
+          "justify": "start",
+          "rounded": "xl",
+          "className": "min-h-screen p-4 md:p-8",
+          "direction": "vertical"
+        },
+        "children": [
+          "hero",
+          "body"
+        ]
+      },
+      "body-stack": {
+        "type": "Stack",
+        "props": {
+          "gap": "lg",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": null,
+          "justify": "start",
+          "rounded": null,
+          "className": null,
+          "direction": "vertical"
+        },
+        "children": [
+          "title-section",
+          "rank-action-card",
+          "description-card",
+          "effect-card",
+          "activeability-card",
+          "actioneconomy-card",
+          "feat-links-grid",
+          "increases-collapsible",
+          "featrank-stat"
+        ]
+      },
+      "rank-badge": {
+        "type": "Badge",
+        "props": {
+          "text": {
+            "$state": "/rank"
+          },
+          "color": "#E8A33D",
+          "variant": "default",
+          "className": null
+        },
+        "children": []
+      },
+      "type-badge": {
+        "type": "Badge",
+        "props": {
+          "text": "Creature Offensive Feat",
+          "color": "#E8A33D",
+          "variant": "outline",
+          "className": null
+        },
+        "children": []
+      },
+      "effect-card": {
+        "type": "Card",
+        "props": {
+          "title": "Effect",
+          "bgColor": "#252833",
+          "rounded": "xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#E8A33D",
+          "description": "The passive or summary effect granted by this offensive feat."
+        },
+        "visible": {
+          "$state": "/effect"
+        },
+        "children": [
+          "effect-text"
+        ]
+      },
+      "effect-text": {
+        "type": "Markdown",
+        "props": {
+          "color": "#F8F8FC",
+          "content": {
+            "$state": "/effect"
+          },
+          "className": null
+        },
+        "children": []
+      },
+      "name-heading": {
+        "type": "Heading",
+        "props": {
+          "text": {
+            "$state": "/name"
+          },
+          "color": "#E8A33D",
+          "level": "h1",
+          "className": null
+        },
+        "children": []
+      },
+      "featrank-stat": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 1,
+          "color": null,
+          "items": [
+            [
+              "Feat Rank",
+              {
+                "$state": "/featRank"
+              }
+            ]
+          ],
+          "bgColor": null,
+          "className": null
+        },
+        "visible": {
+          "$state": "/featRank"
+        },
+        "children": []
+      },
+      "title-section": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "wrap": false,
+          "align": "center",
+          "bgColor": "rgba(8,11,20,.5)",
+          "justify": "center",
+          "rounded": "xl",
+          "className": "p-5 border text-center",
+          "direction": "vertical"
+        },
+        "children": [
+          "name-heading",
+          "type-badge"
+        ]
+      },
+      "increases-card": {
+        "type": "Card",
+        "props": {
+          "title": "Increases",
+          "bgColor": "#252833",
+          "rounded": "xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#E8A33D",
+          "description": null
+        },
+        "children": [
+          "increases-grid"
+        ]
+      },
+      "increases-grid": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 4,
+          "color": "#E8A33D",
+          "items": [
+            [
+              "Might",
+              {
+                "$state": "/mightIncrease"
+              }
+            ],
+            [
+              "Finesse",
+              {
+                "$state": "/finesseIncrease"
+              }
+            ],
+            [
+              "Wit",
+              {
+                "$state": "/witIncrease"
+              }
+            ],
+            [
+              "Health",
+              {
+                "$state": "/healthIncrease"
+              }
+            ]
+          ],
+          "bgColor": "rgba(8,11,20,.5)",
+          "className": null
+        },
+        "children": []
+      },
+      "feat-links-grid": {
+        "type": "Grid",
+        "props": {
+          "gap": "lg",
+          "bgColor": null,
+          "columns": 2,
+          "rounded": null,
+          "className": "grid-cols-1 md:grid-cols-2"
+        },
+        "children": [
+          "prerequisites-card",
+          "upgrades-to-card"
+        ]
+      },
+      "description-card": {
+        "type": "Card",
+        "props": {
+          "title": "Description",
+          "bgColor": "#252833",
+          "rounded": "xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#E8A33D",
+          "description": null
+        },
+        "visible": {
+          "$state": "/description"
+        },
+        "children": [
+          "description-text"
+        ]
+      },
+      "description-text": {
+        "type": "Markdown",
+        "props": {
+          "color": "#F8F8FC",
+          "content": {
+            "$state": "/description"
+          },
+          "className": null
+        },
+        "visible": {
+          "$state": "/description"
+        },
+        "children": []
+      },
+      "rank-action-card": {
+        "type": "Card",
+        "props": {
+          "title": "Combat Profile",
+          "bgColor": "#252833",
+          "rounded": "2xl",
+          "centered": true,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#E8A33D",
+          "description": "Rank and turn timing for this offensive feat."
+        },
+        "children": [
+          "rank-action-stack"
+        ]
+      },
+      "upgrades-to-card": {
+        "type": "Card",
+        "props": {
+          "title": "Upgrades To",
+          "bgColor": "#252833",
+          "rounded": "xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#E8A33D",
+          "description": "The next offensive feats that can be unlocked. If empty, this is the max upgrade."
+        },
+        "visible": {
+          "$state": "/upgradesTo"
+        },
+        "children": [
+          "upgrades-to-grid"
+        ]
+      },
+      "upgrades-to-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "md",
+          "items": {
+            "$state": "/upgradesTo"
+          },
+          "label": "Unlocked Next",
+          "columns": 3,
+          "className": null,
+          "fileTypeSlug": "creature-offensive-feat",
+          "pageTypeSlug": null,
+          "metadataFields": null,
+          "referenceField": null
+        },
+        "visible": {
+          "$state": "/upgradesTo"
+        },
+        "children": []
+      },
+      "rank-action-stack": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "wrap": true,
+          "align": "center",
+          "bgColor": null,
+          "justify": "center",
+          "rounded": null,
+          "className": "py-6",
+          "direction": "horizontal"
+        },
+        "children": [
+          "rank-badge",
+          "actioneconomy-badge"
+        ]
+      },
+      "actioneconomy-card": {
+        "type": "Card",
+        "props": {
+          "title": "Action Economy",
+          "bgColor": "#252833",
+          "rounded": "xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#E8A33D",
+          "description": "How this feat fits into a creature's turn."
+        },
+        "visible": {
+          "$state": "/actionEconomy"
+        },
+        "children": [
+          "actioneconomy-text"
+        ]
+      },
+      "actioneconomy-text": {
+        "type": "Markdown",
+        "props": {
+          "color": "#F8F8FC",
+          "content": {
+            "$state": "/actionEconomy"
+          },
+          "className": null
+        },
+        "children": []
+      },
+      "activeability-card": {
+        "type": "Card",
+        "props": {
+          "title": "Active Effect",
+          "bgColor": "#252833",
+          "rounded": "xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#E8A33D",
+          "description": "How this offensive feat resolves when actively used."
+        },
+        "visible": {
+          "$state": "/activeAbility"
+        },
+        "children": [
+          "activeability-text"
+        ]
+      },
+      "activeability-text": {
+        "type": "Markdown",
+        "props": {
+          "color": "#F8F8FC",
+          "content": {
+            "$state": "/activeAbility"
+          },
+          "className": null
+        },
+        "children": []
+      },
+      "prerequisites-card": {
+        "type": "Card",
+        "props": {
+          "title": "Upgrades From",
+          "bgColor": "#252833",
+          "rounded": "xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#E8A33D",
+          "description": "Previous feat. If empty, this is the first feat in the line."
+        },
+        "visible": {
+          "$state": "/prerequisites"
+        },
+        "children": [
+          "prerequisites-grid"
+        ]
+      },
+      "prerequisites-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "md",
+          "items": {
+            "$state": "/prerequisites"
+          },
+          "label": "Required Offensive Feats",
+          "columns": 3,
+          "className": null,
+          "fileTypeSlug": "creature-offensive-feat",
+          "pageTypeSlug": null,
+          "metadataFields": null,
+          "referenceField": null
+        },
+        "visible": {
+          "$state": "/prerequisites"
+        },
+        "children": []
+      },
+      "actioneconomy-badge": {
+        "type": "Badge",
+        "props": {
+          "text": {
+            "$state": "/actionEconomy"
+          },
+          "color": "#E8A33D",
+          "variant": "outline",
+          "className": null
+        },
+        "visible": {
+          "$state": "/actionEconomy"
+        },
+        "children": []
+      },
+      "increases-collapsible": {
+        "type": "Collapsible",
+        "props": {
+          "title": "Bonuses",
+          "className": null,
+          "defaultOpen": false
+        },
+        "children": [
+          "increases-card"
+        ]
+      }
+    }
+  },
+  "imageStyleInstructions": "Fantasy digital art, lineless, bold flat shapes, high contrast. Ability icon: a single bold attack symbol, centered on a plain flat background. Two-tone palette, these exact colors only: a solid #6366F1 indigo symbol on a flat #0F1115 near-black background. Flat color only, no gradients, no glow, no rim light, no third color.",
+  "showCoverImage": true,
+  "creationFlow": null
+}

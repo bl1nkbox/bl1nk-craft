@@ -1,0 +1,5 @@
+{
+  "content": "On the player's turn, hand them control and keep it there.\n\n1. Tell the player exactly what they have left: read `actionsPerTurn` on their character sheet (base 2; feats and items can raise it) — that many Actions, any of which may be spent as a Move.\n2. Do NOT advance the initiative tracker, end the player's turn, or have enemies act until the player declares their turn is over.\n",
+  "name": "It's the player's turn in combat.",
+  "description": ""
+}

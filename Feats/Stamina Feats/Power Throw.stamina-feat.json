@@ -1,0 +1,34 @@
+{
+  "$craft": {
+    "referenceId": "019edd28-b2d2-7554-a2e2-1712cc932fb7"
+  },
+  "name": "Power Throw",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/ccb16f12-953f-4b0c-ae4e-4ddd4ee1a322",
+    "generation": {
+      "prompt": "A minimalist vector icon representing a \"Power Throw.\" The composition features a stylized, heavy warhammer caught in a dynamic arc of motion, trailing a sharp, sweeping curve that suggests a powerful hurl and a returning trajectory. The design is centered and symmetrical, emphasizing force and momentum. Solid indigo-violet symbol on a near-black background. No text, no labels, no watermarks, no glow, no gradients. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Hurl your weapon, 3 Physical damage, 30 ft range, attack roll. On hit, Might Save or the target is knocked back 5 ft. The weapon returns to your hand as part of the throw.",
+  "xpCost": 10,
+  "featRange": "Melee & Ranged",
+  "upgradesTo": [],
+  "description": "Power Throw: a Stamina-powered feat. Hurl your weapon, 3 Physical damage, 30 ft range, attack roll. On hit, Might Save or the target is knocked back 5 ft. The weapon returns to your hand as part of the throw. Costs 3 Stamina per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "power-strike-ii",
+      "referenceId": "019edd27-be63-704c-af78-63bb9a915d5a",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

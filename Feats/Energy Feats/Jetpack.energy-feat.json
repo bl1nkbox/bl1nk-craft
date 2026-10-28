@@ -1,0 +1,30 @@
+{
+  "$craft": {
+    "referenceId": "019edd56-1bed-7cdc-a9bd-42abf3a01a22"
+  },
+  "name": "Jetpack",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/380f221e-3a82-4977-9b30-7771143c3895",
+    "generation": {
+      "prompt": "A bold, graphic symbol of a stylized jetpack with symmetrical propulsion nozzles and energy flares, centered within a distressed olive-green square border. Below the symbol, a large Roman numeral \"X\" is centered. The entire composition is set against a solid, void-black background. The art features sharp, aggressive angles and explosive energy bursts emanating from the jetpack, evoking speed and power. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T19:11:33.769Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Gain a flight Move for 1 minute.",
+  "xpCost": 10,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "jetpack-sustained",
+      "referenceId": "019edd56-480d-7f04-a530-8904028ccbbf",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Jetpack: an Energy-powered feat. Gain a flight Move for 1 minute. Costs 3 Energy per use.",
+  "resourceCost": 3,
+  "actionEconomy": "Free Action, Once per turn",
+  "prerequisites": [],
+  "resourceCategory": "Energy"
+}

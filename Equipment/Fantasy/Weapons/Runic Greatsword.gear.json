@@ -1,0 +1,72 @@
+{
+  "$craft": {
+    "referenceId": "17e04abc-b437-4349-b5d1-ec41aefc408e"
+  },
+  "cost": 5000,
+  "kind": "Weapon",
+  "name": "Runic Greatsword",
+  "slot": "Held",
+  "stat": "Wit",
+  "tags": [
+    "held",
+    "melee",
+    "weapon"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/8e6fb279-5af7-41cd-b9e2-553258105947",
+    "generation": {
+      "prompt": "Anime digital art of a massive Runic Greatsword, centered on a plain black background. The weapon features a long, heavy blade of polished cold steel with ancient geometric runes deeply etched into the full length of the metal. The hilt consists of a long, leather-wrapped grip designed for two hands and a simple, heavy iron disc pommel. Clean dark ink linework, bold flat color blocks, and sharp cel shading. High contrast lighting accentuating the dimensional form and metallic texture of the steel. Product-shot framing, isolated object render, no background elements.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:47:23.976Z"
+    }
+  },
+  "range": "5 ft",
+  "damage": 3,
+  "effect": "While equipped: +2 damage to melee Mana Feats.",
+  "rarity": "Very Rare",
+  "setting": "Fantasy",
+  "costUnit": {
+    "slug": "gold",
+    "referenceId": "01a022d5-5bc7-72cd-bfe9-23b21c54cf5e",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "Magic",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "Two-handed sword with runes cut the length of the steel. The grip takes both hands with room to spare and the pommel is a plain iron disc.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 2,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

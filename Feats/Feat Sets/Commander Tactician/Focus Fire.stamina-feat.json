@@ -1,0 +1,47 @@
+{
+  "$craft": {
+    "referenceId": "019f006e-706e-7f78-be05-4550787a9f48"
+  },
+  "name": "Focus Fire",
+  "tags": [
+    "combat",
+    "social"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/9e0001f0-76a4-4dfb-8705-10e35cbc47fd",
+    "generation": {
+      "prompt": "A minimalist vector icon representing \"Focus Fire,\" featuring a sharp, stylized targeting reticle or crosshair centered on a single point of impact, symbolizing a damage mark. The composition is perfectly centered and symmetrical. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 1 Stamina to choose one ally within 30ft. That ally gains +2 damage on attacks and damaging feats until the start of your next turn.",
+  "xpCost": 8,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "press-advantage",
+      "referenceId": "019f006e-7ada-70d8-8f53-e1e12079d89e",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "An order that makes an ally hit harder.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "call-opening",
+      "referenceId": "019f006e-610a-79d4-adf9-459ebf33e121",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Stamina"
+}

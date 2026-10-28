@@ -1,0 +1,26 @@
+{
+  "name": "Chill Mend",
+  "tags": [
+    "cryomancy",
+    "ice",
+    "healing"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/a119374c-2220-4eb6-9227-6a06fa489fc1",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized human hand pressing a sharp, crystalline snowflake symbol into a jagged crack or wound. Lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "Touch",
+  "effect": "Restore 2 Health to one creature you touch. The target is no longer Bleeding.",
+  "xpCost": 7,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You press cold into a wound and it numbs and closes.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

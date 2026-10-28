@@ -1,0 +1,22 @@
+{
+  "name": "Hardy I",
+  "rank": "F",
+  "effect": "+2 to saves vs conditions",
+  "featRank": 0.15,
+  "upgradesTo": [
+    {
+      "slug": "hardy-ii",
+      "referenceId": "019ee2cb-ae4d-7664-b01c-917095ccc73d",
+      "fileTypeSlug": "creature-defensive-feat"
+    }
+  ],
+  "description": "",
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0
+}

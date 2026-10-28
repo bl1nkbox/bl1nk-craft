@@ -1,0 +1,37 @@
+{
+  "name": "Clinging Swarm",
+  "tags": [
+    "nature",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/fd192d4a-af2c-47b3-90b3-214545d44efc",
+    "generation": {
+      "prompt": "A minimalist graphic representation of \"Clinging Swarm,\" depicting a dense, swirling mass of jagged insectoid silhouettes entwined around a single, struggling humanoid figure. The composition is centered and symmetrical, focusing on the suffocating embrace of the swarm to evoke control and poison. The imagery is reduced to a singular, bold symbol. No text, no labels, no watermarks. Flat vector icon, lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:32:11.057Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 2 Mana and make a Wit attack against one creature within 30ft. On hit, the target is Poisoned and its Speed is reduced by 15ft until the end of its next turn.",
+  "xpCost": 14,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "devouring-host",
+      "referenceId": "019f006b-9a34-7954-a3d7-6ae82ffc5630",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Single target poison/control.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "biting-cloud",
+      "referenceId": "019f006b-7dfb-7110-9c3c-e26077d32281",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

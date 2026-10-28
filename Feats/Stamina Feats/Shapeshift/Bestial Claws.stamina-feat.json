@@ -1,0 +1,41 @@
+{
+  "$craft": {
+    "referenceId": "5604de30-22c0-432d-8517-bacdeb5ce3b3"
+  },
+  "name": "Bestial Claws",
+  "tags": [
+    "shapeshift",
+    "shapeshift",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/f3c9f7e9-e265-4377-b7d1-6a444acb3cea",
+    "generation": {
+      "prompt": "A flat vector icon of a powerful, monstrous clawed hand, fingers curved into sharp, lethal talons. The composition is a bold, simple silhouette focusing on the predatory shape of the claws. Lineless style with high contrast and bold shapes. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "4 Physical damage, melee, attack roll. On a hit, Might Save or Sunder until the end of its next turn.",
+  "xpCost": 16,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "multi-strike-form",
+      "referenceId": "c9462763-e809-4311-a4f4-36cc0e1b151d",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Your hands become heavy claws.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "natural-weapons",
+      "referenceId": "d763ec9f-d2d0-4d47-8b7d-4fa0fdd2be49",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

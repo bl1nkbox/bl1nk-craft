@@ -1,0 +1,34 @@
+{
+  "$craft": {
+    "referenceId": "019edd28-b96a-77d8-852f-c147cd89dcd3"
+  },
+  "name": "Crushing Throw",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/fb10f203-e237-4019-8b21-fb8dbdd95958",
+    "generation": {
+      "prompt": "A minimalist vector icon of a heavy warhammer captured in mid-flight, frozen in a powerful arc of motion. The weapon is depicted as a bold, stylized silhouette, conveying weight and crushing force. The composition is centered and symmetric, emphasizing the kinetic energy of the throw. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Hurl your weapon, 3 Physical damage, 30 ft range, attack roll. On hit, Might Save or the target's movement is halved until the end of its next turn. The weapon returns to your hand as part of the throw.",
+  "xpCost": 10,
+  "featRange": "Melee & Ranged",
+  "upgradesTo": [],
+  "description": "Crushing Throw: a Stamina-powered feat. Hurl your weapon, 3 Physical damage, 30 ft range, attack roll. On hit, Might Save or the target's movement is halved until the end of its next turn. The weapon returns to your hand as part of the throw. Costs 3 Stamina per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "crushing-strike-ii",
+      "referenceId": "019edd27-e147-7a0c-b3bd-61db27cb720b",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

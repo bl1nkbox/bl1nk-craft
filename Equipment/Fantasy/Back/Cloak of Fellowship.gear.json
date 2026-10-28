@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "675a910e-242c-4e4e-9fb9-800f3d521a2f"
+  },
+  "cost": 750,
+  "kind": "Worn",
+  "name": "Cloak of Fellowship",
+  "slot": "Back",
+  "stat": "Might",
+  "tags": [
+    "back",
+    "cloak"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/36cde286-715c-4d1d-920e-e03f80b1cdf2",
+    "generation": {
+      "prompt": "Anime digital art, product-shot render of the Cloak of Fellowship centered on a plain black background. A heavy, voluminous cloak made of thick forest-green wool with a visible coarse textile grain. The cloak features a sturdy brown leather mantle draped over the shoulders and a polished bronze circular clasp etched with a precise pattern of interlocking circles. Clean dark ink linework, bold cel shading, and high-contrast flat color blocks. The cloak is draped naturally to show its weight and dimensional form, emphasizing the contrast between the soft wool and the rigid leather and metal. No text, no background elements, high-quality 2D anime style.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:56:21.313Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +2 Finesse Save.",
+  "rarity": "Rare",
+  "setting": "Fantasy",
+  "costUnit": {
+    "slug": "gold",
+    "referenceId": "01a022d5-5bc7-72cd-bfe9-23b21c54cf5e",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A heavy green wool cloak with a leather mantle and a clasp etched with interlocking circles. It is at its best in a shield wall.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 2,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

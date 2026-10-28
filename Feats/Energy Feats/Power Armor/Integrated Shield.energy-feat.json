@@ -1,0 +1,41 @@
+{
+  "$craft": {
+    "referenceId": "7f47b676-51fd-453d-a01d-f711e969e7fb"
+  },
+  "name": "Integrated Shield",
+  "tags": [
+    "power-armor",
+    "armor",
+    "defence"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/ceb5eb1e-79d1-46c8-b4fb-7420702499fd",
+    "generation": {
+      "prompt": "A flat vector icon of a stylized power-armor chest piece projecting a geometric energy shield. The design uses bold, simple shapes and high contrast, featuring a single solid indigo-violet symbol of a hexagonal barrier enveloping a mechanical torso. Set against a near-black background with a lineless, flat color style. No glow, no gradients, two-tone palette, minimalist composition. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:19:57.344Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain +2 Defense, +1 on saves and resistance to Energy damage.",
+  "xpCost": 22,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "energy-barrier",
+      "referenceId": "29ad8c0e-9f37-4a5a-8574-e9919f56f3ee",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "The suit projects a personal shield.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "deflector-field",
+      "referenceId": "61c12654-885c-42f3-b7da-4d670c04f147",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

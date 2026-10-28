@@ -1,0 +1,32 @@
+{
+  "name": "Elemental Form (Lightning)",
+  "tags": [
+    "electromancy",
+    "lightning",
+    "transformation"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/2c3b70e0-8bca-4438-b777-e75be95f1e92",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized lightning bolt merging with a human silhouette, lineless bold simple shapes, high contrast. A single, sharp jagged bolt of electricity striking downward into a simplified humanoid figure, representing transformation into energy. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. Minimalist composition, geometric precision, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain +30 ft Speed, resistance to Physical damage, immunity to Lightning damage and you can pass straight through metal, wire and other conductors.",
+  "xpCost": 40,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You become current.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "resist-electricity",
+      "referenceId": "47dcdeb8-1975-4db7-97ac-f6c246427fc0",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

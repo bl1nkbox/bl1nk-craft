@@ -1,0 +1,29 @@
+{
+  "$craft": {
+    "referenceId": "069f96a1-9f6b-40e2-82bf-0115269b3424"
+  },
+  "name": "Frost Step",
+  "tags": [
+    "cryomancy",
+    "ice",
+    "movement"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/cf02d1f9-5027-4de3-9ad0-9e3e185b930b",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized boot gliding across a sharp, crystalline trail of ice. The composition features a dynamic diagonal movement, with bold simple shapes representing a foot and a sleek, frozen path. Lineless design, high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat colors only, no gradients, no glow, no shadows. no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Slide up to 30 ft in a straight line on a strip of ice. You can cross water and you ignore difficult terrain. This movement is in addition to your normal Move.",
+  "xpCost": 5,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You lay ice under your own feet and glide on it.",
+  "resourceCost": 2,
+  "actionEconomy": "Free Action, Once per turn",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

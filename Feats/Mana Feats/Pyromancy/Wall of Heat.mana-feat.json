@@ -1,0 +1,29 @@
+{
+  "$craft": {
+    "referenceId": "244aeba4-aaa4-4322-b384-6821021dfea9"
+  },
+  "name": "Wall of Heat",
+  "tags": [
+    "pyromancy",
+    "fire",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/23eb3011-7074-402c-8438-183cb906dc08",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized vertical wall of roaring flames, depicted as bold, jagged upward-reaching shapes. The composition is a centered, symmetrical symbol representing a thermal barrier. Lineless design with high contrast, utilizing only two tones: a solid indigo-violet for the flames against a near-black background. Flat colors only, no glow, no gradients, no shading. Simple, clean geometric shapes. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "3 Fire damage, 40 ft line, 30 ft range, Finesse Save, half damage on a successful save.",
+  "xpCost": 26,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You throw a wall of heat down a corridor or a street.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

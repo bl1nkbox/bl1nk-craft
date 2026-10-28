@@ -1,0 +1,21 @@
+{
+  "name": "Sunder Hex",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/9a90c9ac-a2d1-42ce-851d-ca0f1bba292a",
+    "generation": {
+      "prompt": "A bold graphic illustration of a \"Sunder Hex\" mana ability represented as a central abstract symbol of a shattering crystalline eye or a fracturing geometric star, radiating jagged shards outward to convey a feeling of breaking and disruption. The symbol is enclosed within a stylized, thick denim blue square border. Centered directly below the symbol is a clean, bold Roman numeral \"X\". The entire composition is set against a solid, void-black background. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, and dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:57:05.605Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Finesse Save or Sunder until the end of its next turn, 30 ft range.",
+  "xpCost": 4,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Sunder Hex: a Mana-powered feat. Finesse Save or Sunder until the end of its next turn, 30 ft range. Costs 1 Mana per use.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

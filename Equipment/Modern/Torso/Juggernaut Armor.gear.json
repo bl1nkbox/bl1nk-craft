@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "3ea45ec6-0b21-4560-af2d-ca515f56906b"
+  },
+  "cost": 25000,
+  "kind": "Armor",
+  "name": "Juggernaut Armor",
+  "slot": "Torso",
+  "stat": "Might",
+  "tags": [
+    "armor",
+    "torso"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/4697ccb5-9caa-4445-a525-45214245c5ad",
+    "generation": {
+      "prompt": "Anime digital art, product-shot of the Juggernaut Armor, dead-center on a plain black background. A massive, heavy-duty suit of modern futuristic power armor featuring thick reinforced matte-steel plating and oversized, imposing shoulder guards. The design is bulky and industrial, built for maximum defense with heavy rivets and interlocking plates. Clean dark ink linework, bold cel shading, and high-contrast flat color blocks of charcoal grey and industrial orange. Dimensional form with realistic metallic texture, showcasing the sheer weight and scale of the gear. No text, no background elements, high-contrast lighting.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:43:14.826Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +1 Might, +3 Defense, Defense uses Might. Resistance to Physical damage.",
+  "rarity": "Legendary",
+  "setting": "Modern",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Might",
+  "description": "A massive suit of thick reinforced plating with oversized shoulder guards, built to shrug off nearly anything.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 1,
+  "speedIncrease": 0,
+  "armorStatMight": true,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 3,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

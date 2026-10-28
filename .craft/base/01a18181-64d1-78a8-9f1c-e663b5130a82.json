@@ -1,0 +1,37 @@
+{
+  "name": "Empty Corner",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/2c86aaff-493b-4aab-8283-b9d4290279dd",
+    "generation": {
+      "prompt": "A minimalist vector icon representing an assassin's vanishing act. The composition features a sharp, stylized silhouette of a hooded figure partially merging into a geometric void or a swirling cloud of smoke, symbolizing a sudden disappearance into a corner. The imagery is purely symbolic, focusing on a single, bold indigo-violet emblem centered on a near-black background. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Spend 2 Stamina to move up to 30ft and make a Stealth vs Awareness contest against each creature that can see you. On a win, you become Hidden from that creature until the end of your next turn. Attacking ends it.",
+  "xpCost": 12,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "no-witnesses",
+      "referenceId": "019effd6-4d99-7d70-b276-ce7080f2bb7a",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Mobility branch for assassins who want reliable vanish setups on their own turn.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "smoke-body",
+      "referenceId": "019effd6-3971-7080-b64e-ebe627c648ef",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

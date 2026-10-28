@@ -1,0 +1,33 @@
+{
+  "name": "Alter Appearance",
+  "tags": [
+    "shapeshift",
+    "shapeshift",
+    "utility"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/93c578bc-b59f-4198-8d4e-d6bce1d4bd31",
+    "generation": {
+      "prompt": "A flat vector icon depicting a stylized human face split down the center, with one half shifting into a different facial structure, symbolizing shapeshifting and metamorphosis. Lineless design using bold, simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Passive. Permanent +2 Influence (Lie). You can reshape your face, build, voice and colouring at will.",
+  "xpCost": 14,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "enhanced-camouflage",
+      "referenceId": "da403514-f71b-4b2b-ae33-8e85036ea31f",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "You change what you look like.",
+  "lieIncrease": 2,
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

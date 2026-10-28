@@ -1,0 +1,26 @@
+{
+  "name": "Malleable Form",
+  "tags": [
+    "reality-warping",
+    "reality",
+    "movement"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/41ee8db8-052e-41a2-9ed0-af4aec4df120",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized human silhouette liquefying and stretching to flow through a narrow vertical slit, lineless bold simple shapes. High contrast, two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain you squeeze through any gap at least 1 inch wide and take no damage from falling.",
+  "xpCost": 16,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You loosen your own physical structure so you fit through gaps and land softly from any fall.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

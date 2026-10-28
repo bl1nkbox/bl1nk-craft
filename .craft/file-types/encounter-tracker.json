@@ -1,0 +1,330 @@
+{
+  "fileTypeId": "01a18181-602d-75a8-b8e4-a7e7bf87e81f",
+  "slug": "encounter-tracker",
+  "name": "Encounter Tracker",
+  "contentType": "json",
+  "designation": null,
+  "schemaHash": "e4057333-d890-d186-ebda-8cd49c5fcb02",
+  "schema": {
+    "type": "object",
+    "required": [
+      "name",
+      "combatants",
+      "round",
+      "currentTurnIndex",
+      "statColumns"
+    ],
+    "properties": {
+      "name": {
+        "type": "string",
+        "title": "Name",
+        "minLength": 1
+      },
+      "image": {
+        "type": "object",
+        "title": "Image",
+        "format": "image",
+        "properties": {
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "focalPoint": {
+            "type": "object",
+            "properties": {
+              "x": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              },
+              "y": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              }
+            }
+          },
+          "generation": {
+            "type": "object",
+            "properties": {
+              "error": {
+                "type": "string"
+              },
+              "prompt": {
+                "type": "string"
+              },
+              "status": {
+                "enum": [
+                  "generating",
+                  "success",
+                  "error"
+                ],
+                "type": "string"
+              },
+              "startedAt": {
+                "type": "string"
+              },
+              "finishedAt": {
+                "type": "string"
+              }
+            }
+          },
+          "overlayUrl": {
+            "type": "string",
+            "format": "uri"
+          }
+        }
+      },
+      "notes": {
+        "type": "string"
+      },
+      "round": {
+        "type": "number"
+      },
+      "combatants": {
+        "type": "array",
+        "items": {
+          "type": "object"
+        }
+      },
+      "description": {
+        "type": "string",
+        "title": "Description",
+        "format": "textarea"
+      },
+      "statColumns": {
+        "type": "array",
+        "items": {
+          "type": "object"
+        }
+      },
+      "currentTurnName": {
+        "type": "string"
+      },
+      "currentTurnIndex": {
+        "type": "number"
+      }
+    }
+  },
+  "layout": {
+    "root": "page",
+    "elements": {
+      "page": {
+        "type": "Stack",
+        "props": {
+          "gap": "lg",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": "rgba(8,11,20,.5)",
+          "justify": "start",
+          "rounded": "xl",
+          "className": "min-h-screen p-4 md:p-8",
+          "direction": "vertical"
+        },
+        "children": [
+          "heroHeader",
+          "summaryGrid",
+          "situationCard",
+          "trackerCard",
+          "notesCard"
+        ]
+      },
+      "notes": {
+        "type": "Markdown",
+        "props": {
+          "color": "#F8F8FC",
+          "content": {
+            "$state": "/notes"
+          },
+          "className": null
+        },
+        "children": []
+      },
+      "tracker": {
+        "type": "TurnTracker",
+        "props": {
+          "round": {
+            "$state": "/round"
+          },
+          "stats": {
+            "$state": "/statColumns"
+          },
+          "className": null,
+          "combatants": {
+            "$state": "/combatants"
+          },
+          "notesField": "notes",
+          "fileTypeSlug": "character",
+          "pageTypeSlug": null,
+          "conditionsField": "conditions",
+          "currentTurnIndex": {
+            "$state": "/currentTurnIndex"
+          },
+          "pageFieldMapping": {
+            "ac": "defenseScore",
+            "hp": "currentHealth",
+            "name": "$title",
+            "image": "$coverImage",
+            "maxHp": "health",
+            "speed": "speed"
+          }
+        },
+        "children": []
+      },
+      "notesCard": {
+        "type": "Card",
+        "props": {
+          "title": "Battle Notes",
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "2xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#2b3a5c",
+          "description": null
+        },
+        "visible": {
+          "$state": "/notes"
+        },
+        "children": [
+          "notes"
+        ]
+      },
+      "roundCard": {
+        "type": "Card",
+        "props": {
+          "title": "Round",
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "xl",
+          "centered": true,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#2b3a5c",
+          "description": null
+        },
+        "children": [
+          "roundNumber"
+        ]
+      },
+      "heroHeader": {
+        "type": "ImageHeader",
+        "props": {
+          "src": {
+            "$state": "/image"
+          },
+          "title": {
+            "$state": "/name"
+          },
+          "subtitle": "Encounter Tracker",
+          "className": null,
+          "aspectRatio": "ultrawide"
+        },
+        "children": []
+      },
+      "roundNumber": {
+        "type": "FormattedNumber",
+        "props": {
+          "color": "#F8F8FC",
+          "style": "decimal",
+          "value": {
+            "$state": "/round"
+          },
+          "currency": null,
+          "className": null
+        },
+        "children": []
+      },
+      "summaryGrid": {
+        "type": "Grid",
+        "props": {
+          "gap": "md",
+          "bgColor": null,
+          "columns": 2,
+          "rounded": "xl",
+          "className": "w-full"
+        },
+        "children": [
+          "roundCard",
+          "currentTurnCard"
+        ]
+      },
+      "trackerCard": {
+        "type": "Card",
+        "props": {
+          "title": "Turn Order",
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "2xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#2b3a5c",
+          "description": "Initiative order — Health, Defense, conditions, and notes."
+        },
+        "children": [
+          "tracker"
+        ]
+      },
+      "situationCard": {
+        "type": "Card",
+        "props": {
+          "title": "Situation",
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "2xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#2b3a5c",
+          "description": null
+        },
+        "visible": {
+          "$state": "/description"
+        },
+        "children": [
+          "situationText"
+        ]
+      },
+      "situationText": {
+        "type": "Markdown",
+        "props": {
+          "color": "#F8F8FC",
+          "content": {
+            "$state": "/description"
+          },
+          "className": null
+        },
+        "children": []
+      },
+      "currentTurnCard": {
+        "type": "Card",
+        "props": {
+          "title": "Current Turn",
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "xl",
+          "centered": true,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#2b3a5c",
+          "description": null
+        },
+        "children": [
+          "currentTurnName"
+        ]
+      },
+      "currentTurnName": {
+        "type": "Heading",
+        "props": {
+          "text": {
+            "$state": "/currentTurnName"
+          },
+          "color": "#F8F8FC",
+          "level": "h3",
+          "className": null
+        },
+        "children": []
+      }
+    }
+  },
+  "imageStyleInstructions": "Fantasy digital art, lineless, bold flat shapes, high contrast. Tracker icon: a single bold combat-and-initiative symbol, centered on a plain flat background. Two-tone palette, these exact colors only: a solid #6366F1 indigo symbol on a flat #0F1115 near-black background. Flat color only, no gradients, no glow, no rim light, no third color.",
+  "showCoverImage": true,
+  "creationFlow": null
+}

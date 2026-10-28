@@ -1,0 +1,40 @@
+{
+  "$craft": {
+    "referenceId": "019fd804-9420-7236-afba-f4e5da2f8c4e"
+  },
+  "name": "Kinetic Ram I",
+  "tags": [
+    "combat",
+    "melee",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/912f5981-77af-4866-aeca-aa21ca2a3a1d",
+    "generation": {
+      "prompt": "A minimalist vector icon representing a powerful kinetic strike. The composition features a stylized, aggressive forward-thrusting fist or a heavy armored shoulder ram, colliding with a fragmented shockwave of geometric shards to symbolize impact and knockback. The design is composed of bold, simplified shapes with a high-contrast two-tone palette: a solid indigo-violet symbol set against a deep, near-black background. No gradients, no glow, no shading. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "2 Physical damage, melee, attack roll. On hit, Might Save or the target is knocked Prone until the end of its next turn.",
+  "xpCost": 2,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "kinetic-ram-ii",
+      "referenceId": "019fd804-9420-7236-afba-f8d86f6ebbb9",
+      "fileTypeSlug": "energy-feat"
+    },
+    {
+      "slug": "kinetic-prone-ram-i",
+      "referenceId": "019fd804-9420-7236-afba-eeba679cc7c2",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Kinetic Ram I: an Energy-powered feat. 2 Physical damage, melee, attack roll. On hit, Might Save or the target is knocked Prone until the end of its next turn. Costs 2 Energy per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Energy"
+}

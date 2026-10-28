@@ -1,0 +1,29 @@
+{
+  "$craft": {
+    "referenceId": "61a27a0d-98dc-4c4b-9e57-4e9ea117a659"
+  },
+  "name": "Shield Slam",
+  "tags": [
+    "enhanced-durability",
+    "durability",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/ed6e7a43-f978-4b40-9bce-9eb6ad1204ed",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized heavy shield impacting a target with forceful momentum. The composition features a bold, simplified shield viewed from a slight angle, colliding with a vertical surface or enemy silhouette, creating a sharp sense of impact and forward drive. Lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "3 Physical damage, melee, attack roll. On a hit, Might Save or Stunned until the end of its next turn.",
+  "xpCost": 14,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You drive forward and slam something with your guard.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Mana Font",
+  "rank": "A",
+  "effect": "Allies within 20 ft deal +1 damage with active feats",
+  "featRank": 0.5,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "Raw magic pools around it like water finding a low place, and everything nearby drinks.",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

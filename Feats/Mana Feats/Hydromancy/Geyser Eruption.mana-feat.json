@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "97a8036c-47c2-42c0-8f23-7ebfe3f8177e"
+  },
+  "name": "Geyser Eruption",
+  "tags": [
+    "hydromancy",
+    "water",
+    "area"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/ee168aff-348b-4de1-9ee8-f625a79f08b9",
+    "generation": {
+      "prompt": "Flat vector icon of a powerful geyser eruption, depicted as a vertical column of surging water bursting upward from a stylized ground line. Bold, simple geometric shapes, lineless design, high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist composition, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "4 Cold damage, 20 ft cube, 30 ft range, Finesse Save, half damage on a successful save. Targets that fail are also Prone until the end of their next turn.",
+  "xpCost": 40,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "A column of water erupts out of the ground.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "focused-geyser",
+      "referenceId": "267ddedb-9120-4fdd-8f1a-17c250e14d45",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

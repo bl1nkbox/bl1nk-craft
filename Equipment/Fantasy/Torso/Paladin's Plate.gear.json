@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "854d65a0-a709-45e7-a8cc-65218eee2bc6"
+  },
+  "cost": 25000,
+  "kind": "Armor",
+  "name": "Paladin's Plate",
+  "slot": "Torso",
+  "stat": "Might",
+  "tags": [
+    "armor",
+    "torso"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/a8b03f6d-ba70-4e84-ba0c-0e0832080f3c",
+    "generation": {
+      "prompt": "Anime digital art of a legendary suit of heavy Paladin's plate armor, centered on a plain black background. The armor is crafted from polished, gleaming silver steel with intricate, deep-etched solar engravings and sunburst motifs across the breastplate and pauldrons. Subtle golden light glows from within the engravings, suggesting a fire-based magical aura. Clean dark ink linework, bold cel shading, and high-contrast flat color blocks. Product-shot framing showcasing the dimensional form and heavy metallic texture of the torso piece. No background elements, no text.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:47:19.383Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +1 Might, +3 Defense, Defense uses Might. 1 Action, twice per day: each enemy within 10 ft of you, Finesse Save or take 3 Fire damage.",
+  "rarity": "Legendary",
+  "setting": "Fantasy",
+  "costUnit": {
+    "slug": "gold",
+    "referenceId": "01a022d5-5bc7-72cd-bfe9-23b21c54cf5e",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Might",
+  "description": "A suit of heavy plate armor etched with intricate solar engravings.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 1,
+  "speedIncrease": 0,
+  "armorStatMight": true,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 3,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

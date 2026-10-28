@@ -1,0 +1,36 @@
+{
+  "$craft": {
+    "referenceId": "019f296e-b714-7b14-a416-c57a02d0c77c"
+  },
+  "name": "Bloodtooth (Named Contract)",
+  "rank": {
+    "slug": "summon-rank-iii",
+    "referenceId": "019f2952-1f06-7128-a4d6-4448ce65e66b",
+    "fileTypeSlug": "creature-rank"
+  },
+  "rawWit": 0,
+  "rawMight": -1,
+  "rawFinesse": 0,
+  "description": "A powerful magical sabertooth tiger with steel plated teeth. It is a spiritual creature that protects its summoner. ",
+  "utilityFeat": [
+    {
+      "slug": "magic-resistance",
+      "referenceId": "019ee2d3-10cc-730c-88c1-22dc9bcb5319",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "rawHealthMax": -2,
+  "currentHealth": 16,
+  "offensiveFeat": [
+    {
+      "slug": "rend-iii",
+      "referenceId": "019ee2b5-08b7-7c58-9e6a-29b188112bb7",
+      "fileTypeSlug": "creature-offensive-feat"
+    },
+    {
+      "slug": "bite-iii",
+      "referenceId": "019ee2b5-2197-7b78-8d84-aae626ba4aed",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ]
+}

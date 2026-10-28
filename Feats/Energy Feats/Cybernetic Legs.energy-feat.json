@@ -1,0 +1,29 @@
+{
+  "$craft": {
+    "referenceId": "d7a42674-9cb7-470a-99fc-3692ce61ecdc"
+  },
+  "name": "Cybernetic Legs",
+  "tags": [
+    "implant",
+    "movement"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/d0add145-fcbd-40c5-b8c1-5520d785ec57",
+    "generation": {
+      "prompt": "Flat vector icon of a pair of stylized cybernetic legs from the waist down, depicted in a dynamic stride. Bold, simple shapes emphasizing engineered joints and metallic plating. Lineless design with high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat colors only, no gradients, no glow, no shading. Minimalist geometric composition. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:19:57.344Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Passive. Permanent +1 Mobility. You take no damage from falls of 30 ft or less.",
+  "xpCost": 10,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Your legs have been replaced with engineered ones.",
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "prerequisites": [],
+  "mobilityIncrease": 1,
+  "resourceCategory": "Energy"
+}

@@ -1,0 +1,38 @@
+{
+  "name": "Phase Dodge",
+  "tags": [
+    "enhanced-speed",
+    "speed",
+    "defence"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/4f08f334-158b-4e77-9001-b3043d082a49",
+    "generation": {
+      "prompt": "A flat vector icon representing \"Phase Dodge,\" featuring a stylized humanoid silhouette in a dynamic dodging pose. The figure is depicted as a sequence of three overlapping, offset echoes or staggered silhouettes to illustrate rapid movement and phasing, creating a sense of motion and intangibility. Bold, simple shapes, lineless design, high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat colors only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain +4 Defense.",
+  "xpCost": 21,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "precognitive-dodge",
+      "referenceId": "cd79eaaf-b1ec-4115-b332-f360e581f1f1",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "You are never quite where the blow is going.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "afterimage",
+      "referenceId": "aae4f8fe-66d4-41ae-b0e3-097b3f357ff0",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

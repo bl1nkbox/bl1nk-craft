@@ -1,0 +1,21 @@
+{
+  "name": "Railshot",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/dd92aab7-964c-4a0d-85bc-6e177cb64af9",
+    "generation": {
+      "prompt": "A bold, graphic symbol representing \"Railshot\" centered on a solid black background. The symbol depicts a high-velocity metallic slug tearing through the air, surrounded by explosive, angular shards of energy and sonic booms in a dynamic, radial burst. The composition is framed within a stylized, weathered olive green square outline. Centered below the symbol, a clean Roman numeral \"L\" is rendered in warm off-white. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-14T21:59:12.830Z"
+    }
+  },
+  "range": "100 ft line",
+  "effect": "A magnetically accelerated slug at escape-grade velocity. 12 Energy damage, 100 ft line, Finesse Save, half damage on a successful save. Walls thinner than a foot of concrete do not stop the shot.",
+  "xpCost": 110,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "To purchase this feat you must have a Character Power of 14. Railshot: an Energy-powered feat. A magnetically accelerated slug at escape-grade velocity. 12 Energy damage, 100 ft line, Finesse Save, half damage on a successful save. Walls thinner than a foot of concrete do not stop the shot. Costs 15 Energy per use, usable once per rest.",
+  "resourceCost": 15,
+  "actionEconomy": "1 Action, 1/Rest",
+  "prerequisites": [],
+  "resourceCategory": "Energy"
+}

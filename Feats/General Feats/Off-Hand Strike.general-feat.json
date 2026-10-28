@@ -1,0 +1,47 @@
+{
+  "$craft": {
+    "referenceId": "019fd814-ffb8-747d-9ced-360e9c3685ac"
+  },
+  "name": "Off-Hand Strike",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/387bda47-5c0b-4751-b5c1-90f6fda98e53",
+    "generation": {
+      "prompt": "A bold graphic illustration of two intersecting combat blades clashing in a dynamic, explosive X-shape, symbolizing a dual-wielding strike. The composition is a stark, stylized emblem centered within a thick, weathered gray square border against a solid black background. Below the blades, a clean Roman numeral \"X\" is centered. The imagery uses sharp, angular shards and kinetic energy lines radiating from the point of impact. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, and dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-08-06T17:34:35.387Z"
+    }
+  },
+  "effect": "When you hit with your main hand weapon, you may make one attack with your off-hand weapon as a free action. 1/turn.",
+  "xpCost": 10,
+  "upgradesTo": [],
+  "description": "",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 0,
+  "actionEconomy": "Free Action, Once per turn",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "resourceCategory": "None",
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

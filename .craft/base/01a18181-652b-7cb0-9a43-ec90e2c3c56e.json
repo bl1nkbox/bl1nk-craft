@@ -1,0 +1,38 @@
+{
+  "name": "Adamantine Shell",
+  "tags": [
+    "enhanced-strength",
+    "strength",
+    "defence"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/d10e0a7d-1812-4528-aaec-2a0a2cb35ba2",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized, armored human torso and shoulder, depicting an impenetrable metallic skin texture through bold simple shapes. The design emphasizes strength and defense, featuring a reinforced, angular silhouette reminiscent of a geometric shell or plate armor. Lineless composition, high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background, flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain +2 Defense and resistance to Physical damage.",
+  "xpCost": 21,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "impenetrable-bulwark",
+      "referenceId": "23e2e293-7f54-4067-ad34-3c1a0ad92dff",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Your skin hardens against everything.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "fortified-form",
+      "referenceId": "d7474f81-e988-43a5-8868-e6b8504f62d6",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

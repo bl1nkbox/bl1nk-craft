@@ -1,0 +1,18 @@
+{
+  "$craft": {
+    "referenceId": "019f5e5f-0039-746e-940f-b0ae7938caaf"
+  },
+  "name": "Chain Hex",
+  "rank": "C",
+  "effect": "+1 Wit",
+  "featRank": 0.2,
+  "upgradesTo": [],
+  "description": "Malice that jumps like static. The second victim rarely sees it coming, because it comes out of their ally.",
+  "witIncrease": 1,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, 1 target within 30 ft, 2d6+Wit to hit, 3 Magic damage; on hit, the hex arcs to one more enemy within 10 ft of the target for 1 Magic damage.",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "finesseIncrease": 0
+}

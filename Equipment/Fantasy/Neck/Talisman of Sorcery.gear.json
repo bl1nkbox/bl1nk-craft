@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "f545be8f-2c3a-4727-a4fd-281cf376bfad"
+  },
+  "cost": 750,
+  "kind": "Worn",
+  "name": "Talisman of Sorcery",
+  "slot": "Neck",
+  "stat": "Might",
+  "tags": [
+    "amulet",
+    "neck"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/1a7d5449-4393-4ba0-9bae-d1c5ae020558",
+    "generation": {
+      "prompt": "Anime digital art of the Talisman of Sorcery, centered as a product render on a plain black background. The item is a magical amulet featuring a deep blue gemstone with many small, intricate facets that catch the light. The gem is held within a rugged, industrial frame composed of polished silver and matte black iron; the two metals are held together by visible mechanical pins rather than solder. Clean dark ink linework, bold cel shading, and high-contrast flat color blocks. Dimensional form with a focus on the material contrast between the shimmering jewel and the heavy metal casing. No text or background elements.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:47:19.383Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +10 Mana.",
+  "rarity": "Rare",
+  "setting": "Fantasy",
+  "costUnit": {
+    "slug": "gold",
+    "referenceId": "01a022d5-5bc7-72cd-bfe9-23b21c54cf5e",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "Deep blue gemstone mounted in a frame of silver and black iron. The two metals are pinned rather than soldered and the gem is cut with many small facets.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 10,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

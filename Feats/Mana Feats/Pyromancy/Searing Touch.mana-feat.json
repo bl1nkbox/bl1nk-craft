@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "4d53bf6b-f58b-4d56-a505-2994128faaa1"
+  },
+  "name": "Searing Touch",
+  "tags": [
+    "pyromancy",
+    "fire",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/afecfa02-df2c-4cc9-945d-327f48d7f484",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized human hand open and poised for a strike, with minimalist flame motifs licking upwards from the palm and fingertips. Lineless design using bold, simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat colors only, no gradients, no glow, no shading. no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "3 Fire damage, melee, attack roll.",
+  "xpCost": 5,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "lingering-flames",
+      "referenceId": "f415c5fc-0edc-4d7a-b61b-a475839f4ee4",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You put heat into your hands before you strike.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

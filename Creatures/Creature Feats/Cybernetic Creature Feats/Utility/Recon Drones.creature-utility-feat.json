@@ -1,0 +1,23 @@
+{
+  "$craft": {
+    "referenceId": "019f5e5f-0039-746e-9411-3e8995b771bd"
+  },
+  "name": "Recon Drones",
+  "rank": "B",
+  "effect": "Knows the location of every creature within 30 ft; cannot be surprised",
+  "featRank": 0.4,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "A halo of palm-sized drones orbits the unit, feeding it a full sensor picture. Nothing walks up on it.",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

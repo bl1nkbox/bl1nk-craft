@@ -1,0 +1,72 @@
+{
+  "$craft": {
+    "referenceId": "b7153d83-fffe-4765-9e25-0e7dab4002e6"
+  },
+  "cost": 250,
+  "kind": "Weapon",
+  "name": "Holo-blade",
+  "slot": "Held",
+  "stat": "Finesse",
+  "tags": [
+    "held",
+    "melee",
+    "weapon"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/60765eed-3c1c-410c-ad49-5b4c15f4e128",
+    "generation": {
+      "prompt": "Anime digital art, product-shot render of a Holo-blade centered on a plain black background. The weapon features a minimalist, industrial hilt made of matte dark-steel with sharp edges and clean lines. Projecting from the hilt is a translucent, glowing blade of vibrant red light, shimmering with a holographic energy effect. High contrast, bold flat color blocks, and cel shading. Clean dark ink linework defines the form of the metal hilt. The red blade casts a subtle crimson glow onto the dark steel. Dimensional form, high-detail cyberpunk aesthetic, vivid colors, professional object render.",
+      "status": "success",
+      "finishedAt": "2026-09-17T17:20:21.204Z"
+    }
+  },
+  "range": "5 ft",
+  "damage": 1,
+  "effect": "",
+  "rarity": "Uncommon",
+  "setting": "Cyberpunk",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "Energy",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A minimalist dark-steel hilt projecting a translucent blade of red light.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

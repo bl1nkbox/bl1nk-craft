@@ -1,0 +1,32 @@
+{
+  "name": "Personal Cloaking Field",
+  "tags": [
+    "tactical-equipment",
+    "equipment",
+    "stealth"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/da480d34-49c5-43c5-b87e-5b52de8b45c1",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized human silhouette centered within a bold, expanding circular ripple effect, symbolizing a tactical cloaking field. Lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background. Flat color only, no glow, no gradients. Minimalist composition, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:19:57.344Z"
+    }
+  },
+  "range": "Self",
+  "effect": "You and every ally within 30 ft become Hidden for 1 minute. Attacking ends it for that creature.",
+  "xpCost": 16,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You run a cloaking field over your whole team.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "reactive-camouflage",
+      "referenceId": "db5af804-5407-4484-ba97-6dc4a4c98d71",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

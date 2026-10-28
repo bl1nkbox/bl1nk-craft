@@ -1,0 +1,40 @@
+{
+  "$craft": {
+    "referenceId": "9ff0db14-47dc-4f3f-9d66-4244778b970a"
+  },
+  "name": "Icy Touch",
+  "tags": [
+    "cryomancy",
+    "ice",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/13a74c19-beea-457f-bfc4-609e2d3bfdf6",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized human hand poised in a striking gesture, with sharp, crystalline frost shards and jagged ice needles erupting from the fingertips. Lineless design using bold, simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat colors only, no glow, no gradients, no shading. Minimalist silhouette focusing on the intersection of a hand and frozen geometry. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "3 Cold damage, melee, attack roll.",
+  "xpCost": 5,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "numbing-strike",
+      "referenceId": "657a0a2a-b284-4469-92d2-ed8e1b11e2ef",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "frostbite-grip",
+      "referenceId": "bb70c8e2-3c54-4e60-82fb-99de68097e4c",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Your strike carries deep cold.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

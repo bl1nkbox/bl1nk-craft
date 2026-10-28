@@ -1,0 +1,61 @@
+{
+  "$craft": {
+    "referenceId": "019edd51-fb2b-781c-8d48-a3a8276e87df"
+  },
+  "name": "Cryo Shot II",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/06f2d570-920c-4d1a-b603-de63bbeef149",
+    "generation": {
+      "prompt": "A minimalist vector icon representing a \"Cryo Shot,\" depicting a sharp, stylized crystalline projectile or an icy bolt slicing through the frame. The design features a single, bold indigo-violet symbol of a freezing energy blast centered on a solid near-black background. The composition is stripped of all detail, focusing on a clean, geometric silhouette of frost and kinetic energy. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Cold damage, 30 ft range, attack roll. On hit, Might Save or the target is Restrained until the start of your next turn.",
+  "xpCost": 5,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "cryo-shot-iii",
+      "referenceId": "019edd52-00e9-72cc-b54e-a784ce001c06",
+      "fileTypeSlug": "energy-feat"
+    },
+    {
+      "slug": "cryo-lance",
+      "referenceId": "019edd52-2306-7484-87d3-996c08ce4a82",
+      "fileTypeSlug": "energy-feat"
+    },
+    {
+      "slug": "cryo-spread-2-targets",
+      "referenceId": "019edd52-3026-7cc0-a0aa-ce57d4f30628",
+      "fileTypeSlug": "energy-feat"
+    },
+    {
+      "slug": "cryo-burst-10-ft-cube",
+      "referenceId": "019edd52-4185-734c-aaaa-1f299a84d330",
+      "fileTypeSlug": "energy-feat"
+    },
+    {
+      "slug": "cryo-beam-30-ft-line",
+      "referenceId": "019edd54-3fc5-7f8c-ab44-d49405b2fc31",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Cryo Shot II: an Energy-powered feat. 2 Cold damage, 30 ft range, attack roll. On hit, Might Save or the target is Restrained until the start of your next turn. Costs 2 Energy per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "cryo-shot-i",
+      "referenceId": "019edd51-f196-7cdc-8913-e5c03d8a6513",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

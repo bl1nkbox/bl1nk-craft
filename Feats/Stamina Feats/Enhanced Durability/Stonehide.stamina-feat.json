@@ -1,0 +1,41 @@
+{
+  "$craft": {
+    "referenceId": "3f053ede-f9f1-4d28-aaba-589bd84b3a8c"
+  },
+  "name": "Stonehide",
+  "tags": [
+    "enhanced-durability",
+    "durability",
+    "defence"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/a746d788-5c63-436a-ba83-fe509b2c16b6",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized human forearm and fist, depicted as a solid silhouette with a cracked, rocky texture integrated into the shape to symbolize hardened stone skin. Lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain +2 Defense and resistance to Physical damage.",
+  "xpCost": 21,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "fortified-barrier",
+      "referenceId": "8c9d2037-4300-44ff-bcf6-fa0137ea3208",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "You harden your skin until blows land on hide rather than flesh.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "physical-bulwark",
+      "referenceId": "294a6914-07f8-4292-a4da-9f2e6fe7cdd5",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

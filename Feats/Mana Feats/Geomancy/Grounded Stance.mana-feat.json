@@ -1,0 +1,29 @@
+{
+  "$craft": {
+    "referenceId": "ebcc29ef-b81c-42f9-9f0c-9950b6d56297"
+  },
+  "name": "Grounded Stance",
+  "tags": [
+    "geomancy",
+    "earth",
+    "defence"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/684ddfbe-90fb-484a-8ad6-dfe631079562",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized human silhouette in a wide, powerful athletic stance, feet merging into jagged crystalline roots that anchor deep into the earth. Lineless design using bold, simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist geomancy symbol representing stability and defense. no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you cannot be knocked Prone or pushed.",
+  "xpCost": 10,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You root yourself into the ground.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

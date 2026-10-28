@@ -1,0 +1,18 @@
+{
+  "deck": {
+    "slug": "standard-52-card-deck",
+    "referenceId": "019f5d98-87f0-74ac-be5c-d4c1c5ac3e9e",
+    "fileTypeSlug": "deck"
+  },
+  "name": "10 of Hearts",
+  "rank": "10",
+  "suit": "Hearts",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/1b5cdb2f-15bd-40c5-bd5a-634933d73569/images/da1f4dfe-1cb3-4c39-ad40-dff154f656f9",
+    "generation": {
+      "prompt": "A high-detail fantasy playing card illustration for the 10 of Hearts. The composition features a romantic and opulent scene: ten intricately designed, glowing crimson hearts floating in a swirling vortex of rose petals and golden magical energy. In the center, a pair of elegant, intertwined lovers—a celestial paladin in polished silver armor and a woodland elf in flowing silk robes—share a tender embrace. \n\nThe art style is high-detail hand-drawn fantasy art in the style of Mike Schley, featuring crisp black ink linework combined with soft, layered watercolor textures. The palette is dominated by rich scarlets, deep golds, and creamy parchment tones. Soft drop shadows provide depth to the floating elements. The image is framed as a vertical playing card with an ornate, filigreed gold border and a textured card-stock background. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-13T22:40:43.006Z"
+    }
+  }
+}

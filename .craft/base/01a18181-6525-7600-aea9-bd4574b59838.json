@@ -1,0 +1,32 @@
+{
+  "name": "Blurring Movement",
+  "tags": [
+    "enhanced-speed",
+    "speed",
+    "stealth"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/e3fabd84-3123-4b08-adb5-a6255b7c9962",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized human silhouette in a dynamic sprinting pose, rendered as a series of three overlapping, offset trailing echoes to represent extreme speed and motion blur. Lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background. Flat colors only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Become Hidden for 1 minute and your Speed is doubled for the same time. Attacking or standing still ends it.",
+  "xpCost": 27,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You move so fast you cannot be tracked.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "speed-blur",
+      "referenceId": "75ba1768-d833-4137-8e7c-65be82bd3952",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

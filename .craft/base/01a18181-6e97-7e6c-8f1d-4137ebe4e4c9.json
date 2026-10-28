@@ -1,0 +1,38 @@
+{
+  "name": "Flame Lash III",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/c87cca83-478d-4430-b213-c7616be1fe6a",
+    "generation": {
+      "prompt": "A bold graphic symbol representing \"Flame Lash III,\" featuring a stylized, aggressive whip made of jagged fire and Mana energy. The lash curls in a dynamic, sharp arc, composed of fragmented geometric shards of flame. The symbol is centered within a thick, stylized denim blue square border, set against a solid black background. Below the symbol, a clean Roman numeral \"III\" is centered at the bottom of the frame. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-08-06T17:33:40.539Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "4 Fire damage, melee, attack roll. On hit, Finesse Save or Burning for up to 3 turns.",
+  "xpCost": 11,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "flame-lash-iv",
+      "referenceId": "019fd804-9421-772e-87d5-54cd761da9fb",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "efficient-flame-lash",
+      "referenceId": "019fd804-9421-772e-87d5-39b6476d59e2",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Flame Lash III: a Mana-powered feat. 4 Fire damage, melee, attack roll. On hit, Finesse Save or Burning for up to 3 turns. Costs 4 Mana per use.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "flame-lash-ii",
+      "referenceId": "019fd804-9421-772e-87d5-4ccb2f3d2a08",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

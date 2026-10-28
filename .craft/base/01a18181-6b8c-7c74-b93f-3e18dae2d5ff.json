@@ -1,0 +1,31 @@
+{
+  "name": "Brutal Throw",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/505aa90f-b11d-48c4-9497-ef365702144d",
+    "generation": {
+      "prompt": "A bold, stylized vector icon depicting a heavy war-axe mid-flight, trailing sharp, aggressive motion lines that suggest a powerful, spiraling throw. The composition is a dynamic diagonal strike across the frame, capturing the essence of raw physical force. Two-tone palette: a solid indigo-violet symbol set against a near-black background, utilizing flat color only with no glow, no gradients, and no shading. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Hurl your weapon, 3 Physical damage, 30 ft range, attack roll. On hit, Might Save or the target has Disadvantage on its next attack before the end of its next turn. The weapon returns to your hand as part of the throw.",
+  "xpCost": 10,
+  "featRange": "Melee & Ranged",
+  "upgradesTo": [],
+  "description": "Brutal Throw: a Stamina-powered feat. Hurl your weapon, 3 Physical damage, 30 ft range, attack roll. On hit, Might Save or the target has Disadvantage on its next attack before the end of its next turn. The weapon returns to your hand as part of the throw. Costs 3 Stamina per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "brutal-strike-ii",
+      "referenceId": "019edd28-4c8e-79ac-92fc-cb707f378045",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

@@ -1,0 +1,41 @@
+{
+  "$craft": {
+    "referenceId": "657a0a2a-b284-4469-92d2-ed8e1b11e2ef"
+  },
+  "name": "Numbing Strike",
+  "tags": [
+    "cryomancy",
+    "ice",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/47c69379-a610-4963-9a69-6cb5d0a5881b",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized fist delivering a punch, where the impact point erupts into sharp, jagged ice crystals and frozen shards. Lineless design using bold, simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "3 Cold damage, melee, attack roll. On a hit, Might Save or Restrained until the end of its next turn.",
+  "xpCost": 7,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "freezing-blow",
+      "referenceId": "4a539e2f-d8d2-430e-80cb-2fa32173255c",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Your strike takes the speed out of the target.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "icy-touch",
+      "referenceId": "9ff0db14-47dc-4f3f-9d66-4244778b970a",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

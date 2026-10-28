@@ -1,0 +1,274 @@
+{
+  "name": "Standard 52-Card Deck",
+  "cards": [
+    {
+      "slug": "ace-of-spades",
+      "referenceId": "019f5d97-bc8f-7c78-b7fa-d3dc854c6b29",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "2-of-spades",
+      "referenceId": "019f5d97-bc8b-77c0-a46f-420dc247e99b",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "3-of-spades",
+      "referenceId": "019f5d97-bcb4-79c8-9f3f-e2453fcc4300",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "4-of-spades",
+      "referenceId": "019f5d97-bcbf-7f48-a545-c5a26b011151",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "5-of-spades",
+      "referenceId": "019f5d97-bce6-7eec-9edc-62865d2aa513",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "6-of-spades",
+      "referenceId": "019f5d97-bcf6-7164-9140-701dc771cc80",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "7-of-spades",
+      "referenceId": "019f5d97-bd0c-7b40-bdbd-7da0180e10a0",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "8-of-spades",
+      "referenceId": "019f5d97-bd2a-74f0-92eb-7beb9aafe742",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "9-of-spades",
+      "referenceId": "019f5d97-bd1c-77e8-b820-8c9b348423c2",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "10-of-spades",
+      "referenceId": "019f5d97-bd3b-7408-96ee-5245c5594fd9",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "jack-of-spades",
+      "referenceId": "019f5d97-bd49-70f0-856b-8f2d5a880481",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "queen-of-spades",
+      "referenceId": "019f5d97-bd70-7134-b012-b50ae9b2a71e",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "king-of-spades",
+      "referenceId": "019f5d97-bd5c-78fc-953e-9f656408167b",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "ace-of-hearts",
+      "referenceId": "019f5d98-3d2d-7d4c-867e-4e96e1e5bac8",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "2-of-hearts",
+      "referenceId": "019f5d98-4326-7340-b425-6c80a48263e4",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "3-of-hearts",
+      "referenceId": "019f5d98-4151-74ec-af0b-7601b0a7474e",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "4-of-hearts",
+      "referenceId": "019f5d98-4714-74cc-b1ed-40d863d42011",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "5-of-hearts",
+      "referenceId": "019f5d98-457b-7254-8efa-cc7cdfcc796d",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "6-of-hearts",
+      "referenceId": "019f5d98-4b34-7aa0-b629-85e124fb12c6",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "7-of-hearts",
+      "referenceId": "019f5d98-4965-7f70-beb2-4f8c5d999473",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "8-of-hearts",
+      "referenceId": "019f5d98-4fc4-745c-bce9-a5aed0d5f7cb",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "9-of-hearts",
+      "referenceId": "019f5d98-4d51-76e8-a788-72978592c08d",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "10-of-hearts",
+      "referenceId": "019f5d98-5356-7730-be31-59d6a39aa1b3",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "jack-of-hearts",
+      "referenceId": "019f5d98-5151-7890-bb87-c510bae1a77f",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "queen-of-hearts",
+      "referenceId": "019f5d98-54a6-75a8-b777-0860a88ceb5c",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "king-of-hearts",
+      "referenceId": "019f5d98-556a-75ec-8c75-ba1e29d6e349",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "ace-of-diamonds",
+      "referenceId": "019f5d97-cf00-7e4c-b9a5-e589e7c7c55b",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "2-of-diamonds",
+      "referenceId": "019f5d97-cefe-77d0-815d-3f99721a03f3",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "3-of-diamonds",
+      "referenceId": "019f5d97-cf1b-76cc-95cb-c734132833d6",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "4-of-diamonds",
+      "referenceId": "019f5d97-cf2b-7200-ae34-8442646e52c4",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "5-of-diamonds",
+      "referenceId": "019f5d97-cf3b-7de0-85c8-f35f532767e6",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "6-of-diamonds",
+      "referenceId": "019f5d97-cf4a-7488-b44a-ac8451a40ebe",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "7-of-diamonds",
+      "referenceId": "019f5d97-cf68-7e28-96a3-32fef7539cc9",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "8-of-diamonds",
+      "referenceId": "019f5d97-cf58-7f08-ae9a-5804dcf2854d",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "9-of-diamonds",
+      "referenceId": "019f5d97-cf78-76fc-9d41-29282f7851df",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "10-of-diamonds",
+      "referenceId": "019f5d97-cf88-7f0c-acf0-7db40aebe1cf",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "jack-of-diamonds",
+      "referenceId": "019f5d97-cbe2-7484-85df-847189584bd9",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "queen-of-diamonds",
+      "referenceId": "019f5d97-cbd5-7538-94b5-b1ef46313332",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "king-of-diamonds",
+      "referenceId": "019f5d97-e42b-73e0-9c99-18111e24e74a",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "ace-of-clubs",
+      "referenceId": "019f5d97-83a5-71b8-8388-5df534c2885f",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "2-of-clubs",
+      "referenceId": "019f5d97-83cc-7c7c-b12b-d0c0168168c0",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "3-of-clubs",
+      "referenceId": "019f5d97-83ae-7284-ae0a-9492789f5bbb",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "4-of-clubs",
+      "referenceId": "019f5d97-83ec-7864-858f-f0c07e7a8450",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "5-of-clubs",
+      "referenceId": "019f5d97-83d9-72fc-8226-dbc6bab32753",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "6-of-clubs",
+      "referenceId": "019f5d97-83fd-7304-ae3d-19c8b8fd7fbe",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "7-of-clubs",
+      "referenceId": "019f5d97-841b-7d5c-bf09-a9f9aa4189e1",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "8-of-clubs",
+      "referenceId": "019f5d97-8429-7058-983b-e08dfda94746",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "9-of-clubs",
+      "referenceId": "019f5d97-843d-7de4-93ea-1afcdd54879d",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "10-of-clubs",
+      "referenceId": "019f5d97-844b-756c-bab7-4260897aa7c4",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "jack-of-clubs",
+      "referenceId": "019f5d97-8474-7020-8f27-093f23e14b62",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "queen-of-clubs",
+      "referenceId": "019f5d97-845f-7080-b213-0e4bdbff2a6e",
+      "fileTypeSlug": "card"
+    },
+    {
+      "slug": "king-of-clubs",
+      "referenceId": "019f5d97-8487-7270-ab0e-1d784eb45678",
+      "fileTypeSlug": "card"
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/019e517e-193f-718c-adb4-79778aa237ce/images/2bfe53c5-bbbd-4be7-a310-5e324fc5c917",
+    "focalPoint": {
+      "x": 0.4956747734264489,
+      "y": 0.7286576768846572
+    }
+  },
+  "deckType": "Standard Playing",
+  "description": "A classic 52-card playing deck consisting of four suits — Spades, Hearts, Diamonds, and Clubs — each containing thirteen ranks from Ace through King. Used for countless games of chance and skill across the realms."
+}

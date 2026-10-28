@@ -1,0 +1,15 @@
+{
+  "name": "Whirlwind",
+  "rank": "S",
+  "effect": "+2 Finesse",
+  "featRank": 0.4,
+  "upgradesTo": [],
+  "description": "",
+  "witIncrease": 0,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, every target within 10 ft, 2d6+Finesse each, 6 Physical damage.",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "finesseIncrease": 2
+}

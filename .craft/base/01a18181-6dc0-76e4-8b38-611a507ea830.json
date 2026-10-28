@@ -1,0 +1,20 @@
+{
+  "name": "Command Override",
+  "rank": "S",
+  "effect": "Network domination",
+  "featRank": 0.65,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "The node broadcasts on frequencies the brain was never meant to receive. For a few seconds, the target belongs to Center.",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, 1 target within 30 ft, Wit save vs 12 or Charmed until the end of its next turn as Center's signal floods its senses (cybernetic and mechanical targets save at -2).",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

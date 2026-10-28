@@ -1,0 +1,41 @@
+{
+  "$craft": {
+    "referenceId": "19cf29c7-b72f-4fb2-b5cd-05d84a7e09e8"
+  },
+  "name": "Chain Lightning",
+  "tags": [
+    "electromancy",
+    "lightning",
+    "ranged"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/91947ddd-e6d3-46a1-9db7-9f6c761b1999",
+    "generation": {
+      "prompt": "A flat vector icon of a chain lightning bolt. The design features a singular, jagged electric spark that arcs and forks twice, connecting three distinct points in a sharp, zig-zagging sequence to represent a jumping electrical current. Bold, simple geometric shapes with clean edges. Two-tone color palette: a solid indigo-violet symbol centered on a near-black background. Lineless style, flat colors only, high contrast, no gradients, no glow, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "60 ft",
+  "effect": "2 Lightning damage, up to 3 targets, 60 ft range, attack roll.",
+  "xpCost": 13,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "forked-lightning",
+      "referenceId": "689371d2-2db1-412d-a7d0-73008b1c244b",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Your bolt jumps from target to target and hits three things at once.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "arc-bolt",
+      "referenceId": "1d1db84f-f52c-454d-8bd9-898dff8d4bd1",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

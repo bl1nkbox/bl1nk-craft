@@ -1,0 +1,40 @@
+{
+  "name": "Life Thread",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/7690bf69-cb78-48fe-b126-fa937a24e377",
+    "generation": {
+      "prompt": "A graphic symbol representing \"Life Thread\" centered within a stylized blue square outline against a solid black background. The symbol consists of two stylized human silhouettes connected by a glowing, jagged lifeline or thread of energy that pulses between them, forming a balanced, symmetrical geometric composition. Below the symbol is a bold Roman numeral \"X\". Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:59:07.237Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 2 Mana and choose one ally within 30 ft. At the start of each of your next 3 turns, you and that ally each regain 1 Health.",
+  "xpCost": 12,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "vital-surge",
+      "referenceId": "019f000d-d6fd-7624-9ada-9de93a61d731",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You and one ally heal a little each turn for a short time.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "distant-mend",
+      "referenceId": "019f000d-be59-7bdc-a5e1-9cf7a8b19880",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Mana"
+}

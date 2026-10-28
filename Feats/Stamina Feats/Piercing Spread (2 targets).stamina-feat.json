@@ -1,0 +1,40 @@
+{
+  "$craft": {
+    "referenceId": "019edd29-9a2c-77ec-913c-c075df97b6f9"
+  },
+  "name": "Piercing Spread (2 targets)",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/40c7b6b9-71e5-4ffb-979a-4e65dbc8ef5b",
+    "generation": {
+      "prompt": "A minimalist vector icon depicting a dynamic lunging attack. The composition features two sharp, symmetrical piercing spears or blades striking outward in a V-shape spread, symbolizing a dual-target strike. The imagery is stripped to its most basic geometric forms, focusing on the momentum and sharp edges of the weapons. Flat vector icon, lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "10 ft Reach",
+  "effect": "3 Physical damage, up to 2 targets, melee (lunging 10 ft reach), attack roll.",
+  "xpCost": 6,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "piercing-spread-3-targets",
+      "referenceId": "019edd29-a2c6-7b70-8ffa-ebe0afcf62bc",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Piercing Spread (2 targets): a Stamina-powered feat. 3 Physical damage, up to 2 targets, melee (lunging 10 ft reach), attack roll. Costs 3 Stamina per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "piercing-strike-ii",
+      "referenceId": "019edd28-0295-73a8-8897-11f2540480dd",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

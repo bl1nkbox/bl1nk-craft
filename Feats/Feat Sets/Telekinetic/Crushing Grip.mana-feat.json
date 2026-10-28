@@ -1,0 +1,36 @@
+{
+  "$craft": {
+    "referenceId": "019effd6-959a-7304-9815-e584d8f27415"
+  },
+  "name": "Crushing Grip",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/fcf23fa0-845f-4ed3-8ab0-368b3727f944",
+    "generation": {
+      "prompt": "A bold graphic symbol representing \"Crushing Grip,\" featuring a stylized, powerful hand clutching a sphere of compressed energy, depicted as an abstract geometric icon. The symbol is centered within a sharp, stylized blue square outline against a solid black background. Below the symbol, a clean Roman numeral \"X\" is positioned. The composition is centered and iconic, evoking a feeling of oppressive force and restraint. No text, no labels, no watermarks. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:59:07.237Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 2 Mana and make a Wit attack against a creature within 30ft. On hit, the target is Restrained until the start of your next turn. While Restrained this way, it also takes 1 Physical damage at the start of its turn.",
+  "xpCost": 12,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "gravity-of-the-hand",
+      "referenceId": "019effd6-a255-79ec-9997-5737732dcf54",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Advanced single-target restraint with short duration.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "kinetic-shove",
+      "referenceId": "019effd6-84fb-7d38-98da-c271547598ae",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

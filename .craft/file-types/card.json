@@ -1,0 +1,231 @@
+{
+  "fileTypeId": "01a18184-9665-7334-9c0e-b58428af9d04",
+  "slug": "card",
+  "name": "Card",
+  "contentType": "json",
+  "designation": null,
+  "schemaHash": "c3fc4176-5ee5-c4b4-a09c-07096831a507",
+  "schema": {
+    "type": "object",
+    "required": [
+      "name"
+    ],
+    "properties": {
+      "deck": {
+        "type": "string",
+        "title": "Deck",
+        "referencedFileTypeSlug": "deck"
+      },
+      "name": {
+        "type": "string",
+        "title": "Name",
+        "minLength": 1
+      },
+      "rank": {
+        "enum": [
+          "Ace",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "Jack",
+          "Queen",
+          "King"
+        ],
+        "type": "string",
+        "title": "Rank"
+      },
+      "suit": {
+        "enum": [
+          "Spades",
+          "Hearts",
+          "Diamonds",
+          "Clubs"
+        ],
+        "type": "string",
+        "title": "Suit"
+      },
+      "image": {
+        "type": "object",
+        "title": "Image",
+        "format": "image",
+        "properties": {
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "focalPoint": {
+            "type": "object",
+            "properties": {
+              "x": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              },
+              "y": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              }
+            }
+          },
+          "generation": {
+            "type": "object",
+            "properties": {
+              "error": {
+                "type": "string"
+              },
+              "prompt": {
+                "type": "string"
+              },
+              "status": {
+                "enum": [
+                  "generating",
+                  "success",
+                  "error"
+                ],
+                "type": "string"
+              },
+              "startedAt": {
+                "type": "string"
+              },
+              "finishedAt": {
+                "type": "string"
+              }
+            }
+          },
+          "overlayUrl": {
+            "type": "string",
+            "format": "uri"
+          }
+        }
+      },
+      "cardArt": {
+        "type": "object",
+        "title": "Card Art",
+        "format": "image"
+      },
+      "description": {
+        "type": "string",
+        "title": "Description",
+        "format": "textarea"
+      }
+    }
+  },
+  "layout": {
+    "root": "page",
+    "elements": {
+      "body": {
+        "type": "Card",
+        "props": {
+          "centered": false,
+          "maxWidth": "full"
+        },
+        "children": [
+          "body-stack"
+        ]
+      },
+      "hero": {
+        "type": "ImageHeader",
+        "props": {
+          "src": {
+            "$state": "/image"
+          },
+          "title": {
+            "$state": "/name"
+          },
+          "subtitle": {
+            "$state": "/description"
+          },
+          "aspectRatio": "video"
+        },
+        "visible": {
+          "$state": "/image"
+        },
+        "children": []
+      },
+      "page": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "direction": "vertical"
+        },
+        "children": [
+          "hero",
+          "body"
+        ]
+      },
+      "details": {
+        "type": "FieldList",
+        "props": {
+          "items": [
+            [
+              "Suit",
+              {
+                "$state": "/suit"
+              }
+            ],
+            [
+              "Rank",
+              {
+                "$state": "/rank"
+              }
+            ]
+          ],
+          "labelColor": null,
+          "valueColor": null
+        },
+        "children": []
+      },
+      "body-stack": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "description-text",
+          "details",
+          "deck-select"
+        ]
+      },
+      "deck-select": {
+        "type": "Select",
+        "props": {
+          "label": "Deck",
+          "value": {
+            "$state": "/deck"
+          },
+          "options": null,
+          "placeholder": null,
+          "fileTypeSlug": "deck"
+        },
+        "visible": {
+          "$state": "/deck"
+        },
+        "children": []
+      },
+      "description-text": {
+        "type": "Markdown",
+        "props": {
+          "color": null,
+          "content": {
+            "$state": "/description"
+          }
+        },
+        "visible": {
+          "$state": "/description"
+        },
+        "children": []
+      }
+    }
+  },
+  "imageStyleInstructions": null,
+  "showCoverImage": true,
+  "creationFlow": null
+}

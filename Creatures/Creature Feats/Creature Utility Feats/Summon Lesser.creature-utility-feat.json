@@ -1,0 +1,23 @@
+{
+  "$craft": {
+    "referenceId": "019ee2d3-b381-7d24-be90-c593dd318ddf"
+  },
+  "name": "Summon Lesser",
+  "rank": "A",
+  "effect": "Summon minions",
+  "featRank": 1,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "1 Action (1/encounter)",
+  "activeAbility": "1 Action, summon 2 F-rank or 1 D-rank minion (1/encounter).",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

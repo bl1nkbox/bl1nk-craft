@@ -1,0 +1,16 @@
+{
+  "name": "Buckler Guard",
+  "rank": "F",
+  "effect": "+1 Defense",
+  "featRank": 0.15,
+  "upgradesTo": [],
+  "description": "A small shield and the habit of keeping it between itself and trouble.",
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 1,
+  "finesseIncrease": 0
+}

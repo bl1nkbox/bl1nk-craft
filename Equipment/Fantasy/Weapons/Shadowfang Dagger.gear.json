@@ -1,0 +1,72 @@
+{
+  "$craft": {
+    "referenceId": "ea67dedf-83cb-4eb5-b1f2-6efec7dad8d7"
+  },
+  "cost": 5000,
+  "kind": "Weapon",
+  "name": "Shadowfang Dagger",
+  "slot": "Held",
+  "stat": "Wit",
+  "tags": [
+    "held",
+    "melee",
+    "weapon"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/19ccddba-d354-4706-b771-2eb9d1a6e43d",
+    "generation": {
+      "prompt": "Anime digital art, product render of the Shadowfang Dagger centered on a plain black background. The dagger is forged from jagged, void-black metal with a sharp, uneven blade edge and a dark, matte finish. Wisps of ethereal, smoky dark purple and black aura swirl around the blade like living shadows. Clean dark ink linework, bold flat color blocks, and high-contrast cel shading. The weapon is presented as a dimensional 3D object with a sharp focus on the metallic texture and the flowing smoke effect. No text, no background elements, professional object showcase.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:47:23.976Z"
+    }
+  },
+  "range": "5 ft",
+  "damage": 3,
+  "effect": "While equipped: +2 Initiative, +2 damage to melee Mana Feats.",
+  "rarity": "Very Rare",
+  "setting": "Fantasy",
+  "costUnit": {
+    "slug": "gold",
+    "referenceId": "01a022d5-5bc7-72cd-bfe9-23b21c54cf5e",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "Magic",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A jagged dagger of void-black metal wreathed in a smoky dark aura.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 2,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 2,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

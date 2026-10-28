@@ -1,0 +1,21 @@
+{
+  "$craft": {
+    "referenceId": "019f5d97-cf1b-76cc-95cb-c734132833d6"
+  },
+  "deck": {
+    "slug": "standard-52-card-deck",
+    "referenceId": "019f5d98-87f0-74ac-be5c-d4c1c5ac3e9e",
+    "fileTypeSlug": "deck"
+  },
+  "name": "3 of Diamonds",
+  "rank": "3",
+  "suit": "Diamonds",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/1b5cdb2f-15bd-40c5-bd5a-634933d73569/images/f72d5b64-30b9-4821-b910-0a72d46edd7d",
+    "generation": {
+      "prompt": "A high-detail fantasy illustration for a playing card, depicting the 3 of Diamonds. The central artwork features three shimmering, multifaceted gemstones carved from iridescent diamond, floating amidst a swirl of arcane magical energy. The gemstones are intricately faceted, catching light in prisms of white and pale blue. The background is a rich, textured parchment with elegant, hand-drawn filigree and gold-leaf ornamental borders in a classic D&D fantasy aesthetic. The style is inspired by Mike Schley, featuring crisp black ink linework, soft layered watercolor textures, and a vibrant, grounded color palette. Soft drop shadows provide depth to the gems, making them appear three-dimensional. Symmetric composition, ornate fantasy cartography elements, high resolution, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-13T22:40:43.006Z"
+    }
+  }
+}

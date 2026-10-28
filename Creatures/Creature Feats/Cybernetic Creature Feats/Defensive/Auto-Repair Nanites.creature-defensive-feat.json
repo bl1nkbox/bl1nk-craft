@@ -1,0 +1,19 @@
+{
+  "$craft": {
+    "referenceId": "019f5e5f-0039-746e-9410-8d851d92bee7"
+  },
+  "name": "Auto-Repair Nanites",
+  "rank": "B",
+  "effect": "Self-repair",
+  "featRank": 0.7,
+  "upgradesTo": [],
+  "description": "Maintenance nanites swarm to damage sites, knitting alloy and flesh alike. The seam glows faintly for hours.",
+  "witIncrease": 0,
+  "actionEconomy": "1 Action (2/encounter)",
+  "activeAbility": "1 Action, repair systems: heal 3 HP (2/encounter).",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0
+}

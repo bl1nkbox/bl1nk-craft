@@ -1,0 +1,38 @@
+{
+  "name": "Kinetic Ram IV",
+  "tags": [
+    "combat",
+    "melee",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/6b0afb84-74b0-4834-84c1-1a19ec5ecb3d",
+    "generation": {
+      "prompt": "A flat vector icon representing a powerful kinetic impact. The composition features a stylized, aggressive forward-facing ram's head or a heavy mechanical piston crashing forward, creating sharp, geometric shockwave arcs that radiate outward to symbolize a knockback effect. The imagery is centered and symmetrical, using a minimal two-tone palette of solid indigo-violet on a near-black background. No glow, no gradients, no shading. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "5 Physical damage, melee, attack roll. On hit, Might Save or the target is knocked Prone until the end of its next turn.",
+  "xpCost": 23,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "kinetic-ram-v",
+      "referenceId": "019fd804-9420-7236-afbb-0fbdebd60f01",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Kinetic Ram IV: an Energy-powered feat. 5 Physical damage, melee, attack roll. On hit, Might Save or the target is knocked Prone until the end of its next turn. Costs 5 Energy per use.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "kinetic-ram-iii",
+      "referenceId": "019fd804-9420-7236-afba-ff7e68b5c96d",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

@@ -1,0 +1,5 @@
+{
+  "content": "When a feat is used, verify and pay its cost before resolving.\n\n1. Confirm the character knows the feat and has enough of the resource.\n2. Deduct the feat's Resource Cost from `Mana`, `Energy`, or `Stamina` on the character file.\n3. If it requires an attack roll or save, resolve that first.\n4. Apply the feat's damage, conditions, and effects as written.\n",
+  "name": "Feat used or feature activated",
+  "description": "Trigger: Feat used or feature activated"
+}

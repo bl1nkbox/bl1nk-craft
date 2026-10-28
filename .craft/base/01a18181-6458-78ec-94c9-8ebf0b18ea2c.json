@@ -1,0 +1,32 @@
+{
+  "name": "Ice Shards",
+  "tags": [
+    "cryomancy",
+    "ice",
+    "area"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/f8acaf9e-e355-440a-81b4-58437e70fcfd",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized cone of jagged ice shards erupting outward. The composition features bold, simple geometric shapes representing sharp crystalline fragments spraying in a wide arc. Lineless design with high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist graphic symbol, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "2 Cold damage, 10 ft cone, placed with its edge within 5 ft of you, Finesse Save, half damage on a successful save.",
+  "xpCost": 7,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "ice-storm",
+      "referenceId": "b79be37a-5915-4b8c-a171-b2ec63a677a1",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You spray a cone of ice shards close in.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

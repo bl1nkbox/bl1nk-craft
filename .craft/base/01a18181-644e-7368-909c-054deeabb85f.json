@@ -1,0 +1,32 @@
+{
+  "name": "Phase Out",
+  "tags": [
+    "chronokinesis",
+    "time",
+    "defence"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/34c48198-554b-4740-8498-7a015b18547a",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized hourglass shattering into geometric fragments, with a single human silhouette centered inside the glass, frozen in a state of dissolution. Lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "Self",
+  "effect": "You step out of time until the start of your next turn. Until then nothing can damage, move or affect you, and you cannot act.",
+  "xpCost": 22,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You step out of time completely for one moment.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "temporal-resilience",
+      "referenceId": "85ac7752-881d-4ccd-8e09-41f921f84251",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

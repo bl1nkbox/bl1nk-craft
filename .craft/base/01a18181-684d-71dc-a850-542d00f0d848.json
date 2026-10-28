@@ -1,0 +1,15 @@
+{
+  "name": "Curse of Unmaking",
+  "rank": "S",
+  "effect": "+2 Wit",
+  "featRank": 0.4,
+  "upgradesTo": [],
+  "description": "The target begins to come apart — softly, at the edges, like thread pulled from a hem. It does not stop on its own.",
+  "witIncrease": 2,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, 1 target within 40 ft, Wit save vs 12 or it is Unraveling: 2 Magic damage at the start of its turns (Wit save vs 12 ends).",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "finesseIncrease": 0
+}

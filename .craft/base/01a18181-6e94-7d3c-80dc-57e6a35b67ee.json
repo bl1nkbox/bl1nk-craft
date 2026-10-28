@@ -1,0 +1,4 @@
+{
+  "content": "Upgrade only in downtime or between sessions, at each feat's `xpCost` and the XP tables.\n\n1. Offer feats, stat, pool and health upgrades.\n2. Check XP, prerequisites and caps (raw stats max +5, Legendary Feats and trees need `characterPower` 14+, Human Feats need a Human `species`).\n3. If illegal, say why and offer the nearest legal option.\n4. On success, deduct `experience`, add the purchase, show remaining XP and new totals.\nexception: bought gear costs `currency` and goes in `pack`.\n",
+  "name": "Player attempts to spend XP, purchase a feat, upgrade a stat, or update health"
+}

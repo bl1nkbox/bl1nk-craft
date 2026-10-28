@@ -1,0 +1,31 @@
+{
+  "name": "Rapid Spread (3 targets)",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/e56ff490-0088-4893-b9f5-c9e71b9bc984",
+    "generation": {
+      "prompt": "A minimalist vector icon depicting a stylized combat maneuver. A single sharp, sweeping blade arc splits into three distinct, symmetrical strikes, conveying a rapid multi-target melee attack. The composition is centered and balanced, utilizing a high-contrast two-tone palette of solid indigo-violet symbols against a near-black background. Flat color only, no gradients, no glow, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "3 Physical damage, up to 3 targets, melee, attack roll. After the attack you may immediately move 5 ft for free.",
+  "xpCost": 10,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Rapid Spread (3 targets): a Stamina-powered feat. 3 Physical damage, up to 3 targets, melee, attack roll. After the attack you may immediately move 5 ft for free. Costs 3 Stamina per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "rapid-spread-2-targets",
+      "referenceId": "019edd29-caba-7598-9079-34a2a0c1cc0c",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

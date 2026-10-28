@@ -1,0 +1,27 @@
+{
+  "name": "Shield Projector",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/b281f1e7-344e-45b0-9a5c-cd773b1003c2",
+    "generation": {
+      "prompt": "A graphic symbol of a Shield Projector, depicting a stylized high-tech energy barrier or iridescent hexagonal honeycomb shield pulsing with power. The symbol is centered within a distressed olive green square outline against a solid black background. Below the symbol, a bold Roman numeral \"X\" is centered. The composition is a flat, iconic emblem. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T19:11:33.769Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Gain +2 Defense for 1 minute.",
+  "xpCost": 10,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "shield-projector-sustained",
+      "referenceId": "019edd56-5fff-7c24-a659-832446331f54",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Shield Projector: an Energy-powered feat. Gain +2 Defense for 1 minute. Costs 3 Energy per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Energy"
+}

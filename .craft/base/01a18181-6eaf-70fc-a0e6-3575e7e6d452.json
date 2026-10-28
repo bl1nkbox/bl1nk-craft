@@ -1,0 +1,33 @@
+{
+  "name": "Decoy Silhouette",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/94f7a179-0179-4dbe-b6e7-7491e0876653",
+    "generation": {
+      "prompt": "A bold graphic illustration of a \"Decoy Silhouette\" mana feat. The central subject is a stylized, abstract symbol representing a shimmering, translucent human silhouette splitting into two identical forms, evoking a magical duplication effect. The composition is centered and symmetrical, enclosed within a sharp, stylized denim-blue square outline. Below the symbol, a prominent Roman numeral \"X\" is centered. The entire image is set against a solid, void-black background. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:54:49.838Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 1 Mana to create one silent duplicate in an empty space within 30ft for 1 minute. The duplicate has Defense 8, 1 Health, cannot attack, and vanishes if hit or if it moves more than 30ft from you.",
+  "xpCost": 6,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "mirror-escape",
+      "referenceId": "019effd6-6d53-7a14-9891-4a09c1665832",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "A clean decoy with explicit stats and limits.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "veil-step",
+      "referenceId": "019effd6-57ef-7ab8-8f2e-4fe8ace656ba",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

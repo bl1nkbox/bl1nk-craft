@@ -1,0 +1,39 @@
+{
+  "name": "Apex Beast",
+  "rank": {
+    "slug": "summon-rank-iii",
+    "referenceId": "019f2952-1f06-7128-a4d6-4448ce65e66b",
+    "fileTypeSlug": "creature-rank"
+  },
+  "rawWit": 0,
+  "rawMight": -2,
+  "rawFinesse": -3,
+  "description": "Summoned Bonded Beast about the size of a very large Sabertooth Tiger. ",
+  "utilityFeat": [
+    {
+      "slug": "dash-iii",
+      "referenceId": "019ee2ce-dde7-7918-a365-87e799810ab9",
+      "fileTypeSlug": "creature-utility-feat"
+    },
+    {
+      "slug": "large",
+      "referenceId": "019ee2d2-690a-79fc-b709-62dc5a97f6cb",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "rawHealthMax": -2,
+  "currentHealth": 16,
+  "defensiveFeat": [],
+  "offensiveFeat": [
+    {
+      "slug": "claw-ii",
+      "referenceId": "019ee2b1-ca03-78a4-a8c8-58220bf0daf0",
+      "fileTypeSlug": "creature-offensive-feat"
+    },
+    {
+      "slug": "bite-ii",
+      "referenceId": "019ee2b4-e43e-7a08-bd2e-f5d27ff20207",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ]
+}

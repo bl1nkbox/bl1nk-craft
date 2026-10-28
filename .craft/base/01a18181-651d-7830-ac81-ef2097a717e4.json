@@ -1,0 +1,38 @@
+{
+  "name": "Cataclysmic Shield",
+  "tags": [
+    "enhanced-durability",
+    "durability",
+    "defence"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/7c4be3a1-fb20-4e3f-a6d0-8e91b1aff2e4",
+    "generation": {
+      "prompt": "A flat vector icon of a protective sphere of force, depicted as a bold, stylized circular shield with radiating geometric lines suggesting a powerful energy barrier. The composition uses simple, lineless shapes and high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat colors only, no gradients, no glow, no shading. Minimalist design, centered composition, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "You and every ally within 30 ft gain +4 Defense and resistance to Physical damage for 1 minute.",
+  "xpCost": 37,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "unyielding-form",
+      "referenceId": "344880ef-9548-46c4-8af8-aa8e43a2f5a3",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "You raise a sphere of force around yourself and whoever is close.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "fortified-barrier",
+      "referenceId": "8c9d2037-4300-44ff-bcf6-fa0137ea3208",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

@@ -1,0 +1,40 @@
+{
+  "$craft": {
+    "referenceId": "019edd51-201e-704c-91e7-faf019149060"
+  },
+  "name": "Pulse Shot I",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/5360c044-561f-4c14-a942-db11fa56f6ab",
+    "generation": {
+      "prompt": "A minimalist vector icon representing a \"Pulse Shot\" energy attack. The composition features a sharp, stylized bolt of energy or a concentrated sonic pulse radiating outward from a central point, composed of clean, geometric shards and a single directional streak. The design is centered and symmetrical, emphasizing power and precision. The color palette is strictly limited to a solid indigo-violet symbol set against a deep, near-black background. No gradients, no glow, no shading, and no complex textures. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "1 Energy damage, 30 ft range, attack roll.",
+  "xpCost": 2,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "pulse-shot-ii",
+      "referenceId": "019edd51-2a72-7774-9955-65c8f9935be2",
+      "fileTypeSlug": "energy-feat"
+    },
+    {
+      "slug": "pulse-stunned-shot-i",
+      "referenceId": "019edd54-ba20-7004-8330-d8fcf05aa8c6",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Pulse Shot I: an Energy-powered feat. 1 Energy damage, 30 ft range, attack roll. Costs 1 Energy per use.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Energy"
+}

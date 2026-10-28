@@ -1,0 +1,43 @@
+{
+  "name": "Corrosive Shot III",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/d8e8b515-b47d-4c62-b252-595dc2494350",
+    "generation": {
+      "prompt": "A flat vector icon depicting a stylized, high-velocity projectile of acid dissolving through a thick metal plate. The composition is centered and minimalist, focusing on the moment of impact where the projectile creates a jagged, melting hole in the armor, representing corrosion. No text, no labels, no watermarks. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "3 Acid damage, 30 ft range, attack roll. On hit, Finesse Save or the target suffers Sunder until the start of your next turn.",
+  "xpCost": 11,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "corrosive-shot-iv",
+      "referenceId": "019edd52-d380-7f00-bc5f-5ee49671685c",
+      "fileTypeSlug": "energy-feat"
+    },
+    {
+      "slug": "efficient-corrosive-shot",
+      "referenceId": "019edd56-821e-7a90-a42b-d1a751ee183f",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Corrosive Shot III: an Energy-powered feat. 3 Acid damage, 30 ft range, attack roll. On hit, Finesse Save or the target suffers Sunder until the start of your next turn. Costs 3 Energy per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "corrosive-shot-ii",
+      "referenceId": "019edd52-c605-7a90-823e-cb29673e4c43",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

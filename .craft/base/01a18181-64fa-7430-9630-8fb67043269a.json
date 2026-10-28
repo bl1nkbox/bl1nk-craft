@@ -1,0 +1,26 @@
+{
+  "name": "Tactical Retreat",
+  "tags": [
+    "tactical-equipment",
+    "equipment",
+    "movement"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/050e8505-1aa3-4ae9-8d5a-a5be7d778997",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized mechanical grappling hook with a taut cable extending diagonally, depicting rapid motion and tension. Lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients. Minimalist geometric composition. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:19:57.344Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Move up to 60 ft in a straight line. You can carry or drag one willing or Down ally with you. This movement is in addition to your normal Move.",
+  "xpCost": 9,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You fire a grapple line and pull yourself clear.",
+  "resourceCost": 2,
+  "actionEconomy": "Free Action, Once per turn",
+  "prerequisites": [],
+  "resourceCategory": "Energy"
+}

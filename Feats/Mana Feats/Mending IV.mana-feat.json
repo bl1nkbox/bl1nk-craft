@@ -1,0 +1,36 @@
+{
+  "$craft": {
+    "referenceId": "019edd4d-5bc4-74cc-aba4-ae085ca7086f"
+  },
+  "name": "Mending IV",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/a73178d5-7e0a-4748-95aa-d44b93366ba1",
+    "generation": {
+      "prompt": "A graphic symbol representing the \"Mending IV\" mana ability, featuring a central glowing orb of restoration energy radiating sharp, crystalline shards and geometric pulses of healing light. The symbol is centered within a stylized, thick denim-blue square outline, set against a solid pitch-black background. Below the symbol, a bold Roman numeral \"IV\" is rendered in warm off-white. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:57:05.605Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Restore 8 Health, 30 ft range.",
+  "xpCost": 23,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "mending-v",
+      "referenceId": "019edd4d-6573-7c9c-b4f9-0c6b56c1cdd1",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Mending IV: a Mana-powered feat. Restore 8 Health, 30 ft range. Costs 4 Mana per use.",
+  "resourceCost": 4,
+  "actionEconomy": "2 Actions",
+  "prerequisites": [
+    {
+      "slug": "mending-iii",
+      "referenceId": "019edd4d-3dd6-767c-a1d4-d3c034cff6c9",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

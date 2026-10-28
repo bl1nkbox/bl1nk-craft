@@ -1,0 +1,26 @@
+{
+  "name": "Stone Shape",
+  "tags": [
+    "geomancy",
+    "earth",
+    "utility"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/cf5dc973-1149-4fb3-9b7e-e2d53102b7f1",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized stone block being reshaped into a geometric archway. Lineless, bold simple shapes with high contrast. A solid indigo-violet symbol centered on a near-black background. Flat colors only, no gradients, no glow, no shading. Minimalist representation of geomancy and earth manipulation. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Reshape up to a 10 ft cube of existing stone into a simple form you choose, such as a wall, a door, a bridge, a weapon or a hole. The change is permanent.",
+  "xpCost": 16,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You reshape a block of existing stone into what you need.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

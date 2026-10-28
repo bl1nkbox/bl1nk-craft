@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "019edd2d-0211-76a4-99e3-f91e497bebb5"
+  },
+  "name": "Thunder Stunned Weapon",
+  "tags": [
+    "combat",
+    "melee",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/328ad880-d592-456e-a5a5-144ab574e825",
+    "generation": {
+      "prompt": "A stylized silhouette of a jagged combat blade integrated with a mechanical shock capacitor and electrical coils. The weapon is depicted as a sharp, minimalist icon featuring lightning bolt motifs etched into the metal. Flat vector icon, lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "Rig your weapon with an overcharged shock capacitor, 3 Lightning damage, melee, attack roll. On hit applies Stunned until the end of its next turn.",
+  "xpCost": 14,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Thunder Stunned Weapon: a Stamina-powered feat. Rig your weapon with an overcharged shock capacitor, 3 Lightning damage, melee, attack roll. On hit applies Stunned until the end of its next turn. Costs 4 Stamina per use.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "thunder-weapon-ii",
+      "referenceId": "019edd2c-f90b-75fc-b098-8e6db08dd72c",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

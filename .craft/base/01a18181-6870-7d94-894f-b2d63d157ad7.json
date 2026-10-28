@@ -1,0 +1,15 @@
+{
+  "name": "Impale",
+  "rank": "A",
+  "effect": "+2 Might",
+  "featRank": 0.3,
+  "upgradesTo": [],
+  "description": "",
+  "witIncrease": 0,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, 1 target within 5 ft, 2d6+Might, 5 Physical damage; on hit Bleeding and Restrained (save vs 11 ends Restrained).",
+  "mightIncrease": 2,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "finesseIncrease": 0
+}

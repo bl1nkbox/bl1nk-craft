@@ -1,0 +1,44 @@
+{
+  "name": "Move Order",
+  "tags": [
+    "combat",
+    "social"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/9c86ef79-454a-4262-a062-ef3a467efbba",
+    "generation": {
+      "prompt": "A minimalist vector icon representing a tactical \"Move Order\" command. The composition features three stylized silhouettes: a central commander figure pointing forward with a decisive gesture, and two flanking ally figures in mid-stride, repositioning rapidly. The design uses bold, geometric shapes to convey movement and leadership. High contrast, two-tone palette consisting only of solid indigo-violet symbols on a near-black background. No gradients, no glow, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 1 Stamina to choose up to two allies within 30ft who can hear or see you. Those allies may move up to 15ft immediately. This movement cannot force an ally into harmful terrain.",
+  "xpCost": 6,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "defensive-formation",
+      "referenceId": "019f006e-73b6-7360-8099-d5ad5d329406",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Ally reposition action.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 1,
+  "actionEconomy": "Free Action, Once per turn",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "call-opening",
+      "referenceId": "019f006e-610a-79d4-adf9-459ebf33e121",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Stamina"
+}

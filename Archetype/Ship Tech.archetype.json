@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "cddfed70-660c-452c-aadb-b4c4b2c4e65c"
+  },
+  "name": "Ship Tech",
+  "genre": "Sci-Fi",
+  "rarity": "Common",
+  "playsLike": "You keep the ship flying and the gear working. Give you scrap and ten minutes and you will make something useful.\n\nStarting feats: Hull Patch and Scrap Rig.\n\nThis archetype uses the Repair and Drone Handler branches.",
+  "description": "Ship techs work in engine rooms, repair bays and colony workshops. Out past the core worlds, a ship with no tech is a ship that does not come back.",
+  "lieIncrease": 0,
+  "witIncrease": 1,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "hull-patch",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-e65ac2fbe04d",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "scrap-rig",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-e8eded677039",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Wit, +10 Energy, +1 Exertion, +2 Knowledge",
+  "energyIncrease": 10,
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 1,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 2,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

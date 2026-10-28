@@ -1,0 +1,40 @@
+{
+  "$craft": {
+    "referenceId": "019edd29-e092-7d94-a51b-8d53c77b94f5"
+  },
+  "name": "Power Burst (10 ft cube)",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/056c2260-a3b3-4af1-9149-98cfe5cefd7f",
+    "generation": {
+      "prompt": "A minimalist vector icon representing a powerful shockwave. A central fist strikes downward, creating a symmetrical, expanding cubic explosion of energy that radiates outward in sharp, geometric shards. The composition is centered and balanced, conveying raw physical force and impact. Solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "3 Physical damage, 10 ft cube, melee range, Might Save, half damage on a successful save. Targets that fail are knocked back 5 ft.",
+  "xpCost": 14,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "power-burst-20-ft-cube",
+      "referenceId": "019edd29-e6a8-73dc-a9c0-00aa1fa7e5db",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Power Burst (10 ft cube): a Stamina-powered feat. 3 Physical damage, 10 ft cube, melee range, Might Save, half damage on a successful save. Targets that fail are knocked back 5 ft. Costs 3 Stamina per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "power-strike-ii",
+      "referenceId": "019edd27-be63-704c-af78-63bb9a915d5a",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

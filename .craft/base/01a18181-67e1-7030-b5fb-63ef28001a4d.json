@@ -1,0 +1,14 @@
+{
+  "code": "F",
+  "name": "F Rank",
+  "baseWit": 0,
+  "featMax": 6,
+  "featMin": 4,
+  "baseMove": 30,
+  "baseMight": 0,
+  "baseHealth": 1,
+  "baseActions": 1,
+  "baseFinesse": 0,
+  "description": "",
+  "threatValue": 1
+}

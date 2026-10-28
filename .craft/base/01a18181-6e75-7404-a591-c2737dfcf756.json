@@ -1,0 +1,45 @@
+{
+  "name": "Data Thief",
+  "genre": "Cyberpunk",
+  "rarity": "Common",
+  "playsLike": "You jack into doors, cameras and guns and make them work for you.\n\nStarting feats: Jack In and Feedback Spike.\n\nThis archetype uses the Tactical Equipment, Stunned Field and Cloak Field branches.",
+  "description": "Data thieves break into corporate networks to steal files and sell them. They work from vans, rooftops and back rooms with a cable plugged into their skull.",
+  "lieIncrease": 0,
+  "witIncrease": 2,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "jack-in",
+      "referenceId": "01a0dcf4-8db3-70e6-abd3-55275d68ddc1",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "feedback-spike",
+      "referenceId": "01a0dcf4-8db3-70e6-abd3-531b200b6f80",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "archetypeBonus": "+2 Wit, +10 Energy",
+  "energyIncrease": 10,
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

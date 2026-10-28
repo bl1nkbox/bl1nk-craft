@@ -1,0 +1,30 @@
+{
+  "$craft": {
+    "referenceId": "019edd2a-84a8-7460-88eb-12974cd591fb"
+  },
+  "name": "Rapid Charge (30 ft line)",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/b26450e3-e666-4e58-bea3-81f0be51e700",
+    "generation": {
+      "prompt": "A powerful, concentrated beam of kinetic energy erupting forward in a straight, devastating 30-foot line. The composition is a centered, symmetrical explosion of force, with sharp, jagged shards of impact radiating from a core of intense red light. The energy beam is rendered as a piercing, linear strike that shears through the air, creating a violent shockwave of fragmented geometric shapes. The entire scene is framed within a thick, stylized red square border against a solid black background, with a bold Roman numeral \"X\" positioned centered below the symbol. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:48:19.284Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "Dash 30 ft in a straight line, striking everything in your path. 3 Physical damage, 30 ft line, Might Save, half damage on a successful save. After the attack you may immediately move 5 ft for free.",
+  "xpCost": 24,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Rapid Charge (30 ft line): a Stamina-powered feat. Dash 30 ft in a straight line, striking everything in your path. 3 Physical damage, 30 ft line, Might Save, half damage on a successful save. After the attack you may immediately move 5 ft for free. Costs 3 Stamina per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "rapid-strike-ii",
+      "referenceId": "019edd28-6fe1-72b0-96cd-edeeec14233b",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

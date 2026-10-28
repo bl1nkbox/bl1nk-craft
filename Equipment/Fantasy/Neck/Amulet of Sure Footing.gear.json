@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "c7210f1a-4a8f-4823-91be-91cfa386d98f"
+  },
+  "cost": 150,
+  "kind": "Worn",
+  "name": "Amulet of Sure Footing",
+  "slot": "Neck",
+  "stat": "Might",
+  "tags": [
+    "amulet",
+    "neck"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/d95fc0d8-a408-44e4-bd63-a271e3f1594f",
+    "generation": {
+      "prompt": "Anime digital art, product-shot render of the Amulet of Sure Footing centered on a plain black background. The amulet consists of a thick, heavy slab of grey carved granite meticulously shaped into a jagged mountain peak, featuring a rough stone texture and sharp geometric edges. The stone is suspended by a thick, weathered braided leather cord. Clean dark ink linework, bold cel shading, and high-contrast flat color blocks. Dimensional form with a focus on the weight of the stone and the weave of the leather. No text, no logos, no background elements.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:47:19.383Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +1 Might Save.",
+  "rarity": "Uncommon",
+  "setting": "Fantasy",
+  "costUnit": {
+    "slug": "gold",
+    "referenceId": "01a022d5-5bc7-72cd-bfe9-23b21c54cf5e",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A slab of carved granite shaped like a mountain peak, hung on a braided leather cord.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 1,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

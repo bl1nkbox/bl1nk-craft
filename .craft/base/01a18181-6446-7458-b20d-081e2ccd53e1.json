@@ -1,0 +1,38 @@
+{
+  "name": "Redirecting Winds",
+  "tags": [
+    "aeromancy",
+    "air",
+    "defence"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/f46234b2-753e-4b6a-924d-ef830617f887",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized wind vortex, depicting bold, curving aerodynamic swirls that spiral outward from a central point to represent a protective barrier. Lineless design using simple, high-contrast shapes. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no shadows. Minimalist composition focusing on the flow of air pushing away from the center. no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain +2 Defense and +1 on saves.",
+  "xpCost": 16,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "hurricane-force",
+      "referenceId": "21820ece-4d75-4403-bf42-1e5b6e00317d",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Wind turns around you and pushes attacks off line.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "resist-air-pressure",
+      "referenceId": "3a53814b-005b-44aa-918d-0bf57778875c",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

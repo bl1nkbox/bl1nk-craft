@@ -1,0 +1,27 @@
+{
+  "name": "Crushing Charge (30 ft line)",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/519146bb-fe15-42d2-a047-9cd7eaef0b0d",
+    "generation": {
+      "prompt": "A bold graphic symbol representing a \"Crushing Beam\" centered within a stylized red square frame against a solid black background. The symbol depicts a concentrated, explosive blast of kinetic energy erupting forward in a straight, crushing line, characterized by sharp, jagged shards and radiating shockwaves of force. Below the symbol, a prominent Roman numeral \"X\" is centered. The composition is symmetrical and impactful, emphasizing raw power and linear destruction. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:48:19.284Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "Dash 30 ft in a straight line, striking everything in your path. 3 Physical damage, 30 ft line, Might Save, half damage on a successful save. Targets that fail have their movement halved until the end of their next turn.",
+  "xpCost": 24,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Crushing Charge (30 ft line): a Stamina-powered feat. Dash 30 ft in a straight line, striking everything in your path. 3 Physical damage, 30 ft line, Might Save, half damage on a successful save. Targets that fail have their movement halved until the end of their next turn. Costs 3 Stamina per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "crushing-strike-ii",
+      "referenceId": "019edd27-e147-7a0c-b3bd-61db27cb720b",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

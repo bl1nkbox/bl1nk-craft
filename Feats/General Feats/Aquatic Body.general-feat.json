@@ -1,0 +1,51 @@
+{
+  "$craft": {
+    "referenceId": "cdaebc8f-aa4f-4c0a-95e4-54d879c81562"
+  },
+  "name": "Aquatic Body",
+  "tags": [
+    "nature",
+    "movement",
+    "survival"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/fa47b9dd-9ee7-40f0-9fb5-d3296e6341a7",
+    "generation": {
+      "prompt": "A flat vector icon of a stylized human silhouette swimming gracefully through water, integrated with elegant gill-like slits on the neck and webbing between the fingers. The design uses bold, simple shapes and a lineless composition to represent aquatic adaptation. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat colors only, high contrast, no gradients, no glow, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-21T00:31:42.503Z"
+    }
+  },
+  "effect": "Passive. You breathe underwater as easily as in air and you swim at your Speed. Cold water and depth pressure do not harm you.",
+  "xpCost": 8,
+  "upgradesTo": [],
+  "description": "Your body handles water the way other bodies handle air.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

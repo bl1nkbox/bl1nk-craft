@@ -1,0 +1,40 @@
+{
+  "$craft": {
+    "referenceId": "019edd2a-ad73-761c-a859-543946dc32a4"
+  },
+  "name": "Piercing Prone Strike I",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/bbbac667-a5b9-4688-966c-9ab4bbd25b52",
+    "generation": {
+      "prompt": "A minimalist vector icon representing a \"Piercing Prone Strike.\" The composition features a sharp, stylized spearhead or rapier blade lunging diagonally downward with aggressive force, cutting through a simplified humanoid silhouette that is being knocked backward into a prone position. The imagery is stripped to its essential geometric forms to convey speed, impact, and collapse. Two-tone palette: solid indigo-violet symbols on a near-black background, flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "10 ft Reach",
+  "effect": "2 Physical damage, melee (lunging 10 ft reach), attack roll. On hit applies Prone until the end of its next turn.",
+  "xpCost": 10,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "piercing-prone-strike-ii",
+      "referenceId": "019edd2a-b53f-7e00-a9b7-24fa11f5611c",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Piercing Prone Strike I: a Stamina-powered feat. 2 Physical damage, melee (lunging 10 ft reach), attack roll. On hit applies Prone until the end of its next turn. Costs 3 Stamina per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "piercing-strike-i",
+      "referenceId": "019edd27-f9c8-7d1c-8e87-903321432f97",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

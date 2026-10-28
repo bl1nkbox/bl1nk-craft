@@ -1,0 +1,18 @@
+{
+  "$craft": {
+    "referenceId": "019f5e5f-0039-746e-9410-e1414e8902e4"
+  },
+  "name": "Orbital Designator",
+  "rank": "S",
+  "effect": "+2 Wit",
+  "featRank": 0.4,
+  "upgradesTo": [],
+  "description": "A targeting laser linked to dead orbital hardware Center quietly reactivated. The sky answers a few seconds later.",
+  "witIncrease": 2,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, mark a point within 60 ft; at the start of this creature's next turn a beam strikes: 10-ft radius, save vs 12 for half, 8 Energy damage.",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "finesseIncrease": 0
+}

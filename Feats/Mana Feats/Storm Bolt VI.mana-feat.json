@@ -1,0 +1,30 @@
+{
+  "$craft": {
+    "referenceId": "019edd4a-615d-7b90-b886-c4e5e470f736"
+  },
+  "name": "Storm Bolt VI",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/28447a8b-77eb-4dc1-b104-9f0342f414d5",
+    "generation": {
+      "prompt": "A bold graphic symbol representing \"Storm Bolt VI,\" featuring a central focal point emitting sharp, aggressive jagged lightning bolts radiating outward in a dynamic explosion. The composition is centered within a thick, stylized denim blue square outline, set against a solid black background. Beneath the lightning symbol, a prominent Roman numeral \"VI\" is rendered in a warm off-white tone. The aesthetic is a high-impact poster composition with sharp angles and a sense of electric energy. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:54:49.838Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "6 Lightning damage, 30 ft range, attack roll. On hit, Might Save or the target is jolted, suffering Disadvantage on its next attack before the end of its next turn.",
+  "xpCost": 83,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Storm Bolt VI: a Mana-powered feat. 6 Lightning damage, 30 ft range, attack roll. On hit, Might Save or the target is jolted, suffering Disadvantage on its next attack before the end of its next turn. Costs 8 Mana per use.",
+  "resourceCost": 8,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "storm-bolt-v",
+      "referenceId": "019edd4a-5701-74e4-9766-daae6853d099",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

@@ -1,0 +1,25 @@
+{
+  "$craft": {
+    "referenceId": "019ee2cb-9220-7bd0-a1b3-ed20313c46c8"
+  },
+  "name": "Stubborn I",
+  "rank": "F",
+  "effect": "+1 HP, +1 Wit",
+  "featRank": 0.15,
+  "upgradesTo": [
+    {
+      "slug": "stubborn-ii",
+      "referenceId": "019ee2cb-bc17-7ca0-85b3-296021bc2499",
+      "fileTypeSlug": "creature-defensive-feat"
+    }
+  ],
+  "description": "",
+  "witIncrease": 1,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 1,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0
+}

@@ -1,0 +1,5 @@
+{
+  "content": "Before resolving the feat:\n\n1. Read the feat's `featRange` and `range`; enforce the listed range.\n2. If it deals damage, add the character field for its pool + `featRange` (e.g. `energyFeatDamageIncreaseMelee`); Melee & Ranged = the higher field.\n3. Saves: DC = `manaFeatSaveDC`, `staminaFeatSaveDC`, or `energyFeatSaveDC`.\n\nexception: an area feat with no range is Melee — area edge within 5 ft of the caster; the caster's own feat never affects them unless they choose.\n",
+  "name": "A character uses a Mana, Energy, or Stamina Feat.",
+  "description": ""
+}

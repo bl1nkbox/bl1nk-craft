@@ -1,0 +1,32 @@
+{
+  "name": "Corrosive Burst (40 ft cube)",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/3414de77-7192-43fb-83fc-f5936f40b556",
+    "generation": {
+      "prompt": "A stylized, minimalist vector icon of a volatile chemical explosion expanding into a perfect cubic volume. The design features jagged, corrosive splatters and dissolving geometric fragments radiating from a central point of impact. High-contrast composition using only a solid indigo-violet for the symbol against a deep near-black background. No gradients, no glow, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Acid damage, 40 ft cube, 30 ft range, Finesse Save, half damage on a successful save. Targets that fail have their Defense reduced by 1 until the start of your next turn.",
+  "xpCost": 65,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Corrosive Burst (40 ft cube): an Energy-powered feat. 2 Acid damage, 40 ft cube, 30 ft range, Finesse Save, half damage on a successful save. Targets that fail have their Defense reduced by 1 until the start of your next turn. Costs 4 Energy per use.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "corrosive-burst-25-ft-cube",
+      "referenceId": "019edd56-b031-7f98-8699-825165f3ecfe",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

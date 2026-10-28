@@ -1,0 +1,32 @@
+{
+  "name": "Aegis",
+  "tags": [
+    "primordial",
+    "primordial",
+    "defence"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/17d1c6cf-6f0e-413b-8220-9fae7ed3feea",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized protective barrier for the \"Aegis\" magic ability. The design features a bold, centered circular shield composed of swirling, interlocking elemental motifs representing fire, ice, and lightning, all rendered as a single unified symbol. Lineless, bold simple shapes with high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist geometric composition, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain resistance to Fire damage, resistance to Cold damage and resistance to Lightning damage.",
+  "xpCost": 22,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "aether-state",
+      "referenceId": "bb3d7223-b1bd-4ec4-8e17-7fc659574518",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "A barrier of turning elemental energy surrounds you.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

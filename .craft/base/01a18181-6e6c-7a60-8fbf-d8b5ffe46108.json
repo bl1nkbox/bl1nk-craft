@@ -1,0 +1,38 @@
+{
+  "name": "Spectral Warrior",
+  "tags": [
+    "summoning",
+    "summoning",
+    "summon"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/a7e503cc-260e-42ce-9cbf-0591f9e5d6dc",
+    "generation": {
+      "prompt": "Flat vector icon of a spectral warrior in a rigid, commanding guard pose. The figure is composed of bold, simple shapes, depicting a ghostly soldier with a stylized helmet and a long spear. Lineless design, high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist silhouette. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Summon 1 Summon Rank II spectral warrior within 30 ft for 1 minute. It uses the Spectral Warrior creature file. It acts on your turn and does what you tell it.",
+  "xpCost": 20,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "shadow-mastiff",
+      "referenceId": "a75cda0d-3cc2-48b3-b41d-b6f2bd13e0a9",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You summon a spectral soldier that holds a position and follows orders.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "phase-wolf",
+      "referenceId": "4d62c837-047d-476d-9ed0-6bb16e532716",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

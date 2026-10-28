@@ -1,0 +1,21 @@
+{
+  "name": "Renewal Field",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/8ea9a603-53ba-469c-8add-c4a465fe2d7d",
+    "generation": {
+      "prompt": "A bold, graphic symbol representing \"Renewal Field,\" centered within a stylized denim blue square outline against a solid black background. The symbol features a central warm off-white sphere radiating a slow tide of restorative energy, depicted as stylized, sharp geometric shards and concentric circular ripples in denim blue, olive green, and red, expanding outward like a pulsing wave of mana. Below the symbol, a bold off-white Roman numeral \"L\" is centered. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-14T21:56:08.033Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "A slow tide of restorative magic washes outward. Every ally within 30 ft of you regains 10 Health and is cleansed of Burning, Poisoned, Bleeding, and Stunned.",
+  "xpCost": 95,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "To purchase this feat you must have a Character Power of 14. Renewal Field: a Mana-powered feat. A slow tide of restorative magic washes outward. Every ally within 30 ft of you regains 10 Health and is cleansed of Burning, Poisoned, Bleeding, and Stunned. Costs 14 Mana per use, usable once per rest.",
+  "resourceCost": 14,
+  "actionEconomy": "1 Action, 1/Rest",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

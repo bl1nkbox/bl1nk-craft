@@ -1,0 +1,38 @@
+{
+  "name": "Pulse Spread (2 targets)",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/231f67a9-8a87-4245-b9aa-5029e89756ed",
+    "generation": {
+      "prompt": "A minimalist vector icon depicting a high-energy pulse splitting into two distinct symmetrical bolts of electricity. The composition is centered and balanced, showing a single point of origin that forks into two jagged, parallel arcs of power extending outward. Flat vector icon, lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Energy damage, up to 2 targets, 30 ft range, attack roll.",
+  "xpCost": 7,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "pulse-spread-3-targets",
+      "referenceId": "019edd51-6d0b-7cfc-93a6-8efda34fb419",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Pulse Spread (2 targets): an Energy-powered feat. 2 Energy damage, up to 2 targets, 30 ft range, attack roll. Costs 2 Energy per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "pulse-shot-ii",
+      "referenceId": "019edd51-2a72-7774-9955-65c8f9935be2",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

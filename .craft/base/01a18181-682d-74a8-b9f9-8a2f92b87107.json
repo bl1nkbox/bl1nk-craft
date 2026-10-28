@@ -1,0 +1,20 @@
+{
+  "name": "Levitation",
+  "rank": "C",
+  "effect": "Hovers; ignores ground hazards and difficult terrain; can rise or descend 20 ft as part of its Move",
+  "featRank": 0.3,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "Its feet forgot the ground. It drifts at whatever height suits the cruelty of the moment.",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

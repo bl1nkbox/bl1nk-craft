@@ -1,0 +1,32 @@
+{
+  "name": "Crushing Wave",
+  "tags": [
+    "hydromancy",
+    "water",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/f6101f8d-89c6-4ef3-9855-3b193b9e4b9d",
+    "generation": {
+      "prompt": "Flat vector icon of a powerful, stylized crashing wave curling forward in a heavy, oppressive arc, symbolizing a crushing melee strike. Lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "5 Cold damage, melee, attack roll. On a hit, Might Save or Prone until the end of its next turn.",
+  "xpCost": 25,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Your strike arrives with the weight of moving water.",
+  "resourceCost": 6,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "water-lash",
+      "referenceId": "20d67e18-9df2-4503-b940-a4b148778384",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "01a0dcfe-ee31-73c9-8911-3a567a89c994"
+  },
+  "name": "Dire Wolf Spirit",
+  "rank": {
+    "slug": "summon-rank-ii",
+    "referenceId": "019f294a-6e81-700c-ae4e-c0ecdbd45706",
+    "fileTypeSlug": "creature-rank"
+  },
+  "tags": [
+    "summoned"
+  ],
+  "rawWit": 0,
+  "rawMight": -1,
+  "rawFinesse": 0,
+  "description": "The spirit of a large wolf. It fights in a pack and hits harder when its packmates are close. It is summoned by the Dire Wolf Spirit feat.",
+  "utilityFeat": [
+    {
+      "slug": "pack-tactics-ii",
+      "referenceId": "019ee2ce-da4e-7db0-8c09-a64452a0fd6c",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "rawHealthMax": 0,
+  "currentHealth": 10,
+  "defensiveFeat": [],
+  "offensiveFeat": [
+    {
+      "slug": "bite-ii",
+      "referenceId": "019ee2b4-e43e-7a08-bd2e-f5d27ff20207",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ]
+}

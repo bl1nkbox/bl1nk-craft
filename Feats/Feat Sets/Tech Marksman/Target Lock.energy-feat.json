@@ -1,0 +1,42 @@
+{
+  "$craft": {
+    "referenceId": "019f0052-6f1e-7464-802f-2fd0212c4807"
+  },
+  "name": "Target Lock",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/dec6622d-7f55-4132-b871-ed6f66780438",
+    "generation": {
+      "prompt": "A graphic symbol representing a \"Target Lock\" centered on a solid black background. The symbol consists of a stylized, fragmented tactical reticle and a shattered bullseye, with sharp, aggressive shards of blue and red radiating outward from a central point of impact. The entire composition is enclosed within a weathered, olive green square frame. Centered at the bottom of the frame is a bold Roman numeral \"X\". Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T19:11:33.769Z"
+    }
+  },
+  "range": "60 ft",
+  "effect": "Spend 1 Energy and choose one creature within 60ft that you can see. Until the start of your next turn, your next Energy or ranged weapon attack against it gains +3 to hit.",
+  "xpCost": 2,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "charged-shot",
+      "referenceId": "019f0052-766c-7264-ac09-4cace0a41d15",
+      "fileTypeSlug": "energy-feat"
+    },
+    {
+      "slug": "suppressive-tag",
+      "referenceId": "019f0052-804d-7004-ae25-dfdb20195896",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Basic aiming action.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Energy"
+}

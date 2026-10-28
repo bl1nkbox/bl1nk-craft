@@ -1,0 +1,27 @@
+{
+  "name": "Efficient Flame Lash",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/9527c525-be6f-4668-bc8e-fb881ce3baf2",
+    "generation": {
+      "prompt": "A graphic icon for a magical ability: a stylized, spiraling lash of concentrated fire, rendered as a sharp, jagged whip of flame swirling around a central core. The composition is centered within a bold, thin denim-blue square outline against a solid black background. Below the symbol, a clean, off-white Roman numeral \"X\" is centered. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, vibrant red for the flames, olive green, tan beige, and dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-08-06T17:33:40.539Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "4 Fire damage, melee, attack roll. On hit, Finesse Save or Burning for up to 3 turns.",
+  "xpCost": 17,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Efficient Flame Lash: a Mana-powered feat. 4 Fire damage, melee, attack roll. On hit, Finesse Save or Burning for up to 3 turns. Costs 0 Mana per use.",
+  "resourceCost": 0,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "flame-lash-iii",
+      "referenceId": "019fd804-9421-772e-87d5-5302ae372e1b",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

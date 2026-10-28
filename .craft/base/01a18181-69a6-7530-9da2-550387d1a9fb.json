@@ -1,0 +1,32 @@
+{
+  "name": "Burrow II",
+  "rank": "D",
+  "effect": "Burrow speed equal to its Move",
+  "featRank": 0.2,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [
+    {
+      "slug": "burrow-iii",
+      "referenceId": "019ee2cf-325b-77f4-8f46-239aa4cb655c",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "description": "",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "burrow-i",
+      "referenceId": "019ee2ce-9de1-7754-8e67-101b73891969",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

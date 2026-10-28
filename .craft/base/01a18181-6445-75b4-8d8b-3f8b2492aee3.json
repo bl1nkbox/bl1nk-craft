@@ -1,0 +1,32 @@
+{
+  "name": "Gale Force Strike",
+  "tags": [
+    "aeromancy",
+    "air",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/67d2515d-e940-4405-97d5-aa082f895b39",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized fist punching forward, surrounded by sharp, sweeping wind gusts and a jagged thunderbolt symbol to represent a thunderclap. Lineless design, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "4 Physical damage, melee, attack roll. On a hit, Wit Save or Stunned until the end of its next turn.",
+  "xpCost": 13,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Your strike arrives with a thunderclap.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "blustering-shove",
+      "referenceId": "e1fc7a1d-4fc0-4156-9b47-cafb7167a4e9",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "08732317-3c1c-48f8-8355-b319017b2c9a"
+  },
+  "cost": 750,
+  "kind": "Worn",
+  "name": "Pauldrons of Lore",
+  "slot": "Torso",
+  "stat": "Might",
+  "tags": [
+    "armor-piece",
+    "torso"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/7c624d03-962c-43f0-bf24-fb8eedd7dfdb",
+    "generation": {
+      "prompt": "Anime digital art of the Pauldrons of Lore, a pair of ornate fantasy shoulder guards centered on a plain black background. The armor is crafted from polished bronze plates layered over thick, weathered dark brown leather. The bronze surfaces are intricately etched with hyper-detailed celestial star charts, constellations, and astrological diagrams. The leather backing features a faded, ink-pressed circular library stamp. Clean dark ink linework, bold cel shading, and high contrast with flat color blocks. Product-shot framing, dimensional 3D form, showcasing the metallic sheen of the bronze against the matte leather texture. High-resolution render, no text, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:47:19.383Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +2 Knowledge.",
+  "rarity": "Rare",
+  "setting": "Fantasy",
+  "costUnit": {
+    "slug": "gold",
+    "referenceId": "01a022d5-5bc7-72cd-bfe9-23b21c54cf5e",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "Bronze and leather shoulder pieces etched with star charts across the plate. The etching is fine enough to read up close and the leather backing carries a library stamp.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": true,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 2,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

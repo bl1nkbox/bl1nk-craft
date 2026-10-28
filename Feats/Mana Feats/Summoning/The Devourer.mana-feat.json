@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "7738559c-7832-44d0-b470-2a76f9b84e82"
+  },
+  "name": "The Devourer",
+  "tags": [
+    "summoning",
+    "summoning",
+    "summon"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/d83ba555-7e92-4da3-b6de-9b47e74506b5",
+    "generation": {
+      "prompt": "Flat vector icon of a cosmic horror entity's maw. A massive, toothy beast's head emerging from a circular portal, jaws wide open in a biting motion. Bold simple shapes, lineless design. High contrast two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat colors only, no gradients, no glow, no shading. Minimalist composition focusing on the silhouette of the creature and the portal. no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "5 Magic damage, 30 ft range, attack roll. On a hit, Might Save or Restrained until the end of its next turn.",
+  "xpCost": 49,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You open a portal and something enormous puts its head through and bites down on one target.",
+  "resourceCost": 6,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "hand-of-thephtos",
+      "referenceId": "0620d9eb-8660-4274-a023-4b7cb624803b",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

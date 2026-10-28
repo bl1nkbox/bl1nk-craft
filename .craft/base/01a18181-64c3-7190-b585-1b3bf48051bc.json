@@ -1,0 +1,44 @@
+{
+  "name": "Press Advantage",
+  "tags": [
+    "combat",
+    "social"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/ca3ede5c-7e1f-4cb3-b200-e408c09c4962",
+    "generation": {
+      "prompt": "A minimalist symbolic icon representing tactical coordination and chain attacks. The composition features three stylized, interlocking geometric arrows or shards pointing toward a single central target, forming a focused triangular wedge of momentum. The design is a flat vector symbol, utilizing only a solid indigo-violet for the imagery against a deep, near-black background. No glow, no gradients, no depth. The shapes are bold, clean, and symmetric, evoking a sense of military precision and synergistic timing. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 2 Stamina to choose one ally within 30ft. That ally gains +3 on attack rolls until the start of your next turn.",
+  "xpCost": 14,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "battlefield-master",
+      "referenceId": "019f006e-84b8-786c-b421-71989d66a22a",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "A sharp order that tells an ally where to strike.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "focus-fire",
+      "referenceId": "019f006e-706e-7f78-be05-4550787a9f48",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Stamina"
+}

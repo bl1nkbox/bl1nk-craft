@@ -1,0 +1,42 @@
+{
+  "$craft": {
+    "referenceId": "01a0dcf4-8db3-70e6-abd5-698aab52fcb6"
+  },
+  "name": "Frontier Hands",
+  "tags": [
+    "archetype-feat",
+    "colonist"
+  ],
+  "effect": "You can farm, patch a pressure seal, fix a water pump and build a shelter from colony supplies.",
+  "xpCost": 6,
+  "upgradesTo": [],
+  "description": "A Colonist feat. Characters with the Colonist archetype can take it free when they build the character. Anyone else can learn it later for 6 XP.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

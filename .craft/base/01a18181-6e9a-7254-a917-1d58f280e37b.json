@@ -1,0 +1,21 @@
+{
+  "name": "Prone Hex",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/53119a18-e2be-4673-86d3-c997eaa95c28",
+    "generation": {
+      "prompt": "A graphic emblem for \"Prone Hex,\" featuring a stylized symbol of a downward-striking arcane bolt crashing into a flat horizontal line, representing a forced fall. The symbol is encased within a bold, weathered blue square outline, centered against a solid, deep black background. Below the symbol, a stark off-white Roman numeral \"X\" is positioned. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:54:49.838Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Finesse Save or Prone until the end of its next turn, 30 ft range.",
+  "xpCost": 4,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Prone Hex: a Mana-powered feat. Finesse Save or Prone until the end of its next turn, 30 ft range. Costs 1 Mana per use.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Spatial Mend",
+  "tags": [
+    "spatial-manipulation",
+    "space",
+    "healing"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/58d26351-c0a4-4c8e-8343-d40778dcd574",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized human hand gesturing to pinch and fold a jagged tear in the fabric of reality, symbolizing the closing of a wound. Lineless, bold simple shapes with high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Restore 2 Health to one creature within 30 ft.",
+  "xpCost": 7,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You fold the space a wound occupies until it closes.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

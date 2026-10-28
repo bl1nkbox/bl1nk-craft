@@ -1,0 +1,38 @@
+{
+  "name": "Pulse Stunned Shot I",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/1615094d-a5d8-4aed-be4a-a1d306eee111",
+    "generation": {
+      "prompt": "A minimalist vector icon depicting a concentrated pulse of energy. The composition features a stylized, sharp energy projectile or a shockwave ring radiating outward from a central point, symbolizing a precise stun shot. The design uses bold, simple geometric shapes to convey speed and impact. Flat vector icon, lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "1 Energy damage, 30 ft range, attack roll. On hit applies Stunned until the end of its next turn.",
+  "xpCost": 6,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "pulse-stunned-shot-ii",
+      "referenceId": "019edd54-c2a1-7cf0-838d-e8b77c6238b1",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Pulse Stunned Shot I: an Energy-powered feat. 1 Energy damage, 30 ft range, attack roll. On hit applies Stunned until the end of its next turn. Costs 2 Energy per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "pulse-shot-i",
+      "referenceId": "019edd51-201e-704c-91e7-faf019149060",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

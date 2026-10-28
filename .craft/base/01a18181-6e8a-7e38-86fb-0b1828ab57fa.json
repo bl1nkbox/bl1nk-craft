@@ -1,0 +1,50 @@
+{
+  "name": "Street Shaman",
+  "genre": "Cyberpunk",
+  "rarity": "Rare",
+  "playsLike": "You talk to the spirits that live in wires, neon and machines. They answer, and nobody can explain why.\n\nStarting feats, pick two: Neon Spirit, Wake the Machine or Static Curse.\n\nThis archetype uses the Electromancy, Summoning and Illusion Architect branches.",
+  "description": "Street shamans are rare and feared in the megacity. They trade favors with spirits of neon and static, and corporate scientists cannot measure what they do.",
+  "lieIncrease": 0,
+  "witIncrease": 1,
+  "manaIncrease": 10,
+  "starterFeats": [
+    {
+      "slug": "neon-spirit",
+      "referenceId": "01a0dcf4-8db3-70e6-abd3-a8b999b62793",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "wake-the-machine",
+      "referenceId": "01a0dcf4-8db3-70e6-abd3-b281da10b393",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "static-curse",
+      "referenceId": "01a0dcf4-8db3-70e6-abd3-ae8a9fe3a170",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Wit, +10 Mana, +1 Wit Save, +2 Awareness, +2 Resolve",
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 2,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 1,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 2,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

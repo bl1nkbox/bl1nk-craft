@@ -1,0 +1,40 @@
+{
+  "name": "Restorative Field",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/9f4abb05-22dd-4878-a4dc-a2c7f2d879a3",
+    "generation": {
+      "prompt": "A graphic symbol representing a \"Restorative Field\" centered within a stylized blue square outline against a solid black background. The symbol consists of a central warm off-white glowing orb radiating sharp, jagged shards of light and geometric energy spikes in a radial burst, evoking a sense of instantaneous healing and magical protection. The composition is symmetrical and aggressive yet hopeful, using bold, intersecting shapes. No text, no labels, no watermarks. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no accidental text, no logo, watermark, label, or typography.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:59:07.237Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 2 Mana to create a 10ft cube field within 30ft until the start of your next turn. Allies who start their turn inside heal 1 Health. A creature can benefit once per use.",
+  "xpCost": 12,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "vital-surge",
+      "referenceId": "019f000d-d6fd-7624-9ada-9de93a61d731",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Small area healing with start-of-turn timing.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "cleanse-harm",
+      "referenceId": "019f000d-b784-7048-995d-c3a3cee98bf7",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Mana"
+}

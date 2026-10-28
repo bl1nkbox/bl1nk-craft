@@ -1,0 +1,24 @@
+{
+  "$craft": {
+    "referenceId": "019f629a-73a5-7078-b015-09ce2bb42407"
+  },
+  "name": "Wish",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/e9a34b99-2f45-43f3-916e-d8b9e7011f85",
+    "generation": {
+      "prompt": "A graphic symbol representing the \"Wish\" feat, centered on a solid black background. The symbol consists of a glowing, off-white central sphere from which jagged, electric shards and sharp geometric rays erupt outward in a dynamic, radial explosion. These shards are colored in deep red, olive green, and warm tan, cutting across concentric circular ripples of denim blue that suggest a bending of reality or a ripple in the \"Current.\" The entire composition is framed within a stylized, thick denim blue square outline. Below the symbol, a bold, off-white Roman numeral \"L\" is centered. No text, no labels, no watermarks. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements.",
+      "status": "success",
+      "finishedAt": "2026-07-14T21:56:08.033Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Speak a wish aloud and raw magic bends to make it real. Choose one of these effects. Duplicate the effect of any other feat with a resource cost of 18 or less, fully heal every ally you can see, undo one event that occurred since the start of your last turn, or ask the GM for a greater effect, which the magic grants in its own way. Each use also costs 50 XP, spent the moment the wish is spoken.",
+  "xpCost": 200,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "To purchase this feat you must have a Character Power of 14. Wish: a Mana-powered feat. Speak a wish aloud and raw magic bends to make it real. Choose one of these effects. Duplicate the effect of any other feat with a resource cost of 18 or less, fully heal every ally you can see, undo one event that occurred since the start of your last turn, or ask the GM for a greater effect, which the magic grants in its own way. Each use also costs 50 XP, spent the moment the wish is spoken. Costs 20 Mana per use, usable once per rest.",
+  "resourceCost": 20,
+  "actionEconomy": "1 Action, 1/Rest",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

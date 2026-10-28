@@ -1,0 +1,38 @@
+{
+  "name": "Corrosion Burst (25 ft cube)",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/c61e1b24-ccdd-4acc-b399-77b72472f373",
+    "generation": {
+      "prompt": "A stylized vector icon representing a \"Corrosion Burst.\" The image features a centered, geometric cube composed of jagged, eroding shards and dripping acidic droplets, symbolizing a corrosive explosion. The composition is symmetrical and minimalist, focusing on the silhouette of the disintegrating cube. Flat vector icon, lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:32:11.057Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Acid damage, 25 ft cube, 30 ft range, Might Save, half damage on a successful save. Targets that fail have their Defense reduced by 1 until the start of your next turn.",
+  "xpCost": 25,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "corrosion-burst-40-ft-cube",
+      "referenceId": "019edd4e-dbd2-74d4-81fd-ebaecef333d7",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Corrosion Burst (25 ft cube): a Mana-powered feat. 2 Acid damage, 25 ft cube, 30 ft range, Might Save, half damage on a successful save. Targets that fail have their Defense reduced by 1 until the start of your next turn. Costs 2 Mana per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "corrosion-burst-20-ft-cube",
+      "referenceId": "019edd4b-e250-7d04-9be3-0e1995cfc12e",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

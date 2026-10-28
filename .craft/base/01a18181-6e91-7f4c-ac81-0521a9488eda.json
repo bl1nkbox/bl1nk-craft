@@ -1,0 +1,32 @@
+{
+  "name": "Time Stop",
+  "tags": [
+    "chronokinesis",
+    "time",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/d7ed0d0a-d3d3-4f8f-9bf0-c324aad53ebd",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized hourglass frozen in mid-shatter, with a single vertical line cutting through the center to represent a temporal divide. Bold simple shapes, lineless design, high contrast. A solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist composition, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Time stops for everyone but you. You immediately take two extra Actions and move up to 30 ft, and nothing else can act or move until you have finished. You can use this feat once per long rest.",
+  "xpCost": 80,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You stop time for everyone except yourself and act freely inside the frozen moment.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action, once per long rest",
+  "prerequisites": [
+    {
+      "slug": "temporal-stasis",
+      "referenceId": "9231ed49-4b2d-45ac-b87b-ca0116f9382c",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

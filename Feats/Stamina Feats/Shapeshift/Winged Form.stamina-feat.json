@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "11e1ca1c-c192-4e00-b10c-ab92f1d67847"
+  },
+  "name": "Winged Form",
+  "tags": [
+    "shapeshift",
+    "shapeshift",
+    "movement"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/fb3cb32b-b9fd-48b0-b2f7-cd43407ff6c0",
+    "generation": {
+      "prompt": "A flat vector icon of a stylized pair of outstretched wings, viewed from behind as a singular bold silhouette. The composition is centered and symmetrical, utilizing simple, sharp geometric shapes to convey power and flight. Lineless design with high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat colors only, no gradients, no glow, no shading. no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute you grow wings and can fly at your Speed. You can glide without effort and you take no damage from falling.",
+  "xpCost": 15,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You grow wings.",
+  "resourceCost": 3,
+  "actionEconomy": "Free Action, Once per turn",
+  "prerequisites": [
+    {
+      "slug": "quick-shift",
+      "referenceId": "e7ade12f-87cf-4137-8e1f-2c356cca003a",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

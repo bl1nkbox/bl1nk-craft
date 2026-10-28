@@ -1,0 +1,28 @@
+{
+  "name": "Hardy V",
+  "rank": "A",
+  "effect": "+2 to saves vs conditions; immune to Prone, Bleeding, Poisoned",
+  "featRank": 0.6,
+  "upgradesTo": [
+    {
+      "slug": "hardy-vi",
+      "referenceId": "019ee2cd-21c8-7844-b0bd-0f5e82f24b7f",
+      "fileTypeSlug": "creature-defensive-feat"
+    }
+  ],
+  "description": "",
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "hardy-iv",
+      "referenceId": "019ee2cc-a322-7c7c-b517-d3c7ba4c929d",
+      "fileTypeSlug": "creature-defensive-feat"
+    }
+  ],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Force Hand",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/eaeb7b37-9948-4aac-a58c-a049836f23b1",
+    "generation": {
+      "prompt": "A bold graphic symbol representing \"Force Hand\" telekinesis: a stylized, open palm reaching forward, surrounded by concentric shimmering rings of kinetic energy and sharp, geometric shards of force. The composition is a centered, iconic emblem set within a thick, stylized denim-blue square outline against a solid black background. A clean Roman numeral \"X\" is positioned symmetrically below the symbol. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:59:07.237Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 1 Mana to move, lift, pull, or push an unattended object within 30ft that weighs up to 25 lb. You may move it up to 30ft, but cannot use it to deal damage with this feat.",
+  "xpCost": 2,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "kinetic-shove",
+      "referenceId": "019effd6-84fb-7d38-98da-c271547598ae",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "force-platform",
+      "referenceId": "019effd6-8b87-7afc-b49a-fa592da1ceb6",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Entry telekinesis for utility without damage abuse.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

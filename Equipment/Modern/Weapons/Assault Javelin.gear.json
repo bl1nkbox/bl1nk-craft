@@ -1,0 +1,72 @@
+{
+  "$craft": {
+    "referenceId": "dc2f6c12-cbcc-47e2-b378-efc0a1b70a41"
+  },
+  "cost": 950,
+  "kind": "Weapon",
+  "name": "Assault Javelin",
+  "slot": "Held",
+  "stat": "Might",
+  "tags": [
+    "held",
+    "weapon",
+    "melee & ranged"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/4108b9e3-1400-4e63-86e7-18f7befe8950",
+    "generation": {
+      "prompt": "A centered, front-facing illustration of a modern Assault Javelin isolated against a solid black background. The weapon features a sleek, matte black carbon-fiber shaft with a heavy, industrial weighted steel head. The design is tactical and utilitarian, reflecting a high-tech modern earth setting. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette- denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no accidental text, no logo, watermark, label, or typography.",
+      "status": "success",
+      "finishedAt": "2026-08-21T05:25:19.177Z"
+    }
+  },
+  "range": "Melee or thrown 30 ft",
+  "damage": 2,
+  "effect": "While equipped: +1 damage to melee Stamina Feats, +1 damage to ranged Stamina Feats.",
+  "rarity": "Rare",
+  "setting": "Modern",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "Physical",
+  "weaponType": "Melee & Ranged",
+  "defenseStat": "Finesse",
+  "description": "A carbon-shafted javelin with a weighted steel head, made to be thrown and recovered.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 1,
+  "staminaFeatDamageBonusRanged": 1
+}

@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "3fe39da1-4b8a-423a-9071-c8c30151e025"
+  },
+  "name": "Water Glide",
+  "tags": [
+    "hydromancy",
+    "water",
+    "movement"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/0fb10b2a-7a15-496f-9c59-1af1da9311b5",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized, flowing wave cutting horizontally across the frame, representing rapid movement. The design features bold, simple shapes and clean lines depicting a streamlined surge of water. Lineless composition, high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no shading. no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Move up to 30 ft in a straight line across any surface, water included. Alternatively swim up to 30 ft in any direction. This movement is in addition to your normal Move.",
+  "xpCost": 5,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "water-teleport",
+      "referenceId": "25aa2b62-3a22-4834-81e5-815631906ef3",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You draw moisture in and move on it.",
+  "resourceCost": 2,
+  "actionEconomy": "Free Action, Once per turn",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

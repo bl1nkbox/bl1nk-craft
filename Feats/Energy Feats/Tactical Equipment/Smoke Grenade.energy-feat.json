@@ -1,0 +1,29 @@
+{
+  "$craft": {
+    "referenceId": "89cc4b8b-7ba9-4d5c-8fdc-337c6993d6ed"
+  },
+  "name": "Smoke Grenade",
+  "tags": [
+    "tactical-equipment",
+    "equipment",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/392c1d37-ed79-4ebe-b932-a6a4839adeca",
+    "generation": {
+      "prompt": "Flat vector icon of a tactical smoke grenade in mid-air, captured at a dynamic diagonal angle. The silhouette features bold, simple shapes of a cylindrical canister with a small ring pull. Stylized, billowing clouds of smoke erupt from the base in geometric, curving plumes. Lineless design, high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:19:57.344Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Thick smoke fills a 15 ft cube within 30 ft for 1 minute. Anyone standing in the smoke is Hidden while they stay in it.",
+  "xpCost": 10,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You deploy smoke.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Energy"
+}

@@ -1,0 +1,36 @@
+{
+  "$craft": {
+    "referenceId": "019fd804-9421-772e-87d5-d7dc3ecb0b5a"
+  },
+  "name": "Power Shot V",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/df02661f-ed43-40c0-ba24-b83237572126",
+    "generation": {
+      "prompt": "A bold graphic illustration of a stylized symbol representing a \"Power Shot,\" featuring a central glowing red core with sharp, explosive shards and jagged kinetic energy lines radiating outward like a shockwave. Below the symbol, a large, stark Roman numeral \"V\" is centered. The entire composition is framed within a thick, distressed red square outline, set against a solid, deep black background. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-08-06T17:38:08.367Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "6 Physical damage, 30 ft range, attack roll. On hit, Might Save or the target is knocked back 5 ft.",
+  "xpCost": 30,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "power-shot-vi",
+      "referenceId": "019fd804-9421-772e-87d5-db68ebb7c422",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Power Shot V: a Stamina-powered feat. 6 Physical damage, 30 ft range, attack roll. On hit, Might Save or the target is knocked back 5 ft. Costs 6 Stamina per use.",
+  "resourceCost": 6,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "power-shot-iv",
+      "referenceId": "019fd804-9421-772e-87d5-cb07e7a97082",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

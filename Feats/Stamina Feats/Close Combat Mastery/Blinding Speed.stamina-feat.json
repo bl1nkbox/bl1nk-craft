@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "3202e6f4-ca3a-414c-8027-b307fe980978"
+  },
+  "name": "Blinding Speed",
+  "tags": [
+    "close-combat-mastery",
+    "technique",
+    "movement"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/04d491c8-41a3-4a8b-9c9d-4531cc46f32a",
+    "generation": {
+      "prompt": "A flat vector icon representing \"Blinding Speed.\" The design features a stylized, abstract silhouette of a figure in a dynamic, forward-leaning sprinting pose, trailing sharp, geometric motion lines to convey extreme velocity. Lineless design using bold, simple shapes. High contrast, two-tone palette: the symbol is a solid indigo-violet on a near-black background. Flat color only, no glow, no gradients, no shading. Centered composition, minimalist aesthetic, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute your Speed is doubled. You can run across water and up walls, and you must end each Move on solid footing.",
+  "xpCost": 15,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You move at a speed technique alone should not allow.",
+  "resourceCost": 3,
+  "actionEconomy": "Free Action, Once per turn",
+  "prerequisites": [
+    {
+      "slug": "sudden-shift",
+      "referenceId": "4de05310-3d9b-444d-a867-b5bf42515e4a",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

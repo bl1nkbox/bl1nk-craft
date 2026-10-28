@@ -1,0 +1,27 @@
+{
+  "name": "Piercing Charge (30 ft line)",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/85b0566a-f3b8-4142-8d20-9132a8a92730",
+    "generation": {
+      "prompt": "A bold graphic symbol representing a \"Piercing Beam\" ability, featuring a central explosive burst of sharp, jagged shards and crystalline spikes radiating outward in a linear, piercing direction. A concentrated core of intense red energy sits at the center, with aggressive, needle-like projections slashing across the frame to evoke a powerful 30ft line of physical force. The symbol is enclosed within a stylized, weathered red square outline, set against a solid black background. Below the symbol, a large, stylized Roman numeral \"X\" is centered. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:48:19.284Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "Dash 30 ft in a straight line, striking everything in your path. 3 Physical damage, 30 ft line, Might Save, half damage on a successful save. Targets that fail are run clean through and left Bleeding for up to 3 turns, or until they receive healing.",
+  "xpCost": 24,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Piercing Charge (30 ft line): a Stamina-powered feat. Dash 30 ft in a straight line, striking everything in your path. 3 Physical damage, 30 ft line, Might Save, half damage on a successful save. Targets that fail are run clean through and left Bleeding for up to 3 turns, or until they receive healing. Costs 3 Stamina per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "piercing-strike-ii",
+      "referenceId": "019edd28-0295-73a8-8897-11f2540480dd",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

@@ -1,0 +1,405 @@
+{
+  "fileTypeId": "01a18181-6035-7478-9dd1-ef38c7f6c445",
+  "slug": "action-card",
+  "name": "Action Card",
+  "contentType": "json",
+  "designation": null,
+  "schemaHash": "4665f49d-f4cd-76c6-3a53-08e2679e555a",
+  "schema": {
+    "type": "object",
+    "required": [
+      "name"
+    ],
+    "properties": {
+      "name": {
+        "type": "string",
+        "title": "Name",
+        "minLength": 1
+      },
+      "image": {
+        "type": "object",
+        "title": "Image",
+        "format": "image",
+        "properties": {
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "focalPoint": {
+            "type": "object",
+            "properties": {
+              "x": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              },
+              "y": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              }
+            }
+          },
+          "generation": {
+            "type": "object",
+            "properties": {
+              "error": {
+                "type": "string"
+              },
+              "prompt": {
+                "type": "string"
+              },
+              "status": {
+                "enum": [
+                  "generating",
+                  "success",
+                  "error"
+                ],
+                "type": "string"
+              },
+              "startedAt": {
+                "type": "string"
+              },
+              "finishedAt": {
+                "type": "string"
+              }
+            }
+          },
+          "overlayUrl": {
+            "type": "string",
+            "format": "uri"
+          }
+        }
+      },
+      "xpText": {
+        "type": "string",
+        "title": "XP & Upgrades",
+        "format": "textarea"
+      },
+      "combatText": {
+        "type": "string",
+        "title": "Combat",
+        "format": "textarea"
+      },
+      "skillsText": {
+        "type": "string",
+        "title": "Skills",
+        "format": "textarea"
+      },
+      "actionsText": {
+        "type": "string",
+        "title": "Actions & Your Turn",
+        "format": "textarea"
+      },
+      "description": {
+        "type": "string",
+        "title": "Description",
+        "format": "textarea"
+      },
+      "conditionsText": {
+        "type": "string",
+        "title": "Conditions",
+        "format": "textarea"
+      },
+      "referenceSheet": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "title": "Reference Sheet",
+        "referencedFileTypeSlug": "reference"
+      }
+    }
+  },
+  "layout": {
+    "root": "page",
+    "elements": {
+      "hero": {
+        "type": "ImageHeader",
+        "props": {
+          "src": {
+            "$state": "/image"
+          },
+          "title": {
+            "$state": "/name"
+          },
+          "subtitle": "Player quick reference — flip through the tabs",
+          "className": null,
+          "aspectRatio": "ultrawide"
+        },
+        "children": []
+      },
+      "page": {
+        "type": "Stack",
+        "props": {
+          "gap": "lg",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": "rgba(8,11,20,.5)",
+          "justify": "start",
+          "rounded": null,
+          "className": "min-h-screen p-4 md:p-8",
+          "direction": "vertical"
+        },
+        "children": [
+          "hero",
+          "main-tabs",
+          "xp-collapsible",
+          "reference-panel"
+        ]
+      },
+      "xp-md": {
+        "type": "Markdown",
+        "props": {
+          "color": "#F8F8FC",
+          "content": {
+            "$state": "/xpText"
+          },
+          "className": null
+        },
+        "visible": {
+          "$state": "/xpText"
+        },
+        "children": []
+      },
+      "xp-panel": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": "rgba(8,11,20,.5)",
+          "justify": "start",
+          "rounded": "xl",
+          "className": "p-5 border",
+          "direction": "vertical"
+        },
+        "children": [
+          "xp-md"
+        ]
+      },
+      "combat-md": {
+        "type": "Markdown",
+        "props": {
+          "color": "#F8F8FC",
+          "content": {
+            "$state": "/combatText"
+          },
+          "className": null
+        },
+        "visible": {
+          "$state": "/combatText"
+        },
+        "children": []
+      },
+      "main-tabs": {
+        "type": "Tabs",
+        "props": {
+          "tabs": [
+            {
+              "label": "Actions",
+              "value": "actions"
+            },
+            {
+              "label": "Combat",
+              "value": "combat"
+            },
+            {
+              "label": "Skills",
+              "value": "skills"
+            },
+            {
+              "label": "Conditions",
+              "value": "conditions"
+            }
+          ],
+          "value": null,
+          "bgColor": "rgba(8,11,20,.5)",
+          "className": null,
+          "defaultValue": "actions"
+        },
+        "children": [
+          "actions-panel",
+          "combat-panel",
+          "skills-panel",
+          "conditions-panel"
+        ]
+      },
+      "skills-md": {
+        "type": "Markdown",
+        "props": {
+          "color": "#F8F8FC",
+          "content": {
+            "$state": "/skillsText"
+          },
+          "className": null
+        },
+        "visible": {
+          "$state": "/skillsText"
+        },
+        "children": []
+      },
+      "actions-md": {
+        "type": "Markdown",
+        "props": {
+          "color": "#F8F8FC",
+          "content": {
+            "$state": "/actionsText"
+          },
+          "className": null
+        },
+        "visible": {
+          "$state": "/actionsText"
+        },
+        "children": []
+      },
+      "combat-panel": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": "rgba(8,11,20,.5)",
+          "justify": "start",
+          "rounded": "xl",
+          "className": "p-5 border",
+          "direction": "vertical"
+        },
+        "children": [
+          "combat-md"
+        ]
+      },
+      "skills-panel": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": "rgba(8,11,20,.5)",
+          "justify": "start",
+          "rounded": "xl",
+          "className": "p-5 border",
+          "direction": "vertical"
+        },
+        "children": [
+          "skills-md"
+        ]
+      },
+      "actions-panel": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": "rgba(8,11,20,.5)",
+          "justify": "start",
+          "rounded": "xl",
+          "className": "p-5 border",
+          "direction": "vertical"
+        },
+        "children": [
+          "actions-md"
+        ]
+      },
+      "conditions-md": {
+        "type": "Markdown",
+        "props": {
+          "color": "#F8F8FC",
+          "content": {
+            "$state": "/conditionsText"
+          },
+          "className": null
+        },
+        "visible": {
+          "$state": "/conditionsText"
+        },
+        "children": []
+      },
+      "reference-slot": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "lg",
+          "items": [
+            {
+              "$state": "/referenceSheet"
+            }
+          ],
+          "label": null,
+          "columns": 1,
+          "className": null,
+          "fileTypeSlug": "reference",
+          "referenceField": null
+        },
+        "children": []
+      },
+      "reference-text": {
+        "type": "Text",
+        "props": {
+          "text": "Click the card below to open the complete reference library — every feat, species, archetype, and piece of equipment in the game.",
+          "color": "#F8F8FC",
+          "variant": "muted",
+          "className": null
+        },
+        "children": []
+      },
+      "xp-collapsible": {
+        "type": "Collapsible",
+        "props": {
+          "title": "XP & Upgrades",
+          "className": null,
+          "defaultOpen": false
+        },
+        "children": [
+          "xp-panel"
+        ]
+      },
+      "reference-panel": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": "rgba(8,11,20,.5)",
+          "justify": "start",
+          "rounded": "xl",
+          "className": "p-5 border",
+          "direction": "vertical"
+        },
+        "children": [
+          "reference-heading",
+          "reference-text",
+          "reference-slot"
+        ]
+      },
+      "conditions-panel": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": "rgba(8,11,20,.5)",
+          "justify": "start",
+          "rounded": "xl",
+          "className": "p-5 border",
+          "direction": "vertical"
+        },
+        "children": [
+          "conditions-md"
+        ]
+      },
+      "reference-heading": {
+        "type": "Heading",
+        "props": {
+          "text": "Full Reference Sheet",
+          "color": "#F8F8FC",
+          "level": "h3",
+          "className": null
+        },
+        "children": []
+      }
+    }
+  },
+  "imageStyleInstructions": "Fantasy digital art, lineless, bold flat shapes, high contrast. Action icon: a single bold action-card symbol, centered on a plain flat background. Two-tone palette, these exact colors only: a solid #6366F1 indigo symbol on a flat #0F1115 near-black background. Flat color only, no gradients, no glow, no rim light, no third color.",
+  "showCoverImage": false,
+  "creationFlow": null
+}

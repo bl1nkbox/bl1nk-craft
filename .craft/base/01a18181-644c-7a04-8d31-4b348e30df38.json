@@ -1,0 +1,38 @@
+{
+  "name": "Astral Step",
+  "tags": [
+    "balance",
+    "balance",
+    "movement"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/104e8b72-5dc0-4424-9dca-008387640f98",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized silhouette of a foot stepping through a rift in space, depicting the magic ability \"Astral Step.\" The design uses bold simple shapes and lineless geometry, showing a foot crossing a sharp vertical divide between light and shadow. Two-tone high contrast palette: a solid indigo-violet symbol set against a near-black background. Flat colors only, no gradients, no glow, no shading. Minimalist composition, centered, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Teleport up to 90 ft to a space you can see. Alternatively teleport up to 30 ft to a space you cannot see but have stood in before.",
+  "xpCost": 20,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "astral-concord",
+      "referenceId": "d673098c-5d04-49fe-a118-f179970b43db",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You step into the space between light and shadow.",
+  "resourceCost": 3,
+  "actionEconomy": "Free Action, Once per turn",
+  "prerequisites": [
+    {
+      "slug": "equilibrium-shift",
+      "referenceId": "98653322-9be1-4a5a-82e6-6a44e17ef2f3",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

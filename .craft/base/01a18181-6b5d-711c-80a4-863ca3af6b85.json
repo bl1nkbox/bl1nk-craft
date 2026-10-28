@@ -1,0 +1,38 @@
+{
+  "name": "Venom Bolt IV",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/1bbdc0fd-035b-4cd1-9162-c1bdea190315",
+    "generation": {
+      "prompt": "A minimalist vector icon representing a magical venom projectile. A sharp, stylized bolt of energy shaped like a jagged lightning strike merged with a dripping droplet of poison, poised in a dynamic forward-thrusting motion. The design is a singular, solid indigo-violet symbol centered on a stark, near-black background. Flat color only, no gradients, no glow, and no shading. Anime digital art, lineless, bold flat shapes, high contrast. no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:33:55.824Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "4 Poison damage, 30 ft range, attack roll. On hit, Might Save or Poisoned until the end of its next turn.",
+  "xpCost": 23,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "venom-bolt-v",
+      "referenceId": "019edd4a-b5f1-7888-a75c-83767c65dc2d",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Venom Bolt IV: a Mana-powered feat. 4 Poison damage, 30 ft range, attack roll. On hit, Might Save or Poisoned until the end of its next turn. Costs 4 Mana per use.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "venom-bolt-iii",
+      "referenceId": "019edd4a-a793-7558-b77b-7ca335f43d96",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

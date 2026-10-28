@@ -1,0 +1,15 @@
+{
+  "name": "Gravity Well",
+  "rank": "B",
+  "effect": "+2 Wit",
+  "featRank": 0.25,
+  "upgradesTo": [],
+  "description": "For one heartbeat, down points somewhere new. Loose gear, rubble, and people all agree on the new direction.",
+  "witIncrease": 2,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, 10-ft radius within 40 ft, each creature saves vs 10 for half, 4 Magic damage; failed saves are pulled 10 ft toward the center.",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "finesseIncrease": 0
+}

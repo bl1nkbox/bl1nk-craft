@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "57265ed4-e6fc-4b45-88c0-5976ffd09f5d"
+  },
+  "name": "Cat Burglar",
+  "genre": "Modern",
+  "rarity": "Common",
+  "playsLike": "You get into places you should not be. You climb, you pick locks and you leave no trace.\n\nStarting feats: Silent Entry and Rooftop Scramble.\n\nThis archetype uses the Shadow Assassin, Wall Run and Camouflage branches.",
+  "description": "Cat burglars rob penthouses, museums and bank vaults. They work alone and at night. The best ones are gone before anyone knows something is missing.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "silent-entry",
+      "referenceId": "01a0dcf4-8db3-70e6-abd4-869a76859545",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "rooftop-scramble",
+      "referenceId": "01a0dcf4-8db3-70e6-abd4-80e3a92217ba",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Finesse, +10 Stamina, +2 Mobility, +3 Stealth",
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 1,
+  "resolveIncrease": 0,
+  "staminaIncrease": 10,
+  "stealthIncrease": 3,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 2,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

@@ -1,0 +1,50 @@
+{
+  "$craft": {
+    "referenceId": "d926932b-d359-4b84-8cac-888f05297c99"
+  },
+  "name": "Gymnastics",
+  "tags": [
+    "human-feat",
+    "agility",
+    "movement"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a09d79-b778-7cb8-ba10-166780ab3a4f/images/ff7cd825-4d6b-4755-afdb-e6112038f5e6",
+    "generation": {
+      "prompt": "A flat vector icon for the ability \"Gymnastics\": a gymnast silhouette in a mid-air flip. No text, no labels, no watermarks.",
+      "status": "success",
+      "startedAt": "2026-09-21T05:20:57.393Z",
+      "finishedAt": "2026-09-21T05:21:08.737Z"
+    }
+  },
+  "effect": "Passive. Permanent +3 Mobility.",
+  "xpCost": 6,
+  "description": "You trained in tumbling and balance for years. You land well, balance well and fit through tight gaps. A Human Feat. Humans choose two Human Feats free when they build the character, and can learn more later for 6 XP each. Other species cannot take it.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 3,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

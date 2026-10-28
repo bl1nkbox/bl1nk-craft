@@ -1,0 +1,31 @@
+{
+  "name": "Brutal Burst (40 ft cube)",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/13d60ab0-70a5-49aa-ae2f-d8db2dce18bc",
+    "generation": {
+      "prompt": "A stylized vector icon representing a \"Brutal Burst\" physical ability. The composition features a central, powerful shockwave symbol—a jagged, explosive starburst or a heavy fractured cube—radiating outward with immense force. The design is minimalist and geometric, conveying raw physical impact and seismic power. The image is a stark two-tone composition: a solid indigo-violet symbol centered on a deep, near-black background. No gradients, no glows, no shading, and no text. Anime digital art, lineless, bold flat shapes, high contrast. no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "3 Physical damage, 40 ft cube, melee range, Might Save, half damage on a successful save. Targets that fail also have Disadvantage on their next attack before the end of their next turn.",
+  "xpCost": 64,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Brutal Burst (40 ft cube): a Stamina-powered feat. 3 Physical damage, 40 ft cube, melee range, Might Save, half damage on a successful save. Targets that fail also have Disadvantage on their next attack before the end of their next turn. Costs 5 Stamina per use.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "brutal-burst-25-ft-cube",
+      "referenceId": "019edd2d-51af-72cc-a06c-17b2132db97d",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

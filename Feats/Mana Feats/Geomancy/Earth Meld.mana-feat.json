@@ -1,0 +1,41 @@
+{
+  "$craft": {
+    "referenceId": "cae08d10-1cf8-40d8-b5aa-402f18892a18"
+  },
+  "name": "Earth Meld",
+  "tags": [
+    "geomancy",
+    "earth",
+    "movement"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/ff0ec08e-fc55-476c-820b-bed0d6a48566",
+    "generation": {
+      "prompt": "Flat vector icon of a humanoid silhouette partially submerged and sinking into a stylized ground line, with jagged crystalline stone shapes emerging around the figure to represent earth melding. Lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute you sink into the ground and move through earth and stone at half your Speed. You are Hidden until you surface.",
+  "xpCost": 10,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "elemental-form-earth",
+      "referenceId": "50be2ad8-9a67-4e04-8a29-35be72897ca7",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You sink into unworked stone or earth.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "earth-sense",
+      "referenceId": "b601c127-399c-4bfd-8d08-2f5aa3d91b10",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

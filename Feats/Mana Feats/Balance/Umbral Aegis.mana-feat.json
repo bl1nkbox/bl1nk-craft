@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "b19652be-176f-4ce8-a20c-0b5c38c6ce4b"
+  },
+  "name": "Umbral Aegis",
+  "tags": [
+    "balance",
+    "balance",
+    "defence"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/afe584f1-fb2e-4d97-b35c-0e89e4d70304",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized shield representing the Umbral Aegis. The design features a bold, symmetrical composition of interlocking light and shadow curves weaving into a protective barrier. Lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain +2 Defense.",
+  "xpCost": 10,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "equilibrium-shift",
+      "referenceId": "98653322-9be1-4a5a-82e6-6a44e17ef2f3",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You weave light and shadow into a barrier.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

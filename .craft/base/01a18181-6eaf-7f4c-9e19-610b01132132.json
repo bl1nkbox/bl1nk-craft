@@ -1,0 +1,33 @@
+{
+  "name": "Blank Presence",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/1392978c-9e94-441a-8ab4-22496829937c",
+    "generation": {
+      "prompt": "A minimalist graphic symbol representing \"Blank Presence,\" depicting a stylized, empty circular void or a fading silhouette centered within a sharp, fragmented geometric burst. The composition is centered and symmetrical, evoking a sense of invisibility and aura-hiding. Below the symbol is a bold Roman numeral \"X\". The entire design is enclosed within a thick, stylized denim-blue square border, set against a solid, deep black background. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-14T01:20:02.966Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Spend 2 Mana to become invisible and aura-hidden for 1 minute. The invisibility still ends early if you attack, use a damaging feat, or force a contest. The aura hiding does not end early.",
+  "xpCost": 12,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "unseen-operator",
+      "referenceId": "019effd6-745c-77b4-811f-fb4c55ba97ac",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Longer infiltration effect without becoming combat greater invisibility.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "quiet-aura",
+      "referenceId": "019effd6-59c5-79c8-b4c3-5902bdcab830",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

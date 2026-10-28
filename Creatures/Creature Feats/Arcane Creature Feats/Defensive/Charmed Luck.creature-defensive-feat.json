@@ -1,0 +1,19 @@
+{
+  "$craft": {
+    "referenceId": "019f5e5f-0039-746e-940f-78260b67b4dd"
+  },
+  "name": "Charmed Luck",
+  "rank": "F",
+  "effect": "Fortune's favor",
+  "featRank": 0.15,
+  "upgradesTo": [],
+  "description": "Coincidence keeps standing in front of it: a stumble, a jam, a gust. Magic looks after its own, occasionally.",
+  "witIncrease": 0,
+  "actionEconomy": "Passive (1/encounter)",
+  "activeAbility": "Once per encounter, one attack that hits it misses instead.",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0
+}

@@ -1,0 +1,23 @@
+{
+  "$craft": {
+    "referenceId": "019ee2d3-41c1-7854-8314-6f4f9f7c1c06"
+  },
+  "name": "Bounding Leap",
+  "rank": "B",
+  "effect": "+1 Finesse; long jump up to 30 ft as part of its Move; ignores fall damage under 30 ft",
+  "featRank": 0.4,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 1,
+  "vulnerabilities": []
+}

@@ -1,0 +1,40 @@
+{
+  "$craft": {
+    "referenceId": "47dcdeb8-1975-4db7-97ac-f6c246427fc0"
+  },
+  "name": "Resist Electricity",
+  "tags": [
+    "electromancy",
+    "lightning",
+    "defence"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/fd4d3e65-4784-4172-800d-ed5dbc416156",
+    "generation": {
+      "prompt": "Flat vector icon of a protective shield symbol deflecting a jagged lightning bolt. The composition features a bold, stylized circular barrier with a sharp electrical bolt glancing off its edge, curving away to represent diverted current. Lineless design with bold simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Passive. You have resistance to Lightning damage.",
+  "xpCost": 8,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "lightning-shroud",
+      "referenceId": "e24ddf2d-80c9-424d-b7d4-e317c8aab916",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "elemental-form-lightning",
+      "referenceId": "10a1554b-02fe-47e1-a736-477310e4e821",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Your own field turns current aside.",
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

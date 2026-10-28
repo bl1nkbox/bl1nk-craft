@@ -1,0 +1,26 @@
+{
+  "name": "Power Push",
+  "tags": [
+    "enhanced-strength",
+    "strength",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/efd7ff76-7a47-4c0c-a9a3-6b2d8bc079e5",
+    "generation": {
+      "prompt": "Flat vector icon of a powerful stylized hand thrusting forward in a forceful shove, knocking a silhouette backwards. Lineless design using bold, simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist representation of strength and impact. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "One target, melee, Might Save or Prone until the end of its next turn.",
+  "xpCost": 8,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You shove one target in reach and it goes down.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

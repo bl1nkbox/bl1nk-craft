@@ -1,0 +1,27 @@
+{
+  "name": "Flame Lash VI",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/8859f202-9b2b-44c2-95c6-b54d781efb74",
+    "generation": {
+      "prompt": "A stylized graphic symbol of a whip made of swirling, jagged solar flares and concentrated fire, coiled in a dynamic spiral. The whip's lash ends in a sharp, explosive spark of heat. The composition is centered and symmetrical, encased within a thick, weathered denim-blue square frame. Below the symbol, the Roman numeral \"VI\" is rendered in a bold, serif off-white font. The entire emblem is set against a solid, deep black void background. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-08-06T17:33:40.539Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "7 Fire damage, melee, attack roll. On hit, Finesse Save or Burning for up to 3 turns.",
+  "xpCost": 83,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Flame Lash VI: a Mana-powered feat. 7 Fire damage, melee, attack roll. On hit, Finesse Save or Burning for up to 3 turns. Costs 9 Mana per use.",
+  "resourceCost": 9,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "flame-lash-v",
+      "referenceId": "019fd804-9421-772e-87d5-62cdde528e21",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

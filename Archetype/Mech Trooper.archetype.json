@@ -1,0 +1,53 @@
+{
+  "$craft": {
+    "referenceId": "ba869a67-ac5f-46e8-8579-93a6354f2e1b"
+  },
+  "name": "Mech Trooper",
+  "genre": "Sci-Fi",
+  "rarity": "Uncommon",
+  "playsLike": "You fight inside a suit of powered armor. You shrug off hits, stomp enemies flat and carry a cannon on your shoulder.\n\nStarting feats, pick two: Servo Stomp, Sealed Frame or Shoulder Cannon.\n\nThis archetype uses the Power Armor, Kinetic Ram and Shock Gauntlet branches.",
+  "description": "Mech troopers are the heavy infantry of every major fleet. Their suits cost more than a small ship, and they are sent wherever the fighting is worst.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "servo-stomp",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-a1486d2e0357",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "sealed-frame",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-9c016d5c86d5",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "shoulder-cannon",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-a4fc620311a7",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 1,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Might, +5 Health, +10 Energy, +1 Defense",
+  "energyIncrease": 10,
+  "healthIncrease": 5,
+  "defenseIncrease": 1,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

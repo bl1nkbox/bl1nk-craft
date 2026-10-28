@@ -1,0 +1,30 @@
+{
+  "$craft": {
+    "referenceId": "019ee2b5-7d69-7514-9665-23aa844baf88"
+  },
+  "name": "Slam IV",
+  "rank": "B",
+  "effect": "+2 Might",
+  "featRank": 0.25,
+  "upgradesTo": [
+    {
+      "slug": "slam-v",
+      "referenceId": "019ee2b5-bcf2-77e4-b93b-7ff2ce2931d1",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ],
+  "description": "",
+  "witIncrease": 0,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, 1 target within 5 ft, 2d6+Might to hit, 3 Physical damage; on hit, target is Prone (save vs 10 negates).",
+  "mightIncrease": 2,
+  "prerequisites": [
+    {
+      "slug": "slam-iii",
+      "referenceId": "019ee2b5-375e-76b0-8ef9-61efa9433ae7",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ],
+  "healthIncrease": 0,
+  "finesseIncrease": 0
+}

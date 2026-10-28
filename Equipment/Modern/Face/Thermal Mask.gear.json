@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "07f56869-06e0-40b4-86d3-3e21e01791c2"
+  },
+  "cost": 25000,
+  "kind": "Worn",
+  "name": "Thermal Mask",
+  "slot": "Face",
+  "stat": "Might",
+  "tags": [
+    "face",
+    "headwear"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/27de8f4d-a298-4227-a664-3080c8bb13e0",
+    "generation": {
+      "prompt": "Anime digital art, product shot of a rugged industrial Thermal Mask centered on a plain black background. The headpiece features heavy insulating plating made of matte reinforced steel, thick thermal foam padding around the edges, and integrated heating vents with glowing orange embers emanating from the slits. Design is utilitarian and bulky, built for extreme cold, with visible bolts and weather-worn metallic textures. Clean dark ink linework, bold cel shading, high contrast flat color blocks, dimensional form. No text, no background elements.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:45:54.016Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +2 Might. Resistance to Cold damage.",
+  "rarity": "Legendary",
+  "setting": "Modern",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A rugged industrial headpiece with insulating plating, thermal padding, and integrated heating vents, built for extreme cold.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 2,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

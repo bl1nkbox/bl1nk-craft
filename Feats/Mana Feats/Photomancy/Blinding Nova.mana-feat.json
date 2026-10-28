@@ -1,0 +1,41 @@
+{
+  "$craft": {
+    "referenceId": "8695c6e6-9bc6-4e4d-b907-08efd96a7260"
+  },
+  "name": "Blinding Nova",
+  "tags": [
+    "photomancy",
+    "light",
+    "area"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/94ba25be-944e-4171-9546-9b1cc17dd4c2",
+    "generation": {
+      "prompt": "A flat vector icon of a Blinding Nova explosion. The composition features a central point of origin with bold, sharp geometric shards and radiating lines bursting outward in a symmetrical, explosive pattern to represent a sphere of light. Lineless design using simple, bold shapes and high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no gradients, no glow, no shading. Minimalist graphic style. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "3 Fire damage, 20 ft cube, placed with its edge within 5 ft of you, Finesse Save, half damage on a successful save. Targets that fail are also Stunned until the end of their next turn.",
+  "xpCost": 22,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "solar-flare",
+      "referenceId": "30f4c7a5-8449-432b-bbec-8c5207858c88",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Light explodes outward from you.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "light-burst",
+      "referenceId": "46c1a929-119c-438d-aa24-c484d4b051bf",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

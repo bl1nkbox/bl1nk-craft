@@ -1,0 +1,18 @@
+{
+  "deck": {
+    "slug": "standard-52-card-deck",
+    "referenceId": "019f5d98-87f0-74ac-be5c-d4c1c5ac3e9e",
+    "fileTypeSlug": "deck"
+  },
+  "name": "5 of Diamonds",
+  "rank": "5",
+  "suit": "Diamonds",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/1b5cdb2f-15bd-40c5-bd5a-634933d73569/images/4fa2979d-ea84-4e44-839c-f7f5ac56ef74",
+    "generation": {
+      "prompt": "A high-detail fantasy illustration for a playing card, depicting the \"5 of Diamonds.\" The composition features five shimmering, multifaceted diamonds floating in a mystical arrangement. In the center, a regal dwarven jeweler in ornate velvet robes and gold-rimmed spectacles carefully examines a massive, glowing diamond with a jeweler's loupe. The background is a lavish vault filled with heaps of gold coins, gemstones, and crystalline formations. \n\nThe art style is high-detail hand-drawn fantasy art with crisp black ink linework and soft, layered watercolor textures. The palette is vibrant, dominated by deep royal purples, brilliant golds, and refracting prismatic light from the diamonds. Soft drop shadows provide depth to the gemstones. Elegant, ornate filigree frames the edges of the scene. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-13T22:40:43.006Z"
+    }
+  }
+}

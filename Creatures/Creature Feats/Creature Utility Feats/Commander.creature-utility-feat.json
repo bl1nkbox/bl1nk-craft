@@ -1,0 +1,23 @@
+{
+  "$craft": {
+    "referenceId": "019ee2d3-9cad-780c-ae54-46030467e1c9"
+  },
+  "name": "Commander",
+  "rank": "B",
+  "effect": "+1 Defense; allies within 30 ft gain +1 to all saves and +1 Defense",
+  "featRank": 0.4,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 1,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

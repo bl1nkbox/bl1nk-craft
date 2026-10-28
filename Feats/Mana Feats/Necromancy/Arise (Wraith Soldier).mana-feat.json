@@ -1,0 +1,41 @@
+{
+  "$craft": {
+    "referenceId": "fc90d040-e789-439e-8ca3-e9c069a3cffd"
+  },
+  "name": "Arise (Wraith Soldier)",
+  "tags": [
+    "necromancy",
+    "death",
+    "summon"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/e5c6b9c7-3803-4f29-95fe-a0016d7b1bb2",
+    "generation": {
+      "prompt": "Flat vector icon of a skeletal wraith soldier rising from a grave, depicted as a bold silhouette with a tattered cloak and a rusted sword. Lineless, simple geometric shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist composition focusing on the stark form of the undead warrior. no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Summon 2 Summon Rank II wraith soldiers within 30 ft for 1 minute. Each one uses the Wraith Soldier creature file. They act on your turn and do what you tell them.",
+  "xpCost": 24,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "arise-wraith-knight",
+      "referenceId": "b044dbef-7f62-46d7-a3d0-10ce35f28e28",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You raise a larger corpse as a wraith.",
+  "resourceCost": 7,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "arise-shadow-mage",
+      "referenceId": "4428f80e-43cd-4e36-9949-47446d47aa4d",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

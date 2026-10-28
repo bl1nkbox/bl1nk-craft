@@ -1,0 +1,37 @@
+{
+  "name": "Power Prone Strike I",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/1a050857-f6d2-4389-840f-105941150b27",
+    "generation": {
+      "prompt": "A minimalist vector icon representing a powerful downward strike. The composition features a stylized, heavy fist or a blunt weapon slamming violently downward onto a horizontal plane, creating a sharp impact shockwave that forces an implied opponent to the ground. The imagery is stripped to its most basic geometric essence, focusing on the force of the descent. No text, no labels, no watermarks. Two-tone palette: solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "2 Physical damage, melee, attack roll. On hit applies Prone until the end of its next turn.",
+  "xpCost": 10,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "power-prone-strike-ii",
+      "referenceId": "019edd2a-927c-7d9c-a3ae-fd688bb0bafe",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Power Prone Strike I: a Stamina-powered feat. 2 Physical damage, melee, attack roll. On hit applies Prone until the end of its next turn. Costs 3 Stamina per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "power-strike-i",
+      "referenceId": "019edd27-b5c4-70a0-8374-85f9738417bb",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

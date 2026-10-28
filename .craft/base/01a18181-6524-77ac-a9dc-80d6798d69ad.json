@@ -1,0 +1,38 @@
+{
+  "name": "Accelerated Particles",
+  "tags": [
+    "enhanced-speed",
+    "speed",
+    "ranged"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/52a2bf44-d7f2-4747-bbae-53de0ffa58c3",
+    "generation": {
+      "prompt": "A flat vector icon of a concentrated wave of accelerated particles. The composition features a stylized, streamlined surge of geometric shards and kinetic lines erupting forward in a sharp, directional arc to represent high-velocity matter. Bold, simple shapes with a sense of motion and impact. High contrast, lineless design. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat colors only, no gradients, no glow, no shading. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "60 ft",
+  "effect": "4 Physical damage, 60 ft range, attack roll. On a hit, Might Save or Restrained until the end of its next turn.",
+  "xpCost": 22,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "velocity-cataclysm",
+      "referenceId": "6121f387-2eda-482f-bc27-6d1df61793d3",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "You throw a wave of accelerated matter at a target.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "kinetic-barrage",
+      "referenceId": "a6c7ad61-fa30-4c6e-8129-28a1611946a6",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

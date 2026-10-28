@@ -1,0 +1,30 @@
+{
+  "$craft": {
+    "referenceId": "019edd56-54f8-7524-a590-29cc20660e26"
+  },
+  "name": "Holo-Decoy (Sustained)",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/68940ff5-9f8e-470b-aae9-46e2a302befe",
+    "generation": {
+      "prompt": "A bold graphic illustration of a futuristic holographic decoy, depicted as a shimmering, fragmented translucent silhouette of a human figure flickering with digital glitches. The figure is composed of sharp, geometric shards and light-streaks, suggesting a projection that is slightly unstable. The composition is centered on a solid black background, framed by a stylized, weathered olive green square border. At the bottom center of the border, a bold Roman numeral \"X\" is integrated into the line. High contrast lighting with sharp edges, utilizing a palette of denim blue, asphalt gray, and warm off-white. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T19:10:34.291Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Create a minor illusion (disguise self or a 5 ft cube) for 1 hour.",
+  "xpCost": 40,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Holo-Decoy (Sustained): an Energy-powered feat. Create a minor illusion (disguise self or a 5 ft cube) for 1 hour. Costs 5 Energy per use.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "holo-decoy",
+      "referenceId": "019edd56-2c86-7c10-86e5-d4a803b62f39",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

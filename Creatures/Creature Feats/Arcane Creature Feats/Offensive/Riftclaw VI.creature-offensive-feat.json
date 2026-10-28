@@ -1,0 +1,30 @@
+{
+  "$craft": {
+    "referenceId": "019f5e5f-0039-746e-9410-014f48e40f61"
+  },
+  "name": "Riftclaw VI",
+  "rank": "S",
+  "effect": "+2 Might",
+  "featRank": 0.4,
+  "upgradesTo": [
+    {
+      "slug": "riftclaw-vii",
+      "referenceId": "019f5e5f-0039-746e-9410-055f69ca81d4",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ],
+  "description": "Claws that cut the world as well as the flesh. Where they pass, the air keeps a thin bright seam that takes minutes to heal.",
+  "witIncrease": 0,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, 1 target within 5 ft, 2d6+Might to hit, 6 Magic damage; on hit, the tear lingers: the next attack against that target deals +1 damage.",
+  "mightIncrease": 2,
+  "prerequisites": [
+    {
+      "slug": "riftclaw-v",
+      "referenceId": "019f5e5f-0039-746e-940f-fff7eaf8f4ee",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ],
+  "healthIncrease": 0,
+  "finesseIncrease": 0
+}

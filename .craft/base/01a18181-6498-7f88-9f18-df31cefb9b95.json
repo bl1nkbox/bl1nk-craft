@@ -1,0 +1,32 @@
+{
+  "name": "Spatial Resistance",
+  "tags": [
+    "spatial-manipulation",
+    "space",
+    "defence"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/24b87f11-daf0-42f5-b5b9-36ff77a6acee",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized shield composed of concentric, fragmented geometric rings and sharp angular shards, representing a spatial barrier. A single vertical line bisects the center to symbolize stability. Lineless, bold simple shapes with high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat colors only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Passive. You have resistance to Physical damage.",
+  "xpCost": 8,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "phase-sheath",
+      "referenceId": "1978f68a-dc1d-42f8-82da-e5f752694b73",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You hold the space around you steady so blows lose their force before they land.",
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Regeneration II",
+  "rank": "A",
+  "effect": "Heal 4 HP at the start of its turn",
+  "featRank": 2.4,
+  "upgradesTo": [
+    {
+      "slug": "regeneration-iii",
+      "referenceId": "019ee2cd-2c9f-7c6c-a936-9edf2ecf1492",
+      "fileTypeSlug": "creature-defensive-feat"
+    }
+  ],
+  "description": "",
+  "witIncrease": 0,
+  "actionEconomy": "Passive (start of turn)",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "regeneration-i",
+      "referenceId": "019ee2cc-ada1-7920-b6fc-53524e00fe17",
+      "fileTypeSlug": "creature-defensive-feat"
+    }
+  ],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0
+}

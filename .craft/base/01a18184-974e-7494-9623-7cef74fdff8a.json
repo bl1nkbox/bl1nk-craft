@@ -1,0 +1,16 @@
+{
+  "name": "Key",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/1b5cdb2f-15bd-40c5-bd5a-634933d73569/images/9368eaf7-b9b0-406a-be55-8a98bcd56c1d",
+    "focalPoint": {
+      "x": 0.5337136528408691,
+      "y": 0.10123391781383875
+    },
+    "generation": {
+      "prompt": "A high-detail character illustration of a mysterious warrior standing in a void of shimmering ethereal light, clutching a magnificent, glowing magic weapon that serves as a cosmic key. The weapon is a masterpiece of craftsmanship, featuring intricate gold filigree, embedded glowing gemstones, and a blade that pulses with celestial energy. The character wears ornate, layered leather and steel armor with weathered textures. Dynamic pose, low-angle shot to emphasize the weapon's power. Lighting is dramatic, with a strong rim light and magical particles swirling around the blade. Style is high-detail hand-drawn digital art with crisp ink linework and soft, layered watercolor textures. Vibrant gold, deep violet, and steel silver palette. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-13T23:15:56.174Z"
+    }
+  },
+  "description": "A Rare or rarer magic weapon with which you are proficient appears on your person. The DM chooses the weapon."
+}

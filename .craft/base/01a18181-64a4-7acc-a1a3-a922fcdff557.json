@@ -1,0 +1,32 @@
+{
+  "name": "Accelerated Healing",
+  "tags": [
+    "vitakinesis",
+    "life",
+    "healing"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/51a79d93-5d9c-4476-8a7a-0062b2512219",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized human heart entwined with a rising spiral of life energy, symbolizing rapid regeneration and vitakinesis. Lineless design with bold, simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Restore 2 Health to yourself.",
+  "xpCost": 5,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "minor-regeneration",
+      "referenceId": "c14106d0-7832-4014-a8ae-dc89f2c1d56e",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You speed up your own healing.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

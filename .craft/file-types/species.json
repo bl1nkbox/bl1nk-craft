@@ -1,0 +1,392 @@
+{
+  "fileTypeId": "01a18181-603e-70b0-bd30-469cf0e3749b",
+  "slug": "species",
+  "name": "Species",
+  "contentType": "json",
+  "designation": null,
+  "schemaHash": "a7f95c62-7dff-946d-1a90-0b8c145e68c5",
+  "schema": {
+    "type": "object",
+    "required": [
+      "name"
+    ],
+    "properties": {
+      "name": {
+        "type": "string",
+        "title": "Name",
+        "minLength": 1
+      },
+      "image": {
+        "type": "object",
+        "title": "Image",
+        "format": "image",
+        "properties": {
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "focalPoint": {
+            "type": "object",
+            "properties": {
+              "x": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              },
+              "y": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              }
+            }
+          },
+          "generation": {
+            "type": "object",
+            "properties": {
+              "error": {
+                "type": "string"
+              },
+              "prompt": {
+                "type": "string"
+              },
+              "status": {
+                "enum": [
+                  "generating",
+                  "success",
+                  "error"
+                ],
+                "type": "string"
+              },
+              "startedAt": {
+                "type": "string"
+              },
+              "finishedAt": {
+                "type": "string"
+              }
+            }
+          },
+          "overlayUrl": {
+            "type": "string",
+            "format": "uri"
+          }
+        }
+      },
+      "traits": {
+        "type": "string",
+        "title": "Traits",
+        "format": "textarea",
+        "description": "What members of this species can do that others cannot, in plain language."
+      },
+      "description": {
+        "type": "string",
+        "title": "Description",
+        "format": "textarea"
+      },
+      "witIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Wit bonus granted to characters of this species."
+      },
+      "speciesBonus": {
+        "type": "string"
+      },
+      "mightIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Might bonus granted to characters of this species."
+      },
+      "speciesPowers": {
+        "type": "string",
+        "format": "markdown",
+        "default": "",
+        "description": "Innate powers every character of this species has, one markdown bullet each. Name, then cost and action in brackets, then the effect."
+      },
+      "healthIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Health bonus granted to characters of this species."
+      },
+      "finesseIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Finesse bonus granted to characters of this species."
+      }
+    }
+  },
+  "layout": {
+    "root": "page",
+    "elements": {
+      "body": {
+        "type": "Card",
+        "props": {
+          "title": null,
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-6 md:p-8 border shadow-xl",
+          "borderColor": "#2b3a5c",
+          "description": null
+        },
+        "children": [
+          "body-stack"
+        ]
+      },
+      "hero": {
+        "type": "ImageHeader",
+        "props": {
+          "src": {
+            "$state": "/image"
+          },
+          "title": {
+            "$state": "/name"
+          },
+          "subtitle": {
+            "$state": "/description"
+          },
+          "className": null,
+          "aspectRatio": "video"
+        },
+        "visible": {
+          "$state": "/image"
+        },
+        "children": []
+      },
+      "page": {
+        "type": "Stack",
+        "props": {
+          "gap": "lg",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": "rgba(16,21,35,.72)",
+          "justify": "start",
+          "rounded": "xl",
+          "className": "min-h-screen p-4 md:p-8",
+          "direction": "vertical"
+        },
+        "children": [
+          "hero",
+          "body"
+        ]
+      },
+      "body-stack": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": null,
+          "justify": "start",
+          "rounded": "xl",
+          "className": null,
+          "direction": "vertical"
+        },
+        "children": [
+          "species-bonus-grid",
+          "description-card",
+          "speciesbonus-card",
+          "powers-card",
+          "traits-card"
+        ]
+      },
+      "powers-card": {
+        "type": "Card",
+        "props": {
+          "title": "Species Powers",
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#E8A33D",
+          "description": null
+        },
+        "visible": {
+          "$state": "/speciesPowers"
+        },
+        "children": [
+          "powers-text"
+        ]
+      },
+      "powers-text": {
+        "type": "Markdown",
+        "props": {
+          "color": null,
+          "content": {
+            "$state": "/speciesPowers"
+          },
+          "className": null
+        },
+        "visible": {
+          "$state": "/speciesPowers"
+        },
+        "children": []
+      },
+      "traits-card": {
+        "type": "Card",
+        "props": {
+          "title": "Traits",
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#E8A33D",
+          "description": null
+        },
+        "visible": {
+          "$state": "/traits"
+        },
+        "children": [
+          "traits-text"
+        ]
+      },
+      "traits-text": {
+        "type": "Markdown",
+        "props": {
+          "color": null,
+          "content": {
+            "$state": "/traits"
+          },
+          "className": null
+        },
+        "visible": {
+          "$state": "/traits"
+        },
+        "children": []
+      },
+      "description-card": {
+        "type": "Card",
+        "props": {
+          "title": "Description",
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#E8A33D",
+          "description": null
+        },
+        "visible": {
+          "$state": "/description"
+        },
+        "children": [
+          "description-text"
+        ]
+      },
+      "description-text": {
+        "type": "Markdown",
+        "props": {
+          "color": null,
+          "content": {
+            "$state": "/description"
+          },
+          "className": null
+        },
+        "visible": {
+          "$state": "/description"
+        },
+        "children": []
+      },
+      "speciesbonus-card": {
+        "type": "Card",
+        "props": {
+          "title": null,
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#E8A33D",
+          "description": null
+        },
+        "visible": {
+          "$state": "/speciesBonus"
+        },
+        "children": [
+          "speciesbonus-section"
+        ]
+      },
+      "speciesbonus-text": {
+        "type": "Markdown",
+        "props": {
+          "color": null,
+          "content": {
+            "$state": "/speciesBonus"
+          },
+          "className": null
+        },
+        "children": []
+      },
+      "species-bonus-grid": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 4,
+          "color": "#F8F8FC",
+          "items": [
+            [
+              "Might",
+              {
+                "$state": "/mightIncrease"
+              }
+            ],
+            [
+              "Finesse",
+              {
+                "$state": "/finesseIncrease"
+              }
+            ],
+            [
+              "Wit",
+              {
+                "$state": "/witIncrease"
+              }
+            ],
+            [
+              "Health",
+              {
+                "$state": "/healthIncrease"
+              }
+            ]
+          ],
+          "bgColor": "rgba(16,21,35,.72)",
+          "className": null
+        },
+        "children": []
+      },
+      "speciesbonus-heading": {
+        "type": "Heading",
+        "props": {
+          "text": "Species Bonus",
+          "color": null,
+          "level": "h3",
+          "className": null
+        },
+        "children": []
+      },
+      "speciesbonus-section": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": null,
+          "justify": "start",
+          "rounded": "xl",
+          "className": null,
+          "direction": "vertical"
+        },
+        "visible": {
+          "$state": "/speciesBonus"
+        },
+        "children": [
+          "speciesbonus-heading",
+          "speciesbonus-text"
+        ]
+      }
+    }
+  },
+  "imageStyleInstructions": "Fantasy digital art, lineless, bold flat shapes, high contrast. Emblem icon: a single bold symbol standing for the species, centered on a plain flat background, no figure. Two-tone palette, these exact colors only: a solid #6366F1 indigo symbol on a flat #0F1115 near-black background. Flat color only, no gradients, no glow, no rim light, no third color.",
+  "showCoverImage": true,
+  "creationFlow": null
+}

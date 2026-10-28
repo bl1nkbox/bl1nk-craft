@@ -1,0 +1,47 @@
+{
+  "name": "Emergency Drills",
+  "tags": [
+    "human-feat",
+    "agility",
+    "safety"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a09d79-b778-7cb8-ba10-166780ab3a4f/images/e301973d-a9e5-437b-b3bb-93a9872b1d9e",
+    "generation": {
+      "prompt": "A flat vector icon for the ability \"Emergency Drills\": an emergency exit running figure ducking under falling debris. No text, no labels, no watermarks.",
+      "status": "success",
+      "startedAt": "2026-09-21T05:22:42.616Z",
+      "finishedAt": "2026-09-21T05:22:54.036Z"
+    }
+  },
+  "effect": "Passive. Permanent +3 Finesse Save.",
+  "xpCost": 6,
+  "description": "You drilled for fires, collapses and floods until reacting became automatic. A Human Feat. Humans choose two Human Feats free when they build the character, and can learn more later for 6 XP each. Other species cannot take it.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 3
+}

@@ -1,0 +1,29 @@
+{
+  "$craft": {
+    "referenceId": "2c202378-e911-41d9-ab95-c467bb89e2da"
+  },
+  "name": "Muscle Repair",
+  "tags": [
+    "enhanced-strength",
+    "strength",
+    "healing"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/e4979bb2-0e70-48ca-bb55-b5c6587d18da",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized anatomical muscle fiber being knit back together, depicting two severed ends of a muscle band pulling toward each other with jagged, interlocking edges. Bold simple shapes, lineless design, high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Restore 4 Health to yourself. The target is no longer Bleeding.",
+  "xpCost": 25,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Torn muscle pulls itself back together.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

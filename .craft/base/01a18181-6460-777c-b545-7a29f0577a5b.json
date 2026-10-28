@@ -1,0 +1,37 @@
+{
+  "name": "Spark Strike",
+  "tags": [
+    "electromancy",
+    "lightning",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/532f42de-9d19-4fe9-ad38-e0e26c02396c",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized gauntlet delivering a powerful punch, surrounded by sharp, jagged lightning bolts and electric sparks. Lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "3 Lightning damage, melee, attack roll.",
+  "xpCost": 5,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "charged-blow",
+      "referenceId": "831af99f-36c4-4a2a-9fee-f110ef2bddc3",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "thunderous-charge",
+      "referenceId": "95183eda-3155-4d43-89d5-57c200d803f9",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Your strike carries a charge.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

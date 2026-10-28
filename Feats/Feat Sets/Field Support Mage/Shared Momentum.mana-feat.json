@@ -1,0 +1,40 @@
+{
+  "$craft": {
+    "referenceId": "019effdc-a47f-7034-ba87-270a76207eef"
+  },
+  "name": "Shared Momentum",
+  "tags": [
+    "combat",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/cc40b913-45bd-47c1-b913-1606f5606bdd",
+    "generation": {
+      "prompt": "A conceptual minimalist symbol representing \"Shared Momentum,\" depicting two stylized, interlocking arrows or sweeping kinetic arcs that flow in parallel, suggesting synchronized movement and tactical coordination. The composition is centered and symmetrical, conveying balance and precision. No text, no labels, no watermarks. Flat vector icon, lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:32:11.057Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 2 Mana to choose up to two allies within 30ft. Each of them may move up to 15ft immediately, and this movement ignores difficult terrain.",
+  "xpCost": 12,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "perfect-coordination",
+      "referenceId": "019effdc-afff-7aac-975d-2377aef83e5c",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Precise reposition support.",
+  "resourceCost": 2,
+  "actionEconomy": "Free Action, Once per turn",
+  "prerequisites": [
+    {
+      "slug": "arcane-rally",
+      "referenceId": "019effdc-9918-7b54-94f1-904682f28df5",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

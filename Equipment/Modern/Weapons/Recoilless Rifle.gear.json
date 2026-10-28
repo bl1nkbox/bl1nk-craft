@@ -1,0 +1,72 @@
+{
+  "$craft": {
+    "referenceId": "d0cb98eb-c762-4a09-96db-f9f7dba09838"
+  },
+  "cost": 6400,
+  "kind": "Weapon",
+  "name": "Recoilless Rifle",
+  "slot": "Held",
+  "stat": "Might",
+  "tags": [
+    "held",
+    "weapon",
+    "ranged"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/43509c7e-7a4d-4e80-accf-62a3f3d8db27",
+    "generation": {
+      "prompt": "A centered, front-facing illustration of a modern Recoilless Rifle shoulder-fired tube launcher. The weapon features a thick, industrial metal barrel, a heavy-duty carry grip underneath, and a distinct vented rear breech for exhaust. The design is rugged and utilitarian, showing slight matte wear on the olive-drab paint. Set against a solid black background, focusing exclusively on the weapon with no character present. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette- denim blue, asphalt gray, warm off-white tones, asphalt gray, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no accidental text, no logo, watermark, label, or typography.",
+      "status": "success",
+      "finishedAt": "2026-08-21T05:25:21.331Z"
+    }
+  },
+  "range": "90 ft",
+  "damage": 3,
+  "effect": "While equipped: +2 damage to ranged Stamina Feats.",
+  "rarity": "Very Rare",
+  "setting": "Modern",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "Physical",
+  "weaponType": "Ranged",
+  "defenseStat": "Finesse",
+  "description": "A shoulder-fired tube launcher with a vented rear breech and a heavy carry grip.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 2
+}

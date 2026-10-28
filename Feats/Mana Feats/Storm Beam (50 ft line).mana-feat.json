@@ -1,0 +1,30 @@
+{
+  "$craft": {
+    "referenceId": "019edd4f-0806-7024-a586-7fcf4a41245e"
+  },
+  "name": "Storm Beam (50 ft line)",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/29ecab53-93ab-4789-9f4a-8574d83868e6",
+    "generation": {
+      "prompt": "A graphic illustration of a powerful \"Storm Beam\" mana ability. A central, glowing off-white orb of concentrated energy erupts into a violent, linear blast of jagged lightning bolts and electric arcs stretching outward in a focused beam. The energy is rendered as sharp, stylized shards of white and red electricity slicing through a dark void. The entire composition is centered within a thick, stylized denim blue square frame. The background is a solid, deep black. Below the central symbol, a bold, off-white Roman numeral \"X\" is positioned symmetrically. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:57:05.605Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Lightning damage, 50 ft line, 30 ft range, Might Save, half damage on a successful save. Targets that fail are jolted, suffering Disadvantage on their next attack before the end of their next turn.",
+  "xpCost": 25,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Storm Beam (50 ft line): a Mana-powered feat. 2 Lightning damage, 50 ft line, 30 ft range, Might Save, half damage on a successful save. Targets that fail are jolted, suffering Disadvantage on their next attack before the end of their next turn. Costs 2 Mana per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "storm-beam-30-ft-line",
+      "referenceId": "019edd4c-2669-7988-938b-8b7b6074d438",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

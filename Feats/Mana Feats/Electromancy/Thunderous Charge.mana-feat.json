@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "95183eda-3155-4d43-89d5-57c200d803f9"
+  },
+  "name": "Thunderous Charge",
+  "tags": [
+    "electromancy",
+    "lightning",
+    "movement"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/d18ea0de-d030-48a4-9b3f-1b843af8fe18",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized lightning bolt merged with a forward-charging silhouette of a sprinting warrior, depicted in bold simple shapes. The composition focuses on dynamic forward motion and electric energy. Lineless style, high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain +1 damage on attacks and damaging feats and +30 ft Speed.",
+  "xpCost": 22,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You run charged, moving faster and hitting harder.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "spark-strike",
+      "referenceId": "35c45a0b-6506-405e-8534-e565d6bdf3b1",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

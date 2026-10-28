@@ -1,0 +1,34 @@
+{
+  "$craft": {
+    "referenceId": "019edd4d-12de-773c-a39c-0aaaa72668f6"
+  },
+  "name": "Greater Restrained Hex",
+  "tags": [
+    "combat",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/b7acb41e-38a9-4d9c-bfee-f1137a2c445d",
+    "generation": {
+      "prompt": "A powerful, minimalist symbol representing a magical binding spell. The composition features a central, stylized graphic of heavy ethereal chains twisting into a restrictive knot or a closed shackle, evoking a sense of immobilization and control. The imagery is centered and symmetrical, acting as a clean arcane icon. No text, no labels, no watermarks. Flat vector icon, lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:32:11.057Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Might Save or Restrained for 3 turns, 30 ft range.",
+  "xpCost": 12,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Greater Restrained Hex: a Mana-powered feat. Might Save or Restrained for 3 turns, 30 ft range. Costs 1 Mana per use.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "restrained-hex",
+      "referenceId": "019edd4c-f126-71e8-8be6-6ce2612561ae",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

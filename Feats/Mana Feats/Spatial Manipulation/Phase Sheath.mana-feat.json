@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "1978f68a-dc1d-42f8-82da-e5f752694b73"
+  },
+  "name": "Phase Sheath",
+  "tags": [
+    "spatial-manipulation",
+    "space",
+    "defence"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/0fd4944a-e939-4d21-b8c7-56ec9763d611",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized humanoid silhouette being intersected by a sword, where the blade passes harmlessly through a shimmering, fragmented gap in the body. Lineless design using bold, simple geometric shapes to represent spatial phasing. High contrast, two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "One ally within 30 ft gains immunity to Physical damage for 1 minute.",
+  "xpCost": 16,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You shift yourself or an ally out of phase so physical blows pass straight through.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "spatial-resistance",
+      "referenceId": "94feb03e-bcfc-4c37-9c0e-937e8f44b19a",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

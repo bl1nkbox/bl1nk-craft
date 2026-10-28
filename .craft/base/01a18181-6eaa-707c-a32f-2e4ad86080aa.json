@@ -1,0 +1,33 @@
+{
+  "name": "Seal Rune",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/b196336f-50a2-4aa8-aec2-6ab55f0e66c0",
+    "generation": {
+      "prompt": "A bold graphic symbol of a \"Seal Rune\" centered on a solid black background, enclosed within a stylized, weathered olive green square frame. The rune is a sharp, geometric abstract design representing a lockdown seal, featuring interlocking angular lines and heavy shards of denim blue and deep red. A Roman numeral \"X\" is positioned symmetrically at the bottom center of the green frame. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T19:11:33.769Z"
+    }
+  },
+  "range": "5 ft",
+  "effect": "Spend 2 Energy to place a rune on a door, container, or 5ft square of floor for 1 minute. Opening, moving through, or activating the marked object or space requires a passed Might Save or Wit Save against your Save DC.",
+  "xpCost": 12,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "rune-matrix",
+      "referenceId": "019f006c-02fc-78b8-8de0-65566adde9b3",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Lockdown utility with clear DC.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "trap-rune",
+      "referenceId": "019f006b-f7e2-72e8-9650-ae2d25c566f9",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Juggernaut Step",
+  "tags": [
+    "enhanced-durability",
+    "durability",
+    "movement"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/8f947a30-fd88-4c48-8cc0-e9a9aee020eb",
+    "generation": {
+      "prompt": "Flat vector icon of a heavy, armored boot crashing downward in a powerful forward stride, creating deep impact cracks in the ground. Bold simple shapes, lineless design, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Move up to 30 ft in a straight line. You smash through doors, thin walls and light barricades in your path. This movement is in addition to your normal Move.",
+  "xpCost": 7,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You move forward and nothing stops you.",
+  "resourceCost": 2,
+  "actionEconomy": "Free Action, Once per turn",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

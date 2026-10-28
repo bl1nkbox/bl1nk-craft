@@ -1,0 +1,59 @@
+{
+  "name": "Creature Read",
+  "tags": [
+    "knowledge"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/0a484e29-9a91-4364-8367-3a0c78e935a3",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized, watchful eye overlaid upon an open scholarly tome. Lineless design using bold, simple geometric shapes. High contrast composition featuring a solid indigo-violet symbol centered on a near-black background. Flat colors only, no gradients, no glow, minimal and clean silhouette representing knowledge and observation.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:00:49.550Z"
+    }
+  },
+  "effect": "Spend 1 Action to study one creature you can see within 60ft. Roll Wit vs DC 8 + the creature's Wit. On success, learn one of the following: lowest stat, highest stat, current damage resistances, current immunities, or one active condition immunity. ",
+  "xpCost": 4,
+  "upgradesTo": [
+    {
+      "slug": "weakness-note",
+      "referenceId": "019f006e-9d28-7298-a5c6-b99ec6c146ab",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "prepared-countermeasure",
+      "referenceId": "019f006e-a821-7f1c-8ec8-021f7c238247",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "description": "Creature Read is a trained knack from the Monster Scholar line.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 0,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "resourceCategory": "General",
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

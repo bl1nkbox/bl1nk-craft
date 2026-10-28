@@ -1,0 +1,32 @@
+{
+  "name": "Orbital Strike Beacon",
+  "tags": [
+    "tactical-equipment",
+    "equipment",
+    "area"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/a8c73272-a267-41a8-be0e-468630a3f04e",
+    "generation": {
+      "prompt": "Flat vector icon of an Orbital Strike Beacon, depicted as a sleek, futuristic tactical device with a pointed antenna tip. A singular, bold, stylized beam of energy descends from above, striking the top of the beacon. Lineless design using bold simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:19:57.344Z"
+    }
+  },
+  "range": "60 ft",
+  "effect": "4 Fire damage, 20 ft cube, 60 ft range, Finesse Save, half damage on a successful save.",
+  "xpCost": 55,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You place a beacon and call fire on it.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "combat-drone-deployment",
+      "referenceId": "85037785-fea1-477b-9580-5643234a1114",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

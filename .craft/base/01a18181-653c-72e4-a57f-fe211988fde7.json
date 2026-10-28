@@ -1,0 +1,31 @@
+{
+  "name": "Superhuman Speed",
+  "tags": [
+    "speed",
+    "superhuman"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/0e4bafd8-196b-4c05-a2a8-508a0013ac38",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized humanoid silhouette in a dynamic, forward-leaning sprint, depicted as a series of overlapping, trailing motion lines to represent extreme velocity. Bold, simple, lineless shapes. High contrast composition. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat colors only, no gradients, no glow, no shading. Minimalist graphic design. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 hour your Speed is doubled. On open ground you can cover 60 miles in that hour.",
+  "xpCost": 60,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You move at a speed the eye struggles to hold. Everything else appears to hesitate.",
+  "resourceCost": 5,
+  "actionEconomy": "Free Action, Once per turn",
+  "prerequisites": [
+    {
+      "slug": "fast",
+      "referenceId": "3940beb7-926d-4419-84e8-e239f8713e06",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

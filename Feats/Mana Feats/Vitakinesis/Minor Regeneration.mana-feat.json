@@ -1,0 +1,41 @@
+{
+  "$craft": {
+    "referenceId": "c14106d0-7832-4014-a8ae-dc89f2c1d56e"
+  },
+  "name": "Minor Regeneration",
+  "tags": [
+    "vitakinesis",
+    "life",
+    "healing"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/5c0d7802-dbd4-4017-bd9e-a5cd8468ddbe",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized human heart intertwined with a spiraling double helix and a small sprouting leaf, symbolizing biological repair and vitakinesis. Lineless design using bold, simple geometric shapes and high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist symbolic composition, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain 1 Health at the start of each of your turns.",
+  "xpCost": 16,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "rapid-reconstruction",
+      "referenceId": "af945749-c7f0-444d-9ac7-24941ee2f077",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Your body repairs itself continuously.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "accelerated-healing",
+      "referenceId": "ef9805ff-6bb1-4fbb-b751-70c49f466eb6",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

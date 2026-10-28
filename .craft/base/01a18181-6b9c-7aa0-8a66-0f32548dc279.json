@@ -1,0 +1,32 @@
+{
+  "name": "Searing Burning Weapon",
+  "tags": [
+    "combat",
+    "melee",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/b7eda647-29a5-4bdf-8722-81bacf2b6779",
+    "generation": {
+      "prompt": "A stylized vector icon of a jagged sword blade coated in thick, dripping incendiary gel. The design is a minimalist silhouette, focusing on the viscous texture of the liquid clinging to the metal and dripping from the edge. Flat vector icon, lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "Coat your weapon in clinging incendiary gel, 3 Fire damage, melee, attack roll. On hit applies Burning until the end of its next turn.",
+  "xpCost": 14,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Searing Burning Weapon: a Stamina-powered feat. Coat your weapon in clinging incendiary gel, 3 Fire damage, melee, attack roll. On hit applies Burning until the end of its next turn. Costs 4 Stamina per use.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "searing-weapon-ii",
+      "referenceId": "019edd2c-c92a-72d0-bee1-a00ac02b1220",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

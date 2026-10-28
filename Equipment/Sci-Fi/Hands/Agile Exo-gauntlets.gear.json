@@ -1,0 +1,70 @@
+{
+  "$craft": {
+    "referenceId": "27a99d03-b3ad-47db-9bd1-21420efb18e6"
+  },
+  "cost": 750,
+  "kind": "Worn",
+  "name": "Agile Exo-gauntlets",
+  "slot": "Hands",
+  "stat": "Might",
+  "tags": [
+    "hands"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/693a417b-cce5-4f45-8b29-6bc13d62b527",
+    "generation": {
+      "prompt": "Anime digital art, product-shot render of Agile Exo-gauntlets centered on a plain black background. A pair of high-tech sci-fi gauntlets crafted from matte black carbon-fiber plating with visible weave textures. Slim, polished chrome hydraulic pistons are integrated along the forearms and knuckles. Glowing cyan fiber-optic circuitry lines the seams and joints, emitting a soft neon luminescence. Clean dark ink linework, bold cel shading, and high-contrast flat color blocks. Dimensional form with precise mechanical detail, depicted as physical gear. No text, no logos, no background elements.",
+      "status": "success",
+      "finishedAt": "2026-09-17T17:32:24.987Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +2 Precision.",
+  "rarity": "Rare",
+  "setting": "Sci-Fi",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A pair of lightweight carbon-fiber gauntlets with slim hydraulic pistons and fiber-optic circuitry.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 2,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

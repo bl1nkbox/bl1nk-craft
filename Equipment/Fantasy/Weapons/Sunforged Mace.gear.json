@@ -1,0 +1,72 @@
+{
+  "$craft": {
+    "referenceId": "4ffe0b0e-d2be-4904-91e6-e87acd905c8b"
+  },
+  "cost": 5000,
+  "kind": "Weapon",
+  "name": "Sunforged Mace",
+  "slot": "Held",
+  "stat": "Wit",
+  "tags": [
+    "held",
+    "melee",
+    "weapon"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/fa4ec8d4-e165-4f07-bb85-9050e1b01ffd",
+    "generation": {
+      "prompt": "Anime digital art, product shot of a Sunforged Mace centered on a plain black background. The mace is crafted from heavy, matte blackened iron with polished gold inlay tracing the edges of its brutal flanges. Intricate solar runes are deeply etched into each face of the head, glowing with an intense, molten orange heat. Wisps of thermal haze rise from the iron. Clean dark ink linework, bold cel shading, high contrast, and flat color blocks. Dimensional form with detailed metallic textures, isolated against a void.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:47:23.976Z"
+    }
+  },
+  "range": "5 ft",
+  "damage": 3,
+  "effect": "While equipped: +2 damage to melee Mana Feats.",
+  "rarity": "Very Rare",
+  "setting": "Fantasy",
+  "costUnit": {
+    "slug": "gold",
+    "referenceId": "01a022d5-5bc7-72cd-bfe9-23b21c54cf5e",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "Fire",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "Mace of blackened iron with gold inlay across the flanges. Solar runes are struck into each face and the head runs hot after a few swings.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 2,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

@@ -1,0 +1,57 @@
+{
+  "name": "Arcane Bolt II",
+  "tags": [
+    "combat",
+    "ranged"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/61498b1b-07c1-47d5-8fdd-fe1861d16f59",
+    "generation": {
+      "prompt": "A minimalist vector icon representing a powerful arcane projectile. The central subject is a sharp, stylized bolt of magical energy, depicted as a sleek, geometric streak of lightning or a pointed magical dart piercing through the center of the frame. The composition is symmetrical and centered, focusing on the raw form of the magic blast. Flat vector icon, lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:32:11.057Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Magic damage, 30 ft range, attack roll.",
+  "xpCost": 5,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "arcane-bolt-iii",
+      "referenceId": "019edd48-0af8-716c-aba6-7562407ef4e1",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "arcane-lance",
+      "referenceId": "019edd48-1ffc-7090-b6e1-85c91e0d7c1b",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "arcane-spread-2-targets",
+      "referenceId": "019edd4b-2214-7294-a004-35e56cb5c8f0",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "arcane-burst-10-ft-cube",
+      "referenceId": "019edd4b-8f6d-734c-be78-5b1731c9b7b7",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "arcane-beam-30-ft-line",
+      "referenceId": "019edd4c-07d6-7ef0-9ed2-9db560ae1922",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Arcane Bolt II: a Mana-powered feat. 2 Magic damage, 30 ft range, attack roll. Costs 2 Mana per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "arcane-bolt-i",
+      "referenceId": "019edd47-f912-79e4-9c59-96c2521e9cc5",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

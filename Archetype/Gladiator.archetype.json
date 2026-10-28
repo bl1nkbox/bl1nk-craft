@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "3a6bd1a3-ce50-4bfe-a255-b26fdb17adf5"
+  },
+  "name": "Gladiator",
+  "genre": "Fantasy",
+  "rarity": "Common",
+  "playsLike": "You learned to fight in the arena for a roaring crowd. You make enemies come at you, and you can take the hits.\n\nStarting feats: Arena Taunt and Thick Skull.\n\nThis archetype uses the Close Combat Mastery, Goading Blow, Brutal Strike and Stunned Blow branches.",
+  "description": "Gladiators battle in arenas and fighting pits for coin, fame or freedom. Many were slaves or debtors before they won their way out. They know how to take a blow and how to play to a crowd.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "arena-taunt",
+      "referenceId": "01a0dcf4-8db3-70e6-abd4-15b3c8201095",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "thick-skull",
+      "referenceId": "01a0dcf4-8db3-70e6-abd4-1bfd9d599732",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 1,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Might, +5 Health, +10 Stamina, +1 Exertion, +1 Influence (Intimidate)",
+  "energyIncrease": 0,
+  "healthIncrease": 5,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 10,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 1,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 1,
+  "finesseSaveIncrease": 0
+}

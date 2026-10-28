@@ -1,0 +1,23 @@
+{
+  "$craft": {
+    "referenceId": "019f5e5f-0039-746e-9411-4ab81e1d8f42"
+  },
+  "name": "Threat Analyzer",
+  "rank": "C",
+  "effect": "Target analysis",
+  "featRank": 0.3,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "A combat computer strips a target down to angles and probabilities, then feeds the firing solution straight to the limbs.",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "1 Free Action per turn",
+  "activeAbility": "1 Free Action, mark 1 enemy it can see; it gains +1 to attack rolls and +1 Defense against the marked target until it marks another.",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

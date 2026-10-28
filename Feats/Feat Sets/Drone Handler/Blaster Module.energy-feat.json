@@ -1,0 +1,43 @@
+{
+  "$craft": {
+    "referenceId": "019f0052-a5ff-7330-8d81-4c7bc8793bf7"
+  },
+  "name": "Blaster Module",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/f2e843b0-bb9a-4d8e-9b34-79be66e36dc6",
+    "generation": {
+      "prompt": "A bold, graphic symbol of a high-tech energy blaster nozzle emitting a sharp, fragmented energy burst, centered within a weathered olive green square frame. Below the symbol, a bold Roman numeral \"X\" is centered. The entire composition is set against a solid black background. The energy blast is rendered as jagged, explosive shards of red and white light, contrasting with a denim blue mechanical core. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T19:11:33.769Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Passive. Your Utility Drone gains a ranged attack. It can make a Wit attack using your Wit against a target within 30 ft. On a hit, it deals 1 Energy damage.",
+  "xpCost": 8,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "second-drone",
+      "referenceId": "019f0052-b775-7110-b9cb-beec48f13282",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Adds a clear attack option without giving the drone independent turns.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "utility-drone",
+      "referenceId": "019f0052-9bff-76a0-bb68-efed718efc22",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Energy"
+}

@@ -1,0 +1,29 @@
+{
+  "$craft": {
+    "referenceId": "64bd924e-fc0f-4c55-b953-f64edac871f2"
+  },
+  "name": "Aquatic Adaptation",
+  "tags": [
+    "shapeshift",
+    "shapeshift",
+    "utility"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/ad97d53d-2f5b-4d94-a926-260fdbf955b1",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized human hand with distinct webbing between the fingers, merged with a minimalist side-profile of a fish gill. Bold, simple shapes, lineless design, high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute you can swim at your Speed and breathe underwater.",
+  "xpCost": 7,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You grow gills and webbing.",
+  "resourceCost": 2,
+  "actionEconomy": "Free Action, Once per turn",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

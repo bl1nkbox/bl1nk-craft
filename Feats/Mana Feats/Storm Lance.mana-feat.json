@@ -1,0 +1,30 @@
+{
+  "$craft": {
+    "referenceId": "019edd4a-c806-7c5c-a5f9-c79a8da5e119"
+  },
+  "name": "Storm Lance",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/45dcc548-4791-479a-a983-5ad5e34c88b1",
+    "generation": {
+      "prompt": "A stylized graphic emblem of a \"Storm Lance,\" depicted as a concentrated core of electrical energy emitting sharp, jagged lightning bolts that pierce outward in all directions like a spear. The central core is a warm off-white orb, surrounded by concentric rings of denim blue and asphalt gray. The lightning streaks are a mix of brilliant off-white, striking red, and olive green. The entire emblem is enclosed within a simple, bold blue square outline, set against a solid, deep black background. A clean Roman numeral \"X\" is positioned centered below the symbol. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:54:49.838Z"
+    }
+  },
+  "range": "90 ft",
+  "effect": "2 Lightning damage, 90 ft range, attack roll. On hit, Might Save or the target is jolted, suffering Disadvantage on its next attack before the end of its next turn.",
+  "xpCost": 11,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Storm Lance: a Mana-powered feat. 2 Lightning damage, 90 ft range, attack roll. On hit, Might Save or the target is jolted, suffering Disadvantage on its next attack before the end of its next turn. Costs 2 Mana per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "storm-bolt-ii",
+      "referenceId": "019edd4a-42ba-71cc-93f9-ef607a135ca5",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

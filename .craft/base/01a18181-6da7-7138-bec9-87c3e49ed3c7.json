@@ -1,0 +1,32 @@
+{
+  "name": "Pack Tactics IV",
+  "rank": "B",
+  "effect": "+1 to its attack rolls while an ally is within 5 ft of its target",
+  "featRank": 0.4,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [
+    {
+      "slug": "pack-tactics-v",
+      "referenceId": "019ee2cf-8dff-754c-9a17-4cfb001c92cc",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "description": "",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "pack-tactics-iii",
+      "referenceId": "019ee2cf-4a21-7be0-acc8-70803a735b11",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

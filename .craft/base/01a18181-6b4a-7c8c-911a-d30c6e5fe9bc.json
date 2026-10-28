@@ -1,0 +1,42 @@
+{
+  "name": "Arcane Bolt III",
+  "tags": [
+    "combat",
+    "ranged"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/4577dcdf-2e30-43b3-9b55-8659efa10fdf",
+    "generation": {
+      "prompt": "A stylized vector icon of a concentrated arcane missile. The composition features a sharp, aerodynamic bolt of magical energy frozen in mid-flight, trailing a streamlined wake of geometric shards. The design is minimalist and symbolic, representing a precise long-range magical attack. No text, no labels, no watermarks. Flat vector icon, lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:32:11.057Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "3 Magic damage, 30 ft range, attack roll.",
+  "xpCost": 11,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "arcane-bolt-iv",
+      "referenceId": "019edd48-0fad-75b4-bf20-59989bc5a8b9",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "efficient-arcane-bolt",
+      "referenceId": "019edd4e-46a7-7910-85a8-a2887ebc1f25",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Arcane Bolt III: a Mana-powered feat. 3 Magic damage, 30 ft range, attack roll. Costs 3 Mana per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "arcane-bolt-ii",
+      "referenceId": "019edd48-0398-7d1c-b5ed-df355f31f49b",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

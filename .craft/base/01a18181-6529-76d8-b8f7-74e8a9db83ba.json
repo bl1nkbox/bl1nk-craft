@@ -1,0 +1,32 @@
+{
+  "name": "Quick Dash",
+  "tags": [
+    "enhanced-speed",
+    "speed",
+    "movement"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/7abb00f5-e362-4ec3-8806-32ad5dd138a7",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized silhouette of a humanoid figure captured in a dynamic, leaning forward sprint. Bold simple shapes and lineless design. The figure is depicted in a burst of motion, trailing three sharp, parallel speed lines to emphasize a straight-line dash. High contrast, two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat colors only, no glow, no gradients, no shading. Centered composition, minimalist aesthetic, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Move up to 30 ft in a straight line. This movement is in addition to your normal Move.",
+  "xpCost": 7,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "swift-step",
+      "referenceId": "4dd8d4db-4edd-4987-90f9-12a48a9309ba",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "You burst forward in a short straight sprint.",
+  "resourceCost": 2,
+  "actionEconomy": "Free Action, Once per turn",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

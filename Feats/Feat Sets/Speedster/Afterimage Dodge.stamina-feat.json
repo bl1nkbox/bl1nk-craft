@@ -1,0 +1,43 @@
+{
+  "$craft": {
+    "referenceId": "019f000e-aca4-786c-9492-144497aa3a8b"
+  },
+  "name": "Afterimage Dodge",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/fac48058-6e7f-4d98-a122-8d8d8c890e5c",
+    "generation": {
+      "prompt": "A dynamic graphic illustration of a martial artist performing a high-speed \"Afterimage Dodge.\" The central figure is captured in a blur of motion, with three translucent, shimmering silhouettes of the character trailing behind them in a staggered sequence to represent a mirage. The character is in a low, defensive crouch, pivoting away from an unseen strike. The composition is a stylized poster layout set against a solid black void, framed by a weathered, bold red square border. A large, distressed Roman numeral \"X\" is positioned at the bottom center. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:46:00.091Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Spend 1 Stamina to gain +2 Defense until the start of your next turn, then move up to 15ft.",
+  "xpCost": 6,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "mirage-trail",
+      "referenceId": "019f000e-bc47-7138-9df0-5afa424b8c56",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Active defense plus reposition.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "burst-step",
+      "referenceId": "019f000e-a598-72c4-8ccc-5e84d4530abc",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Stamina"
+}

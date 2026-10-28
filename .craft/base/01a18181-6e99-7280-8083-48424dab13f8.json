@@ -1,0 +1,27 @@
+{
+  "name": "Frost Restrained Bolt II",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/fd886141-b6bd-4db6-9bb2-06ab42fba42e",
+    "generation": {
+      "prompt": "A stylized graphic symbol representing \"Frost Restrained Bolt II,\" centered within a thick, weathered denim blue square outline against a solid black background. The symbol features a central off-white core emitting sharp, jagged shards of ice and crystalline bolts that explode outward in a radial burst. Interspersed among the frost are sharp red accent shards and olive green fragments, creating a high-energy, geometric explosion. Below the symbol, a bold off-white Roman numeral \"II\" is centered. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:54:49.838Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Cold damage, 30 ft range, attack roll. On hit applies Restrained until the end of its next turn.",
+  "xpCost": 7,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Frost Restrained Bolt II: a Mana-powered feat. 2 Cold damage, 30 ft range, attack roll. On hit applies Restrained until the end of its next turn. Costs 3 Mana per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "frost-restrained-bolt-i",
+      "referenceId": "019edd4c-5cc2-72d8-add4-14076b9d01fb",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

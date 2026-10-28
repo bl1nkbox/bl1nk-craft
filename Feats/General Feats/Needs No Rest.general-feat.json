@@ -1,0 +1,50 @@
+{
+  "$craft": {
+    "referenceId": "d31c205f-2b18-424d-8376-f3110fea2efa"
+  },
+  "name": "Needs No Rest",
+  "tags": [
+    "endurance",
+    "survival"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/b9aa4fac-9e7c-49a1-b9c3-f47b8eb4af88",
+    "generation": {
+      "prompt": "A flat vector icon of a stylized, wide-open human eye superimposed over a vertical infinity symbol, representing eternal wakefulness and endless endurance. The composition uses bold, simple shapes and a lineless design. High contrast two-tone palette: the symbol is a solid indigo-violet set against a near-black background. Flat colors only, no gradients, no glow, no shading. no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-21T00:31:42.503Z"
+    }
+  },
+  "effect": "Passive. You do not need to eat, drink or sleep, and you cannot be exhausted by going without them. You still take a rest to recover Health and pool points like anyone else.",
+  "xpCost": 7,
+  "upgradesTo": [],
+  "description": "Your body does not run on what other bodies run on.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

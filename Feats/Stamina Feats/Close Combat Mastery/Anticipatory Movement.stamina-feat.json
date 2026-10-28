@@ -1,0 +1,41 @@
+{
+  "$craft": {
+    "referenceId": "b13a1ca9-cb98-4697-96ad-8faeebbf01e6"
+  },
+  "name": "Anticipatory Movement",
+  "tags": [
+    "close-combat-mastery",
+    "technique",
+    "defence"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/0fe2316b-47a0-44dd-a057-b9b7dc121a39",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized silhouette of a martial artist in a dynamic, flowing dodge pose, capturing a sense of predictive motion and agility. Lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain +2 Defense, +1 on attack rolls and +2 on saves.",
+  "xpCost": 33,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "perfect-form",
+      "referenceId": "9df0fbbd-b8b9-4167-9fa0-f61c5255a486",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "You read the fight and keep moving ahead of it.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "combat-flow",
+      "referenceId": "7bdd0254-7b20-4036-b70f-257eff63f6bc",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

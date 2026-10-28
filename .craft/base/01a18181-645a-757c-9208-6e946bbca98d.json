@@ -1,0 +1,32 @@
+{
+  "name": "Restraining Ice",
+  "tags": [
+    "cryomancy",
+    "ice",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/817a7a2f-dbae-40a0-bac9-54284ef43b4c",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized fist striking a jagged shard of ice, creating a sharp crystalline fracture. Bold simple shapes, lineless design, high contrast. A solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shadows. Minimalist composition emphasizing the impact of cryomancy. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "4 Cold damage, melee, attack roll. On a hit, Might Save or Restrained for 1 minute.",
+  "xpCost": 33,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Your strike encases the target in ice.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "freezing-blow",
+      "referenceId": "4a539e2f-d8d2-430e-80cb-2fa32173255c",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

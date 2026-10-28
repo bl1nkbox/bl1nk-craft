@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "f507bdf1-6263-493b-8b94-6ad17e1fb441"
+  },
+  "name": "Pebble Dart",
+  "tags": [
+    "geomancy",
+    "earth",
+    "ranged"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/3270adab-b0d3-4c58-a628-cbc9093408f4",
+    "generation": {
+      "prompt": "Flat vector icon of a small, jagged pebble streaking forward with immense velocity. The composition features the stone as a central focal point with sharp, stylized speed lines trailing behind it to indicate high-force projectile motion. Lineless design using bold, simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Physical damage, 30 ft range, attack roll.",
+  "xpCost": 5,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "boulder-toss",
+      "referenceId": "c5063456-f356-443f-be17-63b07c61fc3e",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You fire a small stone with enormous force.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

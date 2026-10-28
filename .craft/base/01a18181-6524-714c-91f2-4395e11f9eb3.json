@@ -1,0 +1,32 @@
+{
+  "name": "Unyielding Form",
+  "tags": [
+    "enhanced-durability",
+    "durability",
+    "transformation"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/17849064-b9d0-4315-ac29-d0cb75b08100",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized, armored humanoid silhouette standing in a rooted, immovable stance. The figure is depicted as a solid, monolithic shape with sharp, geometric edges, evoking an image of an unbreakable obsidian statue or an impenetrable fortress. The composition is centered and symmetrical. Lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain +4 Defense, +2 on saves, resistance to Physical damage, resistance to Fire damage, resistance to Cold damage and resistance to Lightning damage.",
+  "xpCost": 57,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You enter a state where almost nothing can put you down.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "cataclysmic-shield",
+      "referenceId": "aac8f58a-d04e-4fcf-90ff-df5025daa2ad",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

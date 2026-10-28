@@ -1,0 +1,27 @@
+{
+  "$craft": {
+    "referenceId": "019ee2d2-3832-7f04-b090-8f2577d00fda"
+  },
+  "name": "Static Charge",
+  "rank": "D",
+  "effect": "Resist Lightning; Vulnerable to Acid; +1 Might",
+  "featRank": 0.2,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "",
+  "resistances": [
+    "Lightning"
+  ],
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 1,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": [
+    "Acid"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "2ff891b9-97fd-483f-b28d-74e577a86d35"
+  },
+  "name": "Ranger",
+  "genre": "Fantasy",
+  "rarity": "Common",
+  "playsLike": "You live in the wild and you shoot straight. The forest does not slow you down.\n\nStarting feats: Twin Arrows and Woodland Stride.\n\nThis archetype uses the Piercing Shot, Rapid Shot, Beast Caller and Camouflage branches.",
+  "description": "Rangers guard the borderlands, the deep woods and the mountain passes. They hunt the beasts that stray too close to farms and guide travelers through country no map shows. Most prefer a bow to a sword.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "twin-arrows",
+      "referenceId": "01a0dcf4-8db3-70e6-abd4-3d4ede48df57",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "woodland-stride",
+      "referenceId": "01a0dcf4-8db3-70e6-abd4-40c643aa01ae",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 0,
+  "speedIncrease": 10,
+  "archetypeBonus": "+1 Finesse, +10 Stamina, +10 ft Speed, +1 Stealth, +2 Awareness",
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 1,
+  "resolveIncrease": 0,
+  "staminaIncrease": 10,
+  "stealthIncrease": 1,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 2,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

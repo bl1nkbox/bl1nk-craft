@@ -1,0 +1,31 @@
+{
+  "$craft": {
+    "referenceId": "019ee2cb-d2e2-7a60-b3d0-e31bcad8db2f"
+  },
+  "name": "Bulk III",
+  "rank": "C",
+  "effect": "+5 HP",
+  "featRank": 0.6,
+  "upgradesTo": [
+    {
+      "slug": "bulk-iv",
+      "referenceId": "019ee2cc-12b3-7b80-9446-f1de30466ffb",
+      "fileTypeSlug": "creature-defensive-feat"
+    }
+  ],
+  "description": "",
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "bulk-ii",
+      "referenceId": "019ee2cb-9c59-7000-a0be-060c20b68c79",
+      "fileTypeSlug": "creature-defensive-feat"
+    }
+  ],
+  "healthIncrease": 5,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0
+}

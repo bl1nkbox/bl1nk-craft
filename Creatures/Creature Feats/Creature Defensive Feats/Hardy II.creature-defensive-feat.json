@@ -1,0 +1,31 @@
+{
+  "$craft": {
+    "referenceId": "019ee2cb-ae4d-7664-b01c-917095ccc73d"
+  },
+  "name": "Hardy II",
+  "rank": "D",
+  "effect": "+2 to saves vs conditions",
+  "featRank": 0.25,
+  "upgradesTo": [
+    {
+      "slug": "hardy-iii",
+      "referenceId": "019ee2cb-e721-755c-bd92-a9e9415e873f",
+      "fileTypeSlug": "creature-defensive-feat"
+    }
+  ],
+  "description": "",
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "hardy-i",
+      "referenceId": "019ee2cb-716a-7c9c-be4a-29bf407ca770",
+      "fileTypeSlug": "creature-defensive-feat"
+    }
+  ],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0
+}

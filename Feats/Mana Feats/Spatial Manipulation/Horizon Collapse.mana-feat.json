@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "76c6a2f5-9693-491e-a5aa-9fe585d450d2"
+  },
+  "name": "Horizon Collapse",
+  "tags": [
+    "spatial-manipulation",
+    "space",
+    "area"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/75175f9c-52ab-4ca9-83dd-07b397a13b7f",
+    "generation": {
+      "prompt": "Flat vector icon of a spatial singularity, depicting a central void point with bold, curving geometric shards and stylized debris being pulled inward in a spiraling vortex. Lineless design using simple bold shapes to convey a gravitational collapse. High contrast, two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "4 Magic damage, 20 ft cube, 30 ft range, Might Save, half damage on a successful save. Targets that fail are also Prone until the end of their next turn.",
+  "xpCost": 40,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You collapse space around a point and pull everything into it.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "warp-detonation",
+      "referenceId": "694267d5-fdaf-4ef4-845b-27261589503c",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

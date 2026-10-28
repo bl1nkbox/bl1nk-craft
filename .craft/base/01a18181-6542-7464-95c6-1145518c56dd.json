@@ -1,0 +1,48 @@
+{
+  "name": "Ricochet Shot",
+  "tags": [
+    "weapon-mastery",
+    "ranged"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/541862ba-7cd3-48cd-9b00-fd5af5da9c8c",
+    "generation": {
+      "prompt": "Flat vector icon of a magical projectile ricocheting in a zig-zag pattern. The composition features a sharp, stylized bolt of energy bouncing between four simplified circular silhouettes representing targets. Bold simple shapes, lineless design, high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "3 Physical damage, up to 4 targets, 30 ft range, attack roll.",
+  "xpCost": 23,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You bounce a shot off hard surfaces between up to four targets close together.",
+  "lieIncrease": 0,
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "long-shot",
+      "referenceId": "cfab5929-01d8-4a4c-8664-d32a5ef48f8f",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "speedIncrease": 0,
+  "resolveIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "resourceCategory": "Stamina",
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

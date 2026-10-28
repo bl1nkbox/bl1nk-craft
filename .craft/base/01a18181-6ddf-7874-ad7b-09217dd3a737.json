@@ -1,0 +1,27 @@
+{
+  "name": "Levitate",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/97b055ad-833f-4a8a-9437-6ff5fb6d1124",
+    "generation": {
+      "prompt": "A stylized graphic symbol representing the \"Levitate\" mana feat, featuring an abstract, geometric icon of ascending energy and floating shards centered within a thin, sharp-edged denim blue square frame. The design is composed of intersecting angular shapes and concentric circles that suggest upward momentum and weightlessness. The entire composition is set against a solid, void-black background. Centered beneath the symbol, inside the blue frame, is a bold Roman numeral \"X\". Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, and dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:54:49.838Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Gain a flight Move for 1 minute.",
+  "xpCost": 10,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "levitate-sustained",
+      "referenceId": "019edd4e-2801-753c-b776-0176e5d06db2",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Levitate: a Mana-powered feat. Gain a flight Move for 1 minute. Costs 3 Mana per use.",
+  "resourceCost": 3,
+  "actionEconomy": "Free Action, Once per turn",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

@@ -1,0 +1,26 @@
+{
+  "$craft": {
+    "referenceId": "019f4399-b7e2-7458-b2eb-e9ef39ab26d1"
+  },
+  "name": "Utility Drone",
+  "rank": {
+    "slug": "summon-rank-i",
+    "referenceId": "019f2949-064e-7b34-8612-d9f762110406",
+    "fileTypeSlug": "creature-rank"
+  },
+  "notes": "The Utility Drone flies and cannot attack. It acts on your turn and does what you tell it, such as carrying or moving an object up to 10 lb.",
+  "rawWit": 0,
+  "rawMight": -1,
+  "rawFinesse": 0,
+  "description": "Summoned 20lb Utility Drone about 24 inches long. ",
+  "utilityFeat": [
+    {
+      "slug": "flight",
+      "referenceId": "019ee2d2-753e-71cc-82cb-2a31922c4f2b",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "rawHealthMax": 0,
+  "currentHealth": 3,
+  "defensiveFeat": []
+}

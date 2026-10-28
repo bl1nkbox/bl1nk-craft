@@ -1,0 +1,34 @@
+{
+  "$craft": {
+    "referenceId": "019edd4d-db83-7ca4-ab40-119942ad9520"
+  },
+  "name": "Lasting Hex of Embers",
+  "tags": [
+    "combat",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/ae9878ed-dd2f-4695-ac1e-a50ca167c6c9",
+    "generation": {
+      "prompt": "A minimalist vector icon depicting a stylized, supernatural flame encased within a geometric hexagram. The design features bold, sharp angles and clean silhouettes, representing a persistent magical curse. The composition is centered and symmetrical, focusing on a singular, powerful symbol of burning embers. No text, no labels, no watermarks. Two-tone palette: solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:33:55.824Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Finesse Save or Burning for 3 turns. The flames can't be extinguished early, 30 ft range.",
+  "xpCost": 12,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Lasting Hex of Embers: a Mana-powered feat. Finesse Save or Burning for 3 turns. The flames can't be extinguished early, 30 ft range. Costs 1 Mana per use.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "hex-of-embers",
+      "referenceId": "019edd4d-ce91-7a54-920e-257c9a5487dc",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

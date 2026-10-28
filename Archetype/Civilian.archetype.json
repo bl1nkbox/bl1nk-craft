@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "fa33c743-b907-493c-9c13-d03694bed201"
+  },
+  "name": "Civilian",
+  "genre": "Modern",
+  "rarity": "Everyday Common",
+  "playsLike": "You are an ordinary person with a normal life. Nobody sees you coming, and you know how the world works day to day.\n\nStarting feats: Nobody Special and Day Job.\n\nThis archetype uses the Hardy and Wit Training branches.",
+  "description": "Civilians are the office workers, cashiers, nurses and delivery drivers who keep a city running. Most of them never plan to get involved in anything dangerous. Some of them do anyway.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "nobody-special",
+      "referenceId": "01a0dcf4-8db3-70e6-abd4-8d41052a1218",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "day-job",
+      "referenceId": "01a0dcf4-8db3-70e6-abd4-88ebb2e74f48",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "archetypeBonus": "+10 Health, +1 Endurance, +1 Awareness, +1 Influence (Persuade)",
+  "energyIncrease": 0,
+  "healthIncrease": 10,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 1,
+  "awarenessIncrease": 1,
+  "enduranceIncrease": 1,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

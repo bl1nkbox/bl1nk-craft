@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "d2ce631d-9f35-423a-9aa6-7a8771f0843f"
+  },
+  "name": "Focused Inferno",
+  "tags": [
+    "pyromancy",
+    "fire",
+    "ranged"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/3d521cfd-d6a7-45de-94bd-611f38d97dab",
+    "generation": {
+      "prompt": "Flat vector icon of a concentrated beam of fire, depicted as a single, sharp, linear bolt of energy striking a central point. Lineless design using bold simple shapes and high contrast. A two-tone palette featuring a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist composition focusing on the direction and force of the sustained beam. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "90 ft",
+  "effect": "4 Fire damage, 90 ft range, attack roll. On a hit, Finesse Save or Burning until the end of its next turn.",
+  "xpCost": 31,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You put out one sustained beam of fire at a single target.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "ember-blast",
+      "referenceId": "ee3c3944-bfa1-4cfa-84a6-83c175c283ea",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

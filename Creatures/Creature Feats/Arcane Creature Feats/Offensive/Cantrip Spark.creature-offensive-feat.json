@@ -1,0 +1,18 @@
+{
+  "$craft": {
+    "referenceId": "019f5e5f-0039-746e-940f-ac057d4155c2"
+  },
+  "name": "Cantrip Spark",
+  "rank": "F",
+  "effect": "+1 Wit",
+  "featRank": 0.1,
+  "upgradesTo": [],
+  "description": "A snap of unformed power — the smallest thing raw magic does, and still nothing science can explain.",
+  "witIncrease": 1,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, 1 target within 20 ft, 2d6+Wit to hit, 1 Magic damage.",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "finesseIncrease": 0
+}

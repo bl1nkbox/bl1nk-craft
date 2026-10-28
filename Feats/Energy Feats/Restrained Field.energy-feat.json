@@ -1,0 +1,39 @@
+{
+  "$craft": {
+    "referenceId": "019edd55-65b6-758c-82d9-fec9b260f3d6"
+  },
+  "name": "Restrained Field",
+  "tags": [
+    "combat",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/debc6e5a-7da4-42bd-ad56-e2d43c2e73b5",
+    "generation": {
+      "prompt": "A minimalist vector icon representing a \"Restrained Field\" ability. The composition features a stylized, geometric energy burst consisting of intersecting angular shards and concentric circular rings that suggest a crushing gravitational force or a kinetic snare. The design is centered and symmetrical, evoking a sense of containment and control. Pure indigo-violet symbol set against a solid, near-black background. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Might Save or Restrained until the end of its next turn, 30 ft range.",
+  "xpCost": 4,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "greater-restrained-field",
+      "referenceId": "019edd55-88aa-72f4-bc8c-9f725d82465a",
+      "fileTypeSlug": "energy-feat"
+    },
+    {
+      "slug": "mass-restrained-field",
+      "referenceId": "019edd55-a3dc-7da8-a8f5-7f58085b876b",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Restrained Field: an Energy-powered feat. Might Save or Restrained until the end of its next turn, 30 ft range. Costs 1 Energy per use.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Energy"
+}

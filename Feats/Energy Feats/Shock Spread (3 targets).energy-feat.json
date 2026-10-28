@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "019edd52-9f5c-7d98-bde6-e49856adc367"
+  },
+  "name": "Shock Spread (3 targets)",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/85fef2c8-2ebd-4cf1-aab2-91d26224c691",
+    "generation": {
+      "prompt": "A minimalist vector icon depicting a singular, powerful electric bolt fracturing into three distinct jagged lightning arcs, spreading outward in a symmetrical fan shape. The composition is centered and balanced, symbolizing a coordinated energy discharge. Two-tone palette: solid indigo-violet symbols set against a deep, near-black background. Flat color only, no glow, no gradients, no shading. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Lightning damage, up to 3 targets, 30 ft range, attack roll. Targets hit must pass a Might Save or be Shocked until the start of your next turn.",
+  "xpCost": 11,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Shock Spread (3 targets): an Energy-powered feat. 2 Lightning damage, up to 3 targets, 30 ft range, attack roll. Targets hit must pass a Might Save or be Shocked until the start of your next turn. Costs 2 Energy per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "shock-spread-2-targets",
+      "referenceId": "019edd52-9aa3-76f4-88cf-7c3114ea2a0b",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

@@ -1,0 +1,33 @@
+{
+  "name": "Ruin Chain",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/73b72678-9b36-42d4-94f9-85e210546c1d",
+    "generation": {
+      "prompt": "A bold graphic symbol representing \"Ruin Chain,\" featuring a central focal point of jagged, interlocking metallic chains and sharp, crystalline shards that radiate outward in a dynamic, explosive composition. The chains are fractured and splintered, suggesting destructive force and stacking conditions. The entire emblem is centered within a stylized, thick denim-blue square outline, set against a solid black background. Below the symbol, a clean Roman numeral \"X\" is positioned centrally. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:57:05.605Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 1 Mana and make a Wit attack against a cursed creature within 30ft. On hit, deal 1 Magic damage and Sunder the target until the end of its next turn.",
+  "xpCost": 14,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "doom-inscription",
+      "referenceId": "019f006b-35f1-7e6c-bccb-46a476fe64d5",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "A standalone curse attack that inflicts a lasting Sunder.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "pain-rune",
+      "referenceId": "019f006b-1f33-7658-a46a-fca7902a2f95",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

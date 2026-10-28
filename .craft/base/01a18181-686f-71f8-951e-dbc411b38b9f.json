@@ -1,0 +1,15 @@
+{
+  "name": "Elemental Breath",
+  "rank": "A",
+  "effect": "+2 Wit",
+  "featRank": 0.3,
+  "upgradesTo": [],
+  "description": "",
+  "witIncrease": 2,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, 20 ft cone, save vs 11 for half, 5 damage of a chosen element (Fire/Cold/Lightning/Acid).",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "finesseIncrease": 0
+}

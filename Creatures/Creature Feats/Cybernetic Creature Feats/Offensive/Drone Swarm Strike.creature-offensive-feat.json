@@ -1,0 +1,18 @@
+{
+  "$craft": {
+    "referenceId": "019f5e5f-0039-746e-9410-cc0f832594cb"
+  },
+  "name": "Drone Swarm Strike",
+  "rank": "B",
+  "effect": "+2 Wit",
+  "featRank": 0.25,
+  "upgradesTo": [],
+  "description": "A hive pod on the thrall's back releases fist-sized attack drones that dive in coordinated waves.",
+  "witIncrease": 2,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, up to 3 targets within 30 ft, 2d6+Wit to hit each, 2 Physical damage each.",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "finesseIncrease": 0
+}

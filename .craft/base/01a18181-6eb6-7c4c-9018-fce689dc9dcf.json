@@ -1,0 +1,21 @@
+{
+  "name": "Perfect Self",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/4ff4d397-cbe4-4554-953a-92c5ee2e444a",
+    "generation": {
+      "prompt": "A bold graphic symbol representing biological regeneration and peak physical perfection, centered within a stylized red square outline against a solid black background. The symbol is a sharp, explosive burst of geometric shards and jagged, lightning-like waveforms radiating from a central glowing red core, suggesting a sudden surge of cellular energy. Below the symbol, a clean Roman numeral \"L\" is rendered in warm off-white. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-14T21:57:34.094Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Your body knits itself back together through sheer conditioning. Regain 10 Health at the start of each of your turns for the next minute (10 rounds).",
+  "xpCost": 80,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "To purchase this feat you must have a Character Power of 14. Perfect Self: a Stamina-powered feat. Your body knits itself back together through sheer conditioning. Regain 10 Health at the start of each of your turns for the next minute (10 rounds). Costs 12 Stamina per use, usable once per rest.",
+  "resourceCost": 12,
+  "actionEconomy": "1 Action, 1/Rest",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

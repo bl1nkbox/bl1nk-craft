@@ -1,0 +1,45 @@
+{
+  "name": "Getaway Driver",
+  "genre": "Modern",
+  "rarity": "Common",
+  "playsLike": "You drive. You get the team in, you get the team out, and you go through anything in the way.\n\nStarting feats: Hotwire Hands and Ram Through.\n\nThis archetype uses the Kinetic Ram and Tactical Equipment branches.",
+  "description": "Getaway drivers work for crews that need to leave in a hurry. They know every back road and alley in their city. Police chases are their idea of a normal night.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "hotwire-hands",
+      "referenceId": "01a0dcf4-8db3-70e6-abd4-9d3a0a6c4a15",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "ram-through",
+      "referenceId": "01a0dcf4-8db3-70e6-abd4-a3f639efeab5",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Finesse, +10 Energy, +2 Initiative, +2 Mobility",
+  "energyIncrease": 10,
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 1,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 2,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 2,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

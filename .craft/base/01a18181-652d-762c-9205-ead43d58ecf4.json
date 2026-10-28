@@ -1,0 +1,26 @@
+{
+  "name": "Ground Rupture",
+  "tags": [
+    "enhanced-strength",
+    "strength",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/dab85f49-a6d9-4acc-bdfd-23e2cafacde9",
+    "generation": {
+      "prompt": "Flat vector icon of a seismic ground rupture, depicting a top-down view of a surface buckling and cracking into sharp, geometric shards. Bold simple shapes illustrating a shattered earth pattern that traps an unseen force. Lineless, high contrast, two-tone palette consisting of a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "3 Physical damage, 20 ft cube, 30 ft range, Might Save, half damage on a successful save. Targets that fail are also Restrained until the end of their next turn.",
+  "xpCost": 42,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You smash the ground and the surface across an area buckles and traps whatever stands on it.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

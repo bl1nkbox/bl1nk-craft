@@ -1,0 +1,19 @@
+{
+  "$craft": {
+    "referenceId": "019f5e5f-0039-746e-940f-8f3cee470f17"
+  },
+  "name": "Spell Anchor",
+  "rank": "A",
+  "effect": "Resist Magic; cannot be moved or teleported against its will; +4 HP",
+  "featRank": 0.6,
+  "upgradesTo": [],
+  "description": "It is nailed to the world more firmly than things are supposed to be. Forces that hurl trucks fail to slide it an inch.",
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 4,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0
+}

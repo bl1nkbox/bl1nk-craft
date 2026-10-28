@@ -1,0 +1,29 @@
+{
+  "$craft": {
+    "referenceId": "bf98cd94-8572-4f5f-8692-d071296a3d51"
+  },
+  "name": "Insect Wave",
+  "tags": [
+    "summoning",
+    "summoning",
+    "area"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/13a42b12-ae5c-41be-88d6-2dc4cc84ba1f",
+    "generation": {
+      "prompt": "A flat vector icon of a swarm of biting insects emerging in a wide, aggressive cone shape. The composition features a dense mass of stylized flies and beetles, depicted as bold, simple silhouettes flowing outward from a single point of origin. Lineless design using only two colors: a solid indigo-violet symbol set against a near-black background. High contrast, flat colors, no gradients, no glow, no shading. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "2 Poison damage, 15 ft cone, placed with its edge within 5 ft of you, Might Save, half damage on a successful save. Targets that fail are also Poisoned until the end of their next turn.",
+  "xpCost": 14,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You call a wave of biting insects across a short cone in front of you.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

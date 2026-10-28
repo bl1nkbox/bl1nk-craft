@@ -1,0 +1,31 @@
+{
+  "name": "Suggestion",
+  "tags": [
+    "social",
+    "psychic"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/958f6948-f336-4b0c-b5bb-73bc5736cf6f",
+    "generation": {
+      "prompt": "A flat vector icon representing the \"Suggestion\" psychic ability. The composition features a stylized silhouette of a human head in profile, with a bold, simple spark or a seed-like geometric shape being placed precisely inside the center of the brain. Lineless design using bold simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist symbolic representation of mental influence. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "One target, 30 ft range, Wit Save or Charmed for 1 minute.",
+  "xpCost": 24,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "domination",
+      "referenceId": "c9a125fb-ccd5-4fd7-9726-c5d470f2caf6",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You can put a reasonable idea in someone's head and have it feel like their own.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

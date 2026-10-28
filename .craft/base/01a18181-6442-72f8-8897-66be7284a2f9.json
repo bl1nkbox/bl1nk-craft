@@ -1,0 +1,38 @@
+{
+  "name": "Blustering Shove",
+  "tags": [
+    "aeromancy",
+    "air",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/75a6eeb8-7bea-46f0-9f96-bb44864a760b",
+    "generation": {
+      "prompt": "Flat vector icon of a powerful gust of wind striking a stylized humanoid silhouette, throwing them backward. Lineless design with bold, simple shapes representing a concussive blast of air and a falling figure. High contrast, two-tone palette: a solid indigo-violet symbol on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "3 Physical damage, melee, attack roll. On a hit, Might Save or Prone until the end of its next turn.",
+  "xpCost": 7,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "gale-force-strike",
+      "referenceId": "447b06aa-cfdf-40ac-b8cc-e211f39c0850",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Your strike throws the target back and off its feet.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "tailwind-strike",
+      "referenceId": "325b8158-fdda-4e52-acf2-f6ffe2276833",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

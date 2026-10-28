@@ -1,0 +1,57 @@
+{
+  "name": "Power Strike II",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/e30969ce-a6bf-4f78-b4a6-adfd07e08a80",
+    "generation": {
+      "prompt": "A minimalist vector icon representing a powerful melee blow. The composition features a stylized, clenched fist impacting a surface with explosive, radiating shockwave lines to signify a knockback effect. A bold, symmetrical design centered on a near-black background. Two-tone palette: solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "3 Physical damage, melee, attack roll. On hit, Might Save or the target is knocked back 5 ft.",
+  "xpCost": 4,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "power-strike-iii",
+      "referenceId": "019edd27-c51e-77e8-8327-249eee238cd8",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "power-throw",
+      "referenceId": "019edd28-b2d2-7554-a2e2-1712cc932fb7",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "power-spread-2-targets",
+      "referenceId": "019edd29-73d1-70c8-a2be-848e82e5e099",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "power-burst-10-ft-cube",
+      "referenceId": "019edd29-e092-7d94-a51b-8d53c77b94f5",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "power-charge-30-ft-line",
+      "referenceId": "019edd2a-529b-7cb8-b7d8-6fe0fe8e8649",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Power Strike II: a Stamina-powered feat. 3 Physical damage, melee, attack roll. On hit, Might Save or the target is knocked back 5 ft. Costs 3 Stamina per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "power-strike-i",
+      "referenceId": "019edd27-b5c4-70a0-8374-85f9738417bb",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

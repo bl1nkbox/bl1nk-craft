@@ -1,0 +1,41 @@
+{
+  "$craft": {
+    "referenceId": "019edd4b-f0c7-7a84-8246-72b34588c8e4"
+  },
+  "name": "Venom Burst (20 ft cube)",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/96e4cf30-0eeb-4a19-b249-ca29cc7e8769",
+    "generation": {
+      "prompt": "A stylized, minimalist icon representing a \"Venom Burst.\" The composition features a sharp, geometric explosion of jagged liquid splashes and droplets contained within a conceptual 20ft cube silhouette. The imagery evokes a sudden, violent eruption of poisonous mana. High contrast, using only a solid indigo-violet for the venomous shapes against a stark, near-black void. No gradients, no glow, no shading. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:33:55.824Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Poison damage, 20 ft cube, 30 ft range, Might Save, half damage on a successful save. Targets that fail are also Poisoned until the end of their next turn.",
+  "xpCost": 20,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "venom-burst-25-ft-cube",
+      "referenceId": "019edd4e-b736-7ba0-bd92-7e83c6d028d6",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Venom Burst (20 ft cube): a Mana-powered feat. 2 Poison damage, 20 ft cube, 30 ft range, Might Save, half damage on a successful save. Targets that fail are also Poisoned until the end of their next turn. Costs 2 Mana per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "venom-burst-10-ft-cube",
+      "referenceId": "019edd4b-ee93-77b8-9e12-ff8640eaec57",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

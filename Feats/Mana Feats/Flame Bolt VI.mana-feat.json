@@ -1,0 +1,30 @@
+{
+  "$craft": {
+    "referenceId": "019edd48-4465-7550-8e57-3de0f2b8079b"
+  },
+  "name": "Flame Bolt VI",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/ed0e5617-ad32-491d-9593-69f2bd39c50f",
+    "generation": {
+      "prompt": "A stylized graphic symbol representing \"Flame Bolt VI,\" featuring a central, searing orb of concentrated fire with jagged, explosive streaks of flame radiating outward like a starburst. The composition is centered within a thick, stylized denim-blue square frame against a solid black background. Below the symbol, a clean, off-white Roman numeral \"VI\" is positioned. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:57:05.605Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "6 Fire damage, 30 ft range, attack roll. On hit, Finesse Save or Burning for up to 3 turns.",
+  "xpCost": 83,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Flame Bolt VI: a Mana-powered feat. 6 Fire damage, 30 ft range, attack roll. On hit, Finesse Save or Burning for up to 3 turns. Costs 8 Mana per use.",
+  "resourceCost": 8,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "flame-bolt-v",
+      "referenceId": "019edd48-4121-7538-bef0-cf7e4d03ac7a",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

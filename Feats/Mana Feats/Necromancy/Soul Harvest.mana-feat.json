@@ -1,0 +1,29 @@
+{
+  "$craft": {
+    "referenceId": "2c7639ea-e066-435e-b80a-7256c40e80fd"
+  },
+  "name": "Soul Harvest",
+  "tags": [
+    "necromancy",
+    "death",
+    "area"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/a26cb307-1d2d-4af3-af0c-c61d983dce3b",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized scythe blade curving around a central, fractured human soul essence, surrounded by radiating geometric shards to represent an area-of-effect blast. Lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "4 Poison damage, 25 ft cube, 30 ft range, Might Save, half damage on a successful save. Targets that fail are also Poisoned until the end of their next turn.",
+  "xpCost": 45,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You take life from everything in a wide area at once.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

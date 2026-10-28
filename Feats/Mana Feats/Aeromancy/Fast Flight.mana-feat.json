@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "989b45b5-97cd-45d0-a267-0f790d086c82"
+  },
+  "name": "Fast Flight",
+  "tags": [
+    "aeromancy",
+    "air",
+    "movement"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/2d273661-dc5c-48a3-aaf1-cb6f0407781d",
+    "generation": {
+      "prompt": "A flat vector icon of a stylized humanoid silhouette launching upward in a dynamic, diagonal burst of speed. The figure is streamlined, leaning forward into a powerful ascent, trailing three sharp, bold wind streaks to indicate rapid movement and aeromancy. Lineless design with bold simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain +30 ft Speed and you can fly at your Speed.",
+  "xpCost": 22,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You throw yourself into the air at speed.",
+  "resourceCost": 3,
+  "actionEconomy": "Free Action, Once per turn",
+  "prerequisites": [
+    {
+      "slug": "zephyr-step",
+      "referenceId": "0dc43da5-23d2-4557-bea4-51ecf4ee81a7",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

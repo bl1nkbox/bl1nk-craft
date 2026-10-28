@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "ee675340-ba9c-47e4-96a6-7a04501bf6db"
+  },
+  "name": "Shroud Step",
+  "tags": [
+    "necromancy",
+    "death",
+    "movement"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/1b8eaa1d-9c7e-4ac9-a747-370e2de89c15",
+    "generation": {
+      "prompt": "A flat vector icon depicting the magic ability \"Shroud Step.\" The composition features a stylized silhouette of a boot stepping out of a swirling, void-like portal of shadows, symbolizing teleportation and necromancy. Bold, simple shapes with a lineless design. High contrast, two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat colors only, no glow, no gradients, no shading. Minimalist, geometric aesthetic. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Teleport up to 30 ft to a space you can see. You leave no tracks and make no sound.",
+  "xpCost": 10,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "greater-shroud-step",
+      "referenceId": "cd204300-25b9-407a-9d8e-c8d50b49cae5",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You step through shadow a short way.",
+  "resourceCost": 3,
+  "actionEconomy": "Free Action, Once per turn",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

@@ -1,0 +1,36 @@
+{
+  "$craft": {
+    "referenceId": "019effdc-c96b-7d7c-9dbb-b9b94d74b595"
+  },
+  "name": "Intercept Training",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/438ef569-8697-40e9-a397-1951cd6a714e",
+    "generation": {
+      "prompt": "A bold, abstract graphic symbol representing \"Intercept Training,\" depicting a stylized convergence of a defensive shield and a striking claw or fang. The icon features sharp, aggressive geometric shards and jagged lines that evoke both a protective barrier and a sudden counter-attack. The symbol is centered within a thick, stylized red square outline against a solid black background. Below the symbol, a large, stark Roman numeral \"X\" is positioned centrally. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:48:19.284Z"
+    }
+  },
+  "range": "5 ft",
+  "effect": "Spend 1 Stamina to command your Bonded Beast to make one attack against a creature adjacent to it. On hit, the attack deals 1 Physical damage.",
+  "xpCost": 14,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "apex-bond",
+      "referenceId": "019effdc-d2f4-72c8-adef-6d1f58ae4d55",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "A standalone attack command for your Bonded Beast.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "guard-animal",
+      "referenceId": "019effdc-bf25-7e6c-a511-237761ad65ac",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

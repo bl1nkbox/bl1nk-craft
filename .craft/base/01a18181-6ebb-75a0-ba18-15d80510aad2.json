@@ -1,0 +1,42 @@
+{
+  "name": "Crushing Strike III",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/deed0546-6b75-4346-9a37-b220b6de3137",
+    "generation": {
+      "prompt": "A powerful, stylized silhouette of a heavy warhammer slamming downward into a fractured stone surface, capturing the moment of impact. The composition is a centered, vertical focal point emphasizing crushing force and staggering weight. No text, no labels, no watermarks. Two-tone palette: solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "4 Physical damage, melee, attack roll. On hit, Might Save or the target's movement is halved until the end of its next turn.",
+  "xpCost": 8,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "crushing-strike-iv",
+      "referenceId": "019edd27-ef9d-759c-8dc4-ac8e0801582c",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "efficient-crushing-strike",
+      "referenceId": "019edd2d-0c19-798c-a418-45ca095a0268",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Crushing Strike III: a Stamina-powered feat. 4 Physical damage, melee, attack roll. On hit, Might Save or the target's movement is halved until the end of its next turn. Costs 4 Stamina per use.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "crushing-strike-ii",
+      "referenceId": "019edd27-e147-7a0c-b3bd-61db27cb720b",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

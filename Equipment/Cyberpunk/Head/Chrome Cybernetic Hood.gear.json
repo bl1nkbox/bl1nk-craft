@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "6d6d140c-fadf-4f74-8a6a-bd8d35248151"
+  },
+  "cost": 4000,
+  "kind": "Worn",
+  "name": "Chrome Cybernetic Hood",
+  "slot": "Head",
+  "stat": "Might",
+  "tags": [
+    "head",
+    "headwear"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/84dba843-a66a-43b5-b04f-1eeffdf41bef",
+    "generation": {
+      "prompt": "Anime digital art, product-shot render of a Chrome Cybernetic Hood centered on a plain black background. The hood is constructed from heavy-duty matte black tactical fabric, reinforced with polished mirror-chrome plating across the forehead and sides. Intricate neural-link ports and glowing circuitry sockets are embedded into the chrome elements. High contrast, clean dark ink linework, bold cel shading, and flat color blocks. The mirror-chrome reflects a futuristic neon environment, emphasizing a sleek, dimensional form. No text, no logos, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:49:03.982Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +1 Wit, +2 Wit Save.",
+  "rarity": "Very Rare",
+  "setting": "Cyberpunk",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A hood of tactical fabric and mirror-chrome plating with integrated neural-link ports.",
+  "lieIncrease": 0,
+  "witIncrease": 1,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 2,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

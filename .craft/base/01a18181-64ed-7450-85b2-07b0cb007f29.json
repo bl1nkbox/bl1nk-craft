@@ -1,0 +1,30 @@
+{
+  "name": "Handy",
+  "tags": [
+    "repair"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/dce5cea3-324e-4740-bbff-b92e41302b3f",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized adjustable wrench and a screwdriver crossed in an X shape, representing repair and mechanical skill. Lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist composition, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:19:57.344Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Fix one broken ordinary machine or object you can touch. It works again.",
+  "xpCost": 10,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "mechanic",
+      "referenceId": "614c6c77-7e26-46ee-8902-869a73329d47",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "You can fix most ordinary things with the tools in a drawer.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Energy"
+}

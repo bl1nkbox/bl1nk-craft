@@ -1,0 +1,64 @@
+{
+  "$craft": {
+    "referenceId": "019edd1b-fa92-7768-8296-b9e117dd5c12"
+  },
+  "name": "Wit Training II",
+  "tags": [
+    "combat",
+    "knowledge"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/e390a29e-ba09-481c-834e-ebd6a22bfa5e",
+    "generation": {
+      "prompt": "A stylized, minimalist icon representing intellect and combat strategy. The central subject is a sharp, geometric fusion of an open book and a stylized sword or lightning bolt, symbolizing the intersection of knowledge and quick wit. The composition is centered and symmetrical. No text, no labels, no watermarks. Flat vector icon, lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:38:24.815Z"
+    }
+  },
+  "effect": "Passive. Permanent +1 Resolve, +1 Wit Save and +1 Influence (Persuade).",
+  "xpCost": 12,
+  "upgradesTo": [
+    {
+      "slug": "wit-training-iii",
+      "referenceId": "019edd1c-0295-7a44-949b-0c7367b530f9",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "description": "Study and drills that make the mind sharper for good.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "wit-training-i",
+      "referenceId": "019edd1b-f284-7348-b913-042559b66945",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 1,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 1,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 1,
+  "resourceCategory": "None",
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "93077dd4-7c44-414d-a071-b89828a1a7c0"
+  },
+  "cost": 25000,
+  "kind": "Worn",
+  "name": "Sealtight Hood",
+  "slot": "Head",
+  "stat": "Might",
+  "tags": [
+    "head",
+    "headwear"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/e3373157-65ee-4b27-9067-f2377bd69600",
+    "generation": {
+      "prompt": "Anime digital art, product-shot render of a Sealtight Hood. A heavy, tactical cyberpunk cowl made of matte black reinforced polymer and industrial rubber. The design features an integrated high-tech filtration mask over the mouth and nose, detailed with mechanical vents and airtight weatherproof gaskets along the seams. Clean dark ink linework, cel shading, and bold flat color blocks with high contrast highlights on the metallic components. The hood is positioned dead-center on a plain, solid black background, showcasing its dimensional form and rugged, atmospheric-resistant materials. No text, logos, or watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:49:03.982Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +2 Might. You can breathe in any atmosphere, including underwater, vacuum, and toxic gas. Resistance to Poison damage.",
+  "rarity": "Legendary",
+  "setting": "Cyberpunk",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A heavy tactical cowl with an integrated filtration mask and airtight weatherproof gaskets.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 2,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

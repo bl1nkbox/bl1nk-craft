@@ -1,0 +1,27 @@
+{
+  "name": "Elemental Lord",
+  "rank": "S+",
+  "effect": "Immune to all four elements (Fire/Cold/Lightning/Acid); Vulnerable to Magic; +10 HP",
+  "featRank": 0.75,
+  "moveBonus": 0,
+  "immunities": [
+    "Fire",
+    "Cold",
+    "Lightning",
+    "Acid"
+  ],
+  "upgradesTo": [],
+  "description": "",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 10,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": [
+    "Magic"
+  ]
+}

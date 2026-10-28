@@ -1,0 +1,56 @@
+{
+  "$craft": {
+    "referenceId": "019fb783-a76f-4573-b575-df39165c2a60"
+  },
+  "name": "Magnate",
+  "tags": [
+    "trade",
+    "renown"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/d37b1cf4-2662-4c6d-a3c1-ef749626d494",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized signet ring combined with a balance scale, symbolizing wealth and corporate power. Lineless, bold simple shapes, high contrast. A solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shadows. Minimalist geometric composition. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:00:49.550Z"
+    }
+  },
+  "effect": "Passive. Permanent +2 Influence (Persuade), +1 Influence (Intimidate) and +1 Knowledge. Your concern can fund any purchase up to the price of a vehicle, or hire a crew of ten, within 24 hours.",
+  "xpCost": 22,
+  "upgradesTo": [],
+  "description": "You control a substantial concern and the people in it.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "trader",
+      "referenceId": "07825778-d997-45b7-992d-abdf6ee8be6d",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 2,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 1,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 1,
+  "finesseSaveIncrease": 0
+}

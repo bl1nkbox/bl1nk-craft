@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "019edd4c-ab0a-7660-83c4-6a400934d44e"
+  },
+  "name": "Venom Poisoned Bolt II",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/e7fc8274-2710-4c54-9422-3052d82b74fa",
+    "generation": {
+      "prompt": "A minimalist, stylized icon of a jagged magical bolt pulsing with venomous energy, depicted as a sharp, lethal projectile streaking across the frame. The composition is centered and aggressive, focusing on the sleek silhouette of the mana-bolt and small, crystalline droplets of poison trailing behind it. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:33:55.824Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Poison damage, 30 ft range, attack roll. On hit applies Poisoned until the end of its next turn.",
+  "xpCost": 7,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Venom Poisoned Bolt II: a Mana-powered feat. 2 Poison damage, 30 ft range, attack roll. On hit applies Poisoned until the end of its next turn. Costs 3 Mana per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "venom-poisoned-bolt-i",
+      "referenceId": "019edd4c-a2a9-76d4-a76e-231765bc1f25",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

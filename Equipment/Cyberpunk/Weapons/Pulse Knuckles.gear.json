@@ -1,0 +1,72 @@
+{
+  "$craft": {
+    "referenceId": "d6f6bad1-1972-47a5-bce5-c3773918c022"
+  },
+  "cost": 50,
+  "kind": "Weapon",
+  "name": "Pulse Knuckles",
+  "slot": "Held",
+  "stat": "Might",
+  "tags": [
+    "held",
+    "melee",
+    "weapon"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/0183e818-394f-4527-8313-939ed5400577",
+    "generation": {
+      "prompt": "Anime digital art of Pulse Knuckles, a pair of cyberpunk mechanical knuckles centered on a plain black background. The design features matte black industrial plating with bold red energy conduits running along the fingers and metallic heat-sink vents across the back of the hand. The gear is shown locked at the wrist, designed to fit over a tactical glove. Clean dark ink linework, cel shading, bold flat color blocks, and high contrast. Product-shot framing, dimensional form with a focus on the metallic and synthetic materials. No text, logos, or watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T17:21:37.744Z"
+    }
+  },
+  "range": "5 ft",
+  "damage": 1,
+  "effect": "",
+  "rarity": "Common",
+  "setting": "Cyberpunk",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "Energy",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "Mechanical knuckles in matte black, with red conduits over the fingers and heat-sink vents across the back. They go on over a glove and lock at the wrist.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

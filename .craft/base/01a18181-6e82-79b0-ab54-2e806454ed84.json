@@ -1,0 +1,50 @@
+{
+  "name": "Psychic",
+  "genre": "Modern",
+  "rarity": "Uncommon",
+  "playsLike": "You hear what people think and you can hurt them with your mind. Objects show you who held them last.\n\nStarting feats, pick two: Surface Thoughts, Migraine or Object Echo.\n\nThis archetype uses the Mindbreaker Psychic, Stunned Hex and Charmed Hex branches.",
+  "description": "Psychics are born with minds that reach past their own heads. Many spend years thinking they are going mad. The ones who learn control can read a room better than anyone alive.",
+  "lieIncrease": 0,
+  "witIncrease": 1,
+  "manaIncrease": 15,
+  "starterFeats": [
+    {
+      "slug": "surface-thoughts",
+      "referenceId": "01a0dcf4-8db3-70e6-abd4-d897201cbc24",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "migraine",
+      "referenceId": "01a0dcf4-8db3-70e6-abd4-d2b009434047",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "object-echo",
+      "referenceId": "01a0dcf4-8db3-70e6-abd4-d5c5c98bd39a",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Wit, +15 Mana, +1 Wit Save, +2 Resolve",
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 2,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 1,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

@@ -1,0 +1,62 @@
+{
+  "$craft": {
+    "referenceId": "07825778-d997-45b7-992d-abdf6ee8be6d"
+  },
+  "name": "Trader",
+  "tags": [
+    "trade",
+    "profession"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/8982f675-d186-4103-8861-a4d0f36b6ae7",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized merchant's scale balanced with a coin on one side and a cargo crate on the other, symbolizing commerce and trade. Lineless design using bold, simple geometric shapes. High contrast two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat colors only, no gradients, no glow, no shading. Minimalist composition, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:00:49.550Z"
+    }
+  },
+  "effect": "Passive. Permanent +2 Knowledge and +1 Influence (Persuade). You have a trusted trade contact in every major city.",
+  "xpCost": 18,
+  "upgradesTo": [
+    {
+      "slug": "magnate",
+      "referenceId": "019fb783-a76f-4573-b575-df39165c2a60",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "description": "You move goods over distance and make it pay.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "merchant",
+      "referenceId": "8c2230aa-8c80-4678-a24d-244ce7dc9628",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 1,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 2,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

@@ -1,0 +1,29 @@
+{
+  "$craft": {
+    "referenceId": "cb87d3c5-853b-4fea-b451-2bbcb31ba677"
+  },
+  "name": "Undertow",
+  "tags": [
+    "hydromancy",
+    "water",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/32c33777-7e0b-43cf-9aaa-c23186c251ba",
+    "generation": {
+      "prompt": "Flat vector icon of a powerful whirlpool, depicting a swirling vortex of water pulling inward toward a central point, represented by bold curved arrows and concentric spiral shapes. Lineless design using simple, high-contrast geometric forms. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Cold damage, 20 ft cube, 30 ft range, Might Save, half damage on a successful save. Targets that fail are also Restrained until the end of their next turn.",
+  "xpCost": 22,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You set a pulling current in an area.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

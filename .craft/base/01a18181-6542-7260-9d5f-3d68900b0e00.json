@@ -1,0 +1,48 @@
+{
+  "name": "Quick Reaction",
+  "tags": [
+    "weapon-mastery",
+    "movement"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/31bc5f8f-2118-4d15-aed6-9ed28fb96997",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized, abstract representation of \"Quick Reaction.\" A bold, lineless composition featuring a sharp, diagonal bolt of movement integrated with a conjured blade and spearhead, symbolizing sudden propulsion and weaponry. High contrast, using only two colors: a solid indigo-violet symbol centered on a near-black background. Simple shapes, flat color, no gradients, no glow, no shading. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Move up to 30 ft in a straight line. You can draw, stow or swap a weapon as part of it. This movement is in addition to your normal Move.",
+  "xpCost": 5,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "tactical-reposition",
+      "referenceId": "09147295-6fb8-4ecd-b710-6d8a5a04c822",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "You move fast and have the right weapon in hand when you stop.",
+  "lieIncrease": 0,
+  "resourceCost": 2,
+  "actionEconomy": "Free Action, Once per turn",
+  "prerequisites": [],
+  "speedIncrease": 0,
+  "resolveIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "resourceCategory": "Stamina",
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

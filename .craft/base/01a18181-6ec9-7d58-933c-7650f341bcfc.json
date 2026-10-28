@@ -1,0 +1,40 @@
+{
+  "name": "Bone Guard",
+  "rank": {
+    "slug": "summon-rank-ii",
+    "referenceId": "019f294a-6e81-700c-ae4e-c0ecdbd45706",
+    "fileTypeSlug": "creature-rank"
+  },
+  "rawWit": -1,
+  "rawMight": 0,
+  "rawFinesse": -3,
+  "description": "Summoned armored skeleton guard about the size of a human. ",
+  "utilityFeat": [
+    {
+      "slug": "toxic-immunity",
+      "referenceId": "019ee2d3-c192-76dc-a70d-579d342a0386",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "rawHealthMax": -1,
+  "currentHealth": 12,
+  "defensiveFeat": [
+    {
+      "slug": "natural-armor-iv",
+      "referenceId": "019ee2cc-9c46-7748-86ec-47b5c84f84ac",
+      "fileTypeSlug": "creature-defensive-feat"
+    },
+    {
+      "slug": "bulk-ii",
+      "referenceId": "019ee2cb-9c59-7000-a0be-060c20b68c79",
+      "fileTypeSlug": "creature-defensive-feat"
+    }
+  ],
+  "offensiveFeat": [
+    {
+      "slug": "slam-i",
+      "referenceId": "019ee2b1-b306-7b3c-a710-26beb94d53be",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "$craft": {
+    "referenceId": "69ba9b1d-c276-4d67-ba0f-763ff80f37d5"
+  },
+  "name": "Stim Shot",
+  "tags": [
+    "weapon-mastery",
+    "healing"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/67fa6965-c30b-4f04-afc5-4990bdef1c51",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized sci-fi stim pistol, viewed from a side profile. The design features bold, simple shapes and a clean silhouette with a visible medicinal cartridge. Lineless art style with high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Restore 2 Health to yourself.",
+  "xpCost": 5,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You jab a stim injector into your own arm without breaking stride.",
+  "lieIncrease": 0,
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "speedIncrease": 0,
+  "resolveIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "resourceCategory": "Stamina",
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

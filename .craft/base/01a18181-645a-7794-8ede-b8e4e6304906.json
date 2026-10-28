@@ -1,0 +1,32 @@
+{
+  "name": "Slick Terrain",
+  "tags": [
+    "cryomancy",
+    "ice",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/5d324536-c0f4-4993-9261-f369bce44a8f",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized sheet of jagged ice crystals spreading across a flat horizontal plane. Lineless design using bold simple shapes and high contrast. A solid indigo-violet symbol set against a near-black background. Flat color only, no gradients, no glow, no shading. Minimalist composition representing cryomancy and control. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "1 Cold damage, 20 ft cube, 30 ft range, Finesse Save, half damage on a successful save. Targets that fail are also Prone and Restrained until the end of their next turn.",
+  "xpCost": 21,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You sheet an area of ground with ice.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "slick-defense",
+      "referenceId": "10207e8b-d632-4a94-9fd6-f8642dce7dfc",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

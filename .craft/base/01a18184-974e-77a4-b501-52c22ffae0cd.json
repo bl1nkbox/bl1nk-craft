@@ -1,0 +1,16 @@
+{
+  "name": "Sun",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/1b5cdb2f-15bd-40c5-bd5a-634933d73569/images/3bcf34ab-6611-4e5d-b497-398ab714b204",
+    "focalPoint": {
+      "x": 0.5259335699764652,
+      "y": 0.0914987160157736
+    },
+    "generation": {
+      "prompt": "A high-detail character illustration of a noble adventurer imbued with solar energy. The character stands in a triumphant pose, wearing ornate plate armor etched with celestial motifs that glow with an internal golden light. Hovering just above their chest is a brilliant, miniature crystalline sun, radiating soft solar flares and shimmering heat haze. The lighting is a dramatic dawn break, with warm golden rays piercing through a misty morning background, casting soft drop shadows. \n\nThe art style is high-detail hand-drawn cartography in the style of Mike Schley, featuring crisp black ink linework and soft, layered watercolor textures. The color palette is vibrant yet grounded, blending deep metallic steels with luminous golds and warm oranges. Rich textures of polished metal, weathered leather, and ethereal light. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-13T23:15:56.174Z"
+    }
+  },
+  "description": "A magic item (chosen by the DM) appears on your person. In addition, you gain 10 Temporary Hit Points daily at dawn until you die."
+}

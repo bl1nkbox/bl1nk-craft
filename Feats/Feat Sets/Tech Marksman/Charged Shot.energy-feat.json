@@ -1,0 +1,43 @@
+{
+  "$craft": {
+    "referenceId": "019f0052-766c-7264-ac09-4cace0a41d15"
+  },
+  "name": "Charged Shot",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/ff52daf8-2f3c-47f4-94f4-0e36424d7349",
+    "generation": {
+      "prompt": "A graphic, stylized symbol representing a \"Charged Shot,\" featuring a concentrated burst of kinetic energy and a high-velocity projectile streak. The design consists of sharp, explosive shards and concentric target rings colliding in a violent impact. The entire symbol is centered within a weathered, olive-green square border. Below the symbol, a bold Roman numeral \"X\" is positioned. Set against a solid, deep black background. No text, no labels, no watermarks. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no accidental text, no logo, watermark, label, or typography.",
+      "status": "success",
+      "finishedAt": "2026-07-10T19:11:33.769Z"
+    }
+  },
+  "range": "Weapon",
+  "effect": "Free Action, Once per turn: before making a Wit or Finesse ranged attack against a target affected by your Target Lock, spend 1 Energy. On hit, deal +1 Energy damage.",
+  "xpCost": 6,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "piercing-beam",
+      "referenceId": "019f0052-834d-7b10-b25f-73b2007602d8",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Lock-based damage modifier.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 1,
+  "actionEconomy": "Free Action, Once per turn",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "target-lock",
+      "referenceId": "019f0052-6f1e-7464-802f-2fd0212c4807",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Energy"
+}

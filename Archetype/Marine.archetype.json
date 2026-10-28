@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "433811db-59e1-47ae-a209-dec8b2cf2646"
+  },
+  "name": "Marine",
+  "genre": "Sci-Fi",
+  "rarity": "Common",
+  "playsLike": "You carry a pulse rifle and you go where the fighting is. Vacuum, smoke and zero gravity do not slow you down.\n\nStarting feats: Pulse Burst and Void Drill.\n\nThis archetype uses the Pulse Shot, Plasma Shot and Tactical Equipment branches.",
+  "description": "Marines are the soldiers who board hostile ships and hold landing zones on alien worlds. They train for fights in places where the air itself can kill.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "pulse-burst",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-95d70348f3fc",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "void-drill",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-9acae4d0ddb2",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 1,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Might, +10 Energy, +1 Endurance, +1 Precision, +1 Awareness",
+  "energyIncrease": 10,
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 1,
+  "enduranceIncrease": 1,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 1,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

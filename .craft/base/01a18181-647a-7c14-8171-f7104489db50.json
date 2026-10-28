@@ -1,0 +1,32 @@
+{
+  "name": "Spectral Form",
+  "tags": [
+    "necromancy",
+    "death",
+    "transformation"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/5cd2d79d-6c2c-4667-824c-8c46c76e12b4",
+    "generation": {
+      "prompt": "A flat vector icon of a ghostly, stylized human silhouette partially merged with a solid vertical wall, depicting the act of phasing through matter. The composition uses bold, simple shapes to convey incorporeality and invisibility. Lineless design, high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat colors only, no glow, no gradients, no shading. no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute you are Hidden and can move through walls, doors and solid objects at your Speed. Attacking ends the Hidden condition.",
+  "xpCost": 22,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You become incorporeal and unseen.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "greater-shroud-step",
+      "referenceId": "cd204300-25b9-407a-9d8e-c8d50b49cae5",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

@@ -1,0 +1,25 @@
+{
+  "$craft": {
+    "referenceId": "019ee2cb-96e5-7f68-adca-611ffec9a831"
+  },
+  "name": "Thick Fat I",
+  "rank": "F",
+  "effect": "+3 HP",
+  "featRank": 0.35,
+  "upgradesTo": [
+    {
+      "slug": "thick-fat-ii",
+      "referenceId": "019ee2cb-c747-7608-893c-5129036f0fba",
+      "fileTypeSlug": "creature-defensive-feat"
+    }
+  ],
+  "description": "",
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 3,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0
+}

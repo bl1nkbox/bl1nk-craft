@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "9989275c-30f4-4a1e-b2bf-2d37c1d9d442"
+  },
+  "cost": 15,
+  "kind": "Worn",
+  "name": "Nano Visor",
+  "slot": "Face",
+  "stat": "Might",
+  "tags": [
+    "eyewear",
+    "face"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/253d1c5b-436d-4994-9fe1-f6f0f731db50",
+    "generation": {
+      "prompt": "Anime digital art, product render of a sleek sci-fi Nano Visor centered on a plain black background. The item is a slim wraparound visor featuring a translucent, dark-tinted polycarbonate lens. A glowing, minimalist cyan heads-up display (HUD) with thin geometric data lines and small digital readouts is visible on the inner surface of the lens. The frame is made of matte black reinforced carbon fiber with precise mechanical hinges on the arms. Clean dark ink linework, bold cel shading, high contrast, and flat color blocks. Dimensional form with sharp edges and realistic industrial textures. High-angle three-quarter view to showcase the slim profile and folding arms. No text, no background elements.",
+      "status": "success",
+      "finishedAt": "2026-09-17T17:32:24.987Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "",
+  "rarity": "Common",
+  "setting": "Sci-Fi",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "Slim wraparound visor with a translucent lens carrying a stripped-down heads-up display. The arms fold flat for storage.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

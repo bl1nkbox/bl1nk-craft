@@ -1,0 +1,53 @@
+{
+  "$craft": {
+    "referenceId": "1609b07b-c95e-4169-bbe0-3124b2c5456b"
+  },
+  "name": "Gravity Adept",
+  "genre": "Sci-Fi",
+  "rarity": "Uncommon",
+  "playsLike": "Your psionics bend gravity. You make the floor pull hard on your enemies and make heavy things float.\n\nStarting feats, pick two: Gravity Crush, Grav Anchor or Lift Field.\n\nThis archetype uses the Reality Warping, Telekinetic and Levitate branches.",
+  "description": "Gravity adepts are psions whose power works on weight and pull. Ship crews prize them, since they can steady a hull in a storm or pin a boarding party to the deck.",
+  "lieIncrease": 0,
+  "witIncrease": 1,
+  "manaIncrease": 10,
+  "starterFeats": [
+    {
+      "slug": "gravity-crush",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-8c88fc2f1e7b",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "grav-anchor",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-89c2a76cb92d",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "lift-field",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-911581f3a4a4",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Wit, +5 Health, +10 Mana, +1 Might Save, +1 Exertion",
+  "energyIncrease": 0,
+  "healthIncrease": 5,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 1,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 1,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

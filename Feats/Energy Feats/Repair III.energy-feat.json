@@ -1,0 +1,41 @@
+{
+  "$craft": {
+    "referenceId": "019edd55-d6a9-7e68-95fc-da4c06cb8754"
+  },
+  "name": "Repair III",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/cfc03343-6618-4df2-97d8-23fa4ffb82c1",
+    "generation": {
+      "prompt": "A graphic symbol representing \"Repair,\" depicting a stylized mechanical wrench and a glowing energy spark merging into a singular icon of restoration. The symbol is centered within a weathered, olive-green square outline, with the Roman numeral \"III\" positioned boldly centered below the symbol. The entire composition is set against a stark, solid black background. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T19:10:34.291Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Restore 6 Health, 30 ft range.",
+  "xpCost": 11,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "repair-iv",
+      "referenceId": "019edd55-dc68-76e8-ab2c-9dd74d3b1eb1",
+      "fileTypeSlug": "energy-feat"
+    },
+    {
+      "slug": "group-repair-3-allies",
+      "referenceId": "019edd55-f3f3-70b4-ba64-933d426e4c15",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Repair III: an Energy-powered feat. Restore 6 Health, 30 ft range. Costs 3 Energy per use.",
+  "resourceCost": 3,
+  "actionEconomy": "2 Actions",
+  "prerequisites": [
+    {
+      "slug": "repair-ii",
+      "referenceId": "019edd55-d1d8-7784-807a-29a0ac6ad808",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

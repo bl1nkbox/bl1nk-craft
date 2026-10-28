@@ -1,0 +1,57 @@
+{
+  "name": "Rapid Strike II",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/de5f0e83-4a4b-453d-8424-061925062cae",
+    "generation": {
+      "prompt": "A minimalist flat vector icon depicting a stylized melee weapon, such as a short sword or dagger, captured in a dynamic slashing motion. The composition uses bold, simplified shapes to convey speed and agility, with sharp geometric streaks trailing the blade to represent a rapid strike and immediate repositioning. The image is a high-contrast two-tone design featuring a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "3 Physical damage, melee, attack roll. After the attack you may immediately move 5 ft for free.",
+  "xpCost": 4,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "rapid-strike-iii",
+      "referenceId": "019edd28-7693-7748-bd29-4fc49d792704",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "rapid-throw",
+      "referenceId": "019edd28-d796-7384-8e24-de7cd179da46",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "rapid-spread-2-targets",
+      "referenceId": "019edd29-caba-7598-9079-34a2a0c1cc0c",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "rapid-burst-10-ft-cube",
+      "referenceId": "019edd2a-3fe9-71cc-834d-3b05c2563bad",
+      "fileTypeSlug": "stamina-feat"
+    },
+    {
+      "slug": "rapid-charge-30-ft-line",
+      "referenceId": "019edd2a-84a8-7460-88eb-12974cd591fb",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Rapid Strike II: a Stamina-powered feat. 3 Physical damage, melee, attack roll. After the attack you may immediately move 5 ft for free. Costs 3 Stamina per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "rapid-strike-i",
+      "referenceId": "019edd28-675a-703c-8cf7-118d4400d2a8",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

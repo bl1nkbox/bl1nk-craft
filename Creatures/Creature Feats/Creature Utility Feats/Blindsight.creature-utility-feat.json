@@ -1,0 +1,23 @@
+{
+  "$craft": {
+    "referenceId": "019ee2d2-8034-7870-b5ec-9e4514afb110"
+  },
+  "name": "Blindsight",
+  "rank": "C",
+  "effect": "Perceives without sight within 15 ft; ignores Hidden/invisible within range",
+  "featRank": 0.3,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

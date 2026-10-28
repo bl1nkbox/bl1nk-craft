@@ -1,0 +1,42 @@
+{
+  "name": "Arcane Burst (20 ft cube)",
+  "tags": [
+    "combat",
+    "ranged"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/9e1f0cdd-790d-47b5-a6ed-851e5f43cfeb",
+    "generation": {
+      "prompt": "A minimalist flat vector icon representing a powerful magical explosion. The composition features a stylized, geometric cube of energy shattering outward from a central point, with sharp shards and symmetrical arcane fragments radiating to the edges of the frame. A solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:32:11.057Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Magic damage, 20 ft cube, 30 ft range, Wit Save, half damage on a successful save.",
+  "xpCost": 20,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "arcane-detonation-30-ft-cube",
+      "referenceId": "019edd4c-aff2-72d0-9a24-251dc3e36954",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "arcane-burst-25-ft-cube",
+      "referenceId": "019edd4e-85ec-74f4-b560-1dd63e1120b9",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Arcane Burst (20 ft cube): a Mana-powered feat. 2 Magic damage, 20 ft cube, 30 ft range, Wit Save, half damage on a successful save. Costs 2 Mana per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "arcane-burst-10-ft-cube",
+      "referenceId": "019edd4b-8f6d-734c-be78-5b1731c9b7b7",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

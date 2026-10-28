@@ -1,0 +1,38 @@
+{
+  "name": "Storm Bolt III",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/ce1b55a0-1e63-40a2-8600-cc065d715e6f",
+    "generation": {
+      "prompt": "A bold graphic symbol of a violent lightning bolt striking outward from a central glowing core, encased within a thick, stylized denim-blue square frame. The composition is centered on a solid black background, featuring sharp, aggressive angles and jagged shards of electricity. Below the symbol, a clean Roman numeral \"III\" is positioned. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, and dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:57:05.605Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "3 Lightning damage, 30 ft range, attack roll. On hit, Might Save or the target is jolted, suffering Disadvantage on its next attack before the end of its next turn.",
+  "xpCost": 11,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "storm-bolt-iv",
+      "referenceId": "019edd4a-51d5-7310-9bd2-f5d8f04acedd",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "efficient-storm-bolt",
+      "referenceId": "019edd4e-60ab-7c54-88e9-aa1f46de76ce",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Storm Bolt III: a Mana-powered feat. 3 Lightning damage, 30 ft range, attack roll. On hit, Might Save or the target is jolted, suffering Disadvantage on its next attack before the end of its next turn. Costs 3 Mana per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "storm-bolt-ii",
+      "referenceId": "019edd4a-42ba-71cc-93f9-ef607a135ca5",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

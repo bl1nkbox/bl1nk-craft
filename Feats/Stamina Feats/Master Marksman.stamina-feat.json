@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "bc9cf292-8784-4b54-87eb-bf4917b923b7"
+  },
+  "name": "Master Marksman",
+  "tags": [
+    "ranged",
+    "combat",
+    "renown"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/4528f40f-aa00-4fe4-98aa-2a95fa30b657",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized longbow and a sharp arrow piercing through a small, centered target ring. Lineless design using bold, simple geometric shapes and high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "90 ft",
+  "effect": "5 Physical damage, 90 ft range, attack roll. On a hit, Might Save or Bleeding until the end of its next turn.",
+  "xpCost": 44,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You make shots that other shooters do not believe happened.",
+  "resourceCost": 6,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "expert-marksman",
+      "referenceId": "7f35e2a5-7e3d-42d4-9d71-b96e852bedb4",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

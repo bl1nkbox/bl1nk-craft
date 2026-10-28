@@ -1,0 +1,38 @@
+{
+  "name": "Spectral Guardian",
+  "tags": [
+    "summoning",
+    "summoning",
+    "summon"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/f6104560-6a62-47f6-b8c3-c5af2973bbc2",
+    "generation": {
+      "prompt": "A flat vector icon of a Spectral Guardian, depicted as a towering, armored ghostly sentinel holding a massive shield and a broadsword in a defensive stance. The design uses bold, simple, lineless shapes and high contrast. The composition features a solid indigo-violet silhouette of the guardian centered on a near-black background. Flat colors only, no gradients, no glow, and no shading. Minimalist heraldic style, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Summon 1 Summon Rank III spectral guardian within 30 ft for 1 minute. It uses the Spectral Guardian creature file. It acts on your turn and does what you tell it.",
+  "xpCost": 35,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "spectral-executioner",
+      "referenceId": "c355a731-7a31-430c-953b-963eccb38953",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You summon a spectral guardian that stands between your team and what is coming.",
+  "resourceCost": 8,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "dire-wolf-spirit",
+      "referenceId": "c0dca556-1058-45f4-b0e2-7db5cf4e2a23",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

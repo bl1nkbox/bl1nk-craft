@@ -1,0 +1,58 @@
+{
+  "$craft": {
+    "referenceId": "019edd1b-cc37-7930-abcb-e6f6b99b8788"
+  },
+  "name": "Might Training I",
+  "tags": [
+    "combat",
+    "strength"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/415d003c-4e29-4f0b-8149-2770540fa6ca",
+    "generation": {
+      "prompt": "A minimalist vector icon representing raw physical strength and combat prowess, featuring a stylized, clenched fist punching upward through a solid geometric slab. The composition is centered and symmetrical, focusing on bold, simplified forms to convey power and impact. Two-tone palette: a solid indigo-violet symbol set against a stark, near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:38:24.815Z"
+    }
+  },
+  "effect": "Passive. Permanent +1 Exertion and +1 Endurance.",
+  "xpCost": 8,
+  "upgradesTo": [
+    {
+      "slug": "might-training-ii",
+      "referenceId": "019edd1b-d46e-7a30-ae11-351bde8ae4f4",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "description": "Hard conditioning that makes the body stronger for good.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 1,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "resourceCategory": "None",
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 1,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

@@ -1,0 +1,39 @@
+{
+  "$craft": {
+    "referenceId": "019effdc-9484-7ad8-9470-1481e997fb29"
+  },
+  "name": "Tactical Spark",
+  "tags": [
+    "combat",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/2089248e-2a7a-4896-8c59-97bd58e288b6",
+    "generation": {
+      "prompt": "A minimalist, stylized icon representing a \"Tactical Spark.\" The composition features a sharp, geometric bolt of magical energy leaping forward, depicted as a singular, streamlined arc of electricity that connects two abstract points of focus. The imagery conveys a sense of precision and supportive empowerment. Flat vector icon, lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:32:11.057Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 1 Mana to give one ally within 30ft +1 on attack rolls and saves until the start of your next turn.",
+  "xpCost": 2,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "arcane-rally",
+      "referenceId": "019effdc-9918-7b54-94f1-904682f28df5",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "guided-strike",
+      "referenceId": "019effdc-9bcd-7e84-be65-0a6436c778d3",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "A small charge of magic that steadies an ally.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

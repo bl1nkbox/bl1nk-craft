@@ -1,0 +1,31 @@
+{
+  "name": "Greater Charmed Hex",
+  "tags": [
+    "combat",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/ac362eb3-a931-420d-afa3-9dce9915af10",
+    "generation": {
+      "prompt": "A stylized, symbolic representation of a \"Greater Charmed Hex\" magic ability. The composition features a central, hypnotic spiral eye entwined with elegant, swirling thorny vines, evoking a sense of mental domination and mystical allure. The design is centered and symmetrical, acting as a magical sigil or arcane icon. Flat vector icon, lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:32:11.057Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Wit Save or Charmed for 3 turns, 30 ft range.",
+  "xpCost": 12,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Greater Charmed Hex: a Mana-powered feat. Wit Save or Charmed for 3 turns, 30 ft range. Costs 1 Mana per use.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "charmed-hex",
+      "referenceId": "019edd4c-fa8b-7d7c-81e1-ebfadf553787",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

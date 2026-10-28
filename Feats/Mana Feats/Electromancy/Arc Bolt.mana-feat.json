@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "1d1db84f-f52c-454d-8bd9-898dff8d4bd1"
+  },
+  "name": "Arc Bolt",
+  "tags": [
+    "electromancy",
+    "lightning",
+    "ranged"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/9dfffe41-4ed5-4531-8061-0ef13cbf9cca",
+    "generation": {
+      "prompt": "Flat vector icon of a single, sharp lightning bolt striking diagonally downward. Lineless design using bold, simple geometric shapes and high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat colors only, no glow, no gradients, no shading. Minimalist composition, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "60 ft",
+  "effect": "2 Lightning damage, 60 ft range, attack roll.",
+  "xpCost": 7,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "chain-lightning",
+      "referenceId": "19cf29c7-b72f-4fb2-b5cd-05d84a7e09e8",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You throw a bolt of current at one target.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

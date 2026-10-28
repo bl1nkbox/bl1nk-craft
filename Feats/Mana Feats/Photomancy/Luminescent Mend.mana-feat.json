@@ -1,0 +1,29 @@
+{
+  "$craft": {
+    "referenceId": "902cd9d1-4a6f-4b64-a92b-dfdf4e6a3d9a"
+  },
+  "name": "Luminescent Mend",
+  "tags": [
+    "photomancy",
+    "light",
+    "healing"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/ea0d5b7e-e4e9-4fc1-8995-3e96f69eec03",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized hand gently touching a jagged crack in a surface, with a burst of geometric light shards filling the gap to represent healing. Lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "Touch",
+  "effect": "Restore 2 Health to one creature you touch.",
+  "xpCost": 5,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Light closes a wound.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

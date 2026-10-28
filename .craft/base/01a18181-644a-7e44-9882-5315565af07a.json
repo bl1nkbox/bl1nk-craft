@@ -1,0 +1,32 @@
+{
+  "name": "Wind Wall",
+  "tags": [
+    "aeromancy",
+    "air",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/c1c69eb7-9a9b-4821-b310-3fd0f1f5dc53",
+    "generation": {
+      "prompt": "Flat vector icon of a Wind Wall magic ability. A stylized, vertical barrier composed of bold, sweeping curved lines and spiraling gusts representing a wall of wind. Simple, clean geometric shapes creating a sense of rushing air and impenetrable force. Lineless design, high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat colors only, no glow, no gradients, no shading. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "You raise a wall of wind up to 60 ft long and 15 ft high within 30 ft for 1 minute. Arrows, bolts, thrown weapons, smoke and gas cannot cross it.",
+  "xpCost": 16,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "tornado",
+      "referenceId": "77ec96d2-b687-412a-afa4-33cc4064b877",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You raise a long standing wall of wind.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

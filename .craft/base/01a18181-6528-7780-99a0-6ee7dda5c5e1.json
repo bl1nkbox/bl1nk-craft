@@ -1,0 +1,32 @@
+{
+  "name": "Precognitive Dodge",
+  "tags": [
+    "enhanced-speed",
+    "speed",
+    "defence"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/5ab2ebd7-5700-4560-a24f-9cd4d83b8c9e",
+    "generation": {
+      "prompt": "A flat vector icon depicting a stylized human silhouette in a dynamic, fluid dodge. The figure is captured in mid-motion, leaning sharply away from an unseen strike, with three trailing motion lines trailing behind to signify supernatural speed and precognition. Lineless design with bold, simple geometric shapes and high contrast. Two-tone palette: a solid indigo-violet symbol set against a solid near-black background. Flat colors only, no glow, no gradients, no shadows. no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain +4 Defense and +1 on saves.",
+  "xpCost": 27,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You are moving before the thing happens.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "phase-dodge",
+      "referenceId": "da4fa120-d9d4-4a6b-bc49-9084cbe396e2",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

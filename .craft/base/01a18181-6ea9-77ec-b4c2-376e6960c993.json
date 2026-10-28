@@ -1,0 +1,33 @@
+{
+  "name": "Panic Spike",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/6d078423-530d-4fb5-9036-ff1f454bfc02",
+    "generation": {
+      "prompt": "A graphic symbol representing a \"Panic Spike,\" featuring a sharp, jagged psychic needle or crystalline shard piercing through a series of concentric, fragmented circles, symbolizing a mind being shattered by fear. The composition is centered and explosive, with shards of off-white and red radiating outward like a visual shockwave. The entire symbol is encased within a stylized, weathered denim-blue square outline, set against a solid, deep black background. Below the symbol, a bold Roman numeral \"X\" is centered. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:54:49.838Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 1 Mana and contest your Wit vs one creature's Wit within 30ft. On a win, the target is Frightened of you until the end of its next turn.",
+  "xpCost": 6,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "mind-lock",
+      "referenceId": "019effdc-2af7-77a8-872e-7f3f4aa06744",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Condition branch using the existing Frightened condition.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "thought-needle",
+      "referenceId": "019effdc-124f-734c-8323-e3973ce58bde",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

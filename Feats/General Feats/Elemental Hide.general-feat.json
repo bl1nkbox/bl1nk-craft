@@ -1,0 +1,50 @@
+{
+  "$craft": {
+    "referenceId": "a69e275a-731b-4dfc-b4c3-df2fe0a601b7"
+  },
+  "name": "Elemental Hide",
+  "tags": [
+    "protection",
+    "survival"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/ea4a41e3-64dc-4264-8f70-1290aa0d7ebb",
+    "generation": {
+      "prompt": "A flat vector icon depicting a stylized human silhouette from the torso up, enclosed within a bold, protective circular shield. One half of the shield is represented by a sharp flame motif and the other half by a crystalline snowflake motif, symbolizing total resistance to fire and cold. Lineless design with bold, simple shapes and high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat colors only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-21T00:31:42.503Z"
+    }
+  },
+  "effect": "Passive. You have resistance to Fire damage and Cold damage. Extreme heat and extreme cold do not affect you, and you need no protective gear in either.",
+  "xpCost": 8,
+  "upgradesTo": [],
+  "description": "Heat and cold stop at your skin.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

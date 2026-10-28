@@ -1,0 +1,43 @@
+{
+  "name": "Plasma Shot III",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/9e55c3a2-56bb-45e2-b5ae-cfb4ebb87383",
+    "generation": {
+      "prompt": "A minimalist vector icon depicting a stylized plasma bolt firing from a futuristic energy emitter. The composition is centered and symmetrical, featuring a sharp, geometric projectile of energy streaking forward with trailing sparks. The image uses a strict two-tone palette: a solid indigo-violet symbol set against a near-black background. No glow, no gradients, and no shading; only flat, clean shapes. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "3 Fire damage, 30 ft range, attack roll. On hit, Finesse Save or Burning until the end of its next turn.",
+  "xpCost": 11,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "plasma-shot-iv",
+      "referenceId": "019edd51-a402-7538-8795-1c078c285412",
+      "fileTypeSlug": "energy-feat"
+    },
+    {
+      "slug": "efficient-plasma-shot",
+      "referenceId": "019edd56-6b73-7584-a9cd-f3a140cfab70",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Plasma Shot III: an Energy-powered feat. 3 Fire damage, 30 ft range, attack roll. On hit, Finesse Save or Burning until the end of its next turn. Costs 3 Energy per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "plasma-shot-ii",
+      "referenceId": "019edd51-924a-7818-ae97-abb32aaab0ed",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

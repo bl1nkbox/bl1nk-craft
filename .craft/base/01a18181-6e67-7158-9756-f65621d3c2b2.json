@@ -1,0 +1,58 @@
+{
+  "name": "Shock Shot II",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/d3336839-4aeb-4c74-ae89-ed52c9d5f131",
+    "generation": {
+      "prompt": "A flat vector icon of a stylized lightning bolt striking downward, representing a high-energy shock shot. The composition is centered and minimalist, featuring a solid indigo-violet symbol of a sharp, jagged electric discharge against a deep, near-black background. No gradients, no glows, and no shading; the image consists entirely of bold, flat shapes using only a two-tone purple and black palette. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Lightning damage, 30 ft range, attack roll. On hit, Might Save or the target is Shocked until the start of your next turn.",
+  "xpCost": 5,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "shock-shot-iii",
+      "referenceId": "019edd52-77db-717c-a59b-6c29010050f1",
+      "fileTypeSlug": "energy-feat"
+    },
+    {
+      "slug": "shock-lance",
+      "referenceId": "019edd52-9310-7774-96dd-04e6df2127a2",
+      "fileTypeSlug": "energy-feat"
+    },
+    {
+      "slug": "shock-spread-2-targets",
+      "referenceId": "019edd52-9aa3-76f4-88cf-7c3114ea2a0b",
+      "fileTypeSlug": "energy-feat"
+    },
+    {
+      "slug": "shock-burst-10-ft-cube",
+      "referenceId": "019edd52-a825-7bd4-baef-c8d853628a18",
+      "fileTypeSlug": "energy-feat"
+    },
+    {
+      "slug": "shock-beam-30-ft-line",
+      "referenceId": "019edd54-4896-7944-be79-1eab2eee08be",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Shock Shot II: an Energy-powered feat. 2 Lightning damage, 30 ft range, attack roll. On hit, Might Save or the target is Shocked until the start of your next turn. Costs 2 Energy per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "shock-shot-i",
+      "referenceId": "019edd52-6810-7630-a08e-d6fb8d74d05c",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

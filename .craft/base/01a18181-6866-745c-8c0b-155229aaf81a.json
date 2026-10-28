@@ -1,0 +1,27 @@
+{
+  "name": "Bite IV",
+  "rank": "B",
+  "effect": "+2 Might",
+  "featRank": 0.25,
+  "upgradesTo": [
+    {
+      "slug": "bite-v",
+      "referenceId": "019ee2b5-a75e-7f04-935f-d50877566ef2",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ],
+  "description": "",
+  "witIncrease": 0,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, 1 target within 5 ft, 2d6+Might to hit, 4 Physical damage; on hit, target is Bleeding (Might save vs 10 ends).",
+  "mightIncrease": 2,
+  "prerequisites": [
+    {
+      "slug": "bite-iii",
+      "referenceId": "019ee2b5-2197-7b78-8d84-aae626ba4aed",
+      "fileTypeSlug": "creature-offensive-feat"
+    }
+  ],
+  "healthIncrease": 0,
+  "finesseIncrease": 0
+}

@@ -1,0 +1,38 @@
+{
+  "name": "Shock Stunned Gauntlet I",
+  "tags": [
+    "combat",
+    "melee",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/2ae06413-0078-4b51-bdde-5fb8ea0313b3",
+    "generation": {
+      "prompt": "A minimalist, high-contrast icon of a futuristic mechanical gauntlet clenched in a powerful fist. The gauntlet is stylized with sharp, geometric plating and jagged lightning bolts erupting from the knuckles to represent electric stun energy. Flat vector style, two-tone palette consisting only of solid indigo-violet on a near-black background. No gradients, no glow, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T19:06:37.658Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "1 Lightning damage, melee, attack roll. On hit applies Stunned until the end of its next turn.",
+  "xpCost": 6,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "shock-stunned-gauntlet-ii",
+      "referenceId": "019fd804-9420-7236-afbb-61d57b8fdc88",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "Shock Stunned Gauntlet I: an Energy-powered feat. 1 Lightning damage, melee, attack roll. On hit applies Stunned until the end of its next turn. Costs 2 Energy per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "shock-gauntlet-i",
+      "referenceId": "019fd804-9420-7236-afbb-3e35e18638a5",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "resourceCategory": "Energy"
+}

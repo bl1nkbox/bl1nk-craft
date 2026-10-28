@@ -1,0 +1,18 @@
+{
+  "deck": {
+    "slug": "standard-52-card-deck",
+    "referenceId": "019f5d98-87f0-74ac-be5c-d4c1c5ac3e9e",
+    "fileTypeSlug": "deck"
+  },
+  "name": "2 of Diamonds",
+  "rank": "2",
+  "suit": "Diamonds",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/1b5cdb2f-15bd-40c5-bd5a-634933d73569/images/8648a2c6-25dd-4857-8261-31b46983d013",
+    "generation": {
+      "prompt": "A high-detail fantasy illustration for a playing card, depicting the 2 of Diamonds. The composition features two ornate, crystalline diamonds floating amidst a swirling vortex of arcane gemstones and shimmering gold filigree. The art style is reminiscent of high-end D&D sourcebooks, blending crisp black ink linework with soft, layered watercolor textures. The color palette is dominated by brilliant multifaceted amethysts, deep sapphires, and radiant gold accents against a weathered parchment background. Intricate geometric borders frame the scene, incorporating celestial motifs and ancient runes. Soft drop shadows and luminous highlights give the gemstones a three-dimensional, tactile quality. Vibrant yet grounded colors, epic fantasy aesthetic, professional TTRPG card art, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-13T22:48:25.096Z"
+    }
+  }
+}

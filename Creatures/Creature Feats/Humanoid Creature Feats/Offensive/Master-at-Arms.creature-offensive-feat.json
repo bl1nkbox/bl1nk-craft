@@ -1,0 +1,18 @@
+{
+  "$craft": {
+    "referenceId": "019f5e5f-0039-746e-9411-c5b03e9a280a"
+  },
+  "name": "Master-at-Arms",
+  "rank": "S",
+  "effect": "+2 Might",
+  "featRank": 0.4,
+  "upgradesTo": [],
+  "description": "Every weapon is the right weapon. Watching one work is like watching a lifetime of war compressed into six seconds.",
+  "witIncrease": 0,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, make three weapon strikes, 2d6+Might to hit each, 3 Physical damage each.",
+  "mightIncrease": 2,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "finesseIncrease": 0
+}

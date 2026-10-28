@@ -1,0 +1,21 @@
+{
+  "$craft": {
+    "referenceId": "019f5d97-841b-7d5c-bf09-a9f9aa4189e1"
+  },
+  "deck": {
+    "slug": "standard-52-card-deck",
+    "referenceId": "019f5d98-87f0-74ac-be5c-d4c1c5ac3e9e",
+    "fileTypeSlug": "deck"
+  },
+  "name": "7 of Clubs",
+  "rank": "7",
+  "suit": "Clubs",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/1b5cdb2f-15bd-40c5-bd5a-634933d73569/images/47fa4f88-ea18-4d25-bab3-febe205ca0bf",
+    "generation": {
+      "prompt": "A high-detail fantasy illustration for a playing card, depicting the 7 of Clubs. The central artwork features a rugged woodland skirmisher or druid leaning against a gnarled, ancient club-shaped tree, surrounded by a dense thicket of clover and dark greenery. The composition is framed as a vertical playing card with a classic fantasy border. The art style is high-detail hand-drawn cartography in the style of Mike Schley, featuring crisp black ink linework, soft layered watercolor textures, and a vibrant yet grounded color palette. Deep forest greens, earthy browns, and soft amber lighting filter through a canopy of leaves. Subtle drop shadows add depth to the foliage and character. The overall mood is mysterious and organic. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-13T22:40:43.006Z"
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "$craft": {
+    "referenceId": "019edd2b-0536-7d20-b612-d9620f1cfd54"
+  },
+  "name": "Crushing Shockwave (30 ft cube)",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/20498b96-774f-4452-99a1-8942f71f1dc4",
+    "generation": {
+      "prompt": "A minimalist vector icon representing a powerful ground slam. A stylized fist strikes a flat horizon line, triggering a symmetrical, expanding geometric shockwave of concentric rings and jagged shards radiating outward in a cubic pattern. The composition is centered and symmetrical, emphasizing raw force and concussive impact. No text, no labels, no watermarks. Two-tone palette: solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "Slam the ground and send a concussive wave rolling outward, 4 Physical damage, 30 ft cube, melee range, Might Save, half damage on a successful save. Targets that fail have their movement halved until the end of their next turn.",
+  "xpCost": 58,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Crushing Shockwave (30 ft cube): a Stamina-powered feat. Slam the ground and send a concussive wave rolling outward, 4 Physical damage, 30 ft cube, melee range, Might Save, half damage on a successful save. Targets that fail have their movement halved until the end of their next turn. Costs 6 Stamina per use.",
+  "resourceCost": 6,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "crushing-burst-20-ft-cube",
+      "referenceId": "019edd2a-0057-7e50-bf0b-fe11b5c7b9bd",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

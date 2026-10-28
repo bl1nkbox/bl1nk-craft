@@ -1,0 +1,25 @@
+{
+  "name": "Corrosive Blood",
+  "rank": "B",
+  "effect": "Resist Acid and Poison; Vulnerable to Magic; +1 Might and +3 HP",
+  "featRank": 0.4,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "",
+  "resistances": [
+    "Acid",
+    "Poison"
+  ],
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 1,
+  "prerequisites": [],
+  "healthIncrease": 3,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": [
+    "Magic"
+  ]
+}

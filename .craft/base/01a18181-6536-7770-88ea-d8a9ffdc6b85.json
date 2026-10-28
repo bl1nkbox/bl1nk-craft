@@ -1,0 +1,26 @@
+{
+  "name": "Enhanced Reach",
+  "tags": [
+    "shapeshift",
+    "shapeshift",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/9489e808-c806-4adb-a06a-b59958d2e373",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized humanoid arm and fist elongating in a dramatic, winding stretch, extending from the edge of the frame toward a target. Lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Physical damage, 30 ft range, attack roll.",
+  "xpCost": 2,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You stretch your limbs and strike from across the room.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

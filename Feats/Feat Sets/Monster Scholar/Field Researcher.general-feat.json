@@ -1,0 +1,63 @@
+{
+  "$craft": {
+    "referenceId": "019f006e-b209-7aa4-9bfa-db11488cb410"
+  },
+  "name": "Field Researcher",
+  "tags": [
+    "knowledge"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/cc3b3cd8-0bbd-451b-a2b7-ba1a1100a7ab",
+    "generation": {
+      "prompt": "A minimalist vector icon representing a Field Researcher. The composition features a stylized magnifying glass hovering over a sharp, jagged creature claw print embedded in a flat surface. The design uses bold, geometric shapes to symbolize deduction and tracking. Two-tone color palette: solid indigo-violet symbols on a near-black background. No glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:38:24.815Z"
+    }
+  },
+  "effect": "Passive. Permanent +2 Knowledge. Tracks or remains tell you the damage type and movement mode of the creature that left them.",
+  "xpCost": 14,
+  "upgradesTo": [
+    {
+      "slug": "perfect-assessment",
+      "referenceId": "019f006e-bf21-7150-a2fd-3eb229a3d6c1",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "description": "You study creatures from what they leave behind.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "prepared-countermeasure",
+      "referenceId": "019f006e-a821-7f1c-8ec8-021f7c238247",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "resourceCategory": "General",
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 2,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

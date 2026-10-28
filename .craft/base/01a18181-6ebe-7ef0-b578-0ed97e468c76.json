@@ -1,0 +1,38 @@
+{
+  "name": "Perceived Slowdown",
+  "tags": [
+    "enhanced-speed",
+    "speed",
+    "movement"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/9039ec0e-eba8-444f-9bd5-47eb1411dbca",
+    "generation": {
+      "prompt": "A flat vector icon depicting a stylized stopwatch or hourglass shattering, with fragmented pieces suspended in mid-air to symbolize frozen time. The composition uses bold, simple lineless shapes and high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat colors only, no glow, no gradients, no shading. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute, you gain one extra Action on each of your turns. You can use this feat once per long rest.",
+  "xpCost": 60,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "enhanced-time-dilation",
+      "referenceId": "719c2f99-8473-45e2-b15c-65f66eeb45b5",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "The world slows down around you.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action, once per long rest",
+  "prerequisites": [
+    {
+      "slug": "swift-step",
+      "referenceId": "4dd8d4db-4edd-4987-90f9-12a48a9309ba",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

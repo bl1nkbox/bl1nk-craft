@@ -1,0 +1,70 @@
+{
+  "$craft": {
+    "referenceId": "fa1fb976-efa2-4dca-bf8b-d47ce687966e"
+  },
+  "cost": 25000,
+  "kind": "Worn",
+  "name": "Chrome Biomon Smartgloves",
+  "slot": "Hands",
+  "stat": "Might",
+  "tags": [
+    "hands"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/fc8d25a2-c59b-4111-b5da-3e49b82d44e2",
+    "generation": {
+      "prompt": "Anime digital art, high-contrast product shot of a pair of Chrome Biomon Smartgloves centered on a plain black background. The gloves are crafted from polished, mirror-finish chrome plating with bold flat color blocks and clean dark ink linework. Detailed hard-surface circuitry caps the knuckles in a rugged, industrial cyberpunk style. On the inside of the wrists, intricate biological sensors and glowing bio-metric interfaces are embedded into the chrome. Cel-shaded lighting creates sharp highlights and deep shadows on the metallic surfaces. Dimensional form, professional gear render, high contrast, no background elements.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:49:03.982Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +2 Might. 1 Action, 3 times per day: restore 5 Health to yourself. Immune to the Bleeding condition.",
+  "rarity": "Legendary",
+  "setting": "Cyberpunk",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "Smartgloves plated in chrome, with biological sensors pressed against the inside of the wrist. Hard circuitry caps the knuckles.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 2,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

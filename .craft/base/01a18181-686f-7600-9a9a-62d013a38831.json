@@ -1,0 +1,15 @@
+{
+  "name": "Frenzy",
+  "rank": "A",
+  "effect": "+2 Finesse",
+  "featRank": 0.3,
+  "upgradesTo": [],
+  "description": "",
+  "witIncrease": 0,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, make two attacks, each 1 target within 5 ft, 2d6+Finesse, 3 Physical damage.",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "finesseIncrease": 2
+}

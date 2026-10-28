@@ -1,0 +1,28 @@
+{
+  "$craft": {
+    "referenceId": "019ee2d3-6812-7558-b2cd-8d8b77dc3500"
+  },
+  "name": "Insulating Aura",
+  "rank": "B",
+  "effect": "Resist Fire and Cold; Vulnerable to Lightning; +5 HP",
+  "featRank": 0.4,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "",
+  "resistances": [
+    "Fire",
+    "Cold"
+  ],
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 5,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": [
+    "Lightning"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "content": "Token positions must always match the narrative — move tokens with the `map` tool the moment movement happens, never after.\n\n1. On a scene change, place a token for the player and every present party member on the new map.\n2. In exploration, when anyone walks, follows, sneaks, or repositions, move their token that same turn.\n3. In combat, move each combatant's token on its turn, up to its `speed`, including knockback.\n\nexception: if a mover has no token yet, add one first, then move it.\n",
+  "name": "Token Movement",
+  "description": "Move tokens on the active scene map the moment movement happens — exploration and combat alike."
+}

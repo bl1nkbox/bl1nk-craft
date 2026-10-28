@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "6944aede-fbbb-4560-82d0-19a5fd1efc51"
+  },
+  "name": "Shadow Eruption",
+  "tags": [
+    "umbramancy",
+    "shadow",
+    "area"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/c809c170-42f3-46f4-b580-2000df630e95",
+    "generation": {
+      "prompt": "Flat vector icon of a \"Shadow Eruption,\" featuring sharp, jagged shards of shadow bursting upward from a flat ground line. Bold, simple shapes depicting a violent explosion of darkness in a symmetrical, explosive composition. Lineless design, high contrast, using only a two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist graphic style, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "3 Magic damage, 20 ft cube, 30 ft range, Wit Save, half damage on a successful save. Targets that fail are also Frightened until the end of their next turn.",
+  "xpCost": 28,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Shadow bursts out of the ground across an area.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "obscuring-shroud",
+      "referenceId": "4f81ee48-9aab-402d-a924-c3c79e6e9cc3",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

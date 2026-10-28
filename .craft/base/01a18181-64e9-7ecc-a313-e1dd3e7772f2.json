@@ -1,0 +1,25 @@
+{
+  "name": "Cybernetic Eyes",
+  "tags": [
+    "implant",
+    "senses"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/91d6578e-45ba-4317-b1dc-1e2d746ac259",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized cybernetic eye, featuring a sharp geometric iris and integrated circuitry lines. Lineless, bold simple shapes with high contrast. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. Minimalist composition, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:19:57.344Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Passive. You can see in darkness out to 60 ft, see distant detail as though it were 10 times closer, and record anything you look at.",
+  "xpCost": 8,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Your eyes have been replaced with engineered ones.",
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "prerequisites": [],
+  "resourceCategory": "Energy"
+}

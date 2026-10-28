@@ -1,0 +1,46 @@
+{
+  "$craft": {
+    "referenceId": "6823cdf7-46ec-44aa-82d9-383de9649e57"
+  },
+  "name": "Focused Mend",
+  "tags": [
+    "vitakinesis",
+    "life",
+    "healing"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/70547389-26f1-48e1-a7aa-5ca543a3fb34",
+    "generation": {
+      "prompt": "Flat vector icon of a magical healing beam, lineless bold simple shapes, high contrast. The design features a stylized single, straight geometric beam of light connecting a small circular source to a humanoid silhouette, symbolizing a focused mend. Two-tone palette: a solid indigo-violet symbol on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:02:25.311Z"
+    }
+  },
+  "range": "60 ft",
+  "effect": "Restore 4 Health to one creature within 60 ft.",
+  "xpCost": 25,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "shared-recovery",
+      "referenceId": "8d1fc41a-d2fd-4ccf-9e35-4dcafdff1c47",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "greater-mend",
+      "referenceId": "26480d53-70c5-4e12-a208-6ee0e2305f84",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You put a beam of healing into one person at range.",
+  "resourceCost": 4,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "focused-pulse",
+      "referenceId": "1bb58deb-d0b4-4c03-9e36-66c84441998f",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Rally Chord",
+  "tags": [
+    "control",
+    "social"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/0096023b-ec7d-4757-8f43-e640c1130f25",
+    "generation": {
+      "prompt": "A stylized minimalist icon representing a \"Rally Chord.\" The image features a bold, abstract musical note merging with a radiating sunburst or a signal wave, symbolizing a call to action and an inspiring performance. The composition is centered and symmetrical, conveying stability and strength. Flat vector icon, lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:32:11.057Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 1 Mana to give up to two allies within 30ft +1 on attack rolls until the start of your next turn.",
+  "xpCost": 6,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "courage-chorus",
+      "referenceId": "019f006b-b3cb-7364-9fed-3040082a0bf3",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Simple performance buff.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "resonant-note",
+      "referenceId": "019f006b-a225-7b54-8ece-5f8e1943ff10",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

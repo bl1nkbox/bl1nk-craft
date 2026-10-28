@@ -1,0 +1,26 @@
+{
+  "name": "Wardrum Pulse",
+  "tags": [
+    "enhanced-durability",
+    "durability",
+    "area"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/dca23010-84f2-40c2-897d-972f777be8af",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized war drum emitting a powerful, expanding shockwave in a wide cone shape. Bold simple shapes, lineless design, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background. Flat color only, no glow, no gradients. Minimalist composition representing a sonic blast, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "2 Physical damage, 15 ft cone, placed with its edge within 5 ft of you, Might Save, half damage on a successful save. Targets that fail are also Stunned until the end of their next turn.",
+  "xpCost": 30,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You put out a cone of thunder.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Stamina"
+}

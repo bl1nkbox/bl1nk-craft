@@ -1,0 +1,43 @@
+{
+  "$craft": {
+    "referenceId": "019f000c-9d71-786c-86ac-31e38b5c3870"
+  },
+  "name": "Aegis Dome",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/6a034f73-ecf4-4e54-b259-46b0c3c14135",
+    "generation": {
+      "prompt": "A bold graphic symbol representing the \"Aegis Dome\" centered on a solid black background. The symbol consists of a stylized, shimmering translucent hemispherical dome protecting a cluster of abstract geometric shards. The dome is reinforced with interlocking crystalline plates and concentric energy rings that evoke a sense of impenetrable defense and magical resistance. The entire composition is framed within a thick, stylized denim-blue square outline. Below the symbol, a sharp, off-white Roman numeral \"X\" is placed. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:59:07.237Z"
+    }
+  },
+  "range": "Self",
+  "effect": "When using Barrier Dome, you can activate Aegis Dome to give allies inside resistance to one damage type chosen when you cast it: Physical, Energy, Magic, Fire, Cold, Lightning, Acid, or Poison. The resistance lasts until the dome ends.",
+  "xpCost": 14,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "fortress-ward",
+      "referenceId": "019f0010-416f-7334-9d74-68591489c329",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Passive upgrade to the dome branch.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 2,
+  "actionEconomy": "Free Action, Once per turn",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "barrier-dome",
+      "referenceId": "019f000c-8b62-7884-875a-b58fa0a590f6",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Mana"
+}

@@ -1,0 +1,40 @@
+{
+  "$craft": {
+    "referenceId": "019edd29-f404-74ac-afef-d2621fa960f5"
+  },
+  "name": "Crushing Burst (10 ft cube)",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/678c1fd9-ca52-4777-aa33-f6dba8c0b675",
+    "generation": {
+      "prompt": "A minimalist vector icon representing a \"Crushing Burst.\" The composition features a centralized, powerful shockwave exploding outward in a cubic geometry, with jagged shards and heavy pressure lines radiating from a singular impact point to convey immense physical force and staggering impact. The design is a clean, stylized symbol of raw power. Only two colors: solid indigo-violet for the symbol on a near-black background. No glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "3 Physical damage, 10 ft cube, melee range, Might Save, half damage on a successful save. Targets that fail have their movement halved until the end of their next turn.",
+  "xpCost": 14,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "crushing-burst-20-ft-cube",
+      "referenceId": "019edd2a-0057-7e50-bf0b-fe11b5c7b9bd",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Crushing Burst (10 ft cube): a Stamina-powered feat. 3 Physical damage, 10 ft cube, melee range, Might Save, half damage on a successful save. Targets that fail have their movement halved until the end of their next turn. Costs 3 Stamina per use.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "crushing-strike-ii",
+      "referenceId": "019edd27-e147-7a0c-b3bd-61db27cb720b",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

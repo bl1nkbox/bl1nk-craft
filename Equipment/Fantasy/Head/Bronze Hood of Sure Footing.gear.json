@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "6dab44f2-fc11-4384-bd93-92f7b8994eb7"
+  },
+  "cost": 150,
+  "kind": "Worn",
+  "name": "Bronze Hood of Sure Footing",
+  "slot": "Head",
+  "stat": "Might",
+  "tags": [
+    "head",
+    "headwear"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/a46d09c5-1ae5-469b-ad4f-d9b317e02874",
+    "generation": {
+      "prompt": "Anime digital art, product-shot render of the Bronze Hood of Sure Footing centered on a plain black background. The headwear consists of brushed bronze scales meticulously layered over a thick, cream-colored padded fabric liner. Polished bronze plating extends down the neck to protect the throat, and the hood flares out to settle evenly across the shoulders. Intricate, deep-etched engravings adorn the brow plate. Clean dark ink linework, bold cel shading, and high-contrast flat color blocks. Dimensional form with metallic bronze textures and soft fabric folds. No text, logos, or watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:36:22.116Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +1 Might Save.",
+  "rarity": "Uncommon",
+  "setting": "Fantasy",
+  "costUnit": {
+    "slug": "gold",
+    "referenceId": "01a022d5-5bc7-72cd-bfe9-23b21c54cf5e",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "Hood of brushed bronze scales over a padded liner, with plating running down the neck. Engravings cross the brow and the whole piece settles evenly on the shoulders.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 1,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

@@ -1,0 +1,19 @@
+{
+  "$craft": {
+    "referenceId": "019ee2cd-3dbd-7b84-a2f1-8e5bd9a621f5"
+  },
+  "name": "Adamant",
+  "rank": "S",
+  "effect": "+10 HP, +1 Defense",
+  "featRank": 0.7,
+  "upgradesTo": [],
+  "description": "",
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 10,
+  "defenseIncrease": 1,
+  "finesseIncrease": 0
+}

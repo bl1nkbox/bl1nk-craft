@@ -1,0 +1,32 @@
+{
+  "name": "Dust Veil",
+  "tags": [
+    "aeromancy",
+    "air",
+    "control"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/c1748b1c-6fd9-41b2-a93f-07bb3e21e99d",
+    "generation": {
+      "prompt": "Flat vector icon of a swirling vortex of dust and wind, depicted as a stylized churning cloud of concentric spirals and sharp wind streaks. Lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat colors only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:12:41.569Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "You fill a 15 ft cube within 30 ft with churning dust and wind for 1 minute. Nothing can see into, out of or through the cloud.",
+  "xpCost": 10,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "suffocating-winds",
+      "referenceId": "41d75e65-b17e-4eb6-a446-9c8e810319a9",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You raise a churning cloud of dust and wind.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

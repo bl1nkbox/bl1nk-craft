@@ -1,0 +1,30 @@
+{
+  "$craft": {
+    "referenceId": "019edd2c-9a11-71ec-a528-e8d34ee8e8e6"
+  },
+  "name": "Wall Run (Sustained)",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/034aa28d-479a-4665-834b-33d0553188d0",
+    "generation": {
+      "prompt": "A bold graphic symbol representing high-velocity movement and kinetic energy, centered within a thick, stylized red square frame against a solid black background. The symbol is a sharp, explosive burst of jagged, shard-like geometric shapes radiating from a central red core, evoking the friction and speed of a wall-run. Below the central icon, a large, stylized Roman numeral \"X\" is rendered in a warm off-white tone. The composition is symmetrical and balanced, focusing on sharp angles and aggressive linework. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:48:19.284Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Run up walls and along sheer surfaces as if they were level ground (counts as a flight Move) for 1 hour.",
+  "xpCost": 60,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "Wall Run (Sustained): a Stamina-powered feat. Run up walls and along sheer surfaces as if they were level ground (counts as a flight Move) for 1 hour. Costs 7 Stamina per use.",
+  "resourceCost": 7,
+  "actionEconomy": "Free Action, Once per turn",
+  "prerequisites": [
+    {
+      "slug": "wall-run",
+      "referenceId": "019edd2c-6874-778c-81e9-350e54f623b7",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

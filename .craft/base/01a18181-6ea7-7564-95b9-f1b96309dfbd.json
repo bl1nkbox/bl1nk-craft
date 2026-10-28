@@ -1,0 +1,32 @@
+{
+  "name": "Perfect Fake",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/08c263ac-ec72-4ea5-864a-132b4fc38829",
+    "generation": {
+      "prompt": "A bold graphic illustration of a \"Perfect Fake\" decoy: a translucent, shimmering silhouette of a humanoid figure mirroring the pose of a caster, appearing as a fragmented holographic duplicate. The decoy is composed of sharp, geometric shards and ethereal planes of light, centered within a stylized blue square frame against a solid black background. Below the figure, a large, stark Roman numeral \"X\" is centered. The composition is a flat, poster-like arrangement with high contrast. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T19:07:47.884Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Spend 5 Mana to create one decoy creature within 30ft for 1 hour. It has Defense 10, 3 Health, cannot attack, can move 30ft when you spend 1 Action to command it, and can occupy spaces like a creature. It vanishes at 0 Health. You can control one Perfect Fake at a time and can spend an action to see and hear through the Perfect Fake. ",
+  "xpCost": 20,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Capstone durable decoy with explicit stats.",
+  "resourceCost": 5,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "wall-of-lies",
+      "referenceId": "019f006b-502f-7a74-abcb-476f636ac1bb",
+      "fileTypeSlug": "mana-feat"
+    },
+    {
+      "slug": "crowd-of-whispers",
+      "referenceId": "019f006b-51e8-7ed4-bcd6-ad31cc9a0242",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

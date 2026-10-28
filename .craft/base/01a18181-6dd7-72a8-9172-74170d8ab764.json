@@ -1,0 +1,15 @@
+{
+  "name": "Shield Bash",
+  "rank": "D",
+  "effect": "+1 Might",
+  "featRank": 0.15,
+  "upgradesTo": [],
+  "description": "The shield is not just for hiding behind. A rim of steel to the jaw ends a lot of arguments.",
+  "witIncrease": 0,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, 1 target within 5 ft, 2d6+Might to hit, 2 Physical damage; on hit, target saves vs 8 or is knocked Prone.",
+  "mightIncrease": 1,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "finesseIncrease": 0
+}

@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "019ee2cf-6a42-7780-87a4-288a0de6bbb3"
+  },
+  "name": "Ensnare IV",
+  "rank": "B",
+  "effect": "Restrain a target",
+  "featRank": 0.4,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [
+    {
+      "slug": "ensnare-v",
+      "referenceId": "019ee2cf-8a56-71d4-ae8f-4147f1b53fd6",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "description": "",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, 1 target within 15 ft saves vs 10 or Restrained until it frees itself (1 Action).",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "ensnare-iii",
+      "referenceId": "019ee2cf-4673-7b68-a6ce-a4cbebfe6e40",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

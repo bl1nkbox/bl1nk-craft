@@ -1,0 +1,18 @@
+{
+  "deck": {
+    "slug": "standard-52-card-deck",
+    "referenceId": "019f5d98-87f0-74ac-be5c-d4c1c5ac3e9e",
+    "fileTypeSlug": "deck"
+  },
+  "name": "Ace of Diamonds",
+  "rank": "Ace",
+  "suit": "Diamonds",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/1b5cdb2f-15bd-40c5-bd5a-634933d73569/images/9d4673e8-d876-4b67-a5a9-cf60b1a521e6",
+    "generation": {
+      "prompt": "A high-fantasy playing card illustration for the Ace of Diamonds. The central artwork features a regal, enigmatic figure—a diamond-themed sorcerer or noble—clad in opulent white and crystalline armor with shimmering diamond facets embedded in their cloak. The character holds a single, massive, floating flawless diamond that radiates a sharp, prismatic light. \n\nThe art style is high-detail hand-drawn fantasy illustration with crisp black ink linework and soft, layered watercolor textures. The palette is dominated by brilliant whites, icy blues, and deep royal purples. The composition is symmetrical, framed by ornate, gold-filigree borders typical of a luxury tarot or fantasy deck. Soft drop shadows provide depth against a creamy, aged parchment background. High resolution, vibrant yet grounded colors, ethereal lighting. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-13T22:40:43.006Z"
+    }
+  }
+}

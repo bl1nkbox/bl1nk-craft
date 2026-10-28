@@ -1,0 +1,41 @@
+{
+  "$craft": {
+    "referenceId": "97d0cea7-df5e-42bc-86a5-9e91acce636c"
+  },
+  "name": "Searing Ray",
+  "tags": [
+    "photomancy",
+    "light",
+    "ranged"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/1fc088c3-a1e8-4d80-a5ea-e3f4f74574fc",
+    "generation": {
+      "prompt": "Flat vector icon of a searing ray of light, depicted as a sharp, concentrated linear beam shooting diagonally across the frame. Lineless, bold simple shapes, high contrast. A solid indigo-violet symbol on a near-black background. Flat color only, no glow, no gradients, no shadows. Minimalist graphic representation of a high-energy photon blast. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:06:55.452Z"
+    }
+  },
+  "range": "60 ft",
+  "effect": "2 Fire damage, 60 ft range, attack roll. On a hit, Finesse Save or Burning until the end of its next turn.",
+  "xpCost": 9,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "solar-beam",
+      "referenceId": "d17ecfe8-5a93-49e9-a10e-0f425b4ede49",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "You fire a ray of light hot enough to set what it hits alight.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "photon-dart",
+      "referenceId": "6e5c46f3-5593-44eb-82f0-c0b6b64b2db8",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "8d1fc41a-d2fd-4ccf-9e35-4dcafdff1c47"
+  },
+  "name": "Shared Recovery",
+  "tags": [
+    "vitakinesis",
+    "life",
+    "support"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/98a7787d-3906-45e1-980a-2dc81a6e8975",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized heart centered within a radiating circular burst of expanding ripples, symbolizing a surge of healing energy spreading outward. Lineless, bold simple shapes, high contrast. Two-tone palette: a solid indigo-violet symbol on a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:02:25.311Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Restore 4 Health to yourself and every ally within 30 ft.",
+  "xpCost": 38,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "You spread a wave of healing across everyone standing near you.",
+  "resourceCost": 6,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "focused-mend",
+      "referenceId": "6823cdf7-46ec-44aa-82d9-383de9649e57",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

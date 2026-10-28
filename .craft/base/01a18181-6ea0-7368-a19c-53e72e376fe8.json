@@ -1,0 +1,40 @@
+{
+  "name": "Disarming Line",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/2f772ed7-b0f9-454b-a97e-79477b6cb995",
+    "generation": {
+      "prompt": "A bold graphic symbol representing a \"Disarming Line\" feat, centered within a stylized red square outline against a solid black background. The symbol consists of a sharp, stylized rapier blade slicing horizontally through a shattered guard or a falling weapon, creating a dynamic explosion of geometric shards and jagged lines radiating outward. Below the central symbol, a prominent Roman numeral \"X\" is positioned. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:46:00.091Z"
+    }
+  },
+  "range": "Melee",
+  "effect": "Spend 2 Stamina and make a Finesse melee attack. On hit, deal weapon damage and the target drops one held item of your choice in its space unless it passes a Might Save.",
+  "xpCost": 12,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "duelist-finish",
+      "referenceId": "019f0052-6d77-715c-9a1a-863244eb2df0",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Disarm with a save and clear item placement.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "weapon-bind",
+      "referenceId": "019f0052-554e-7070-b8ac-14c117a459a0",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Stamina"
+}

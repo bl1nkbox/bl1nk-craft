@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "19a6309c-5a83-4d13-a17c-caa7afa6b199"
+  },
+  "cost": 15,
+  "kind": "Worn",
+  "name": "Steel Greaves",
+  "slot": "Legs",
+  "stat": "Might",
+  "tags": [
+    "armor-piece",
+    "legs"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/79baf1b5-7750-4e6b-8887-cdb1f4f4ceca",
+    "generation": {
+      "prompt": "Anime digital art of a pair of Steel Greaves, positioned dead-center on a plain black background. The leg guards feature overlapping plates of polished grey steel with clean, dark ink linework and bold cel shading. Detailed weathered brown leather straps wrap around the metal, secured by heavy iron buckles. Product-shot framing, high contrast with flat color blocks and sharp highlights on the metallic surfaces to emphasize dimensional form. No background, no characters, only the armor pieces.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:47:19.383Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "",
+  "rarity": "Common",
+  "setting": "Fantasy",
+  "costUnit": {
+    "slug": "gold",
+    "referenceId": "01a022d5-5bc7-72cd-bfe9-23b21c54cf5e",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "Steel leg guards of overlapping plates with leather straps and iron buckles.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

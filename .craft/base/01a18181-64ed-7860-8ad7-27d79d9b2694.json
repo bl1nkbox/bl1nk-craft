@@ -1,0 +1,33 @@
+{
+  "name": "Gunsmith",
+  "tags": [
+    "weapons",
+    "profession"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/597b1664-2985-494c-aa82-92f1f0eafa8f",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized firearm crossed with a mechanical wrench, lineless design using bold simple shapes. High contrast composition featuring a solid indigo-violet symbol centered on a near-black background. Flat colors only, no glow, no gradients, no shading. Minimalist representation of gunsmithing tools. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:19:57.344Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Passive. Permanent +1 Knowledge and +1 Precision.",
+  "xpCost": 8,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "weaponsmith",
+      "referenceId": "9be30210-1809-43ca-88b6-f63919c9a791",
+      "fileTypeSlug": "energy-feat"
+    }
+  ],
+  "description": "You build, repair and modify firearms.",
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "prerequisites": [],
+  "resourceCategory": "Energy",
+  "knowledgeIncrease": 1,
+  "precisionIncrease": 1
+}

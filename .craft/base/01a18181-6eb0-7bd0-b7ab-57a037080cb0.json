@@ -1,0 +1,40 @@
+{
+  "name": "Cleanse Harm",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/54ceae82-331d-4e46-80f2-d2838dd567ed",
+    "generation": {
+      "prompt": "A bold graphic symbol representing \"Cleanse Harm\" centered within a stylized denim-blue square outline against a solid black background. The symbol is a minimalist, abstract composition of a central warm off-white sphere emitting sharp, crystalline shards and radiating geometric pulses of purity that push away jagged, dark-red and olive-green splinters representing poison and blight. The composition is explosive and symmetrical, utilizing sharp angles and flat shapes. Below the symbol, a bold, off-white Roman numeral \"X\" is centered. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:59:07.237Z"
+    }
+  },
+  "range": "5 ft",
+  "effect": "Spend 1 Mana to remove one of the following from yourself or one adjacent ally: Poisoned, Bleeding, Burning, or Frightened.",
+  "xpCost": 6,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "restorative-field",
+      "referenceId": "019f000d-c77b-79c0-9aa1-a608c398e375",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Condition removal with a specific list.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "close-wounds",
+      "referenceId": "019f000d-a984-7e24-8de5-2f1af76353b5",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Mana"
+}

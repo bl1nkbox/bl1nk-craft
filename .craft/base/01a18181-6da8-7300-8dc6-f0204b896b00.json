@@ -1,0 +1,26 @@
+{
+  "name": "Pack Tactics VII",
+  "rank": "S+",
+  "effect": "+1 to its attack rolls while an ally is within 5 ft of its target",
+  "featRank": 0.75,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "pack-tactics-vi",
+      "referenceId": "019ee2d0-3cb0-774c-8d74-4c9bb2c9d115",
+      "fileTypeSlug": "creature-utility-feat"
+    }
+  ],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

@@ -1,0 +1,46 @@
+{
+  "name": "Cool Under Pressure",
+  "tags": [
+    "temperament"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/78b5c5c2-cc26-4db8-9284-dc6f8988cf2f",
+    "generation": {
+      "prompt": "A flat vector icon representing \"Cool Under Pressure,\" featuring a stylized, centered human profile in a state of absolute stillness and serenity. The figure is depicted with closed eyes and a neutral expression, surrounded by sharp, jagged shards of chaos or breaking glass that fail to touch the calm center. Lineless design with bold, simple geometric shapes and high contrast. Two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat colors only, no gradients, no glow, no shadows. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:00:49.550Z"
+    }
+  },
+  "effect": "Passive. Permanent +1 Resolve and +1 Wit Save.",
+  "xpCost": 8,
+  "upgradesTo": [],
+  "description": "You do not panic.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "actionEconomy": "Passive",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "speedIncrease": 0,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 1,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 1,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

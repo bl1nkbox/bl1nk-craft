@@ -1,0 +1,31 @@
+{
+  "$craft": {
+    "referenceId": "1a568dcb-ab7f-4a51-bcdb-eb81419a09f3"
+  },
+  "name": "Muscle Sense",
+  "tags": [
+    "enhanced-strength",
+    "strength",
+    "perception"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/b613b712-3d70-4792-add0-11af7cbea1d7",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized, powerful human arm and clenched fist, emphasizing anatomical tension and strength. Lineless, bold simple shapes, high contrast. A solid indigo-violet symbol set against a near-black background. Flat color only, no glow, no gradients, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Passive. Permanent +1 Exertion and +1 Mobility.",
+  "xpCost": 8,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You know exactly what your body can do.",
+  "resourceCost": 0,
+  "actionEconomy": "Passive",
+  "prerequisites": [],
+  "exertionIncrease": 1,
+  "mobilityIncrease": 1,
+  "resourceCategory": "Stamina"
+}

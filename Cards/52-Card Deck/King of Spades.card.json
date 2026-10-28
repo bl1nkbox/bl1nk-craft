@@ -1,0 +1,21 @@
+{
+  "$craft": {
+    "referenceId": "019f5d97-bd5c-78fc-953e-9f656408167b"
+  },
+  "deck": {
+    "slug": "standard-52-card-deck",
+    "referenceId": "019f5d98-87f0-74ac-be5c-d4c1c5ac3e9e",
+    "fileTypeSlug": "deck"
+  },
+  "name": "King of Spades",
+  "rank": "King",
+  "suit": "Spades",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/1b5cdb2f-15bd-40c5-bd5a-634933d73569/images/3dc2d52d-31ef-4c04-aa80-13cdd32be1de",
+    "generation": {
+      "prompt": "A high-fantasy playing card illustration of the King of Spades. The central figure is a regal, imposing undead monarch clad in ornate, blackened steel plate armor with intricate silver filigree. He sits upon a throne of jagged obsidian, holding a massive, spade-shaped greatsword that glows with a faint, ghostly violet energy. He wears a crown of frozen iron and a heavy velvet cape of deep midnight purple. The composition is a mirrored, symmetrical playing card layout. The art style features crisp black ink linework combined with soft, layered watercolor textures, blending a high-detail hand-drawn cartography aesthetic with vibrant yet grounded tones. Mood is somber and majestic, with soft drop shadows providing depth against a parchment-textured background. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-13T22:40:43.006Z"
+    }
+  }
+}

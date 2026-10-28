@@ -1,0 +1,32 @@
+{
+  "name": "Venom Bolt VI",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/36b6f92d-2e54-48a4-a863-b7c8baa37b80",
+    "generation": {
+      "prompt": "A stylized, minimalist vector icon representing a lethal magical projectile. A jagged, singular bolt of poisonous energy surging forward, shaped like a stylized lightning strike merged with a dripping fang. The composition is centered and aggressive. Two-tone palette: a solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:33:55.824Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "6 Poison damage, 30 ft range, attack roll. On hit, Might Save or Poisoned until the end of its next turn.",
+  "xpCost": 83,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Venom Bolt VI: a Mana-powered feat. 6 Poison damage, 30 ft range, attack roll. On hit, Might Save or Poisoned until the end of its next turn. Costs 8 Mana per use.",
+  "resourceCost": 8,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "venom-bolt-v",
+      "referenceId": "019edd4a-b5f1-7888-a75c-83767c65dc2d",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

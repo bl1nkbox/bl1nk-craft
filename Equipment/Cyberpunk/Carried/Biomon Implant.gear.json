@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "88e1e44b-4166-4fe6-9891-3ec5fa45f2e9"
+  },
+  "cost": 750,
+  "kind": "Carried",
+  "name": "Biomon Implant",
+  "slot": "Carried",
+  "stat": "Might",
+  "tags": [
+    "carried",
+    "gear"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/525e4b11-4307-4466-a34a-a4a4e0d416ae",
+    "generation": {
+      "prompt": "Anime digital art, product-shot of a Biomon Implant centered on a plain black background. The object is a small, polished surgical-grade chrome metal disc with a smooth, reflective surface. Attached to the underside of the disc are several limp, translucent bio-synthetic filaments that trail downward like delicate, clear nerve fibers. Clean dark ink linework, bold cel shading, and high contrast. Dimensional form with realistic metallic luster and glass-like transparency in the filaments. Flat color blocks, sharp edges, no text, no background elements.",
+      "status": "success",
+      "finishedAt": "2026-09-19T16:49:03.982Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "1 Action, twice per day: restore 3 Health to yourself or one creature you touch.",
+  "rarity": "Rare",
+  "setting": "Cyberpunk",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "A metal disc meant to sit under the skin, trailing translucent filaments. The filaments hang limp until the disc is seated, then they stiffen and take hold.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}

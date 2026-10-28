@@ -1,0 +1,23 @@
+{
+  "$craft": {
+    "referenceId": "019ee2d3-dac5-7ce0-a723-e0a140c0d122"
+  },
+  "name": "Phasing",
+  "rank": "A",
+  "effect": "Move through objects",
+  "featRank": 0.5,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "1 Action",
+  "activeAbility": "1 Action, move up to its Move through solid objects and creatures (must end in open space).",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

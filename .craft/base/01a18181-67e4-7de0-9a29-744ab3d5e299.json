@@ -1,0 +1,23 @@
+{
+  "name": "Iron Discipline",
+  "rank": "B",
+  "effect": "Immune to Frightened and Charmed; +1 to saves",
+  "featRank": 0.4,
+  "moveBonus": 0,
+  "immunities": [
+    "Frightened",
+    "Charmed"
+  ],
+  "upgradesTo": [],
+  "description": "Whatever is screaming at its mind finds nothing loose to grab. Orders in, execution out.",
+  "resistances": [],
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": []
+}

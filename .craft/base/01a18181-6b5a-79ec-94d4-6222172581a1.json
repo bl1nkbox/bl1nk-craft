@@ -1,0 +1,33 @@
+{
+  "name": "Frost Bolt V",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/c09cf25a-bae0-4ac7-9237-9cdc4bad2036",
+    "generation": {
+      "prompt": "A bold graphic illustration of a \"Frost Bolt\" symbol, depicted as a sharp, crystalline shard of ice refracting a surge of magical energy. The symbol consists of stylized, jagged geometric shards radiating from a central circular core, suggesting a frozen projectile in flight. The composition is centered and balanced, set within a thick, stylized denim-blue square outline against a solid, deep black background. Below the symbol, a clean, serif Roman numeral \"V\" is prominently placed. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:57:05.605Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "5 Cold damage, 30 ft range, attack roll. On hit, Might Save or the target is chilled, losing half its movement until the start of your next turn.",
+  "xpCost": 47,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "frost-bolt-vi",
+      "referenceId": "019edd4a-3327-79e0-b66b-ee0056d98e3a",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Frost Bolt V: a Mana-powered feat. 5 Cold damage, 30 ft range, attack roll. On hit, Might Save or the target is chilled, losing half its movement until the start of your next turn. Costs 7 Mana per use.",
+  "resourceCost": 7,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "frost-bolt-iv",
+      "referenceId": "019edd48-5f81-72b8-a433-0641feec7803",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

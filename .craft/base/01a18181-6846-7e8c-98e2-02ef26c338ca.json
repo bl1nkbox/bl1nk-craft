@@ -1,0 +1,24 @@
+{
+  "name": "Cold-Blooded",
+  "rank": "F",
+  "effect": "Resist Cold; Vulnerable to Fire; +2 HP",
+  "featRank": 0.1,
+  "moveBonus": 0,
+  "immunities": [],
+  "upgradesTo": [],
+  "description": "",
+  "resistances": [
+    "Cold"
+  ],
+  "witIncrease": 0,
+  "actionEconomy": "Passive",
+  "activeAbility": "",
+  "mightIncrease": 0,
+  "prerequisites": [],
+  "healthIncrease": 2,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "vulnerabilities": [
+    "Fire"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Localized Density Shift",
+  "tags": [
+    "reality-warping",
+    "reality",
+    "utility"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/a7c93c32-34cc-467e-9184-e7f4040b9645",
+    "generation": {
+      "prompt": "Flat vector icon of a heavy anvil floating effortlessly above a single open palm, lineless design with bold simple shapes and high contrast. A solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. Minimalist representation of weightlessness and gravity manipulation. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "Self",
+  "effect": "One object or willing creature you touch becomes weightless for 1 minute. It can be lifted and moved with one hand.",
+  "xpCost": 10,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You make one thing weightless so it can be moved by hand.",
+  "resourceCost": 3,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Mana"
+}

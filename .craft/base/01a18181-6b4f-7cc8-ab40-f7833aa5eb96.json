@@ -1,0 +1,32 @@
+{
+  "name": "Corrosion Bolt VI",
+  "tags": [
+    "combat",
+    "ranged",
+    "elemental"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/8495bf8b-93e1-4de9-93a5-a2da1aa65faa",
+    "generation": {
+      "prompt": "A minimalist vector icon representing \"Corrosion Bolt VI.\" The composition features a sharp, stylized bolt of corrosive energy striking a fragment of armored plating, causing it to dissolve and melt away. The design uses bold, simple shapes and high contrast to emphasize the destructive impact of the acid magic. Only two colors are used: a solid indigo-violet for the symbol and a near-black for the background. No glow, no gradients, no text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:33:55.824Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "6 Acid damage, 30 ft range, attack roll. On hit, Finesse Save or the target suffers Sunder until the start of your next turn.",
+  "xpCost": 83,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Corrosion Bolt VI: a Mana-powered feat. 6 Acid damage, 30 ft range, attack roll. On hit, Finesse Save or the target suffers Sunder until the start of your next turn. Costs 8 Mana per use.",
+  "resourceCost": 8,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "corrosion-bolt-v",
+      "referenceId": "019edd4a-8854-7484-a15c-c17b9b59dc7d",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

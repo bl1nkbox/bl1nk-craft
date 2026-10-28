@@ -1,0 +1,41 @@
+{
+  "$craft": {
+    "referenceId": "4dd8d4db-4edd-4987-90f9-12a48a9309ba"
+  },
+  "name": "Swift Step",
+  "tags": [
+    "enhanced-speed",
+    "speed",
+    "movement"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/16e0887a-ae1a-47f2-85d5-67e30f084984",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized boot in mid-stride, leaving behind a series of three sharp, descending motion lines to signify extreme speed and evasion. Lineless design using bold, simple geometric shapes. High contrast two-tone palette: a solid indigo-violet symbol set against a near-black background. Flat colors only, no glow, no gradients, no shadows. Minimalist composition centered on the symbol. No text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:18:17.462Z"
+    }
+  },
+  "range": "Self",
+  "effect": "For 1 minute your Speed is doubled.",
+  "xpCost": 15,
+  "featRange": "Melee",
+  "upgradesTo": [
+    {
+      "slug": "perceived-slowdown",
+      "referenceId": "ef3c7d8a-23ff-44be-8381-e69445874d77",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "You move at double pace and slip out of anyone's reach.",
+  "resourceCost": 3,
+  "actionEconomy": "Free Action, Once per turn",
+  "prerequisites": [
+    {
+      "slug": "quick-dash",
+      "referenceId": "4547c492-c603-4d58-9ba2-f4a970918568",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "resourceCategory": "Stamina"
+}

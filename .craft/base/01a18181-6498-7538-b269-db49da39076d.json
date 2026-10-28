@@ -1,0 +1,32 @@
+{
+  "name": "Warp",
+  "tags": [
+    "spatial-manipulation",
+    "space",
+    "movement"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/6a3f1ecc-e344-4e94-9bc9-81c32fdf9e76",
+    "generation": {
+      "prompt": "Flat vector icon of a stylized teleportation symbol representing the \"Warp\" ability. The design features a bold, abstract depiction of a human silhouette stepping through a fractured circular portal or a series of concentric spatial rings, conveying instantaneous movement. Lineless, high contrast, composed of bold simple shapes. Two-tone palette: a solid indigo-violet symbol centered on a near-black background. Flat color only, no glow, no gradients, no shading. no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-09-17T16:04:42.790Z"
+    }
+  },
+  "range": "Self",
+  "effect": "Teleport up to 90 ft to a space you can see. Alternatively swap places with a willing ally within 90 ft.",
+  "xpCost": 20,
+  "featRange": "Melee",
+  "upgradesTo": [],
+  "description": "You cross a long distance in a single step.",
+  "resourceCost": 3,
+  "actionEconomy": "Free Action, Once per turn",
+  "prerequisites": [
+    {
+      "slug": "quick-warp",
+      "referenceId": "2837cf2d-8f91-424b-bbf7-c9eb9d8a044b",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

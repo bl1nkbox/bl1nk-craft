@@ -1,0 +1,33 @@
+{
+  "name": "Storm Spread (2 targets)",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/35265a64-fc87-41c4-ac8a-6f6f712e02bd",
+    "generation": {
+      "prompt": "A bold graphic illustration of a \"Storm Spread\" mana ability, depicted as a stylized abstract symbol. At the center, a warm off-white circular core erupts with sharp, jagged lightning bolts that split and arc outward toward two distinct focal points. The composition is symmetrical and explosive, featuring intersecting shards of energy in red, olive green, and tan beige, all contained within a thick, stylized denim blue square border. The entire emblem is set against a solid, void-black background. Below the central symbol, a clean, sharp Roman numeral \"X\" is centered in a warm off-white tone. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T18:54:49.838Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "2 Lightning damage, up to 2 targets, 30 ft range, attack roll. Targets hit must pass a Might Save or be jolted, suffering Disadvantage on their next attack before the end of their next turn.",
+  "xpCost": 7,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "storm-spread-3-targets",
+      "referenceId": "019edd4b-5c74-7440-9395-a321e5f13f6a",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "description": "Storm Spread (2 targets): a Mana-powered feat. 2 Lightning damage, up to 2 targets, 30 ft range, attack roll. Targets hit must pass a Might Save or be jolted, suffering Disadvantage on their next attack before the end of their next turn. Costs 2 Mana per use.",
+  "resourceCost": 2,
+  "actionEconomy": "1 Action",
+  "prerequisites": [
+    {
+      "slug": "storm-bolt-ii",
+      "referenceId": "019edd4a-42ba-71cc-93f9-ef607a135ca5",
+      "fileTypeSlug": "mana-feat"
+    }
+  ],
+  "resourceCategory": "Mana"
+}

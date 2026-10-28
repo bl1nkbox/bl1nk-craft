@@ -1,0 +1,1081 @@
+{
+  "fileTypeId": "01a18181-603c-74b4-b512-809ebea964ef",
+  "slug": "gear",
+  "name": "Gear",
+  "contentType": "json",
+  "designation": null,
+  "schemaHash": "ddaa9ca8-f0b7-32b5-100c-88273aafb235",
+  "schema": {
+    "type": "object",
+    "required": [
+      "name"
+    ],
+    "properties": {
+      "cost": {
+        "type": "number",
+        "default": 0,
+        "description": "Typical price in the listed currency."
+      },
+      "kind": {
+        "enum": [
+          "Weapon",
+          "Armor",
+          "Shield",
+          "Worn",
+          "Carried",
+          "Tool",
+          "Consumable"
+        ],
+        "type": "string",
+        "title": "Kind",
+        "default": "Carried",
+        "description": "What sort of thing this is."
+      },
+      "name": {
+        "type": "string",
+        "title": "Name",
+        "minLength": 1
+      },
+      "slot": {
+        "enum": [
+          "Head",
+          "Face",
+          "Neck",
+          "Torso",
+          "Back",
+          "Hands",
+          "Belt",
+          "Legs",
+          "Feet",
+          "Held",
+          "Carried"
+        ],
+        "type": "string",
+        "title": "Slot",
+        "description": "Where it is worn or carried. The character sheet offers each piece only in its own slot."
+      },
+      "stat": {
+        "enum": [
+          "Might",
+          "Wit",
+          "Finesse"
+        ],
+        "type": "string",
+        "default": "Might",
+        "description": "Stat used for this weapon's attack roll."
+      },
+      "tags": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "maxLength": 40
+        }
+      },
+      "image": {
+        "type": "object",
+        "title": "Image",
+        "format": "image",
+        "properties": {
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "focalPoint": {
+            "type": "object",
+            "properties": {
+              "x": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              },
+              "y": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              }
+            }
+          },
+          "generation": {
+            "type": "object",
+            "properties": {
+              "error": {
+                "type": "string"
+              },
+              "prompt": {
+                "type": "string"
+              },
+              "status": {
+                "enum": [
+                  "generating",
+                  "success",
+                  "error"
+                ],
+                "type": "string"
+              },
+              "startedAt": {
+                "type": "string"
+              },
+              "finishedAt": {
+                "type": "string"
+              }
+            }
+          },
+          "overlayUrl": {
+            "type": "string",
+            "format": "uri"
+          }
+        }
+      },
+      "range": {
+        "type": "string",
+        "default": "",
+        "description": "Weapon reach or range, e.g. \"5 ft\" or \"60 ft\"."
+      },
+      "damage": {
+        "type": "number",
+        "default": 0,
+        "description": "Weapon damage on a hit (1-4). 0 for non-weapons."
+      },
+      "effect": {
+        "type": "string",
+        "default": "",
+        "description": "Opens with the bonuses the item grants while equipped, written from its Increase fields, e.g. \"While equipped: +2 Precision, +10 Energy.\" Any simple active comes after it. Follows the Gear rule: narrow, bounded, no raw stats inside effects, no reactions."
+      },
+      "rarity": {
+        "enum": [
+          "Common",
+          "Uncommon",
+          "Rare",
+          "Very Rare",
+          "Legendary"
+        ],
+        "type": "string",
+        "title": "Rarity",
+        "default": "Common",
+        "description": "How hard this is to come by. Rarer gear is stronger, see Rarity budgets in the Gear rule."
+      },
+      "setting": {
+        "enum": [
+          "Fantasy",
+          "Modern",
+          "Cyberpunk",
+          "Sci-Fi"
+        ],
+        "type": "string",
+        "title": "Setting",
+        "description": "The genre this piece of gear belongs to."
+      },
+      "costUnit": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "referencedFileTypeSlug": "currency"
+      },
+      "damageType": {
+        "type": "string",
+        "default": "",
+        "description": "Damage type: Physical, Magic, Energy, Fire, Cold, Lightning, Acid, Poison."
+      },
+      "weaponType": {
+        "enum": [
+          "Melee",
+          "Ranged",
+          "Melee & Ranged"
+        ],
+        "type": "string",
+        "default": "Melee",
+        "description": "How the weapon attacks."
+      },
+      "defenseStat": {
+        "enum": [
+          "Might",
+          "Finesse",
+          "Wit"
+        ],
+        "type": "string",
+        "default": "Finesse",
+        "description": "Torso armor only: the stat this armor adds to Defense while worn (7 + that stat). Unarmored characters use Finesse."
+      },
+      "description": {
+        "type": "string",
+        "title": "Description",
+        "format": "textarea"
+      },
+      "lieIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Bonus to Influence (Lie) only."
+      },
+      "witIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Permanent bonus to the wearer's wit while equipped."
+      },
+      "armorStatWit": {
+        "type": "boolean",
+        "default": false,
+        "description": "Torso items: Defense uses Wit while this is worn. Exactly one of the three flags is true on every torso item."
+      },
+      "costUnitName": {
+        "type": "string",
+        "expression": "($self.costUnit?.slug ?? $self.costUnit)?.length > 0 ? load($self.costUnit)?.name : \"\""
+      },
+      "manaIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Permanent bonus to the wearer's mana while equipped."
+      },
+      "mightIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Permanent bonus to the wearer's might while equipped."
+      },
+      "speedIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Permanent bonus to the wearer's speed while equipped."
+      },
+      "armorStatMight": {
+        "type": "boolean",
+        "default": false,
+        "description": "Torso items: Defense uses Might while this is worn. Exactly one of the three flags is true on every torso item."
+      },
+      "energyIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Permanent bonus to the wearer's energy while equipped."
+      },
+      "healthIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Permanent bonus to the wearer's health while equipped."
+      },
+      "actionsIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Permanent bonus to the wearer's actions while equipped."
+      },
+      "defenseIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Permanent bonus to the wearer's defense while equipped."
+      },
+      "finesseIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Permanent bonus to the wearer's finesse while equipped."
+      },
+      "resolveIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Permanent bonus to the wearer's resolve while equipped."
+      },
+      "staminaIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Permanent bonus to the wearer's stamina while equipped."
+      },
+      "stealthIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Permanent bonus to the wearer's stealth while equipped."
+      },
+      "witSaveIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Permanent bonus to the wearer's wit Save while equipped."
+      },
+      "armorStatFinesse": {
+        "type": "boolean",
+        "default": false,
+        "description": "Torso items: Defense uses Finesse while this is worn. Exactly one of the three flags is true on every torso item."
+      },
+      "exertionIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Permanent bonus to the wearer's exertion while equipped."
+      },
+      "mobilityIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Permanent bonus to the wearer's mobility while equipped."
+      },
+      "persuadeIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Bonus to Influence (Persuade) only."
+      },
+      "awarenessIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Permanent bonus to the wearer's awareness while equipped."
+      },
+      "enduranceIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Permanent bonus to the wearer's endurance while equipped."
+      },
+      "influenceIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Bonus applied to ALL THREE Influence skills (Lie, Persuade, Intimidate)."
+      },
+      "knowledgeIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Permanent bonus to the wearer's knowledge while equipped."
+      },
+      "mightSaveIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Permanent bonus to the wearer's might Save while equipped."
+      },
+      "precisionIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Permanent bonus to the wearer's precision while equipped."
+      },
+      "initiativeIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Permanent bonus to the wearer's initiative while equipped."
+      },
+      "intimidateIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Bonus to Influence (Intimidate) only."
+      },
+      "finesseSaveIncrease": {
+        "type": "number",
+        "default": 0,
+        "description": "Permanent bonus to the wearer's finesse Save while equipped."
+      },
+      "manaFeatDamageBonusMelee": {
+        "type": "number",
+        "default": 0,
+        "description": "Bonus damage this weapon or shield adds to the wielder's melee Mana Feats."
+      },
+      "manaFeatDamageBonusRanged": {
+        "type": "number",
+        "default": 0,
+        "description": "Bonus damage this weapon or shield adds to the wielder's ranged Mana Feats."
+      },
+      "energyFeatDamageBonusMelee": {
+        "type": "number",
+        "default": 0,
+        "description": "Bonus damage this weapon or shield adds to the wielder's melee Energy Feats."
+      },
+      "energyFeatDamageBonusRanged": {
+        "type": "number",
+        "default": 0,
+        "description": "Bonus damage this weapon or shield adds to the wielder's ranged Energy Feats."
+      },
+      "staminaFeatDamageBonusMelee": {
+        "type": "number",
+        "default": 0,
+        "description": "Bonus damage this weapon or shield adds to the wielder's melee Stamina Feats."
+      },
+      "staminaFeatDamageBonusRanged": {
+        "type": "number",
+        "default": 0,
+        "description": "Bonus damage this weapon or shield adds to the wielder's ranged Stamina Feats."
+      }
+    }
+  },
+  "layout": {
+    "root": "page",
+    "elements": {
+      "body": {
+        "type": "Card",
+        "props": {
+          "title": null,
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-6 md:p-8 border shadow-xl",
+          "borderColor": "#2b3a5c",
+          "description": null
+        },
+        "children": [
+          "body-stack"
+        ]
+      },
+      "hero": {
+        "type": "ImageHeader",
+        "props": {
+          "src": {
+            "$state": "/image"
+          },
+          "title": {
+            "$state": "/name"
+          },
+          "subtitle": {
+            "$state": "/description"
+          },
+          "className": null,
+          "aspectRatio": "video"
+        },
+        "visible": {
+          "$state": "/image"
+        },
+        "children": []
+      },
+      "page": {
+        "type": "Stack",
+        "props": {
+          "gap": "lg",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": "rgba(16,21,35,.72)",
+          "justify": "start",
+          "rounded": "xl",
+          "className": "min-h-screen p-4 md:p-8",
+          "direction": "vertical"
+        },
+        "children": [
+          "hero",
+          "body"
+        ]
+      },
+      "badge-row": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "wrap": true,
+          "align": "center",
+          "bgColor": null,
+          "justify": "start",
+          "rounded": "xl",
+          "className": null,
+          "direction": "horizontal"
+        },
+        "children": [
+          "kind-badge",
+          "slot-badge",
+          "setting-badge",
+          "rarity-badge"
+        ]
+      },
+      "cost-grid": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 3,
+          "color": "#F8F8FC",
+          "items": [
+            [
+              "Cost",
+              {
+                "$state": "/cost"
+              }
+            ],
+            [
+              "Currency",
+              {
+                "$state": "/costUnitName"
+              }
+            ],
+            [
+              "Rarity",
+              {
+                "$state": "/rarity"
+              }
+            ]
+          ],
+          "bgColor": "rgba(16,21,35,.72)",
+          "className": null
+        },
+        "children": []
+      },
+      "tags-list": {
+        "type": "BadgeList",
+        "props": {
+          "color": "#9CA3AF",
+          "items": {
+            "$state": "/tags"
+          },
+          "variant": "outline"
+        },
+        "visible": {
+          "$state": "/tags"
+        },
+        "children": []
+      },
+      "body-stack": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "wrap": false,
+          "align": "stretch",
+          "bgColor": null,
+          "justify": "start",
+          "rounded": "xl",
+          "className": null,
+          "direction": "vertical"
+        },
+        "children": [
+          "badge-row",
+          "description-card",
+          "effect-card",
+          "weapon-card",
+          "shield-card",
+          "bonus-collapsible",
+          "cost-grid"
+        ]
+      },
+      "kind-badge": {
+        "type": "Badge",
+        "props": {
+          "text": {
+            "$state": "/kind"
+          },
+          "color": "#E8A33D",
+          "variant": "outline",
+          "className": null
+        },
+        "visible": {
+          "$state": "/kind"
+        },
+        "children": []
+      },
+      "slot-badge": {
+        "type": "Badge",
+        "props": {
+          "text": {
+            "$state": "/slot"
+          },
+          "color": "#ff8a7e",
+          "variant": "outline",
+          "className": null
+        },
+        "visible": {
+          "$state": "/slot"
+        },
+        "children": []
+      },
+      "armor-flags": {
+        "type": "Collapsible",
+        "props": {
+          "title": "Armor Stat Flags",
+          "className": null,
+          "defaultOpen": false
+        },
+        "children": [
+          "armor-flags-grid"
+        ]
+      },
+      "effect-card": {
+        "type": "Card",
+        "props": {
+          "title": "Effect",
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#2b3a5c",
+          "description": null
+        },
+        "visible": {
+          "$state": "/effect"
+        },
+        "children": [
+          "effect-text"
+        ]
+      },
+      "effect-text": {
+        "type": "Markdown",
+        "props": {
+          "color": null,
+          "content": {
+            "$state": "/effect"
+          },
+          "className": null
+        },
+        "visible": {
+          "$state": "/effect"
+        },
+        "children": []
+      },
+      "shield-card": {
+        "type": "Card",
+        "props": {
+          "title": "Shield",
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#2b3a5c",
+          "description": null
+        },
+        "visible": {
+          "eq": "Shield",
+          "$state": "/kind"
+        },
+        "children": [
+          "shield-boost-grid"
+        ]
+      },
+      "weapon-card": {
+        "type": "Card",
+        "props": {
+          "title": "Weapon",
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#2b3a5c",
+          "description": null
+        },
+        "visible": {
+          "eq": "Weapon",
+          "$state": "/kind"
+        },
+        "children": [
+          "weapon-grid",
+          "armor-flags",
+          "weapon-boost-grid",
+          "tags-list"
+        ]
+      },
+      "weapon-grid": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 3,
+          "color": "#F8F8FC",
+          "items": [
+            [
+              "Damage",
+              {
+                "$state": "/damage"
+              }
+            ],
+            [
+              "Damage Type",
+              {
+                "$state": "/damageType"
+              }
+            ],
+            [
+              "Attack Stat",
+              {
+                "$state": "/stat"
+              }
+            ],
+            [
+              "Type",
+              {
+                "$state": "/weaponType"
+              }
+            ],
+            [
+              "Range",
+              {
+                "$state": "/range"
+              }
+            ],
+            [
+              "Defense Stat",
+              {
+                "$state": "/defenseStat"
+              }
+            ]
+          ],
+          "bgColor": "rgba(16,21,35,.72)",
+          "className": null
+        },
+        "children": []
+      },
+      "rarity-badge": {
+        "type": "Badge",
+        "props": {
+          "text": {
+            "$state": "/rarity"
+          },
+          "color": "#E8A33D",
+          "variant": "outline",
+          "className": null
+        },
+        "visible": {
+          "$state": "/rarity"
+        },
+        "children": []
+      },
+      "setting-badge": {
+        "type": "Badge",
+        "props": {
+          "text": {
+            "$state": "/setting"
+          },
+          "color": "#9CA3AF",
+          "variant": "outline",
+          "className": null
+        },
+        "visible": {
+          "$state": "/setting"
+        },
+        "children": []
+      },
+      "core-bonus-grid": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 4,
+          "color": "#F8F8FC",
+          "items": [
+            [
+              "Might",
+              {
+                "$state": "/mightIncrease"
+              }
+            ],
+            [
+              "Finesse",
+              {
+                "$state": "/finesseIncrease"
+              }
+            ],
+            [
+              "Wit",
+              {
+                "$state": "/witIncrease"
+              }
+            ],
+            [
+              "Health",
+              {
+                "$state": "/healthIncrease"
+              }
+            ],
+            [
+              "Mana",
+              {
+                "$state": "/manaIncrease"
+              }
+            ],
+            [
+              "Energy",
+              {
+                "$state": "/energyIncrease"
+              }
+            ],
+            [
+              "Stamina",
+              {
+                "$state": "/staminaIncrease"
+              }
+            ],
+            [
+              "Defense",
+              {
+                "$state": "/defenseIncrease"
+              }
+            ],
+            [
+              "Speed",
+              {
+                "$state": "/speedIncrease"
+              }
+            ],
+            [
+              "Initiative",
+              {
+                "$state": "/initiativeIncrease"
+              }
+            ],
+            [
+              "Actions",
+              {
+                "$state": "/actionsIncrease"
+              }
+            ]
+          ],
+          "bgColor": "rgba(16,21,35,.72)",
+          "className": null
+        },
+        "children": []
+      },
+      "armor-flags-grid": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 3,
+          "color": "#F8F8FC",
+          "items": [
+            [
+              "Defense uses Might",
+              {
+                "$state": "/armorStatMight"
+              }
+            ],
+            [
+              "Defense uses Wit",
+              {
+                "$state": "/armorStatWit"
+              }
+            ],
+            [
+              "Defense uses Finesse",
+              {
+                "$state": "/armorStatFinesse"
+              }
+            ]
+          ],
+          "bgColor": "rgba(16,21,35,.72)",
+          "className": null
+        },
+        "children": []
+      },
+      "description-card": {
+        "type": "Card",
+        "props": {
+          "title": "Description",
+          "bgColor": "rgba(16,21,35,.72)",
+          "rounded": "xl",
+          "centered": false,
+          "maxWidth": "full",
+          "className": "p-5 border",
+          "borderColor": "#E8A33D",
+          "description": null
+        },
+        "children": [
+          "description-text"
+        ]
+      },
+      "description-text": {
+        "type": "Markdown",
+        "props": {
+          "color": null,
+          "content": {
+            "$state": "/description"
+          },
+          "className": null
+        },
+        "visible": {
+          "$state": "/description"
+        },
+        "children": []
+      },
+      "skill-bonus-grid": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 4,
+          "color": "#F8F8FC",
+          "items": [
+            [
+              "Exertion",
+              {
+                "$state": "/exertionIncrease"
+              }
+            ],
+            [
+              "Endurance",
+              {
+                "$state": "/enduranceIncrease"
+              }
+            ],
+            [
+              "Mobility",
+              {
+                "$state": "/mobilityIncrease"
+              }
+            ],
+            [
+              "Stealth",
+              {
+                "$state": "/stealthIncrease"
+              }
+            ],
+            [
+              "Precision",
+              {
+                "$state": "/precisionIncrease"
+              }
+            ],
+            [
+              "Awareness",
+              {
+                "$state": "/awarenessIncrease"
+              }
+            ],
+            [
+              "Knowledge",
+              {
+                "$state": "/knowledgeIncrease"
+              }
+            ],
+            [
+              "Influence",
+              {
+                "$state": "/influenceIncrease"
+              }
+            ],
+            [
+              "Lie",
+              {
+                "$state": "/lieIncrease"
+              }
+            ],
+            [
+              "Persuade",
+              {
+                "$state": "/persuadeIncrease"
+              }
+            ],
+            [
+              "Intimidate",
+              {
+                "$state": "/intimidateIncrease"
+              }
+            ],
+            [
+              "Resolve",
+              {
+                "$state": "/resolveIncrease"
+              }
+            ],
+            [
+              "Might Save",
+              {
+                "$state": "/mightSaveIncrease"
+              }
+            ],
+            [
+              "Finesse Save",
+              {
+                "$state": "/finesseSaveIncrease"
+              }
+            ],
+            [
+              "Wit Save",
+              {
+                "$state": "/witSaveIncrease"
+              }
+            ]
+          ],
+          "bgColor": "rgba(16,21,35,.72)",
+          "className": null
+        },
+        "children": []
+      },
+      "bonus-collapsible": {
+        "type": "Collapsible",
+        "props": {
+          "title": "Stat Bonuses While Equipped",
+          "className": null,
+          "defaultOpen": false
+        },
+        "children": [
+          "core-bonus-grid",
+          "skill-bonus-grid"
+        ]
+      },
+      "shield-boost-grid": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 4,
+          "color": "#F8F8FC",
+          "items": [
+            [
+              "Defense",
+              {
+                "$state": "/defenseIncrease"
+              }
+            ],
+            [
+              "Magic Melee",
+              {
+                "$state": "/manaFeatDamageBonusMelee"
+              }
+            ],
+            [
+              "Magic Ranged",
+              {
+                "$state": "/manaFeatDamageBonusRanged"
+              }
+            ],
+            [
+              "Tech Melee",
+              {
+                "$state": "/energyFeatDamageBonusMelee"
+              }
+            ],
+            [
+              "Tech Ranged",
+              {
+                "$state": "/energyFeatDamageBonusRanged"
+              }
+            ],
+            [
+              "Physical Melee",
+              {
+                "$state": "/staminaFeatDamageBonusMelee"
+              }
+            ],
+            [
+              "Physical Ranged",
+              {
+                "$state": "/staminaFeatDamageBonusRanged"
+              }
+            ]
+          ],
+          "bgColor": "rgba(16,21,35,.72)",
+          "className": null
+        },
+        "children": []
+      },
+      "weapon-boost-grid": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 3,
+          "color": "#F8F8FC",
+          "items": [
+            [
+              "Magic Melee",
+              {
+                "$state": "/manaFeatDamageBonusMelee"
+              }
+            ],
+            [
+              "Magic Ranged",
+              {
+                "$state": "/manaFeatDamageBonusRanged"
+              }
+            ],
+            [
+              "Tech Melee",
+              {
+                "$state": "/energyFeatDamageBonusMelee"
+              }
+            ],
+            [
+              "Tech Ranged",
+              {
+                "$state": "/energyFeatDamageBonusRanged"
+              }
+            ],
+            [
+              "Physical Melee",
+              {
+                "$state": "/staminaFeatDamageBonusMelee"
+              }
+            ],
+            [
+              "Physical Ranged",
+              {
+                "$state": "/staminaFeatDamageBonusRanged"
+              }
+            ]
+          ],
+          "bgColor": "rgba(16,21,35,.72)",
+          "className": null
+        },
+        "children": []
+      }
+    }
+  },
+  "imageStyleInstructions": "Fantasy digital art, lineless, bold flat shapes, high contrast. Object render: the object itself dead-center on a solid near-black background, product-shot framing, dimensional form and real material detail, not a symbol or emblem, no hands, nothing else in frame. Palette, these exact colors only: flat #0F1115 near-black ground, lit by #6366F1 indigo with #4C4A9E deep-indigo shadows and cool desaturated mid-tones, plus one warm #E8A33D amber rim light along a single edge covering no more than 10% of the frame. No fourth hue, no glow, no gradient washes.",
+  "showCoverImage": true,
+  "creationFlow": null
+}

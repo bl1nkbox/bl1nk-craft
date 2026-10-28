@@ -1,0 +1,47 @@
+{
+  "$craft": {
+    "referenceId": "019f006e-38f6-7914-b95e-bc017549078b"
+  },
+  "name": "Grapple Reel",
+  "tags": [
+    "combat",
+    "melee"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/ed6b9e83-8d01-4d8b-8f2c-d55fa8cf762f",
+    "generation": {
+      "prompt": "A flat vector icon of a stylized mechanical grappling hook and a coiled rope, depicted as a singular bold symbol. The design features clean, sharp geometric lines representing a metal claw and a tight spiral of cable, symbolizing restraint and tension. Centered composition on a near-black background. Two-tone palette: solid indigo-violet symbol on a near-black background, flat color only, no glow, no gradients. No text, no labels, no watermarks. Anime digital art, lineless, bold flat shapes, high contrast.",
+      "status": "success",
+      "finishedAt": "2026-08-20T18:59:56.437Z"
+    }
+  },
+  "range": "15 ft",
+  "effect": "Spend 1 Stamina and make a Finesse attack against one creature within 15 ft. On a hit, Might Save or Restrained until the end of your next turn.",
+  "xpCost": 8,
+  "featRange": "Ranged",
+  "upgradesTo": [
+    {
+      "slug": "anchor-lock",
+      "referenceId": "019f006e-4a6e-7b78-9773-342faf9f101e",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "description": "Temporary restraint with a save.",
+  "witIncrease": 0,
+  "manaIncrease": 0,
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "mightIncrease": 0,
+  "prerequisites": [
+    {
+      "slug": "hook-line",
+      "referenceId": "019f006e-2e03-7d04-b0bf-24cd7c8a9183",
+      "fileTypeSlug": "stamina-feat"
+    }
+  ],
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "finesseIncrease": 0,
+  "staminaIncrease": 0,
+  "resourceCategory": "Stamina"
+}

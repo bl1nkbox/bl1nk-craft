@@ -1,0 +1,24 @@
+{
+  "$craft": {
+    "referenceId": "019edd55-6a44-71b4-b387-03728a984935"
+  },
+  "name": "Poisoned Field",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/3b3e9312-dae7-4904-be17-0254df4cb2b5/images/944dbd59-3fee-4553-8480-38c8a61b03e7",
+    "generation": {
+      "prompt": "A stylized graphic symbol representing a \"Poisoned Field,\" featuring a single, jagged toxic droplet or a biohazard-inspired crest radiating sharp, caustic energy waves that shatter outward. The symbol is centered within a distressed, olive-green square border. Below the symbol, a bold Roman numeral \"X\" is centered. The entire composition is set against a solid, void-black background. Bold graphic anime, simplified shapes, no contour lines, poster-like composition, high contrast shadow blocks, minimal rendering, graphic cel-shaded anime. Color palette: denim blue, asphalt gray, warm off-white tones, red, olive green, tan beige, dark brown shadows. No glossy skin, no plastic texture, no over-airbrushed rendering, no generic AI anime face, no hyper-detailed pores, no over-rendered eyes, no 3D render look, no cluttered UI elements, no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-07-10T19:10:34.291Z"
+    }
+  },
+  "range": "30 ft",
+  "effect": "Might Save or Poisoned until the end of its next turn, 30 ft range.",
+  "xpCost": 4,
+  "featRange": "Ranged",
+  "upgradesTo": [],
+  "description": "Poisoned Field: an Energy-powered feat. Might Save or Poisoned until the end of its next turn, 30 ft range. Costs 1 Energy per use.",
+  "resourceCost": 1,
+  "actionEconomy": "1 Action",
+  "prerequisites": [],
+  "resourceCategory": "Energy"
+}

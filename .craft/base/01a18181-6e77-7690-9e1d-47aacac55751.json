@@ -1,0 +1,50 @@
+{
+  "name": "Envoy",
+  "genre": "Sci-Fi",
+  "rarity": "Uncommon",
+  "playsLike": "You are the one who talks to aliens first. You learn their language fast and you know how to keep a meeting from turning into a war.\n\nStarting feats, pick two: Xeno Tongue, First Contact or Treaty Voice.\n\nThis archetype uses the Wit Training branch.",
+  "description": "Envoys speak for governments, companies and colonies when they meet strangers. A good envoy can end a war or start a trade route with a single conversation.",
+  "lieIncrease": 0,
+  "witIncrease": 1,
+  "manaIncrease": 0,
+  "starterFeats": [
+    {
+      "slug": "xeno-tongue",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-85d25af7e255",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "first-contact",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-7feb547ed8de",
+      "fileTypeSlug": "general-feat"
+    },
+    {
+      "slug": "treaty-voice",
+      "referenceId": "01a0dcf4-8db3-70e6-abd5-82309a228424",
+      "fileTypeSlug": "general-feat"
+    }
+  ],
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "archetypeBonus": "+1 Wit, +10 Energy, +1 Awareness, +2 Knowledge, +1 Influence",
+  "energyIncrease": 10,
+  "healthIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "exertionIncrease": 0,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 1,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 1,
+  "knowledgeIncrease": 2,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0
+}

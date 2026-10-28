@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "150678fa-9761-4714-ae35-724a267ddd6c"
+  },
+  "cost": 150,
+  "kind": "Carried",
+  "name": "Grip Core",
+  "slot": "Carried",
+  "stat": "Might",
+  "tags": [
+    "carried",
+    "gear"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/59742007-c60a-40e4-886a-6339e753fa3c/images/7be25e65-9006-4c8a-81aa-d0852fa6977e",
+    "generation": {
+      "prompt": "Anime digital art, product-shot render of a \"Grip Core\" sci-fi gauntlet attachment, centered on a plain black background. The device is a rugged mechanical exoskeleton clamp designed to fit over the knuckles, featuring matte industrial plating and thick, textured black rubberized grip pads. A glowing red energy cell is seated prominently in the back of the device, partially slid out from its side housing to reveal a luminous, high-tech core. Clean dark ink linework, bold flat color blocks, high contrast cel shading. Dimensional form with sharp metallic edges and industrial wear, isolated against the void.",
+      "status": "success",
+      "finishedAt": "2026-09-17T17:32:24.987Z"
+    }
+  },
+  "range": "",
+  "damage": 0,
+  "effect": "While equipped: +1 Exertion.",
+  "rarity": "Uncommon",
+  "setting": "Sci-Fi",
+  "costUnit": {
+    "slug": "credits",
+    "referenceId": "01a022d5-5bc6-7231-8d0c-c07b96caf879",
+    "fileTypeSlug": "currency"
+  },
+  "damageType": "",
+  "weaponType": "Melee",
+  "defenseStat": "Finesse",
+  "description": "Gauntlet attachment with rubberised grip pads and a red energy cell seated in the back. It clamps over the knuckles and the cell slides out from the side.",
+  "lieIncrease": 0,
+  "witIncrease": 0,
+  "armorStatWit": false,
+  "manaIncrease": 0,
+  "mightIncrease": 0,
+  "speedIncrease": 0,
+  "armorStatMight": false,
+  "energyIncrease": 0,
+  "healthIncrease": 0,
+  "actionsIncrease": 0,
+  "defenseIncrease": 0,
+  "finesseIncrease": 0,
+  "resolveIncrease": 0,
+  "staminaIncrease": 0,
+  "stealthIncrease": 0,
+  "witSaveIncrease": 0,
+  "armorStatFinesse": false,
+  "exertionIncrease": 1,
+  "mobilityIncrease": 0,
+  "persuadeIncrease": 0,
+  "awarenessIncrease": 0,
+  "enduranceIncrease": 0,
+  "influenceIncrease": 0,
+  "knowledgeIncrease": 0,
+  "mightSaveIncrease": 0,
+  "precisionIncrease": 0,
+  "initiativeIncrease": 0,
+  "intimidateIncrease": 0,
+  "finesseSaveIncrease": 0,
+  "manaFeatDamageBonusMelee": 0,
+  "manaFeatDamageBonusRanged": 0,
+  "energyFeatDamageBonusMelee": 0,
+  "energyFeatDamageBonusRanged": 0,
+  "staminaFeatDamageBonusMelee": 0,
+  "staminaFeatDamageBonusRanged": 0
+}
