@@ -1,52 +1,30 @@
 ---
 name: craft-designing-layouts
-description: "Read this BEFORE creating, editing, or auditing the layout field of any .craft/file-types/<slug>.json — \"audit my layout\", \"improve this sheet\" — covers the layout spec format, every available component with its exact props and enum values, $state data binding, visibility conditions, repeat + editPath editable trackers, the layout audit workflow, and how to push layout changes safely."
+description: "อ่านสิ่งนี้ก่อนสร้าง แก้ไข หรือตรวจสอบฟิลด์ layout ในไฟล์ .craft/file-types/<slug>.json — เช่น “ตรวจสอบ layout ของฉัน” หรือ “ปรับปรุงชีตนี้” — ครอบคลุมรูปแบบสเปก layout, คอมโพเนนต์ทั้งหมดที่ใช้ได้พร้อม props และค่า enum ที่ถูกต้อง, การผูกข้อมูลด้วย $state, เงื่อนไขการแสดงผล, repeat + editPath สำหรับตัวติดตามที่แก้ไขได้, ขั้นตอนตรวจสอบ layout และวิธี push การเปลี่ยนแปลง layout อย่างปลอดภัย"
 ---
 
-# Designing File Type Layouts (workspace)
+# การออกแบบ Layout ของประเภทไฟล์ (workspace)
 
-## Overview
+## ภาพรวม
 
-Layouts are JSON specs stored on file types that control how files render on
-their detail view in the Craft app. A type with a `layout` renders through
-the json-render component system; `"layout": null` falls back to a plain
-field-by-field display.
+Layout คือสเปก JSON ที่จัดเก็บไว้บนประเภทไฟล์ และใช้ควบคุมวิธีแสดงผลไฟล์ในหน้ารายละเอียดของแอป Craft ประเภทที่มี `layout` จะแสดงผลผ่านระบบคอมโพเนนต์ json-render ส่วน `"layout": null` จะกลับไปใช้การแสดงผลแบบเรียบง่าย โดยแสดงฟิลด์ทีละรายการ
 
-The schema is the durable meaning and writable state of a file; the layout is
-the player-facing lens on that state. Layouts are one of the surfaces that give
-Craft its visual-novel-like presentation, so design them around what a player
-needs to recognize, decide, and change—not around dumping every stored field
-onto the screen. Keep rules and state in schemas/files; never encode game logic
-only in visual arrangement.
+สคีมาคือความหมายที่คงทนและสถานะที่เขียนแก้ไขได้ของไฟล์ ส่วน layout คือมุมมองของผู้เล่นที่มีต่อสถานะนั้น Layout เป็นหนึ่งในส่วนที่ทำให้ Craft มีรูปแบบการนำเสนอคล้ายนิยายภาพ ดังนั้นให้ออกแบบโดยคำนึงถึงสิ่งที่ผู้เล่นต้องสังเกต ตัดสินใจ และเปลี่ยนแปลง — ไม่ใช่เพียงนำทุกฟิลด์ที่จัดเก็บไว้มาวางบนหน้าจอ เก็บกฎและสถานะไว้ในสคีมา/ไฟล์ อย่าเข้ารหัสตรรกะของเกมไว้เฉพาะในการจัดวางภาพ
 
-In the workspace, the layout lives in the `layout` field of
-`.craft/file-types/<slug>.json`. The edit loop:
+ใน workspace นั้น layout อยู่ในฟิลด์ `layout` ของ `.craft/file-types/<slug>.json` ขั้นตอนการแก้ไขมีดังนี้:
 
-1. Read the type file — the `schema` tells you every bindable field.
-2. Edit `layout` in the same file.
-3. `craft push --include-types` — layout-only changes skip the
-   schema-vs-existing-files validation, so iterating on a layout is always
-   safe and fast.
-4. View the result on a file of that type in the Craft app; `craft pull`
-   brings back any layout edits made in the app.
+1. อ่านไฟล์ประเภท — `schema` จะบอกฟิลด์ทั้งหมดที่นำมา bind ได้
+2. แก้ไข `layout` ในไฟล์เดียวกัน
+3. เรียก `craft push --include-types` — การเปลี่ยนเฉพาะ layout จะข้ามการตรวจสอบ schema เทียบกับไฟล์ที่มีอยู่ ดังนั้นการปรับ layout จึงปลอดภัยและรวดเร็วเสมอ
+4. เปิดไฟล์ประเภทนั้นในแอป Craft เพื่อดูผลลัพธ์ ส่วน `craft pull` จะดึงการแก้ไข layout ที่ทำในแอปกลับมา
 
-**There is no safety net on this path.** Unlike the in-app assistant, pushes
-from the workspace do NOT validate layouts against the component catalog: a
-misspelled component name, a wrong prop, or an invalid enum value is stored
-as-is and silently renders wrong or not at all. Copy component names, props,
-and enum values EXACTLY from the tables below.
+**ขั้นตอนนี้ไม่มีระบบป้องกันความผิดพลาด** ต่างจากผู้ช่วยในแอป การ push จาก workspace **จะไม่** ตรวจสอบ layout เทียบกับแค็ตตาล็อกคอมโพเนนต์ ชื่อคอมโพเนนต์ที่สะกดผิด, prop ที่ไม่ถูกต้อง หรือค่า enum ที่ใช้ไม่ได้ จะถูกบันทึกไว้ตามนั้น และแสดงผลผิดหรือไม่แสดงผลเลยโดยไม่มีคำเตือน ให้คัดลอกชื่อคอมโพเนนต์, props และค่า enum จากตารางด้านล่างให้ **ตรงทุกประการ**
 
-The layout field is authoritative: whatever is in the file is what the type
-gets — nothing is auto-generated on push. (Only in-app schema edits
-auto-generate default layouts.) So when a type deserves more than the plain
-default display, write the layout by hand — that is the point of this
-document. Before designing, also skim the other `.craft/file-types/*.json`
-in the workspace: matching the project's existing layout style beats
-inventing a new one.
+ฟิลด์ `layout` เป็นแหล่งข้อมูลหลัก: ไม่ว่าในไฟล์จะระบุอะไร ประเภทไฟล์ก็จะใช้ตามนั้น — ไม่มีการสร้างอะไรให้อัตโนมัติเมื่อ push (มีเพียงการแก้ไขสคีมาภายในแอปเท่านั้นที่สร้าง layout เริ่มต้นให้อัตโนมัติ) ดังนั้นเมื่อประเภทไฟล์ควรมีมากกว่าการแสดงผลเริ่มต้นแบบเรียบง่าย ให้เขียน layout เอง — นั่นคือจุดประสงค์ของเอกสารนี้ ก่อนออกแบบ ควรอ่านไฟล์ `.craft/file-types/*.json` อื่น ๆ ใน workspace คร่าว ๆ ด้วย การใช้สไตล์ layout เดิมของโปรเจกต์มักดีกว่าคิดรูปแบบใหม่ขึ้นมา
 
-## Layout spec format
+## รูปแบบสเปก Layout
 
-A flat map of elements plus a root pointer:
+เป็นแผนผังองค์ประกอบแบบแบน พร้อมตัวระบุองค์ประกอบราก:
 
 ```json
 {
@@ -79,23 +57,18 @@ A flat map of elements plus a root pointer:
 }
 ```
 
-**Structural rules (violations break rendering):**
+**กฎด้านโครงสร้าง (หากฝ่าฝืน การแสดงผลจะเสียหาย):**
 
-- `root` — string key pointing at the root element.
-- `elements` — flat map of element-key → element. No nesting; hierarchy is
-  expressed only through `children`.
-- Each element: `type` (component name), `props` (object), `children`
-  (array of element keys). Optional `visible` (condition, below).
-- Every element MUST have a `"props": {}` key, even when empty.
-- Every key in `children` MUST exist in `elements` — a missing child is
-  invisible UI with no error.
-- Enum props must use the EXACT listed values. `aspectRatio` is
-  `"ultrawide"`/`"ultratall"`, never `"ultra-wide"`/`"ultra-tall"`.
+- `root` — คีย์สตริงที่ชี้ไปยังองค์ประกอบราก
+- `elements` — แผนผังแบบแบนจากคีย์องค์ประกอบไปยังองค์ประกอบ ห้ามซ้อนองค์ประกอบไว้ภายในกัน ลำดับชั้นระบุผ่าน `children` เท่านั้น
+- แต่ละองค์ประกอบมี `type` (ชื่อคอมโพเนนต์), `props` (ออบเจ็กต์), `children` (อาร์เรย์ของคีย์องค์ประกอบ) และอาจมี `visible` (เงื่อนไข อธิบายด้านล่าง)
+- ทุกองค์ประกอบ **ต้อง** มีคีย์ `"props": {}` แม้จะไม่มี prop ก็ตาม
+- ทุกคีย์ใน `children` **ต้อง** มีอยู่ใน `elements` หากไม่มี child ที่อ้างถึง UI ส่วนนั้นจะไม่แสดง โดยไม่มีข้อความผิดพลาด
+- prop แบบ enum ต้องใช้ค่าที่ระบุไว้ **ตรงทุกประการ** `aspectRatio` ใช้ `"ultrawide"`/`"ultratall"` ไม่ใช่ `"ultra-wide"`/`"ultra-tall"`
 
-## Data binding
+## การผูกข้อมูล
 
-File content fields are the state. Bind with `{ "$state": "/fieldName" }`
-anywhere a prop takes a value:
+ฟิลด์เนื้อหาของไฟล์คือสถานะ ใช้ `{ "$state": "/fieldName" }` เพื่อ bind ค่าในตำแหน่งใดก็ตามที่ prop รับค่า:
 
 ```json
 { "text": { "$state": "/name" } }
@@ -103,26 +76,21 @@ anywhere a prop takes a value:
 { "items": { "$state": "/inventory" } }
 ```
 
-Nested fields: `{ "$state": "/stats/strength" }` resolves
-`content.stats.strength`.
+สำหรับฟิลด์ซ้อนกัน `{ "$state": "/stats/strength" }` จะอ่านค่า
+`content.stats.strength`
 
-Available paths come from the type's schema fields, plus these
-platform-provided aliases:
+พาธที่ใช้ได้มาจากฟิลด์ในสคีมาของประเภทไฟล์ รวมถึงชื่อเรียกแทนที่แพลตฟอร์มกำหนดให้ดังต่อไปนี้:
 
-- `/title` — mirrors `/name` (both work)
-- `/description` — the file's description
-- `/image` — the file's primary ImageObject (Image/ImageHeader components
-  resolve `.url`, focal point, and generation state automatically)
-- `/createdAt`, `/updatedAt` — timestamps
-- `/_<fieldName>Entries` — for every object field, `Object.entries(field)`
-  as `[key, value]` pairs; handy for `StatGrid`/`Table` when the object's
-  keys are dynamic
-- Expression (computed) fields are evaluated into state — bind them like
-  any other field.
+- `/title` — ใช้ค่าเดียวกับ `/name` (ใช้ได้ทั้งสองแบบ)
+- `/description` — คำอธิบายของไฟล์
+- `/image` — ImageObject หลักของไฟล์ (คอมโพเนนต์ Image/ImageHeader จะจัดการ `.url`, จุดโฟกัส และสถานะการสร้างภาพให้อัตโนมัติ)
+- `/createdAt`, `/updatedAt` — เวลาที่สร้างและแก้ไข
+- `/_<fieldName>Entries` — สำหรับทุกฟิลด์ชนิด object จะได้ค่า `Object.entries(field)` ในรูปคู่ `[key, value]` ใช้ได้สะดวกกับ `StatGrid`/`Table` เมื่อคีย์ในออบเจ็กต์เปลี่ยนแปลงได้
+- ฟิลด์แบบ expression (ค่าคำนวณ) จะถูกคำนวณลงใน state — bind ได้เหมือนฟิลด์อื่น ๆ
 
-## Visibility conditions
+## เงื่อนไขการแสดงผล
 
-Show/hide elements with `visible` on the element:
+ใช้ `visible` บนองค์ประกอบเพื่อแสดงหรือซ่อนองค์ประกอบ:
 
 ```json
 {
@@ -133,32 +101,21 @@ Show/hide elements with `visible` on the element:
 }
 ```
 
-Condition grammar:
+รูปแบบเงื่อนไข:
 
-- Truthy: `{ "$state": "/field" }`
-- Negation: `{ "$state": "/field", "not": true }` (any condition may add
-  `"not": true`)
-- Equality: `{ "$state": "/field", "eq": "value" }` /
-  `{ "$state": "/field", "neq": "value" }`
-- Numeric: `{ "$state": "/field", "gt": 5 }` — also `gte`, `lt`, `lte`
-- One comparison operator per condition — never combine `eq` with `gt` etc.
-- AND: `{ "$and": [cond, cond] }` (or a bare array `[cond, cond]`)
+- ตรวจว่าเป็นค่าจริง (Truthy): `{ "$state": "/field" }`
+- ปฏิเสธค่า: `{ "$state": "/field", "not": true }` (เพิ่ม `"not": true` ให้เงื่อนไขใดก็ได้)
+- เท่ากับ: `{ "$state": "/field", "eq": "value" }` / `{ "$state": "/field", "neq": "value" }`
+- เปรียบเทียบตัวเลข: `{ "$state": "/field", "gt": 5 }` — ใช้ `gte`, `lt`, `lte` ได้เช่นกัน
+- ในแต่ละเงื่อนไขใช้ตัวดำเนินการเปรียบเทียบได้เพียงหนึ่งตัว — ห้ามใช้ `eq` ร่วมกับ `gt` เป็นต้น
+- AND: `{ "$and": [cond, cond] }` (หรือใช้อาร์เรย์เปล่า ๆ `[cond, cond]`)
 - OR: `{ "$or": [cond, cond] }`
 
-One nuance for the bare truthy form: when the truthy path is a field the
-element (or its subtree) itself displays — like the Image example above —
-the editor keeps the element rendered so the empty field stays editable
-in place, and the component shows its own empty state instead. A truthy
-gate on a field the subtree does NOT display (e.g. a boolean
-`{ "$state": "/offersGear" }` hiding a gear section that displays
-`/gear`) hides the element everywhere, as do all conditions with
-comparison operators. Use that cross-field form for optional sections a
-toggle controls.
+ข้อควรทราบสำหรับรูปแบบตรวจค่า truthy เปล่า ๆ: เมื่อพาธ truthy เป็นฟิลด์ที่องค์ประกอบนั้น (หรือ subtree ของมัน) แสดงอยู่ด้วย — เช่นตัวอย่าง Image ด้านบน — ตัวแก้ไขจะคงองค์ประกอบไว้ เพื่อให้ฟิลด์ว่างยังแก้ไขได้ ณ ตำแหน่งเดิม และคอมโพเนนต์จะแสดงสถานะว่างของตัวเองแทน ส่วนเงื่อนไข truthy ที่ตรวจฟิลด์ซึ่ง subtree **ไม่ได้** แสดง (เช่น `{ "$state": "/offersGear" }` ซึ่งใช้ซ่อนส่วนอุปกรณ์ที่แสดง `/gear`) จะซ่อนองค์ประกอบทุกกรณี เช่นเดียวกับเงื่อนไขทั้งหมดที่มีตัวดำเนินการเปรียบเทียบ ใช้รูปแบบอ้างอิงข้ามฟิลด์นี้กับส่วนเสริมที่ถูกควบคุมด้วยสวิตช์
 
-## Repeating over arrays
+## การแสดงซ้ำตามอาร์เรย์
 
-Any element can render its children once per item of an array field with
-`repeat`:
+องค์ประกอบใดก็ได้สามารถแสดง children ซ้ำหนึ่งครั้งต่อสมาชิกแต่ละรายการในฟิลด์อาร์เรย์ โดยใช้ `repeat`:
 
 ```json
 {
@@ -180,23 +137,11 @@ Any element can render its children once per item of an array field with
 }
 ```
 
-Inside a repeat scope, bind props with `{ "$item": "field" }` (a field on
-the current item) or `{ "$item": "" }` (the whole item); `visible`
-supports `$item`/`$index` conditions per row. `key` names an item field
-with a stable unique value. `repeat.statePath` is absolute — nested repeats
-are not supported. Inline edits on `$item`-bound props save back to that
-item's row in the array. Prefer ONE array field plus `repeat` over unrolled
-per-item fields.
+ภายในขอบเขตของ repeat ให้ bind props ด้วย `{ "$item": "field" }` (ฟิลด์ของรายการปัจจุบัน) หรือ `{ "$item": "" }` (รายการปัจจุบันทั้งหมด) ส่วน `visible` รองรับเงื่อนไขที่ใช้ `$item`/`$index` สำหรับแต่ละแถว `key` ระบุชื่อฟิลด์ของรายการที่มีค่าไม่ซ้ำกันและคงที่ ส่วน `repeat.statePath` เป็นพาธสัมบูรณ์ — ไม่รองรับ repeat ซ้อนกัน การแก้ไขค่าแบบ inline บน props ที่ bind ด้วย `$item` จะบันทึกกลับไปยังแถวนั้นในอาร์เรย์ ควรใช้ฟิลด์อาร์เรย์ **หนึ่งฟิลด์** ร่วมกับ `repeat` แทนการแยกเขียนฟิลด์สำหรับแต่ละรายการ
 
-### Editable trackers over computed arrays (editPath)
+### ตัวติดตามที่แก้ไขได้ซึ่งอิงกับอาร์เรย์คำนวณ (editPath)
 
-This is THE recommended pattern for class resources
-(rage, ki, spell slots): definitions and maximums live on the referenced
-class file, current values in a stored map field on this file, and a
-computed `resources` array zips them (the computed-resource-array idiom in
-the references-and-computed-fields instruction). Computed values are read-only, so
-a control repeating over the computed array cannot save back to its rows —
-`props.editPath` redirects where the editable prop writes:
+นี่คือรูปแบบที่ **แนะนำให้ใช้** สำหรับทรัพยากรของคลาส (เช่น rage, ki และช่องเวท): คำจำกัดความและค่าสูงสุดอยู่ในไฟล์คลาสที่อ้างอิง ส่วนค่าปัจจุบันอยู่ในฟิลด์ map ที่จัดเก็บไว้ในไฟล์นี้ และอาร์เรย์ `resources` ที่คำนวณขึ้นจะนำข้อมูลเหล่านั้นมาจับคู่กัน (ดูรูปแบบ computed-resource-array ในคำแนะนำเรื่อง references-and-computed-fields) ค่าที่คำนวณได้เป็นแบบอ่านอย่างเดียว ดังนั้นคอนโทรลที่แสดงซ้ำบนอาร์เรย์ที่คำนวณจะบันทึกกลับไปยังแถวของอาร์เรย์นั้นไม่ได้ — `props.editPath` จะเปลี่ยนปลายทางที่ prop ซึ่งแก้ไขได้เขียนค่าไป:
 
 ```json
 {
@@ -219,122 +164,85 @@ a control repeating over the computed array cannot save back to its rows —
 }
 ```
 
-`editPath` maps an editable prop name to an absolute state-path template.
-The control still displays the bound (possibly computed) value; edits save
-to the resolved template path instead. `{key}` placeholders read that
-field from the current repeat item, so each computed row must carry a
-stable slug field matching the stored map's keys — the backing store is a
-stored map field keyed by stable slugs (`resourceState` above, an object
-with `additionalProperties`), never by row index or display name.
+`editPath` จับคู่ชื่อ prop ที่แก้ไขได้กับแม่แบบพาธ state แบบสัมบูรณ์ คอนโทรลยังคงแสดงค่าที่ bind ไว้ (ซึ่งอาจเป็นค่าคำนวณ) แต่การแก้ไขจะถูกบันทึกไปยังพาธแม่แบบที่ resolve แล้ว placeholder `{key}` จะอ่านค่าฟิลด์นั้นจากรายการ repeat ปัจจุบัน ดังนั้นแต่ละแถวที่คำนวณขึ้นมาต้องมีฟิลด์ slug ที่คงที่และตรงกับคีย์ใน map ที่จัดเก็บ ค่าเก็บข้อมูลต้นทางต้องเป็นฟิลด์ map ที่จัดเก็บไว้และใช้ slug คงที่เป็นคีย์ (`resourceState` ในตัวอย่างด้านบน ซึ่งเป็นออบเจ็กต์ที่มี `additionalProperties`) ห้ามใช้ดัชนีแถวหรือชื่อที่แสดงเป็นคีย์
 
-Rules:
+กฎ:
 
-- Templates are absolute state paths; `{placeholders}` must be identifier
-  names. The app rejects malformed templates when a layout is saved there,
-  but `craft push` does NOT validate them — copy the shape exactly.
-- Templates with placeholders only resolve inside a `repeat`;
-  placeholder-less templates work anywhere. Placeholder values must be
-  non-empty strings or finite numbers on the repeat item. When resolution
-  fails, the control renders read-only instead of writing somewhere wrong.
-- The resolved target must be a genuinely STORED field — a target on or
-  under a computed (expression) field is refused and the control
-  stays read-only.
-- The target need not pre-exist in stored content; missing parents are
-  created on the first save (`{ "rage": { "current": 2 } }` appears when
-  the player first clicks).
-- Supported on the editable props of `Dots`, `Stepper`, `Progress`,
-  `TrackBoxes`, `Clock`, `Toggle`, and `Text`.
+- แม่แบบต้องเป็นพาธ state แบบสัมบูรณ์ ส่วน `{placeholders}` ต้องเป็นชื่อ identifier แอปจะปฏิเสธแม่แบบที่มีรูปแบบผิดเมื่อบันทึก layout ในแอป แต่ `craft push` **ไม่** ตรวจสอบ ให้คัดลอกรูปแบบตามตัวอย่างให้ตรงทุกประการ
+- แม่แบบที่มี placeholder จะ resolve ได้เฉพาะภายใน `repeat` เท่านั้น ส่วนแม่แบบที่ไม่มี placeholder ใช้ได้ทุกที่ ค่า placeholder ต้องเป็นสตริงที่ไม่ว่างหรือตัวเลขจำกัด (finite number) ในรายการ repeat หาก resolve ไม่สำเร็จ คอนโทรลจะแสดงเป็นแบบอ่านอย่างเดียว แทนการเขียนค่าผิดตำแหน่ง
+- เป้าหมายที่ resolve แล้วต้องเป็นฟิลด์ที่ **จัดเก็บไว้จริง** — หากเป้าหมายอยู่บนหรือลงไปใต้ฟิลด์คำนวณ (expression) ระบบจะปฏิเสธ และคอนโทรลจะคงเป็นแบบอ่านอย่างเดียว
+- เป้าหมายไม่จำเป็นต้องมีอยู่ก่อนในเนื้อหาที่จัดเก็บไว้ parent ที่ยังไม่มีจะถูกสร้างเมื่อบันทึกครั้งแรก (เมื่อผู้เล่นคลิกครั้งแรก จะมีค่า `{ "rage": { "current": 2 }` ปรากฏขึ้น)
+- รองรับกับ props ที่แก้ไขได้ของ `Dots`, `Stepper`, `Progress`, `TrackBoxes`, `Clock`, `Toggle` และ `Text`
 
-Footguns:
+ข้อควรระวัง:
 
-- **Always pair editPath with a binding that re-derives from the written
-  path.** editPath makes the prop editable even when the display value is a
-  literal or an unrelated binding — the save works but the display never
-  reflects it. The computed array must read the same stored path back
-  (`current: $self.resourceState?.[r.key]?.current ?? 0`).
-- **Digit-only resolved segments act as array indexes** —
-  `/resourceState/3/current` writes into an array, not an object key. Use
-  non-numeric keys (`rage`, `slots-1`) for map-style storage.
+- **ใช้ editPath คู่กับ binding ที่คำนวณค่ากลับมาจากพาธที่เขียนเสมอ** `editPath` ทำให้ prop แก้ไขได้ แม้ค่าที่แสดงจะเป็นค่าคงที่หรือ bind กับฟิลด์อื่น การบันทึกจะสำเร็จ แต่ค่าที่แสดงจะไม่เปลี่ยนตาม อาร์เรย์คำนวณต้องอ่านค่าจากพาธที่จัดเก็บเดียวกันกลับมา (`current: $self.resourceState?.[r.key]?.current ?? 0`)
+- **เซกเมนต์ที่มีแต่ตัวเลขจะถูกตีความเป็นดัชนีอาร์เรย์** — `/resourceState/3/current` จะเขียนลงในอาร์เรย์ ไม่ใช่คีย์ของออบเจ็กต์ ใช้คีย์ที่ไม่ใช่ตัวเลขสำหรับการจัดเก็บแบบ map (เช่น `rage`, `slots-1`)
 
-Outside a repeat, a single tracker for one known resource needs no
-editPath: bind `value` directly to the stored path
-(`{ "$state": "/resourceState/rage/current" }`, editable as-is) and bind
-`max` to a computed per-key object field (e.g. `/resourceMaxByName/rage`)
-— that computed-object bridge remains valid for max display and visibility
-gating outside repeat.
+นอก repeat ตัวติดตามเดี่ยวสำหรับทรัพยากรที่ทราบอยู่แล้วไม่จำเป็นต้องใช้ `editPath`: bind `value` ตรงกับพาธที่จัดเก็บ (`{ "$state": "/resourceState/rage/current" }` ซึ่งแก้ไขได้ทันที) และ bind `max` กับฟิลด์ออบเจ็กต์ที่คำนวณแยกตามคีย์ (เช่น `/resourceMaxByName/rage`) — ตัวเชื่อมผ่านออบเจ็กต์ที่คำนวณนี้ยังใช้แสดงค่าสูงสุดและควบคุมการแสดงผลนอก repeat ได้
 
-## Available components
+## คอมโพเนนต์ที่ใช้ได้
 
-Props marked `?` are optional/nullable. Color props (`color`, `bgColor`,
-`borderColor`, `trackColor`, `labelColor`, `valueColor`) accept any CSS
-color value. `rounded?` is one of `"none"`/`"sm"`/`"md"`/`"lg"`/`"xl"`/`"2xl"`/`"full"`.
-`aspectRatio` values everywhere: `"video"` (16:9), `"square"` (1:1),
-`"portrait"` (3:4), `"tall"` (9:16), `"ultrawide"` (32:9), `"ultratall"` (9:32).
+Props ที่มี `?` กำกับเป็นตัวเลือก/กำหนดค่าเป็น null ได้ props สำหรับสี (`color`, `bgColor`, `borderColor`, `trackColor`, `labelColor`, `valueColor`) รับค่าสี CSS ได้ทุกแบบ `rounded?` ใช้ค่าใดค่าหนึ่งใน `"none"`/`"sm"`/`"md"`/`"lg"`/`"xl"`/`"2xl"`/`"full"`  
+ค่า `aspectRatio` ที่ใช้ได้ทุกแห่ง: `"video"` (16:9), `"square"` (1:1), `"portrait"` (3:4), `"tall"` (9:16), `"ultrawide"` (32:9), `"ultratall"` (9:32)
 
-Stack, Grid, and Card also accept `bgImage?` (a background image URL, or a
-binding to an image field) plus `bgImageFit?` — `"cover"` (default, crop to
-fill), `"contain"` (fit inside), or `"tile"`/`"tile-x"`/`"tile-y"` (repeat at
-natural size for seamless textures). Use `bgImage` for background artwork; a
-Tailwind url() class in `className` cannot work, because the stylesheet is
-compiled at build time.
+นอกจากนี้ `Stack`, `Grid` และ `Card` ยังรองรับ `bgImage?` (URL ของภาพพื้นหลัง หรือ binding ไปยังฟิลด์ภาพ) และ `bgImageFit?` — `"cover"` (ค่าเริ่มต้น ครอบภาพให้เต็มพื้นที่), `"contain"` (ปรับภาพให้อยู่ภายในพื้นที่) หรือ `"tile"`/`"tile-x"`/`"tile-y"` (ทำภาพซ้ำในขนาดธรรมชาติเพื่อสร้างพื้นผิวที่ต่อเนื่อง) ใช้ `bgImage` สำหรับภาพประกอบพื้นหลัง คลาส Tailwind ที่ใช้ `url()` ใน `className` ใช้งานไม่ได้ เพราะ stylesheet ถูกคอมไพล์ตอน build
 
 ### Layout
 
-| Component | Props | Notes |
+| คอมโพเนนต์ | Props | หมายเหตุ |
 |-----------|-------|-------|
-| `Stack` | `direction?` ("horizontal"/"vertical"), `gap?` ("sm"/"md"/"lg"/"none"), `align?` ("start"/"center"/"end"/"stretch"), `justify?` ("start"/"center"/"end"/"between"/"around"), `wrap?` (bool), `bgColor?`, `bgImage?`, `bgImageFit?`, `rounded?`, `className?` | Flex container. `className` takes extra Tailwind utilities (e.g. `col-span-2`, `mt-4`). |
-| `Grid` | `columns?` (1–12), `gap?` ("sm"/"md"/"lg"), `bgColor?`, `bgImage?`, `bgImageFit?`, `rounded?`, `className?` | CSS grid; children may use `className: "col-span-*"`. |
-| `Card` | `title?`, `description?`, `maxWidth?` ("sm"/"md"/"lg"/"full"), `centered?` (bool), `bgColor?`, `borderColor?`, `bgImage?`, `bgImageFit?`, `rounded?`, `className?` | Container card. |
-| `Separator` | `orientation?` ("horizontal"/"vertical") | Divider line. |
-| `Tabs` | `tabs` [{label, value}], `defaultValue?`, `value?`, `bgColor?` | Children map to panels by position (first child = first tab). |
-| `Accordion` | `items` [{title, content}], `type?` ("single"/"multiple") | Collapsible text sections; content is a string. |
-| `Collapsible` | `title`, `defaultOpen?` (bool) | Expandable area; children render inside. |
-| `Table` | `columns` (string[]), `rows` (string[][]), `caption?` | `rows` is a 2D array of cell strings, e.g. `[["Alice","admin"],["Bob","user"]]`. |
+| `Stack` | `direction?` ("horizontal"/"vertical"), `gap?` ("sm"/"md"/"lg"/"none"), `align?` ("start"/"center"/"end"/"stretch"), `justify?` ("start"/"center"/"end"/"between"/"around"), `wrap?` (bool), `bgColor?`, `bgImage?`, `bgImageFit?`, `rounded?`, `className?` | คอนเทนเนอร์แบบ Flex `className` รับคลาส Tailwind เพิ่มเติม (เช่น `col-span-2`, `mt-4`) |
+| `Grid` | `columns?` (1–12), `gap?` ("sm"/"md"/"lg"), `bgColor?`, `bgImage?`, `bgImageFit?`, `rounded?`, `className?` | CSS grid; children อาจใช้ `className: "col-span-*"` |
+| `Card` | `title?`, `description?`, `maxWidth?` ("sm"/"md"/"lg"/"full"), `centered?` (bool), `bgColor?`, `borderColor?`, `bgImage?`, `bgImageFit?`, `rounded?`, `className?` | คอนเทนเนอร์แบบการ์ด |
+| `Separator` | `orientation?` ("horizontal"/"vertical") | เส้นแบ่ง |
+| `Tabs` | `tabs` [{label, value}], `defaultValue?`, `value?`, `bgColor?` | children จะแมปเข้ากับพาเนลตามลำดับ (child แรก = แท็บแรก) |
+| `Accordion` | `items` [{title, content}], `type?` ("single"/"multiple") | ส่วนข้อความที่ยุบ/ขยายได้ โดย `content` เป็นสตริง |
+| `Collapsible` | `title`, `defaultOpen?` (bool) | พื้นที่ขยาย/ยุบได้ children จะแสดงอยู่ภายใน |
+| `Table` | `columns` (string[]), `rows` (string[][]), `caption?` | `rows` เป็นอาร์เรย์สองมิติของสตริงในแต่ละเซลล์ เช่น `[["Alice","admin"],["Bob","user"]]` |
 
-### Content
+### เนื้อหา
 
-| Component | Props | Notes |
+| คอมโพเนนต์ | Props | หมายเหตุ |
 |-----------|-------|-------|
-| `Heading` | `text`, `level?` ("h1"/"h2"/"h3"/"h4"), `color?` | Defaults to h2. |
-| `Text` | `text`, `variant?` ("caption"/"body"/"muted"/"lead"/"code"), `color?` | Paragraph text. |
-| `Image` | `src`, `alt?`, `size?` ("sm"/"md"/"lg"/"full"), `align?` ("left"/"center"/"right"), `aspectRatio?` | `src` is required (bind an image field); omit `aspectRatio` to keep the natural ratio. |
-| `Badge` | `text`, `variant?` ("default"/"secondary"/"destructive"/"outline"), `color?` | `color` overrides variant with auto-contrasted text. |
-| `Progress` | `value`, `max?`, `label?`, `color?`, `trackColor?`, `showValue?` (bool), `stepper?` (bool) | `showValue` prints "value / max"; `stepper` adds hover −/+ buttons that bump the value by 1 — use it instead of pairing a bar with a separate Stepper for the same field. |
-| `Avatar` | `src?`, `name`, `size?` ("sm"/"md"/"lg") | Falls back to initials from `name`. |
-| `Alert` | `title`, `message?`, `type?` ("info"/"success"/"warning"/"error") | Callout box. |
+| `Heading` | `text`, `level?` ("h1"/"h2"/"h3"/"h4"), `color?` | ค่าเริ่มต้นคือ h2 |
+| `Text` | `text`, `variant?` ("caption"/"body"/"muted"/"lead"/"code"), `color?` | ข้อความย่อหน้า |
+| `Image` | `src`, `alt?`, `size?` ("sm"/"md"/"lg"/"full"), `align?` ("left"/"center"/"right"), `aspectRatio?` | ต้องระบุ `src` (ให้ bind กับฟิลด์ภาพ) หากต้องการรักษาอัตราส่วนภาพเดิม ให้ละ `aspectRatio` |
+| `Badge` | `text`, `variant?` ("default"/"secondary"/"destructive"/"outline"), `color?` | `color` จะใช้แทน variant และปรับสีข้อความให้มีความต่างกับพื้นหลังโดยอัตโนมัติ |
+| `Progress` | `value`, `max?`, `label?`, `color?`, `trackColor?`, `showValue?` (bool), `stepper?` (bool) | `showValue` จะแสดง "value / max"; `stepper` เพิ่มปุ่ม −/+ ที่แสดงเมื่อชี้เมาส์ เพื่อเพิ่มหรือลดค่า 1 ใช้แทนการจับคู่แถบความคืบหน้ากับ Stepper แยก สำหรับฟิลด์เดียวกัน |
+| `Avatar` | `src?`, `name`, `size?` ("sm"/"md"/"lg") | หากไม่มีภาพ จะใช้ตัวอักษรย่อจาก `name` |
+| `Alert` | `title`, `message?`, `type?` ("info"/"success"/"warning"/"error") | กล่องข้อความเน้น |
 
-### Craft custom
+### คอมโพเนนต์เฉพาะของ Craft
 
-| Component | Props | Notes |
+| คอมโพเนนต์ | Props | หมายเหตุ |
 |-----------|-------|-------|
-| `Markdown` | `content`, `color?` | Prose-styled markdown; use for long-text fields. |
-| `StatGrid` | `items` [[label, value], …], `cols?`, `color?`, `bgColor?` | Grid of labeled stats; each item is a [string, string\|number] tuple. |
-| `DerivedStatGrid` | `items` [[label, base, derived], …], `baseLabel?`, `derivedLabel?`, `cols?`, `color?`, `bgColor?` | Pairs an editable base value with a derived one (e.g. ability score + modifier). |
-| `BadgeList` | `items` (string[]), `options?` (string[]), `variant?` ("default"/"secondary"/"outline"/"destructive"), `color?`, `fileTypeSlug?`, `fileTypeSlugs?` (string[]), `showAddNew?` (bool), `showAddNewOnHover?` (bool) | Wrapped badges for string arrays. `options` adds a preset picker for fixed vocabularies; `fileTypeSlug` turns it into a compact editable reference list (`fileTypeSlugs` when the field targets multiple types). `showAddNew` and `showAddNewOnHover` default true. |
-| `Checklist` | `items`, `labelField?`, `checkedField?`, `descriptionField?`, `metaFields?` [{label, field}], `showProgress?` (bool), `emptyText?` | Read-only checklist for task/objective arrays; items can be strings or objects. |
-| `Dots` | `value`, `max?`, `label?`, `color?`, `emptyColor?`, `size?` ("sm"/"md"/"lg"), `showValue?` | Filled/empty dot tracker for small pools (spell slots, ki, uses per rest). Bind `value` to a number field — clicking a dot sets the value. `max` defaults to 5, caps at 25. |
-| `Stepper` | `value`, `label?`, `min?` (default 0), `max?`, `step?`, `showMax?`, `color?`, `size?` | −/+ counter for one-tap turn-time edits (HP, ammo, points). Each tap saves; value is also click-to-type. |
-| `Toggle` | `value`, `label?`, `variant?` ("switch"/"chip"/"checkbox"), `onLabel?`, `offLabel?`, `color?` | One-tap boolean (inspiration, concentration, flags). Clicking flips and saves. |
-| `TrackBoxes` | `boxes?` (default 10), `value?` OR `states?`, `stateOptions?` [{label, symbol}], `groupEvery?`, `label?`, `color?`, `size?`, `showValue?` | Square box track. Bind `value` (number) for filled-count, or `states` (string array) for multi-state cycling (WoD bashing/lethal/aggravated, Blades stress). |
-| `ConditionToggles` | `value` (string array), `options?` [strings or {label, value?, color?}], `label?`, `color?` | Always-visible chip roster; clicking toggles membership in the bound array. For conditions/status effects. |
-| `Clock` | `value`, `segments?` (2–12, default 4), `label?`, `color?`, `emptyColor?`, `size?`, `showValue?` | Segmented circular progress clock (Blades style) for countdowns and project clocks. Click a segment to fill up to it. |
-| `DataTable` | `items` (object array), `columns` [{label, field, type?}], `label?`, `emptyText?` | Bindable table with inline-editable cells for structured arrays (weapons, inventory rows). For reference arrays prefer `FileReferenceGrid`. |
-| `FieldList` | `items` [[label, value], …], `labelColor?`, `valueColor?` | Vertical label/value list (string values). |
-| `ImageHeader` | `src` (nullable), `title?`, `subtitle?`, `aspectRatio?` | Hero image with text overlay; renders a gradient fallback when no image — safe without a `visible` guard. `aspectRatio` defaults to "video". |
-| `FormattedDate` | `value`, `format?` ("date"/"relative"/"distance"), `color?` | "April 29, 2024" / "yesterday" / "2 days ago". |
-| `FormattedNumber` | `value`, `style?` ("decimal"/"currency"/"percent"), `currency?`, `color?` | `currency` is an ISO code like "USD". |
-| `Select` | `value`, `label?`, `placeholder?`, `options?` [{label, value}], `fileTypeSlug?`, `fileTypeSlugs?` (string[]) | Dropdown. Static `options`, or `fileTypeSlug` to populate from files of that type (`fileTypeSlugs` when the field targets multiple types). |
-| `VoiceSelect` | `value`, `label?`, `placeholder?`, `showLabel?` (bool) | Voice picker for character dialogue; bind to a string field with format "voice". |
-| `FileReferenceGrid` | `items`, `fileTypeSlug`, `fileTypeSlugs?` (string[]), `referenceField?`, `columns?`, `size?` ("sm"/"md"/"lg"), `imageAspectRatio?`, `label?`, `metadataFields?`, `emptyState?` (string), `showAddNew?` (bool), `showAddNewOnHover?` (bool), `addNewVariant?` ("inline"/"aside") | Cards for arrays of referenced files, with built-in add/remove picker. `fileTypeSlugs` lists every target type for multi-type reference fields. `emptyState` defaults to "None.". `showAddNew` and `showAddNewOnHover` default true; `addNewVariant` defaults "inline", while "aside" places one compact trigger beside the label. See below. |
-| `TurnTracker` | `combatants`, `stats` [{label, field, maxField?, display?}], `round?`, `currentTurnIndex?`, `fileTypeSlug?`, `pageFieldMapping?`, `conditionsField?`, `notesField?` | Encounter tracker; `display` is "bar"/"fraction"/"badges"/"text". |
+| `Markdown` | `content`, `color?` | Markdown ที่จัดรูปแบบสำหรับเนื้อหาร้อยแก้ว ใช้กับฟิลด์ข้อความยาว |
+| `StatGrid` | `items` [[label, value], …], `cols?`, `color?`, `bgColor?` | กริดค่าสถานะที่มีป้ายกำกับ แต่ละรายการเป็น tuple [string, string\|number] |
+| `DerivedStatGrid` | `items` [[label, base, derived], …], `baseLabel?`, `derivedLabel?`, `cols?`, `color?`, `bgColor?` | จับคู่ค่าพื้นฐานที่แก้ไขได้กับค่าที่คำนวณต่อยอด (เช่น ค่าสถานะความสามารถ + ตัวปรับแต่ง) |
+| `BadgeList` | `items` (string[]), `options?` (string[]), `variant?` ("default"/"secondary"/"outline"/"destructive"), `color?`, `fileTypeSlug?`, `fileTypeSlugs?` (string[]), `showAddNew?` (bool), `showAddNewOnHover?` (bool) | ป้ายแบบเรียงต่อกันสำหรับอาร์เรย์สตริง `options` เพิ่มตัวเลือกสำเร็จรูปสำหรับชุดคำศัพท์ที่กำหนดไว้ตายตัว ส่วน `fileTypeSlug` จะเปลี่ยนให้เป็นรายการอ้างอิงแบบกระชับที่แก้ไขได้ (ใช้ `fileTypeSlugs` เมื่อฟิลด์อ้างอิงไฟล์ได้หลายประเภท) ค่าเริ่มต้นของ `showAddNew` และ `showAddNewOnHover` คือ true |
+| `Checklist` | `items`, `labelField?`, `checkedField?`, `descriptionField?`, `metaFields?` [{label, field}], `showProgress?` (bool), `emptyText?` | เช็กลิสต์แบบอ่านอย่างเดียวสำหรับอาร์เรย์งาน/วัตถุประสงค์ โดยรายการเป็นสตริงหรือออบเจ็กต์ก็ได้ |
+| `Dots` | `value`, `max?`, `label?`, `color?`, `emptyColor?`, `size?` ("sm"/"md"/"lg"), `showValue?` | ตัวติดตามแบบจุดทึบ/โปร่งสำหรับทรัพยากรจำนวนไม่มาก (ช่องเวท, ki, จำนวนครั้งที่ใช้ได้ต่อการพัก) bind `value` กับฟิลด์ตัวเลข — คลิกจุดเพื่อกำหนดค่า `max` มีค่าเริ่มต้น 5 และไม่เกิน 25 |
+| `Stepper` | `value`, `label?`, `min?` (default 0), `max?`, `step?`, `showMax?`, `color?`, `size?` | ตัวนับ −/+ สำหรับแก้ไขระหว่างเล่นได้ในแตะเดียว (HP, กระสุน, แต้ม) แต่ละครั้งที่แตะจะบันทึกค่า และคลิกที่ค่าเพื่อพิมพ์ได้ |
+| `Toggle` | `value`, `label?`, `variant?` ("switch"/"chip"/"checkbox"), `onLabel?`, `offLabel?`, `color?` | ค่าบูลีนที่สลับได้ในแตะเดียว (แรงบันดาลใจ, สมาธิ, ธงสถานะ) คลิกเพื่อสลับและบันทึก |
+| `TrackBoxes` | `boxes?` (default 10), `value?` OR `states?`, `stateOptions?` [{label, symbol}], `groupEvery?`, `label?`, `color?`, `size?`, `showValue?` | แทร็กกล่องสี่เหลี่ยม bind `value` (ตัวเลข) เพื่อระบุจำนวนกล่องที่เติมแล้ว หรือ bind `states` (อาร์เรย์สตริง) เพื่อหมุนเวียนสถานะหลายแบบ (เช่น ความเสียหาย bashing/lethal/aggravated ของ WoD, stress ของ Blades) |
+| `ConditionToggles` | `value` (string array), `options?` [strings or {label, value?, color?}], `label?`, `color?` | รายการชิปที่มองเห็นตลอดเวลา คลิกเพื่อสลับการเป็นสมาชิกในอาร์เรย์ที่ bind ไว้ ใช้กับสถานะหรือผลของสถานะ |
+| `Clock` | `value`, `segments?` (2–12, default 4), `label?`, `color?`, `emptyColor?`, `size?`, `showValue?` | นาฬิกาความคืบหน้าแบบวงกลมแบ่งส่วน (สไตล์ Blades) สำหรับการนับถอยหลังและนาฬิกาโปรเจกต์ คลิกส่วนเพื่อเติมค่าจนถึงส่วนนั้น |
+| `DataTable` | `items` (object array), `columns` [{label, field, type?}], `label?`, `emptyText?` | ตารางที่ bind ข้อมูลได้ พร้อมเซลล์ที่แก้ไขแบบ inline สำหรับอาร์เรย์ข้อมูลที่มีโครงสร้าง (อาวุธ, แถวสิ่งของในคลัง) หากเป็นอาร์เรย์อ้างอิง ให้เลือก `FileReferenceGrid` |
+| `FieldList` | `items` [[label, value], …], `labelColor?`, `valueColor?` | รายการป้ายกำกับ/ค่าในแนวตั้ง (ค่าต้องเป็นสตริง) |
+| `ImageHeader` | `src` (nullable), `title?`, `subtitle?`, `aspectRatio?` | ภาพหลักพร้อมข้อความซ้อนทับ หากไม่มีภาพจะแสดงพื้นหลังไล่ระดับสีแทน จึงใช้ได้อย่างปลอดภัยโดยไม่ต้องมีเงื่อนไข `visible` ค่าเริ่มต้นของ `aspectRatio` คือ "video" |
+| `FormattedDate` | `value`, `format?` ("date"/"relative"/"distance"), `color?` | รูปแบบเช่น "April 29, 2024" / "yesterday" / "2 days ago" |
+| `FormattedNumber` | `value`, `style?` ("decimal"/"currency"/"percent"), `currency?`, `color?` | `currency` ใช้รหัส ISO เช่น "USD" |
+| `Select` | `value`, `label?`, `placeholder?`, `options?` [{label, value}], `fileTypeSlug?`, `fileTypeSlugs?` (string[]) | เมนูดรอปดาวน์ ใช้ `options` แบบคงที่ หรือใช้ `fileTypeSlug` เพื่อดึงตัวเลือกจากไฟล์ประเภทนั้น (ใช้ `fileTypeSlugs` เมื่อฟิลด์อ้างอิงไฟล์ได้หลายประเภท) |
+| `VoiceSelect` | `value`, `label?`, `placeholder?`, `showLabel?` (bool) | ตัวเลือกเสียงสำหรับบทพูดของตัวละคร bind กับฟิลด์สตริงที่มีรูปแบบ "voice" |
+| `FileReferenceGrid` | `items`, `fileTypeSlug`, `fileTypeSlugs?` (string[]), `referenceField?`, `columns?`, `size?` ("sm"/"md"/"lg"), `imageAspectRatio?`, `label?`, `metadataFields?`, `emptyState?` (string), `showAddNew?` (bool), `showAddNewOnHover?` (bool), `addNewVariant?` ("inline"/"aside") | การ์ดสำหรับอาร์เรย์ไฟล์อ้างอิง พร้อมตัวเลือกเพิ่ม/นำออกในตัว `fileTypeSlugs` ใช้ระบุประเภทเป้าหมายทั้งหมดของฟิลด์อ้างอิงหลายประเภท ค่าเริ่มต้นของ `emptyState` คือ "None." ค่าเริ่มต้นของ `showAddNew` และ `showAddNewOnHover` คือ true ส่วน `addNewVariant` มีค่าเริ่มต้นเป็น "inline" ขณะที่ "aside" จะแสดงปุ่มแบบกะทัดรัดไว้ข้างป้ายกำกับ ดูรายละเอียดด้านล่าง |
+| `TurnTracker` | `combatants`, `stats` [{label, field, maxField?, display?}], `round?`, `currentTurnIndex?`, `fileTypeSlug?`, `pageFieldMapping?`, `conditionsField?`, `notesField?` | ตัวติดตามการเผชิญหน้า `display` ใช้ค่า "bar"/"fraction"/"badges"/"text" |
 
-Do not use `PageReferenceGrid` — it is a deprecated alias for
-`FileReferenceGrid`.
+ห้ามใช้ `PageReferenceGrid` — เป็นชื่อเรียกเดิมที่เลิกใช้แล้วของ `FileReferenceGrid`
 
-## Reference components
+## คอมโพเนนต์อ้างอิง
 
-Reference behavior must be declared in the SCHEMA first — the field that
-stores the reference carries `referencedFileTypeSlug`:
+ต้องประกาศพฤติกรรมการอ้างอิงใน **SCHEMA** ก่อน — ฟิลด์ที่จัดเก็บการอ้างอิงต้องมี `referencedFileTypeSlug`:
 
 ```json
 {
@@ -352,270 +260,11 @@ stores the reference carries `referencedFileTypeSlug`:
 }
 ```
 
-The schema annotation is the durable source of truth for computed fields
-(`load($self.armor)` only works on annotated reference fields), backlinks,
-and editing surfaces. A layout hint alone can mark a field as a reference for
-display, but always keep schema and layout in agreement.
+คำกำกับในสคีมาคือแหล่งข้อมูลที่เชื่อถือได้ในระยะยาวสำหรับฟิลด์คำนวณ (`load($self.armor)` ใช้ได้เฉพาะกับฟิลด์อ้างอิงที่มีคำกำกับ), backlink และส่วนที่ใช้แก้ไข การใส่คำแนะนำใน layout เพียงอย่างเดียวอาจทำให้ฟิลด์แสดงผลเป็นข้อมูลอ้างอิงได้ แต่ให้จัดสคีมาและ layout ให้สอดคล้องกันเสมอ
 
-Single reference field → `Select` with `fileTypeSlug`:
+ฟิลด์อ้างอิงเดี่ยว → ใช้ `Select` กับ `fileTypeSlug`:
 
 ```json
 {
   "type": "Select",
-  "props": { "value": { "$state": "/armor" }, "label": "Armor", "fileTypeSlug": "armor" },
-  "children": []
-}
-```
-
-Array of references → `FileReferenceGrid`:
-
-```json
-{
-  "type": "FileReferenceGrid",
-  "props": {
-    "items": { "$state": "/inventory" },
-    "fileTypeSlug": "item",
-    "referenceField": "item",
-    "columns": 4,
-    "size": "md",
-    "label": "Inventory"
-  },
-  "children": []
-}
-```
-
-For object arrays, `referenceField` names the property holding the
-reference; sibling properties (quantity, equipped, …) render as editable
-metadata badges. A single scalar "equipment slot" can reuse the grid by
-wrapping the binding: `"items": [{ "$state": "/mainHand" }]` with
-`"referenceField": null`.
-
-Multi-type reference field (schema `reference.targets` envelope — see the
-references instruction) → the same components with `fileTypeSlugs`:
-
-```json
-{
-  "type": "FileReferenceGrid",
-  "props": {
-    "items": { "$state": "/loot" },
-    "fileTypeSlugs": ["weapon", "item"],
-    "referenceField": null,
-    "columns": 4,
-    "label": "Loot"
-  },
-  "children": []
-}
-```
-
-The add picker gains per-type filter chips and type badges on results, and
-picked values store as qualified `"type/slug"` strings. `BadgeList` and
-`Select` accept `fileTypeSlugs` the same way. When the schema already
-declares the targets, components infer them and the slug props may be
-omitted; generated layouts still write them explicitly.
-
-`FileReferenceGrid` and `BadgeList`-with-`fileTypeSlug` come with
-built-in add/remove pickers — never build custom editing controls into a
-layout. Their add controls, and the plain `List` add control, are visible on
-hover on desktop and always visible on touch devices. Set
-`showAddNewOnHover: false` to keep Add visible on desktop, or
-`showAddNew: false` when the layout must never offer creation; existing-item
-editing remains available.
-
-## Full example — Character
-
-Schema (type-specific fields; base name/description/image are injected):
-
-```json
-{
-  "type": "object",
-  "properties": {
-    "class":     { "type": "string" },
-    "level":     { "type": "number", "minimum": 1, "default": 1 },
-    "portrait":  { "type": "image" },
-    "strength":  { "type": "number" },
-    "dexterity": { "type": "number" },
-    "wisdom":    { "type": "number" },
-    "backstory": { "type": "string" },
-    "abilities": { "type": "array", "items": { "type": "string" } }
-  },
-  "required": ["class"]
-}
-```
-
-Layout (the complete `layout` value in `.craft/file-types/character.json`):
-
-```json
-{
-  "root": "page",
-  "elements": {
-    "page": {
-      "type": "Stack",
-      "props": { "direction": "vertical", "gap": "none" },
-      "children": ["hero", "body"]
-    },
-    "hero": {
-      "type": "ImageHeader",
-      "props": {
-        "src": { "$state": "/portrait" },
-        "title": { "$state": "/name" },
-        "subtitle": { "$state": "/class" },
-        "aspectRatio": "video"
-      },
-      "children": []
-    },
-    "body": {
-      "type": "Card",
-      "props": {},
-      "children": ["body-stack"]
-    },
-    "body-stack": {
-      "type": "Stack",
-      "props": { "direction": "vertical", "gap": "md" },
-      "children": ["stats", "sep1", "abilities-section", "backstory-section"]
-    },
-    "stats": {
-      "type": "StatGrid",
-      "props": {
-        "items": [
-          ["Level", { "$state": "/level" }],
-          ["Strength", { "$state": "/strength" }],
-          ["Dexterity", { "$state": "/dexterity" }],
-          ["Wisdom", { "$state": "/wisdom" }]
-        ],
-        "cols": 4
-      },
-      "children": []
-    },
-    "sep1": {
-      "type": "Separator",
-      "props": {},
-      "children": []
-    },
-    "abilities-section": {
-      "type": "Stack",
-      "props": { "direction": "vertical", "gap": "sm" },
-      "visible": { "$state": "/abilities" },
-      "children": ["abilities-heading", "abilities-list"]
-    },
-    "abilities-heading": {
-      "type": "Heading",
-      "props": { "text": "Abilities", "level": "h3" },
-      "children": []
-    },
-    "abilities-list": {
-      "type": "BadgeList",
-      "props": { "items": { "$state": "/abilities" }, "variant": "secondary" },
-      "children": []
-    },
-    "backstory-section": {
-      "type": "Stack",
-      "props": { "direction": "vertical", "gap": "sm" },
-      "visible": { "$state": "/backstory" },
-      "children": ["backstory-heading", "backstory-text"]
-    },
-    "backstory-heading": {
-      "type": "Heading",
-      "props": { "text": "Backstory", "level": "h3" },
-      "children": []
-    },
-    "backstory-text": {
-      "type": "Markdown",
-      "props": { "content": { "$state": "/backstory" } },
-      "children": []
-    }
-  }
-}
-```
-
-Then `craft push --include-types` and open a character in the app.
-
-## Auditing an existing layout
-
-Use this workflow when the user asks to review or improve how a type's
-files look, and as the layout pass of a full file-type audit (for the
-combined schema + layout audit, read
-`.craft/instructions/refactoring-file-types.md`). The goal is a sheet
-where everything a player looks up is visible at a glance and everything
-they change during play is editable in one tap, right where it is shown.
-
-1. **Read schema and layout together.** Read
-   `.craft/file-types/<slug>.json` once — every judgment pairs a field's
-   role (stored state, computed projection, reference, presentation) with
-   how the layout presents it.
-
-2. **Walk every binding, in both directions.**
-   - Layout → schema: every `$state` path, `$item` field, repeat
-     `statePath`, `editPath` target, `SectionSwitch` `statePath`, and
-     visibility condition must resolve to a real schema field or metadata
-     alias. A stale path renders blank with no error — treat dead bindings
-     as breakages, not polish.
-   - Schema → layout: list fields that never appear in the layout. Decide
-     which are deliberately hidden (state maps behind computed displays,
-     internal keys) and which are gaps a player would miss.
-
-3. **Check play-time interactivity.** Anything that changes during play
-   should save in one tap where it is displayed: `Dots` or `TrackBoxes`
-   for pools, `Stepper` or `Progress` with `stepper` for counters,
-   `Toggle` for booleans, `ConditionToggles` for status arrays,
-   `Clock` for countdowns. Computed values render read-only; a tracker
-   repeating over a computed array needs `editPath` into the stored state
-   map — and flag any editPath whose display binding does not re-derive
-   from the written path.
-
-4. **Check structure and duplication.** Numbered copies of the same
-   element block become one `repeat`. Per-class or per-subclass blocks
-   behind visibility gates become `sections` with a `SectionSwitch`.
-   The same value shown twice is shown once. A long vertical dump becomes
-   two to five task-oriented tabs (identity, play stats, resources,
-   inventory, notes), with always-needed identity kept outside the tabs.
-
-5. **Match component to field role.** Display-string fields bound to
-   `Text` become the underlying typed field on the matching interactive
-   component; reference fields get `Select` or `FileReferenceGrid`;
-   label/value walls become `StatGrid` or `DerivedStatGrid`; long prose
-   gets `Markdown`.
-
-6. **Report findings like the file-type audit: plain language, outcomes
-   first.** "Spell slots become dots you tap during play", "the sheet
-   condenses into three tabs" — no element keys, no JSON, one recommended
-   plan, exactly one yes-or-no question. Layout-only changes touch no
-   stored content, so say so: none of the user's files need migrating.
-
-7. **Verify before and after pushing.** Local files carry stored content
-   only — computed values exist server-side — so check binding paths
-   against the schema by hand, then run `craft check` to validate the
-   spec and `craft push --include-types` after the user's go-ahead.
-   Confirm `craft status --remote` is clean, and for each `editPath`
-   tracker confirm the target is a stored field so the control is
-   editable, not silently read-only.
-
-## Best practices
-
-1. **Read the schema first** — bind `$state` paths to real field names;
-   a typo'd path renders as empty, not as an error.
-2. **Wrap optional sections in `visible`** — empty fields should collapse,
-   not leave blank headings behind. (`ImageHeader` is the exception: its
-   gradient fallback looks good without a guard.)
-3. **Consider `Tabs` for complex layouts** — when a type has several
-   substantial, distinct information groups or would become a long vertical
-   stack, tabs keep the detail view clean and scannable. Prefer two to five
-   clear, task-oriented tabs; keep always-needed identity/summary content
-   outside the tabs, and keep a short layout visible instead of hiding it
-   behind unnecessary navigation. Define exactly one child panel per tab in
-   the same order, use unique `value` strings, and set `defaultValue` to
-   one of them.
-4. **ImageHeader for the hero** — title/subtitle overlay, graceful without an
-   image.
-5. **StatGrid for numeric clusters**, **DerivedStatGrid** when a computed field
-   pairs with its base stat.
-6. **BadgeList for string arrays**, `Checklist` for objective/task arrays,
-   `Markdown` for long prose fields.
-7. **Readable element keys** — "hero", "stats-section", "backstory-text";
-   they are your only handle when editing later.
-8. **Every child key defined, every element has `props`** — the two most
-   common silent breakages.
-9. **Keep schema and layout reference declarations together** — a
-   `Select`/`BadgeList`/`FileReferenceGrid` with `fileTypeSlug` should
-   always sit on a schema field with `referencedFileTypeSlug`.
-10. **Match the house style** — check the other type files in
-   `.craft/file-types/` before inventing a different structure.
+  "props": { "value": { "$state": "/armor" }, 
