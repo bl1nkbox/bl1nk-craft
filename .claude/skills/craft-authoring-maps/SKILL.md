@@ -1,33 +1,22 @@
 ---
 name: craft-authoring-maps
-description: "Read this before creating or editing a map — the interactive map on a location file (background image, regions, pins, tokens, grid, the project root map, map hierarchy). Covers the craft map get/set commands, the authoring JSON, and what a finished map contains."
+description: "อ่านสิ่งนี้ก่อนสร้างหรือแก้ไขแผนที่ — แผนที่แบบโต้ตอบบนไฟล์สถานที่ (ภาพพื้นหลัง, พื้นที่, หมุด, โทเคน, กริด, แผนที่รากของโปรเจกต์ และลำดับชั้นของแผนที่) ครอบคลุมคำสั่ง craft map get/set, JSON สำหรับสร้างแผนที่ และองค์ประกอบของแผนที่ที่เสร็จสมบูรณ์"
 ---
 
-# Authoring Maps
+# การสร้างแผนที่
 
-A world without a map is a list of place names. In the app, the project's
-ROOT MAP is the world's front door: pins open locations, locations carry
-their own maps (hierarchy), regions outline territories, and the
-background image IS the map. Maps live on LOCATION files (any file whose
-type has the "location" designation) as app-managed metadata — never in
-the working tree — so they are authored with a dedicated command pair:
+โลกที่ไม่มีแผนที่ก็เป็นเพียงรายชื่อสถานที่ ในแอป **แผนที่ราก** ของโปรเจกต์คือประตูหลักสู่โลกนั้น: หมุดใช้เปิดสถานที่ สถานที่แต่ละแห่งมีแผนที่ของตัวเองได้ (เป็นลำดับชั้น) พื้นที่ใช้แสดงขอบเขตดินแดน และภาพพื้นหลัง **ก็คือตัวแผนที่** แผนที่จะอยู่บนไฟล์สถานที่ (ไฟล์ใดก็ตามที่มีประเภทกำหนดไว้เป็น `"location"`) ในรูปแบบข้อมูลเมตาที่แอปจัดการ — จะไม่อยู่ใน working tree — ดังนั้นจึงต้องสร้างผ่านชุดคำสั่งเฉพาะ:
 
 ```
 craft map get "Places/The Verdant Reach.location.json"
 craft map set "Places/The Verdant Reach.location.json" --file map.json
 ```
 
-The target file must be PUSHED first (the command is id-addressed).
-`set` replaces the whole map — get, edit, set. The CLI advances the sync
-ledger past the save automatically; no pull needed.
+ต้อง PUSH ไฟล์เป้าหมายก่อน (คำสั่งนี้อ้างอิงด้วย ID) คำสั่ง `set` จะแทนที่ข้อมูลแผนที่ทั้งหมด — ใช้ get แล้วแก้ไข จากนั้นจึง set CLI จะเลื่อน sync ledger ให้เลยจุดบันทึกโดยอัตโนมัติ จึงไม่ต้อง pull
 
-Map assembly needs the `craft` CLI (or the user editing the map in the
-app). Working without the CLI: finish the location files and any
-background images you can, then tell the user which maps remain to
-assemble in the app — do not hand-author map metadata in `$craft`
-blocks to work around it.
+การประกอบแผนที่ต้องใช้ CLI ของ `craft` (หรือให้ผู้ใช้แก้ไขแผนที่ในแอป) หากทำงานโดยไม่มี CLI: ให้จัดทำไฟล์สถานที่และภาพพื้นหลังที่ทำได้ให้เสร็จ จากนั้นแจ้งผู้ใช้ว่ายังต้องประกอบแผนที่ใดในแอป — อย่าเขียนข้อมูลเมตาของแผนที่ด้วยตนเองในบล็อก `$craft` เพื่อเลี่ยงข้อจำกัดนี้
 
-## The authoring JSON
+## JSON สำหรับสร้างแผนที่
 
 ```json
 {
@@ -54,76 +43,34 @@ blocks to work around it.
 }
 ```
 
-- **Coordinates are normalized 0–1**, (0,0) top-left. Place elements
-  where they sit ON THE BACKGROUND IMAGE — sanity-check a few against the
-  image before saving many.
-- **`link`** accepts a workspace path, a `slug.type` token, or a
-  referenceId, and becomes the element's stored file link (the pin/area
-  opens that file in the app, and the GM can navigate it). Omit `link`
-  for pure annotations — then `label` is the visible text.
-- **`aspectRatio` is required** and should match the background image
-  (a default `craft image generate` is landscape-4-3 → `{4, 3}`).
-- Element `id`s, point styles, and null-able fields (scale, grid,
-  background, boundaryPolygon) are defaulted by the CLI.
-- `grid`: add `{ "mode": "square", "cellSize": { "value": 5, "unit": "ft" } }`
-  (or hex) ONLY on tactical/battle maps; region and world maps use
-  `"scale"` instead. `points[].kind`: `"pin"` marks places,
-  `"token"` marks characters/monsters — tokens are play-state, so
-  worldbuilding maps mostly want pins.
+- **พิกัดปรับให้อยู่ในช่วง 0–1** โดย (0,0) คือมุมซ้ายบน วางองค์ประกอบให้ตรงกับตำแหน่งบนภาพพื้นหลัง — ก่อนบันทึกข้อมูลจำนวนมาก ให้ตรวจสอบตำแหน่งสักสองสามจุดกับภาพก่อน
+- `link` รองรับพาธใน workspace, โทเคน `slug.type` หรือ `referenceId` และจะกลายเป็นลิงก์ไฟล์ที่จัดเก็บไว้กับองค์ประกอบนั้น (เมื่อคลิกหมุดหรือพื้นที่ในแอป ไฟล์ดังกล่าวจะเปิดขึ้น และ GM สามารถไปยังไฟล์นั้นได้) หากเป็นเพียงคำกำกับทั่วไป ให้ละ `link` ไว้ — `label` จะเป็นข้อความที่แสดง
+- ต้องระบุ `aspectRatio` และควรให้ตรงกับภาพพื้นหลัง (ค่าเริ่มต้นของ `craft image generate` คือภาพแนวนอนอัตราส่วน 4:3 → `{4, 3}`)
+- CLI จะกำหนดค่าเริ่มต้นให้กับ `id` ขององค์ประกอบ, รูปแบบของจุด และฟิลด์ที่กำหนดเป็น null ได้ (`scale`, `grid`, `background`, `boundaryPolygon`)
+- `grid`: เพิ่ม `{ "mode": "square", "cellSize": { "value": 5, "unit": "ft" } }` (หรือ `hex`) **เฉพาะ** แผนที่ยุทธวิธี/แผนที่ต่อสู้เท่านั้น แผนที่ภูมิภาคและแผนที่โลกให้ใช้ `"scale"` แทน ส่วน `points[].kind`: `"pin"` ใช้ระบุสถานที่ และ `"token"` ใช้ระบุตัวละคร/มอนสเตอร์ — โทเคนเป็นข้อมูลสถานะระหว่างเล่น ดังนั้นแผนที่สำหรับสร้างโลกส่วนใหญ่มักใช้หมุด
 
-## Hierarchy and the root map
+## ลำดับชั้นและแผนที่ราก
 
-- Pins that `link` to another location create the hierarchy: the child
-  location's OWN map is the next level down. A child that shouldn't have
-  its own map defers with the minimal payload
-  `craft map set <child> --file <f>` where f is just
-  `{"useParentMap": true}` — everything else is defaulted.
-- Set the project's root map: put the world-map location file's
-  `referenceId` (from `.craft/index.json`) into
-  `settings.rootMapFileReferenceId` in `.craft/project.json` and
-  `craft push`. A project without a root map has no map tab content.
+- หมุดที่ `link` ไปยังสถานที่อื่นจะสร้างลำดับชั้นขึ้นมา: แผนที่ของสถานที่ลูกจะเป็นระดับถัดไป หากสถานที่ลูกไม่ควรมีแผนที่ของตัวเอง ให้ตั้งค่าโดยใช้ payload ขั้นต่ำด้วยคำสั่ง `craft map set <child> --file <f>` โดยไฟล์ `f` มีเพียง `{"useParentMap": true}` — ส่วนที่เหลือจะถูกกำหนดเป็นค่าเริ่มต้น
+- ตั้งค่าแผนที่รากของโปรเจกต์: นำ `referenceId` ของไฟล์สถานที่ที่เป็นแผนที่โลก (จาก `.craft/index.json`) ไปใส่ใน `settings.rootMapFileReferenceId` ของ `.craft/project.json` แล้วเรียก `craft push` หากโปรเจกต์ไม่มีแผนที่ราก เนื้อหาในแท็บแผนที่จะว่างเปล่า
 
-## Backgrounds — prompt the layout, then pin YOUR layout
+## ภาพพื้นหลัง — กำหนดองค์ประกอบในพรอมป์ต์ แล้วปักหมุดตามองค์ประกอบนั้น
 
-The background image is 90% of a map's quality, and its URL must be
-Craft-hosted: `craft image generate` it (or `craft image upload`).
-Prompt for a MAP, not a scene: "hand-drawn fantasy region map, top-down,
-inked coastlines, labeled terrain, parchment texture" beats a landscape
-painting.
+ภาพพื้นหลังเป็นตัวกำหนดคุณภาพของแผนที่ถึง 90% และ URL ของภาพต้องโฮสต์บน Craft: สร้างด้วย `craft image generate` (หรือใช้ `craft image upload`) ให้พรอมป์ต์สร้าง **แผนที่** ไม่ใช่ภาพฉาก: “แผนที่ภูมิภาคแฟนตาซีวาดด้วยมือ มุมมองจากด้านบน เส้นชายฝั่งหมึก พื้นที่ภูมิประเทศมีป้ายชื่อ พื้นผิวกระดาษหนัง” จะได้ผลดีกว่าภาพวาดทิวทัศน์
 
-**Never draw a generic map and guess where things landed.** Two-step
-discipline:
+**อย่าวาดแผนที่ทั่ว ๆ ไปแล้วเดาตำแหน่งของสิ่งต่าง ๆ** ให้ทำตามขั้นตอนสองช่วงนี้:
 
-1. **Dictate the composition in the prompt** ("walled trade-post at
-   lower left; river crossing at center; grey cracked wasteland upper
-   right; sunken ruin in a lake at the right edge…"), then place pins
-   at the positions YOU dictated. Keep it to ~4–7 placed features —
-   models follow short layout lists far better than long ones.
-2. **Then verify against the real image**: download the returned URL
-   (curl) and LOOK at it if your tooling reads images, and correct any
-   pin whose feature drifted. Generation follows layout prompts
-   approximately, not exactly — the verify pass is what makes pins land
-   on their art.
+1. **ระบุองค์ประกอบและตำแหน่งในพรอมป์ต์** (“เมืองการค้าล้อมกำแพงอยู่มุมล่างซ้าย; จุดข้ามแม่น้ำอยู่กึ่งกลาง; ดินแดนรกร้างแตกระแหงสีเทาอยู่ด้านขวาบน; ซากปรักหักพังจมอยู่ในทะเลสาบชิดขอบขวา…”) จากนั้นวางหมุดตามตำแหน่งที่คุณระบุไว้ จำกัดองค์ประกอบไว้ราว 4–7 จุด — โมเดลทำตามรายการตำแหน่งสั้น ๆ ได้ดีกว่ารายการยาว
+2. **ตรวจสอบกับภาพจริงอีกครั้ง**: ดาวน์โหลด URL ที่ได้กลับมา (ใช้ `curl`) แล้วเปิดดู หากเครื่องมือของคุณอ่านภาพได้ จากนั้นปรับตำแหน่งหมุดที่คลาดจากองค์ประกอบในภาพ การสร้างภาพทำตามพรอมป์ต์ด้านตำแหน่งได้เพียงคร่าว ๆ ไม่ตรงเป๊ะ — ขั้นตอนตรวจสอบนี้ทำให้หมุดลงตรงตำแหน่งในภาพ
 
-Perspective by map kind: region/world maps — "top-down cartography".
-Battle/dungeon maps — prompt "one contiguous top-down floor plan,
-straight-down view, rooms connected by corridors, consistent scale";
-without that you get a collage of pretty room vignettes that reads as a
-diagram, not a grid you can move tokens across.
+มุมมองตามประเภทแผนที่: แผนที่ภูมิภาค/แผนที่โลก — ใช้ “การทำแผนที่จากมุมมองด้านบน” แผนที่ต่อสู้/ดันเจี้ยน — ระบุว่า “ผังพื้นชั้นเดียวต่อเนื่อง มองตรงจากด้านบน ห้องเชื่อมต่อกันด้วยทางเดิน ใช้มาตราส่วนสม่ำเสมอ” หากไม่ระบุ คุณอาจได้ภาพห้องสวย ๆ หลายภาพมาต่อกัน ซึ่งอ่านเหมือนแผนภาพ แต่ไม่ใช่กริดที่ใช้เคลื่อนโทเคนได้
 
-Type-level style instructions apply via `--for`; consider whether the
-project's general art style suits cartography — if not, pass a
-map-specific prompt and rely on `--no-style`, or give the location
-type its own imageStyleInstructions.
+คำแนะนำด้านสไตล์ของระดับประเภทจะมีผลผ่าน `--for` ควรพิจารณาว่าสไตล์ภาพทั่วไปของโปรเจกต์เหมาะกับการทำแผนที่หรือไม่ — หากไม่เหมาะ ให้ใช้พรอมป์ต์เฉพาะสำหรับแผนที่และใส่ `--no-style` หรือกำหนด `imageStyleInstructions` แยกให้ประเภทสถานที่นั้น
 
-## What a finished map set looks like
+## องค์ประกอบของชุดแผนที่ที่เสร็จสมบูรณ์
 
-1. A root/world map: background image, major regions as linked areas,
-   every significant location pinned and linked, `scale` set.
-2. Each pinned location either has its own map (settlement/dungeon level,
-   same bar) or `useParentMap: true`.
-3. No orphan locations: if a location file matters to the story, it
-   appears on some map.
-4. Labels double-checked against the background art (a pin labeled
-   "harbor" in the mountains reads as broken).
-5. Tactical grids only where combat happens.
+1. มีแผนที่ราก/แผนที่โลก: มีภาพพื้นหลัง พื้นที่สำคัญเป็นพื้นที่ที่ลิงก์ไว้ ปักหมุดและลิงก์สถานที่สำคัญทุกแห่ง และกำหนด `scale` แล้ว
+2. สถานที่ทุกแห่งที่มีหมุด ไม่ว่าจะมีแผนที่ของตัวเอง (ระดับเมือง/ดันเจี้ยน ใช้มาตรฐานเดียวกัน) หรือใช้ `useParentMap: true`
+3. ไม่มีสถานที่ที่ถูกทิ้งไว้โดยไม่มีหมุด: หากไฟล์สถานที่มีความสำคัญต่อเรื่องราว ก็ต้องปรากฏอยู่บนแผนที่ใดแผนที่หนึ่ง
+4. ตรวจสอบป้ายชื่อกับภาพพื้นหลังอีกครั้ง (หากหมุดชื่อ “ท่าเรือ” ไปอยู่กลางภูเขา แผนที่จะดูผิดสังเกต)
+5. ใช้กริดยุทธวิธีเฉพาะบริเวณที่มีการต่อสู้เท่านั้น
