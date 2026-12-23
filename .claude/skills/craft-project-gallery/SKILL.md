@@ -1,35 +1,30 @@
 ---
 name: craft-project-gallery
-description: "Read this before setting settings.gallery or settings.galleryLayout in .craft/project.json — the 'Glimpses' showcase strip on the project's cover page. Covers the item shape (kind, url, caption, focalPoint, animation), where media URLs may come from, and what each layout does with the order you write."
+description: "อ่านสิ่งนี้ก่อนตั้งค่า settings.gallery หรือ settings.galleryLayout ใน .craft/project.json — แถบภาพตัวอย่าง “Glimpses” บนหน้าปกโปรเจกต์ ครอบคลุมรูปแบบของรายการ (kind, url, caption, focalPoint, animation), แหล่งที่มาของ URL สื่อ และการจัดเรียงรายการตามแต่ละรูปแบบแกลเลอรี"
 ---
 
-# Project Gallery
+# แกลเลอรีโปรเจกต์
 
-The gallery is the curated strip of art on the project's cover page, under
-the heading "Glimpses": `settings.gallery` (the array) and
-`settings.galleryLayout` (the shape) in `.craft/project.json`. Edit the
-file in place, then plain `craft push` — no flag needed. See the
-configuring-your-project topic for the settings file's own rules.
+แกลเลอรีคือแถบภาพงานศิลป์ที่คัดสรรไว้บนหน้าปกโปรเจกต์ ใต้หัวข้อ “Glimpses”: `settings.gallery` (อาร์เรย์ของรายการ) และ `settings.galleryLayout` (รูปแบบการจัดวาง) ใน `.craft/project.json` แก้ไขไฟล์โดยตรง แล้วเรียก `craft push` ตามปกติ — ไม่ต้องใช้แฟล็ก โปรดดูหัวข้อ configuring-your-project สำหรับกฎเฉพาะของไฟล์ตั้งค่า
 
-Curating it is the last step of a finished world, not a chore: pick from the
-art you have already generated rather than generating for the gallery.
+การคัดสรรแกลเลอรีเป็นขั้นตอนสุดท้ายของการสร้างโลกให้เสร็จ ไม่ใช่งานจุกจิก: เลือกจากภาพที่สร้างไว้แล้ว แทนที่จะสร้างภาพใหม่เพื่อแกลเลอรีโดยเฉพาะ
 
-## Item shape
+## รูปแบบรายการ
 
-An array of up to 48 showcase items. Each item:
+อาร์เรย์นี้ใส่รายการภาพตัวอย่างได้สูงสุด 48 รายการ แต่ละรายการมีรูปแบบดังนี้:
 
 ```json
 [
   { "kind": "image",
     "url": "https://media.craft.example/projects/abc/hall-of-echoes.webp",
-    "caption": "The Hall of Echoes, an hour before the vote",
+    "caption": "หอแห่งเสียงสะท้อน หนึ่งชั่วโมงก่อนการลงคะแนน",
     "focalPoint": { "x": 0.42, "y": 0.31 } },
   { "kind": "image",
     "url": "https://media.craft.example/projects/abc/vellin.webp",
-    "caption": "Vellin Ashgrave, first of the exiles" },
+    "caption": "เวลลิน แอชเกรฟ ผู้ถูกเนรเทศคนแรก" },
   { "kind": "video",
     "url": "https://media.craft.example/projects/abc/storm.mp4",
-    "caption": "The season turns",
+    "caption": "ฤดูกาลผันเปลี่ยน",
     "animation": {
       "kind": "generated_video",
       "posterUrl": "https://media.craft.example/projects/abc/storm-poster.webp",
@@ -38,52 +33,29 @@ An array of up to 48 showcase items. Each item:
 ]
 ```
 
-- `kind` — `"image"` | `"gif"` | `"video"`. Required.
-- `url` — required, must be a real Craft-hosted media URL (see below).
-- `caption` — optional, ≤280 characters. It is display copy, not alt text:
-  one line that makes a viewer want the world.
-- `focalPoint` — optional `{x, y}`, each 0–1. Layouts crop items to their
-  slot's aspect; the focal point is what stays in frame. Set it when the
-  subject is off-center.
-- `animation` — optional, only for moving items:
-  `{kind: "animated_gif"|"generated_video", posterUrl, mp4Url, webmUrl?}`.
+- `kind` — `"image"` | `"gif"` | `"video"` เป็นฟิลด์ที่ต้องระบุ
+- `url` — ต้องระบุ และต้องเป็น URL สื่อที่โฮสต์อยู่บน Craft จริง (ดูหัวข้อด้านล่าง)
+- `caption` — ไม่บังคับ ความยาวไม่เกิน 280 ตัวอักษร เป็นข้อความประกอบที่แสดงแก่ผู้ชม ไม่ใช่ข้อความ alt: ควรเป็นประโยคสั้น ๆ ที่ทำให้ผู้ชมอยากรู้จักโลกนี้
+- `focalPoint` — ไม่บังคับ ใช้รูปแบบ `{x, y}` โดยแต่ละค่าต้องอยู่ระหว่าง 0–1 Layout จะครอบภาพให้พอดีกับอัตราส่วนของช่องแสดงผล ส่วนจุดโฟกัสจะกำหนดว่าส่วนใดของภาพยังคงอยู่ในกรอบ ควรกำหนดค่านี้เมื่อวัตถุหลักไม่ได้อยู่ตรงกลาง
+- `animation` — ไม่บังคับ ใช้กับรายการที่มีภาพเคลื่อนไหวเท่านั้น: `{kind: "animated_gif"|"generated_video", posterUrl, mp4Url, webmUrl?}`
 
-**The item schema is strict.** An unknown key does not get ignored — the whole
-write is rejected. In particular a gallery item is NOT a file's `image`
-object: `generation`, `variations`, and `backgroundRemovedUrl` are
-lifecycle fields the app and the image pipeline own, and pasting an image
-object straight in fails validation. Take `url` (and `focalPoint` /
-`animation` if present) out of it and leave the rest where it is.
+**สคีมาของรายการเข้มงวดมาก** หากมีคีย์ที่ไม่รู้จัก ระบบจะไม่มองข้าม แต่จะปฏิเสธการเขียนทั้งหมด โดยเฉพาะอย่างยิ่ง รายการแกลเลอรี **ไม่ใช่** ออบเจ็กต์ `image` ของไฟล์ ฟิลด์วงจรการทำงานอย่าง `generation`, `variations` และ `backgroundRemovedUrl` เป็นข้อมูลที่แอปและระบบประมวลผลภาพจัดการ การนำออบเจ็กต์ภาพทั้งชุดมาวางตรง ๆ จึงไม่ผ่านการตรวจสอบ ให้คัดลอกเฉพาะ `url` (รวมถึง `focalPoint`/`animation` หากมี) และเก็บฟิลด์อื่นไว้ที่เดิม
 
-## Where URLs come from
+## แหล่งที่มาของ URL
 
-Every URL must be one Craft already hosts. There are exactly three honest
-sources: an image generation result, a media upload result, or the `url`
-already stored on a file's `image` field. **Never write a URL you have not
-seen in data** — an invented R2 path saves fine and renders as a broken tile
-on the project's front page, which is the one page strangers judge the world
-by. If you want art that does not exist yet, generate it first.
+URL ทุกค่าต้องเป็น URL ที่ Craft โฮสต์อยู่แล้ว มีแหล่งที่มาที่ถูกต้องอยู่สามแบบเท่านั้น: ผลลัพธ์จากการสร้างภาพ, ผลลัพธ์จากการอัปโหลดสื่อ หรือค่า `url` ที่จัดเก็บอยู่ในฟิลด์ `image` ของไฟล์ **ห้ามเขียน URL ที่ไม่เคยเห็นในข้อมูลเด็ดขาด** — พาธ R2 ที่แต่งขึ้นอาจบันทึกได้ แต่จะแสดงเป็นช่องภาพเสียบนหน้าแรกของโปรเจกต์ ซึ่งเป็นหน้าที่คนภายนอกใช้ตัดสินโลกของคุณ หากต้องการภาพที่ยังไม่มี ให้สร้างภาพนั้นก่อน
 
-## Ordering and layout
+## ลำดับและรูปแบบการจัดวาง
 
-Order is meaning: items fill the layout's slots top-left first, so item 1 is
-the hero. `galleryLayout` picks the shape and how many slots exist —
+ลำดับมีความหมาย: รายการจะเติมช่องใน layout โดยเริ่มจากมุมซ้ายบน ดังนั้นรายการแรกจะเป็นภาพหลัก `galleryLayout` ใช้เลือกรูปแบบและจำนวนช่อง:
 
-- `"mosaic"` (the default) — asymmetric magazine spread, 6 slots.
-- `"featured"` — one large hero plus four stacked portraits, 5 slots.
-- `"grid"` — uniform 4-across, 12 slots.
-- `"filmstrip"` — horizontal scroller, unbounded.
+- `"mosaic"` (ค่าเริ่มต้น) — จัดวางไม่สมมาตรแบบหน้านิตยสาร มี 6 ช่อง
+- `"featured"` — ภาพหลักขนาดใหญ่หนึ่งภาพ พร้อมภาพบุคคลเรียงซ้อนกันสี่ภาพ รวม 5 ช่อง
+- `"grid"` — ตารางขนาดเท่ากัน เรียงแถวละ 4 ภาพ รวม 12 ช่อง
+- `"filmstrip"` — แถบเลื่อนแนวนอน ไม่จำกัดจำนวน
 
-Items past a grid layout's slot count are not shown; they collapse into a
-"+N more" badge on the last slot. So match the count to the layout: three or
-four strong captioned glimpses beat twelve competent ones, and a gallery of
-near-identical portraits reads worse than one landscape, one face, one
-artifact, one scene.
+รายการที่เกินจำนวนช่องของ layout แบบตารางจะไม่แสดง โดยจะถูกรวมเป็นป้าย “+N more” ในช่องสุดท้าย ดังนั้นควรเลือกจำนวนรายการให้เหมาะกับรูปแบบ: ภาพตัวอย่างที่คัดมาอย่างดีสามหรือสี่ภาพพร้อมคำบรรยาย ย่อมดีกว่าภาพสิบสองภาพที่ใช้ได้แต่ไม่โดดเด่น และแกลเลอรีที่มีภาพบุคคลหน้าตาคล้ายกันเกือบทั้งหมดก็ไม่น่าสนใจเท่าการผสมภาพภูมิทัศน์ ภาพบุคคล สิ่งของสำคัญ และฉากเหตุการณ์อย่างละหนึ่งภาพ
 
-## Getting the URLs, from here
+## วิธีหา URL จากเครื่องมือที่มี
 
-`craft image generate --json` and `craft image upload --json` each return
-a complete `image` object — take its `url` (plus `focalPoint` /
-`animation` when present). Otherwise read `image.url` straight out of a
-workspace file you have already illustrated; `.craft/index.json` lists what
-exists if you need to go looking.
+ทั้ง `craft image generate --json` และ `craft image upload --json` จะส่งคืนออบเจ็กต์ `image` ที่ครบถ้วน ให้คัดลอกค่า `url` (รวมถึง `focalPoint`/`animation` หากมี) หากไม่มี ให้ดึงค่า `image.url` โดยตรงจากไฟล์ใน workspace ที่มีภาพประกอบอยู่แล้ว หากต้องการค้นหาไฟล์ที่มี ให้ดูรายการใน `.craft/index.json`
